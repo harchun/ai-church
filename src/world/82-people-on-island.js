@@ -31,12 +31,12 @@ F('pilgrim',-37.36,7.38,2.0,{ps:'sit',h:.53,a:U[7],b:M_[2],say:say('聽他說','
 /* 牧羊人 */F('pilgrim4',-31.5,20.5,.9,{free:1,staff:1,ps:'staff',a:U[1],say:say('聽牧羊人說','耶和華是我的牧者，我必不至缺乏。他使我躺臥在青草地上，領我在可安歇的水邊。','詩篇 23:1-2',11000)});
 F('pilgrim5',25,27,-2.2,{free:1,staff:1,ps:'staff',a:U[3],k:1.02});
 /* 走動的人：林蔭道與廣場、巴比倫的行進大道 */
-const R=(P)=>{const c=new T.CatmullRomCurve3(P.map(q=>V3(q[0],0,q[1])),true,'catmullrom',.35);c.arcLengthDivisions=400;return {c,L:c.getLength()}},A=R([[1.35,45],[1.35,20],[1.35,-6],[7,-24],[13,-42],[17,-60],[14,-82],[6,-100],[0,-104],[-6,-100],[-14,-82],[-17,-60],[-13,-42],[-7,-24],[-1.35,-6],[-1.35,20],[-1.35,45],[0,47.5]]),B=R([[-150,41.7],[-176,41.7],[-203,41.6],[-204.6,40],[-203,38.4],[-176,38.3],[-150,38.3],[-148.4,40]]),
+const R=(P)=>{const c=new T.CatmullRomCurve3(P.map(q=>V3(q[0],0,q[1])),true,'catmullrom',.35);c.arcLengthDivisions=400;return {c,L:c.getLength()}},A=R([[1.35,45],[1.35,20],[1.35,-6],[7,-24],[13,-42],[17,-60],[14,-82],[6,-100],[0,-104],[-6,-100],[-14,-82],[-17,-60],[-13,-42],[-7,-24],[-1.35,-6],[-1.35,20],[-1.35,45],[0,47.5]]),B=R([[68,1.7],[42,1.7],[15,1.6],[13.4,0],[15,-1.6],[42,-1.7],[68,-1.7],[69.6,0]].map(q=>[HAN.x+q[0],HAN.z+q[1]])),
 W=(k,rt,u,sp,off,o)=>{const f=F(k,0,0,0,{...o,y:0});f.rt=rt;f.u=u;f.sp=sp;f.off=off;return f};
 W('pilgrim3',A,.02,1.0,.42,{a:U[7],b:M_[1]});W('pilgrim5',A,.0195,1.0,-.42,{a:U[6]});W('pilgrim2',A,.31,.92,.45,{a:U[1],b:M_[5],say:say('聽他說','人對我說：我們往耶和華的殿去，我就歡喜。','詩篇 122:1')});W('pilgrim',A,.3085,.92,-.45,{a:U[3],b:M_[0]});W('pilgrim4',A,.58,1.18,.2,{a:U[8]});W('pilgrim3',A,.80,1.06,-.3,{a:U[4],b:M_[3],s:.92});W('pilgrim',A,.93,1.12,.3,{a:U[0],b:M_[8]});
 /* 巴別塔的工地 */if(BAB.LP){const BLP=BAB.LP,BCR=BAB.CR,D=(s,v,S1,V1)=>{const a=BLP(s,v),b=BLP(S1,V1);return face(a[0],a[1],b[0],b[1])},g=(k,s,v,S1,V1,o)=>F(k,...BLP(s,v),D(s,v,S1,V1),o),K='pilgrim4';
 g('pilgrim2',-.6,-2.3,-3,.4,{a:U[4],b:'#7a3a2c',r:2.6,say:say('聽工頭說','來吧！我們要作磚，把磚燒透了。','創世記 11:3')});g(K,3.0,-6.0,6,-7.6,{ps:'tread',wk:.62,y:-.10,a:U[6]});g(K,4.5,-7.4,1,-6,{ps:'tread',wk:.55,y:-.10,a:U[2],s:.9});g(K,2.9,2.35,3.4,6,{ps:'lay',a:U[7]});g(K,7.4,3.0,7.2,8,{ps:'lay',a:U[3],s:.92});g(K,12.7,-8.75,12.2,-9.8,{ps:'stir',a:U[5]});g('pilgrim',11.0,-10.6,12.2,-9.8,{ps:'fold',a:U[1],b:M_[3],r:2.0,say:say('聽他說','他們就拿磚當石頭，又拿石漆當灰泥。','創世記 11:3')});g(K,-.4,13.2,-1.2,16.6,{ps:'stir',a:U[0]});
-F('pilgrim3',-152.6,-393.6,.9,{ps:'kneel',a:U[2],b:M_[8]});F('pilgrim5',-151.6,-392.6,-2.2,{a:U[3]});F('pilgrim2',-154.6,-396.4,.6,{staff:1,ps:'staff',a:U[8],b:M_[4]});
+F('pilgrim3',BAB.x+62.4,BAB.z-23.6,.9,{ps:'kneel',a:U[2],b:M_[8]});F('pilgrim5',BAB.x+63.4,BAB.z-22.6,-2.2,{a:U[3]});F('pilgrim2',BAB.x+60.4,BAB.z-26.4,.6,{staff:1,ps:'staff',a:U[8],b:M_[4]});
 for(const [i,j,r,p] of [[2.1,0,40.2,'lay'],[3.9,1,39.9,'lay'],[1.9,2,40.0,'fold'],[4.7,3,39.7,'lay']]){const a=-.15-i*.118,x=BAB.x+Math.cos(a)*r,z=BAB.z+Math.sin(a)*r;F(K,x,z,Math.atan2(-Math.cos(a),-Math.sin(a)),{y:[2.25,4.55,6.85,9.15][j]+.03,ps:p,a:U[(i*10|0)%9],s:.9+.1*(j%2)})}
 for(const q of BCR){F(K,q.wx[0],q.wx[2],q.ry,{y:q.wy,wk:1.0*q.k,k:q.k<1?.94:1,a:U[(q.o+1)%9]})}
 const C1=R([BLP(3.4,13.4),BLP(9.4,11.6),BLP(12.6,3.2),BLP(16.4,1.2),BLP(17.4,-1.0),BLP(15.6,-2.2),BLP(11.4,.2),BLP(6.4,1.2),BLP(-3.2,1.4),BLP(-4.2,7.0),BLP(-1.0,12.2)]);for(let i=0;i<5;i++)W(K,C1,i*.2+.03,1.02,(i%2?.3:-.25),{ps:i==3?0:'carry',load:i!=3,a:U[(i*2+1)%9],s:.88+.05*i})}
@@ -46,7 +46,7 @@ PO.kid=(r,k,f)=>{if(f.rt)return;const B=r.b,m=r.m,t=uT.value;B[m.FLu].rotation.s
 /* 挪亞手上停著鴿子，嘴裡叼著橄欖葉 */
 PO.noah=(r,k,f)=>{PO.staff(r);const B=r.b,m=r.m,t=uT.value;B[m.FLu].rotation.set(-.62+.02*Math.sin(t*.8),0,.30);B[m.FLl].rotation.set(-.98+.02*Math.sin(t*.8+1),0,-.02)};
 {const f=FK.find(f=>f.ps=='noah');if(f){const T_=[['到了晚上，鴿子回到他那裡，嘴裡叼著一個新擰下來的橄欖葉子，挪亞就知道地上的水退了。','創世記 8:11'],['我把虹放在雲彩中，這就可作我與地立約的記號了。','創世記 9:13']];let i=-1;f.say={l:'聽挪亞說',get t(){i=(i+1)%2;return T_[i][0]},get r(){return T_[i][1]},ms:12000};DV.N=f}}
-let zIsT=null;const zIsa=()=>{const C0=[-101,-52],ry=1.93,fx=Math.sin(ry),fz=Math.cos(ry),P=(u,v)=>[C0[0]+fx*u+fz*v,C0[1]+fz*u-fx*v],M=[],
+let zIsT=null;const zIsa=()=>{const C0=[EDEN.x+44,EDEN.z+24],ry=1.93,fx=Math.sin(ry),fz=Math.cos(ry),P=(u,v)=>[C0[0]+fx*u+fz*v,C0[1]+fz*u-fx*v],M=[],
 add=(k,u,v,a,s,st,back,side,o={})=>{const [x,z]=P(u,v),q=zPut(k,x,z,s,ry+a,o),h=zHerd(q,x,z,0);h.stay=st;h.calm=1;h.hm=[x,z,ry+a];h.t=.1;q.lie=st!=2;q.ly=q.lie?1:0;M.push({h,back,side});return q};
 add('lion',0,-1.95,.30,1.05,1,2.4,.35);add('ox',-.55,-3.55,.55,.50,1,3.9,-1.0,{kid:1,nm:'牛犢'});add('ox',-3.1,-2.6,1.2,.96,2,9.2,-.1,{nm:'肥牛'});
 add('wolf',.35,1.75,-.22,1.02,1,5.1,.7);add('sheep',.95,.92,-.35,.52,1,1.7,-.75,{kid:1,nm:'綿羊羔'});

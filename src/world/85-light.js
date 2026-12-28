@@ -9,15 +9,15 @@ vec3 wtex(float c,vec2 uv,float l){uv=clamp(uv,.04,.96);vec3 k=textureLod(uWA,(v
 float arch(vec2 q,float w,float h,float s){float r=w*.5;float d=min(r-length(vec2(q.x,max(q.y-(h-r),0.))),q.y);return smoothstep(-s,s,d);}
 float colm(float z){float d=min(min(min(abs(z+136.5),abs(z+151.5)),min(abs(z+166.5),abs(z+181.5))),min(abs(z+199.),min(abs(z+249.),abs(z+264.))));return smoothstep(2.1,2.75,d*.876);}
 /* 方舟船艙 */
-float arkr(vec3 p){if(p.y<4.7||p.y>12.02)return 0.;float u=p.x*.75181-(p.z+150.)*.65938,v=p.x*.65938+(p.z+150.)*.75181-424.5,t=u/67.5;if(abs(u)>39.)return 0.;t=t*t;t=t*t;float q=abs(u)/67.5,B=9.*t*q,h=clamp((p.y+3.-B)/(15.2-B+(u>0.?5.5:4.)*pow(q,2.6)),0.,1.);return abs(v)<11.5*(1.-pow(q,3.+1.5*h))*(1.-pow(1.-h,3.2-1.7*smoothstep(.65,1.,q)))+.05?3.:0.;}
-vec3 aamb(vec3 p,vec3 n){float u=p.x*.75181-(p.z+150.)*.65938,v=p.x*.65938+(p.z+150.)*.75181-424.5;float d=length(vec3(u*.8,(p.y-7.2)*.8,v+10.4)),g=.95*exp(-d/4.5)*(.55-.45*dot(n,vec3(.65938,0.,.75181)))+.9*exp(-length(vec3((u-22.)*.7,p.y-12.,v+8.3))/3.2)*(.5+.5*n.y);return vec3(1.2,.96,.72)*(.085+.04*n.y)+vec3(1.,.97,.9)*g;}
+float arkr(vec3 p){if(p.y<4.7||p.y>12.02)return 0.;float u=p.x*.75181-(p.z+150.)*.65938,v=p.x*.65938+(p.z+150.)*.75181-${(R+24.5).toFixed(1)},t=u/67.5;if(abs(u)>39.)return 0.;t=t*t;t=t*t;float q=abs(u)/67.5,B=9.*t*q,h=clamp((p.y+3.-B)/(15.2-B+(u>0.?5.5:4.)*pow(q,2.6)),0.,1.);return abs(v)<11.5*(1.-pow(q,3.+1.5*h))*(1.-pow(1.-h,3.2-1.7*smoothstep(.65,1.,q)))+.05?3.:0.;}
+vec3 aamb(vec3 p,vec3 n){float u=p.x*.75181-(p.z+150.)*.65938,v=p.x*.65938+(p.z+150.)*.75181-${(R+24.5).toFixed(1)};float d=length(vec3(u*.8,(p.y-7.2)*.8,v+10.4)),g=.95*exp(-d/4.5)*(.55-.45*dot(n,vec3(.65938,0.,.75181)))+.9*exp(-length(vec3((u-22.)*.7,p.y-12.,v+8.3))/3.2)*(.5+.5*n.y);return vec3(1.2,.96,.72)*(.085+.04*n.y)+vec3(1.,.97,.9)*g;}
 vec3 lmpP(vec3 p,vec3 n){if(abs(p.x)>17.||p.z<-13.||p.z>59.||p.y>9.)return vec3(0.);float a=0.;for(int i=0;i<4;i++)for(int j=0;j<2;j++){vec3 l=vec3(j==0?2.75:-2.75,2.86,44.-14.*float(i))-p;float d=dot(l,l);a+=max(dot(n,l)/sqrt(d)*.80+.20,0.)*20./(d+.9);}return vec3(1.,.64,.31)*a;}
 #ifndef OUTD
 /* 1=大教堂 2=圖書館 3=方舟 0=戶外 */
 float room(vec3 p){float ax=abs(p.x);
  if(p.z<-122.9&&p.z>-280.){if(ax<35.6&&p.y<35.6)return 1.;if(ax<21.5&&p.y<77.2)return 1.;vec2 d=vec2(p.x,p.z+224.);float r=length(d);if(r<21.8&&p.y<96.)return 1.;if(p.y>=96.&&length(vec3(d/22.6,(p.y-96.)/27.6))<1.)return 1.;}
  if(p.x>30.&&arkr(p)>.5)return 3.;
- if(p.x>-243.75&&p.x<-229.95&&abs(p.z+200.)<2.27&&p.y<4.68)return 4.;
+ if(p.x>${(TAB.x-13.75).toFixed(2)}&&p.x<${(TAB.x+.05).toFixed(2)}&&abs(p.z-(${TAB.z.toFixed(1)}))<2.27&&p.y<4.68)return 4.;
  if(abs(p.x-100.)<15.&&abs(p.z+32.)<24.&&p.y<15.05+3.95*sqrt(max(0.,1.-pow((p.x-100.)/14.75,2.))))return 2.;
  return 0.;}
 /* 太陽穿過彩繪玻璃後，落在 p 的光 */
@@ -38,7 +38,7 @@ vec3 winl(vec3 p,float rm,float lod){vec3 o=vec3(0.);if(rm>2.5)return o;
 /* 從大門直接照進來的陽光 */
 float doorl(vec3 p,float rm){if(rm>2.5)return 1.;float zd=rm<1.5?-119.:-8.,cx=rm<1.5?0.:100.,w=rm<1.5?6.:1.9,h=rm<1.5?26.:4.9;float t=(zd-p.z)/.3745;vec3 q=p+SL*max(t,0.);return step(abs(q.x-cx),w)*step(q.y,h);}
 /* 室內能看到多少天空，加上地板與牆的反彈光 */
-vec3 amb(vec3 p,vec3 n,float rm){if(rm>3.5)return vec3(1.25,.95,.62)*(.05+.02*n.y)+vec3(1.,.95,.85)*.30*exp((p.x+229.9)/1.9)*(.5+.5*n.x);if(rm>2.5)return aamb(p,n);float big=rm<1.5?1.:0.,zd=rm<1.5?-119.:-8.;vec3 c=vec3(p.x-(rm<1.5?0.:100.),p.y,zd-p.z);
+vec3 amb(vec3 p,vec3 n,float rm){if(rm>3.5)return vec3(1.25,.95,.62)*(.05+.02*n.y)+vec3(1.,.95,.85)*.30*exp((p.x-(${(TAB.x+.1).toFixed(1)}))/1.9)*(.5+.5*n.x);if(rm>2.5)return aamb(p,n);float big=rm<1.5?1.:0.,zd=rm<1.5?-119.:-8.;vec3 c=vec3(p.x-(rm<1.5?0.:100.),p.y,zd-p.z);
  float W=rm<1.5?34.:14.5,dw=(W-abs(c.x))/(rm<1.5?10.:4.);
  float side=.5+.5*n.x*sign(c.x);
  float a=.092+.10*exp(-max(dw,0.))*(.35+.65*side)+.045*max(n.y,0.);
@@ -130,7 +130,7 @@ irradiance+=lmpP(wP,wN)*uWs.z*2.38;}
 `}
 /* 每個受光材質都接上同一組光源參數 */
 const hook=o=>o.traverse(e=>{for(const m of Array.isArray(e.material)?e.material:[e.material])if(m&&m.isMeshStandardMaterial&&!m.userData.lg){m.userData.lg=1;const f=m.onBeforeCompile,k=m.customProgramCacheKey(),od=/^(s-|lv|w-|z-|t-(turf|sand|rock|bark)$)/.test(k);if(od&&k!='s-fm')m.defines.OUTD=1;m.onBeforeCompile=(S,r)=>{f.call(m,S,r);Object.assign(S.uniforms,GU)};m.customProgramCacheKey=()=>'L'+k;m.needsUpdate=true}});
-const sun2=new T.DirectionalLight('#000',0);sun2.castShadow=true;sc.add(sun2,sun2.target);sun2.target.position.set(40,0,-190);sun2.position.copy(sun2.target.position).addScaledVector(SUN,1000);sun2.shadow.mapSize.set(4096,4096);Object.assign(sun2.shadow.camera,{left:-440,right:440,top:440,bottom:-440,near:200,far:2000});sun2.shadow.bias=-.0004;sun2.shadow.normalBias=.35;sun2.shadow.radius=1.1;sun2.shadow.autoUpdate=false;
+const sun2=new T.DirectionalLight('#000',0);sun2.castShadow=true;sc.add(sun2,sun2.target);sun2.target.position.set(0,0,ZC);sun2.position.copy(sun2.target.position).addScaledVector(SUN,1200);sun2.shadow.mapSize.set(4096,4096);Object.assign(sun2.shadow.camera,{left:-R-40,right:R+40,top:R+40,bottom:-R-40,near:100,far:2400});sun2.shadow.bias=-.0004;sun2.shadow.normalBias=.35;sun2.shadow.radius=1.1;sun2.shadow.autoUpdate=false;
 const bake=()=>{const L=[];sc.traverse(e=>{if(e.isSkinnedMesh&&e.castShadow){L.push(e);e.castShadow=false}});sun2.shadow.needsUpdate=true;rd.shadowMap.needsUpdate=true;frame();for(const e of L)e.castShadow=true;rd.shadowMap.needsUpdate=true};
 /* 影子對齊到貼圖格點，走路時邊緣不會爬動 */
 const sr=new T.Vector3(0,1,0).cross(SUN).normalize(),su=SUN.clone().cross(sr),aim=(x,y,z)=>{if(z==null)return;const q=140/4096,p=new T.Vector3(x,y,z),a=p.dot(sr),b=p.dot(su);p.addScaledVector(sr,Math.round(a/q)*q-a).addScaledVector(su,Math.round(b/q)*q-b);sun.target.position.copy(p);sun.position.copy(p).addScaledVector(SUN,400)};
