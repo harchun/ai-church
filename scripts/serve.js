@@ -36,7 +36,7 @@ module.exports = serve;
 if (require.main === module) (async () => {
   const root = path.join(__dirname, '..', process.argv[2] || 'site');
   for (let port = +(process.env.PORT || 8080), n = 0; ; port++, n++) {
-    try { const s = await serve(root, port); console.log('AI教會：' + s.url + '\n直接到島上：' + s.url + 'world.html\n按 Ctrl+C 結束'); return; }
+    try { const s = await serve(root, port); console.log('AI教堂：' + s.url + '\n直接到島上：' + s.url + 'world.html\n按 Ctrl+C 結束'); return; }
     catch (e) { if (e.code != 'EADDRINUSE' || n > 20) throw e; }   // 埠號被占用就換下一個
   }
 })();

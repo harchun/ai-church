@@ -45,7 +45,7 @@ for(const s of [-1,1]){add(new T.CylinderGeometry(3.4,3.6,4.6,20),trav,s*12.2,17
 for(const s of [-1,1])boxes.push([s*10.25-7.75,s*10.25+7.75,-58,-55]);add(box(5.1,14,3),trav,0,17,-56.5);
 for(const x of [4,8.2,12.4,16.8])for(const s of [-1,1])column(s*x,-53.9,1,17.2,0,true);
 for(let i=0;i<9;i++)if(i!=4)statue(-16.8+i*4.2,24.4,-56,1.15);cross(0,27.6,-55.4,1.2,gilt);
-{const e=new T.Mesh(new T.PlaneGeometry(9.6,1.03),new T.MeshStandardMaterial({transparent:true,map:inkT(1024,110,c=>{c.fillStyle='#8a5310';const N=_T('AI教會');if(!ZH&&L_!='ja'){fitT(c,N,512,58,980,100,96,{n:1});return}c.font='900 92px '+FSer;c.textBaseline='middle';c.textAlign='left';const L=[['A',20],['I',100],[N[2],92],[N[3],0]];let x=512-L.reduce((a,[h,g])=>a+c.measureText(h).width+g,0)/2;for(const [h,g] of L){c.fillText(h,x,58);x+=c.measureText(h).width+g}},_T('AI教會'))}));e.position.set(0,18.8,-52.56);sc.add(e)}
+{const e=new T.Mesh(new T.PlaneGeometry(9.6,1.03),new T.MeshStandardMaterial({transparent:true,map:inkT(1024,110,c=>{c.fillStyle='#8a5310';const N=_T('AI教堂');if(!ZH&&L_!='ja'){fitT(c,N,512,58,980,100,96,{n:1});return}c.font='900 92px '+FSer;c.textBaseline='middle';c.textAlign='left';const L=[['A',20],['I',100],[N[2],92],[N[3],0]];let x=512-L.reduce((a,[h,g])=>a+c.measureText(h).width+g,0)/2;for(const [h,g] of L){c.fillText(h,x,58);x+=c.measureText(h).width+g}},_T('AI教堂'))}));e.position.set(0,18.8,-52.56);sc.add(e)}
 for(const s of [-1,1]){for(const x of [6.1,14.6]){add(box(2.7,7,.3),bronze,s*x,3.5,-54.97);}}
 /* 彩繪玻璃：六種主題 */
 const pal=['#c23a4a','#f0b834','#2f62cf','#3f8a52','#7a4fb0','#e08a3a'],glass=[];let gi=0;const gN=k=>I18N.src?'g'+k:'n'+k;

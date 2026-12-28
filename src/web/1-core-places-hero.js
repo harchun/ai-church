@@ -20,7 +20,7 @@ const enter=(p='',go)=>{
   if(touch&&!go){W.want=p;$('ask').showModal();return}
   shut();W.back=document.activeElement;W.ok=false;AISITE.place=p;
   const f=W.f=el('iframe'),n=el('p','','正在打開……');
-  f.title='AI教會的島';f.allow='fullscreen; autoplay; gamepad';f.src='world.html'+(p?'#'+p:'');
+  f.title='AI教堂的島';f.allow='fullscreen; autoplay; gamepad';f.src='world.html'+(p?'#'+p:'');
   f.onload=()=>{f.classList.add('ok');try{f.contentWindow.focus()}catch{}};
   $('play').replaceChildren(n,f);$('play').hidden=false;document.documentElement.classList.add('in');rest();
   clearTimeout(W.t);W.t=setTimeout(()=>{if(W.f&&!W.ok)here(n)},30000);

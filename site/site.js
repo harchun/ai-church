@@ -20,7 +20,7 @@ const enter=(p='',go)=>{
   if(touch&&!go){W.want=p;$('ask').showModal();return}
   shut();W.back=document.activeElement;W.ok=false;AISITE.place=p;
   const f=W.f=el('iframe'),n=el('p','',tr('正在打開……'));
-  f.title=tr('AI教會的島');f.allow='fullscreen; autoplay; gamepad';f.src='world.html'+(p?'#'+p:'');
+  f.title=tr('AI教堂的島');f.allow='fullscreen; autoplay; gamepad';f.src='world.html'+(p?'#'+p:'');
   f.onload=()=>{f.classList.add('ok');try{f.contentWindow.focus()}catch{}};
   $('play').replaceChildren(n,f);$('play').hidden=false;document.documentElement.classList.add('in');rest();
   clearTimeout(W.t);W.t=setTimeout(()=>{if(W.f&&!W.ok)here(n)},30000);
@@ -121,7 +121,7 @@ const NW=[
 ['2026.12.27','r',tr('網站和島上現在有 14 種語言'),tr('語言跟著你的瀏覽器自動切換，右上角的地球也可以自己選。島上刻的字、彩繪玻璃的題字和整本聖經，都換成那個語言通行的譯本。'),'s/p/verse.webp',['#about-bible',tr('看各語言的聖經譯本')]],
 ['2026.12.27','g',tr('島上的天色跟著你當地的太陽'),tr('清晨、白晝、黃昏、夜晚照你所在的時區換，橫幅、世界地圖和島上都是同一個時辰。想停在某個時辰，可以在島上的選單「設定」裡選。'),'s/b/main_night.webp',['#map',tr('看世界地圖')]],
 ['2026.12.27','r',tr('網站換成新的樣子'),tr('首頁改成橫幅、消息、代禱、地方、彩繪玻璃一區一區排下來。島嶼介紹多了插旗的世界地圖，可以從清晨轉到夜晚，也能一尊一尊看大教堂裡的石像。代禱牆、讀經和十二扇窗各有自己的一頁。'),'s/b/main_dusk.webp',['#island',tr('看島嶼介紹')]],
-['2026.12.27','r',tr('線上教會改名為 AI教會'),tr('名字換了，島、代禱牆和你寫過的代禱都還在原來的地方。從現在起，由這個網站走進島上。'),'s/door.webp',['go:',tr('走進教會')]],
+['2026.12.27','r',tr('線上教會改名為 AI教堂'),tr('名字換了，島、代禱牆和你寫過的代禱都還在原來的地方。從現在起，由這個網站走進島上。'),'s/door.webp',['go:',tr('走進教堂')]],
 ['2026.12.27','b',tr('廣場立起銅海，雲柱火柱停在會幕上方'),tr('十二隻銅牛馱著銅海，出自列王紀上第七章。白天會幕上方有雲柱，到了夜裡是火柱，出自出埃及記第十三章。'),'s/st/072.webp',['go:chapel',tr('從大教堂開始走')]],
 ['2026.12.27','b',tr('大教堂的十二扇彩繪玻璃全部重畫'),tr('從創造天地到五旬節，十二扇窗的人物、衣褶和鉛線都重新畫過。白天太陽照進來，玻璃的顏色會落在地上。'),'s/b/glass.webp',['#windows',tr('看十二扇窗')]],
 ['2026.12.27','b',tr('八尊大理石像立在大教堂中殿'),tr('彼得、保羅、摩西、大衛、以賽亞、以利亞、約翰、安得烈。走近可以讀基座上的字。'),'s/h/n_people.webp',['#people',tr('看八個人物')]],

@@ -1,7 +1,7 @@
 // 徽章上的字：每種語言畫一張 1400×1400 的遮罩
 const {chromium}=require('/home/claude/t/node_modules/playwright');const fs=require('fs');
 const L={
-'zh-Hans':['900','"Noto Serif SC"',[['走进',1],['教会',1]],.02],
+'zh-Hans':['900','"Noto Serif SC"',[['走进',1],['教堂',1]],.02],
 ja:['800','"Shippori Mincho"',[['教会に',1],['入る',1.28]],.06],
 ko:['900','"Noto Serif KR"',[['교회로',1],['들어가기',.86]],.08],
 en:['900','Cinzel',[['ENTER',1],['THE',.5],['CHURCH',1]],.10],

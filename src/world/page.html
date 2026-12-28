@@ -2,8 +2,8 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<title>AI教會</title>
-<meta name="claude:search" content="AI教會 is an open-world online church: a lush Eden-like 3D island at dawn that visitors walk around in first person in the browser, with ambient sound. People cross a colonnaded plaza into a vast domed basilica where candles burn for each prayer with stained glass and a rose window, board Noah's ark on the shore, climb a stepped mountain beside it to the Ten Commandments tablets, visit the tree of life, four rivers and wandering animals, raise the staff of Moses to part the Red Sea and walk across the seabed, light the lampstand in a full-size tabernacle and see the ark of the covenant, climb the spiral ramp of the Tower of Babel and lay bricks, open the sluice of the hanging gardens of Babylon, read the whole Chinese Union Version Bible in a library, write prayers that become lanterns by a lake, reply to and pray for one another, read testimonies at a campfire and devotionals in a garden. Leafy trees, stone and water in blue and coral morning light, with a night mode. Also: virtual church, prayer wall, 代禱牆, 3D 教堂.">
+<title>AI教堂</title>
+<meta name="claude:search" content="AI教堂 is an open-world online church: a lush Eden-like 3D island at dawn that visitors walk around in first person in the browser, with ambient sound. People cross a colonnaded plaza into a vast domed basilica where candles burn for each prayer with stained glass and a rose window, board Noah's ark on the shore, climb a stepped mountain beside it to the Ten Commandments tablets, visit the tree of life, four rivers and wandering animals, raise the staff of Moses to part the Red Sea and walk across the seabed, light the lampstand in a full-size tabernacle and see the ark of the covenant, climb the spiral ramp of the Tower of Babel and lay bricks, open the sluice of the hanging gardens of Babylon, read the whole Chinese Union Version Bible in a library, write prayers that become lanterns by a lake, reply to and pray for one another, read testimonies at a campfire and devotionals in a garden. Leafy trees, stone and water in blue and coral morning light, with a night mode. Also: virtual church, prayer wall, 代禱牆, 3D 教堂.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script src="i18n.js"></script>
 <style>
@@ -25,7 +25,7 @@ button:disabled{opacity:.5;cursor:default}
 </style>
 </head>
 <body>
-<canvas id="world" tabindex="0" aria-label="AI教會的 3D 島嶼。用方向鍵行走，也可以用「地點」選單直接打開各處內容。"></canvas>
+<canvas id="world" tabindex="0" aria-label="AI教堂的 3D 島嶼。用方向鍵行走，也可以用「地點」選單直接打開各處內容。"></canvas>
 
 <style>
 #art{position:fixed;inset:0;background:#0d1330 url(a/key.webp) 58% 50%/cover no-repeat;transition:opacity 1.8s}
@@ -138,7 +138,7 @@ rt{font-size:.5em;font-weight:500;letter-spacing:0}html:lang(ja) .verse,html:lan
 </style>
 <div id="art" aria-hidden="true"></div><script>if(I18N.tod()!="noon")document.getElementById("art").style.backgroundImage="url(a/key_"+I18N.tod()+".webp)"</script>
 <section id="intro">
-  <h1 aria-label="AI教會" translate="no"><span class="tc">AI</span>教會</h1>
+  <h1 aria-label="AI教堂" translate="no"><span class="tc">AI</span>教堂</h1>
   <div id="side">
     <div id="ldv"><p></p><span></span></div>
     <div id="prog"><div id="bar"><i></i></div><p id="ldt" role="status">正在佈置島嶼</p></div>
@@ -181,7 +181,7 @@ rt{font-size:.5em;font-weight:500;letter-spacing:0}html:lang(ja) .verse,html:lan
       <div class="opt"><label for="s-sfx">環境與腳步 <output></output></label><input type="range" id="s-sfx" min="0" max="1" step="0.05"></div>
       <div class="opt"><span>靜音</span><button class="b" id="sndBtn" aria-pressed="true">關閉聲音</button></div></div>
   </section>
-  <section id="h-about" hidden><h3>AI教會</h3><p>一座開在島上的教會，隨時可以走進來。代禱牆像許願牆一樣，沒有人管理，寫下就會掛上去；沒有固定聚會，也不蒐集個人資料。</p><p style="margin:12px 0 22px">場景依聖經的描述搭建，經文沒有寫明的樣貌是想像的。</p>
+  <section id="h-about" hidden><h3>AI教堂</h3><p>一座開在島上的教堂，隨時可以走進來。代禱牆像許願牆一樣，沒有人管理，寫下就會掛上去；沒有固定聚會，也不蒐集個人資料。</p><p style="margin:12px 0 22px">場景依聖經的描述搭建，經文沒有寫明的樣貌是想像的。</p>
 <h3>各語言用的聖經譯本</h3><ul id="bcr"></ul>
 <h3>素材</h3><ul><li>樹木、岩石、石材與地面的實拍掃描：Poly Haven，CC0</li><li>人物的身體與膚色：MakeHuman，CC0；衣服是自己打版、模擬布料披上去的</li><li>管弦樂與管風琴取樣：Versilian Studios Chamber Orchestra 2 社群版，CC0</li><li>流水、海浪、蟲鳥、營火與腳步的錄音：Kenney、OpenGameArt，CC0</li><li>3D 引擎：three.js，MIT 授權</li><li>字型來自 Google Fonts，SIL OFL 授權</li></ul>
 <h3>製作</h3><ul><li>場景、配樂、短文和各種語言的翻譯由 AI 協助製作。大教堂裡的管風琴曲是公有領域聖詩〈Old Hundredth〉，1551 年</li></ul>

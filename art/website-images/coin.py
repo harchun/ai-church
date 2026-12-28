@@ -44,7 +44,7 @@ m=arr(s);ch=bevel(m,10)*.5
 rays=np.clip(np.cos(np.arctan2(y+.20,x)*24)*2,0,1)*ss(.24,.32,np.hypot(x,y+.20))*(y<.0)*.16
 H=np.where(f,H+blur(ch,1.4)*.030+blur(rays,2)*.030,H)
 # 字
-T=text(N,N,[('走',c0-.292*R,c0-.282*R,.590*R,1.0),('進',c0+.292*R,c0-.282*R,.590*R,1.0),('教',c0-.292*R,c0+.312*R,.590*R,1.0),('會',c0+.292*R,c0+.312*R,.590*R,1.0)])
+T=text(N,N,[('走',c0-.292*R,c0-.282*R,.590*R,1.0),('進',c0+.292*R,c0-.282*R,.590*R,1.0),('教',c0-.292*R,c0+.312*R,.590*R,1.0),('堂',c0+.292*R,c0+.312*R,.590*R,1.0)])
 T=cv2.dilate(T,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(9,9)));T=blur(T,1.2);Tb=bevel(T,14,'smooth');Tw=cv2.dilate((T>.5).astype(np.float32),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(19,19)));base=blur(Tw,2.2)
 H=H*(1-base)+base*.012+blur(Tb,.8)*.105
 body=ss(1.0,.985,r)
