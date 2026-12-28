@@ -11,6 +11,10 @@ float colm(float z){float d=min(min(min(abs(z+136.5),abs(z+151.5)),min(abs(z+166
 /* 方舟船艙 */
 float arkr(vec3 p){if(p.y<4.7||p.y>12.02)return 0.;float u=p.x*.75181-(p.z+150.)*.65938,v=p.x*.65938+(p.z+150.)*.75181-${(R+24.5).toFixed(1)},t=u/67.5;if(abs(u)>39.)return 0.;t=t*t;t=t*t;float q=abs(u)/67.5,B=9.*t*q,h=clamp((p.y+3.-B)/(15.2-B+(u>0.?5.5:4.)*pow(q,2.6)),0.,1.);return abs(v)<11.5*(1.-pow(q,3.+1.5*h))*(1.-pow(1.-h,3.2-1.7*smoothstep(.65,1.,q)))+.05?3.:0.;}
 vec3 aamb(vec3 p,vec3 n){float u=p.x*.75181-(p.z+150.)*.65938,v=p.x*.65938+(p.z+150.)*.75181-${(R+24.5).toFixed(1)};float d=length(vec3(u*.8,(p.y-7.2)*.8,v+10.4)),g=.95*exp(-d/4.5)*(.55-.45*dot(n,vec3(.65938,0.,.75181)))+.9*exp(-length(vec3((u-22.)*.7,p.y-12.,v+8.3))/3.2)*(.5+.5*n.y);return vec3(1.2,.96,.72)*(.085+.04*n.y)+vec3(1.,.97,.9)*g;}
+/* 市集旁能走進去的店：門口亮、越往裡越暗，天花板下的油燈補上暖光。x 是還剩多少天光，yzw 是燈光 */
+vec4 shpA(vec3 p,vec3 n){vec3 q=p+n*.12;if(q.x<-155.55||q.x>-142.5||q.z>39.9||q.z<-61.9||q.y>9.65||q.y<.1)return vec4(-1.);float d=-142.5-p.x,zc=33.625-12.75*floor((40.-q.z)/12.75),up=step(5.2,q.y);float k=mix(.92,.20,smoothstep(-1.,7.5,d))*(.72+.34*n.x)+.10*smoothstep(9.,13.,d)*max(-n.x,0.);if(up>.5)k=.30+.25*smoothstep(9.,0.,d);vec3 l=vec3(-148.6,up>.5?7.9:3.35,zc)-p;float e=dot(l,l);return vec4(k,vec3(1.,.66,.36)*(max(dot(n,l)/sqrt(e)*.78+.22,0.)*(up>.5?11.:9.)/(e+2.2)+.02));}
+/* 店裡靠牆腳的地板：影子的取樣點會跑到牆外，把那一條漏光關掉 */
+float shpS(vec3 p,vec3 n){if(n.y<.5||p.x<-155.9||p.x>-142.9||p.z>39.9||p.z<-61.9||p.y>9.65||p.y<.1)return 1.;return smoothstep(.24,.50,min(p.x+155.5,6.125-abs(mod(40.-p.z,12.75)-6.375)));}
 vec3 lmpP(vec3 p,vec3 n){if(abs(p.x)>17.||p.z<-13.||p.z>59.||p.y>9.)return vec3(0.);float a=0.;for(int i=0;i<4;i++)for(int j=0;j<2;j++){vec3 l=vec3(j==0?2.75:-2.75,2.86,44.-14.*float(i))-p;float d=dot(l,l);a+=max(dot(n,l)/sqrt(d)*.80+.20,0.)*20./(d+.9);}return vec3(1.,.64,.31)*a;}
 #ifndef OUTD
 /* 1=大教堂 2=圖書館 3=方舟 0=戶外 */
@@ -75,6 +79,9 @@ if(k>0.)s1=getShadow(directionalShadowMap[1],directionalLightShadows[1].shadowMa
 #ifndef OUTD
 if(rm>.5){directLight.direction=normalize((viewMatrix*vec4(SL,0.)).xyz);sh*=doorl(wP,rm);directLight.color=sc0*(vec3(sh)+winl(wP,rm,2.));}else
 #endif
+#ifdef OUTD
+if(sh>0.)sh*=shpS(wP,wN);
+#endif
 if(rm<.5)sh*=mix(1.,mix(.34,1.,smoothstep(.33,.60,texture2D(uMc,(wP.xz+SL.xz*-1.2*wP.y)*.00135+uCl.xy).r)),uCl.z);
 directLight.color=sc0*sh;
 #ifdef CROWN
@@ -121,11 +128,19 @@ iblIrradiance*=A;
 #if defined( RE_IndirectSpecular )
 radiance*=A*1.4;
 #endif
-}else if(uWs.z>.001){
+}else{
+#ifdef OUTD
+vec4 sA=shpA(wP,wN);if(sA.x>=0.){irradiance*=sA.x;iblIrradiance*=sA.x;irradiance+=sA.yzw*(1.35+uWs.z*.9);
+#if defined( RE_IndirectSpecular )
+radiance*=sA.x;
+#endif
+}
+#endif
+if(uWs.z>.001){
 #ifndef OUTD
 irradiance+=cndl(wP,wN,0.)*uWs.z*2.38;
 #endif
-irradiance+=lmpP(wP,wN)*uWs.z*2.38;}
+irradiance+=lmpP(wP,wN)*uWs.z*2.38;}}
 #endif
 `}
 /* 每個受光材質都接上同一組光源參數 */

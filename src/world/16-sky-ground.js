@@ -12,7 +12,7 @@ const sea=(()=>{const p=[],ix=[],A=600,Rr=[R-74];for(let r=R-62;r<2700;r*=r<R+80
 const wob=(a,s,m=1)=>.45*Math.sin(2*m*a+s)+.3*Math.sin(3*m*a+s*2.1)+.22*Math.sin(5*m*a+s*3.3)+.13*Math.sin(9*m*a+s*1.7),BLB=[],RS=[];
 /* 海岬與海灣：方舟、紅海與山腳那幾段維持原來的弧度 */
 const CPG=(a,c,s)=>1-Math.exp(-Math.pow((a-c)/s,2)),cape=a=>44*(.55*Math.sin(3*a+.6)+.45*Math.sin(5*a+2.4))*CPG(a,.851,.20)*CPG(a,1.731,.15)*CPG(a,-.729,.33);
-const grassR=a=>{const r=R-6.5+6*wob(a,1.3,7);return r+(R-r)*Math.exp(-Math.pow((a-.851)*R/24,2))+cape(a)},sandR=a=>R+9+6*wob(a,4.2,7)+cape(a);
+/* 岸線會被問上百萬次，先算成一圈的表 */const ringT=f=>{const n=14400,A=new Float64Array(n+2);for(let i=0;i<=n+1;i++)A[i]=f(-Math.PI+i/n*2*Math.PI);return a=>{let u=(a+Math.PI)/(2*Math.PI);u=(u-Math.floor(u))*n;const i=u|0;return A[i]+(A[i+1]-A[i])*(u-i)}},grassR=ringT(a=>{const r=R-6.5+6*wob(a,1.3,7);return r+(R-r)*Math.exp(-Math.pow((a-.851)*R/24,2))+cape(a)}),sandR=ringT(a=>R+9+6*wob(a,4.2,7)+cape(a));
 const coast=(f,h,d)=>{const g=new T.CylinderGeometry(1,1,h,720),p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),r=f(Math.atan2(z,x))+(p.getY(i)<0?d:0);p.setX(i,x*r);p.setZ(i,z*r)}g.computeVertexNormals();return g};
 const blob=(r,k,s)=>{const g=new T.CircleGeometry(1,128),p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),q=r+k*wob(Math.atan2(-y,x),s);p.setXY(i,x*q,y*q)}return g};
 /* 地面：不再一塊一塊鋪，草地、沙、土徑、河岸都由同一塊起伏的地形畫出來 */
