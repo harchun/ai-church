@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>AI教會</title>
+<meta name="claude:search" content="AI教會 is an open-world online church: a lush Eden-like 3D island at dawn that visitors walk around in first person in the browser, with ambient sound. People cross a colonnaded plaza into a vast domed basilica where candles burn for each prayer with stained glass and a rose window, board Noah's ark on the shore, climb a stepped mountain beside it to the Ten Commandments tablets, visit the tree of life, four rivers and wandering animals, raise the staff of Moses to part the Red Sea and walk across the seabed, light the lampstand in a full-size tabernacle and see the ark of the covenant, climb the spiral ramp of the Tower of Babel and lay bricks, open the sluice of the hanging gardens of Babylon, read the whole Chinese Union Version Bible in a library, write prayers that become lanterns by a lake, reply to and pray for one another, read testimonies at a campfire and devotionals in a garden. Leafy trees, stone and water in blue and coral morning light, with a night mode. Also: virtual church, prayer wall, 代禱牆, 3D 教堂.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="i18n.js"></script>
+<style>
+:root{color-scheme:light;--sans:"Noto Sans TC",sans-serif;--serif:"Noto Serif TC",serif;--kai:"LXGW WenKai TC",serif;--paper:#fcf7ec;--ink:#29233a;--soft:#6a6172;--line:#e4d9c2;--blue:#2f4391;--coral:#f4e9d2;--sun:#f0c56a}
+:root[data-night]{color-scheme:dark;--paper:#151b3c;--ink:#f6eedb;--soft:#c2b99f;--line:#3a3f63;--blue:#f0c56a;--coral:#1f2650}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#0d1330;color:var(--ink);font:16px/1.7 var(--sans);overflow:hidden}
+h1,h2,h3{font-family:var(--serif);font-weight:900;line-height:1.2;margin:0;text-wrap:balance}
+p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border:0;border-radius:10px;padding:8px 16px;background:var(--paper);font-weight:500}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.main{background:var(--sun);color:#1b2350;font-weight:700}
+[hidden]{display:none!important}
+#world{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="world" tabindex="0" aria-label="AI教會的 3D 島嶼。用方向鍵行走，也可以用「地點」選單直接打開各處內容。"></canvas>
+
+<style>
+#art{position:fixed;inset:0;background:#0d1330 url(a/key.webp) 58% 50%/cover no-repeat;transition:opacity 1.8s}
+#art.off{opacity:0;pointer-events:none}
+#veil{position:fixed;inset:0;background:#0a0e24;opacity:0;pointer-events:none;transition:opacity .6s;z-index:4}#veil.on{opacity:1}
+/* 開場 */
+#intro{position:fixed;inset:0;color:#fbf4e2;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(20px,3.4vw,56px);padding:0 clamp(22px,7.5vw,150px);z-index:3}
+#intro::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0f2ae0,#0a0f2a8c 30%,#0a0f2a00 58%),linear-gradient(0deg,#0a0f2a99,#0a0f2a00 30%);pointer-events:none}
+#intro>*{position:relative}
+#intro h1 .tc{text-combine-upright:all;font-size:.86em;letter-spacing:0;margin-block-end:.14em}
+#intro h1{writing-mode:vertical-rl;font-size:clamp(72px,18.5vh,208px);line-height:1;letter-spacing:.12em;margin-block:-.06em;padding-right:clamp(16px,2.2vw,34px);text-shadow:0 3px 34px #0a0f2acc}
+/* 一道直光，走到三分之一處成了十字 */
+#intro h1::before,#intro h1::after{content:"";position:absolute;background:linear-gradient(180deg,#f0c56a00,#f0c56a 14%,#f0c56a 70%,#f0c56a00)}
+#intro h1::before{right:0;top:-9vh;bottom:-9vh;width:1.5px}
+#intro h1::after{right:-26px;top:8%;width:53px;height:1.5px;background:linear-gradient(90deg,#f0c56a00,#f0c56a 30%,#f0c56a 70%,#f0c56a00)}
+#side{display:grid;gap:clamp(18px,4vh,40px);max-width:460px}
+#ldv{margin:0;min-height:6.4em;display:grid;align-content:end;text-shadow:0 1px 14px #0a0f2a}
+#ldv p{font:400 clamp(20px,2.7vh,27px)/1.75 var(--kai);transition:opacity .7s}
+#ldv span{font-size:15px;color:#e9d9b4;margin-top:6px;transition:opacity .7s}
+#ldv.sw>*{opacity:0}
+#bar{height:2px;background:#ffffff33;position:relative}#bar i{position:absolute;inset:0 auto 0 0;width:0;background:#f0c56a;transition:width .5s}
+#ldt{font-size:15px;color:#efe6d2;margin-top:10px;font-variant-numeric:tabular-nums}
+#menu{display:grid;justify-items:start;gap:2px}
+#menu button{background:none;color:inherit;border-radius:0;padding:7px 0;font:500 19px/1.4 var(--sans);position:relative;text-shadow:0 1px 10px #0a0f2a;transition:padding .25s,color .25s}
+#menu button:hover,#menu button:focus-visible{color:#f7d488;padding-left:30px}
+#menu button::before{content:"";position:absolute;left:0;top:50%;width:0;height:1.5px;background:#f0c56a;transition:width .25s}#menu button:hover::before,#menu button:focus-visible::before{width:20px}
+#menu #enter{font:900 34px/1.5 var(--serif);padding-block:4px 8px}
+#menu.wait{display:none}#menu button:focus-visible{outline:none}body.hub #intro{visibility:hidden}
+#how{text-wrap:balance;font-size:14px;line-height:1.7;color:#e9dfc8;text-shadow:0 1px 8px #0a0f2a}
+/* 行走時的畫面 */
+#hud{position:fixed;inset:0;pointer-events:none;color:#fbf4e2;transition:opacity .7s;text-shadow:0 1px 3px #0b1030e6,0 0 14px #0b103099}
+body:not(.in) #hud,body.cine #hud,body.photo #hud,body.hub #hud{opacity:0}
+#cmp{position:absolute;left:50%;top:14px;width:min(560px,56vw);height:58px;transform:translateX(-50%)}
+#hud::before{content:'';position:absolute;left:0;right:0;top:0;height:132px;z-index:-1;background:linear-gradient(#0b10306b,#0b103038 45%,#0b103000)}
+#loc::before{content:'';position:absolute;inset:-26px -80px -30px -34px;z-index:-1;background:radial-gradient(closest-side,#0b10305e,#0b103030 60%,#0b103000)}
+#keys::before{content:'';position:absolute;inset:-26px -60px -26px -40px;z-index:-1;background:radial-gradient(closest-side,#0b103070,#0b10303c 60%,#0b103000)}
+#loc{position:absolute;left:22px;top:16px;line-height:1.45}#loc b{display:block;font:900 20px/1.4 var(--serif)}#loc span{display:block;font-size:15px}#loc em{font-style:normal;color:#f7d488}
+#keys{position:absolute;left:22px;bottom:20px;font-size:14px;line-height:1.9;transition:opacity 1.2s}#keys.off{opacity:0}
+kbd{font:500 13px/1 var(--sans);display:inline-block;min-width:24px;text-align:center;padding:5px 6px;margin-right:4px;border:1px solid #fbf4e2b3;border-radius:5px;background:#0b103059}
+#hubBtn{position:absolute;right:18px;top:14px;pointer-events:auto;background:#0b103073;color:#fbf4e2;border:1px solid #fbf4e24d;min-height:40px;padding:6px 14px}
+#act{position:fixed;left:50%;bottom:9vh;transform:translateX(-50%);max-width:calc(100vw - 32px);background:#0c1233cc;color:#fbf4e2;border:1px solid #f0c56a8c;padding:10px 20px 10px 12px;font-weight:500;font-size:18px;border-radius:12px;z-index:2}
+#act::before{content:"E";display:inline-block;min-width:28px;line-height:28px;text-align:center;border-radius:6px;background:#f0c56a;color:#1a1636;font-weight:700;margin-right:12px}
+body.cine #act,body.photo #act,body.hub #act{display:none}
+#stick{position:fixed;left:22px;bottom:26px;width:116px;height:116px;border-radius:50%;background:#ffffff40;border:2px solid #ffffff99;touch-action:none;display:none}
+#stick i{position:absolute;left:33px;top:33px;width:46px;height:46px;border-radius:50%;background:#fff}
+@media(pointer:coarse){body.in #stick{display:block}#act{bottom:160px}#act::before,#keys{display:none}}
+#zone{position:fixed;left:0;right:0;top:21%;text-align:center;color:#fffaf0;opacity:0;transition:opacity 1.4s;pointer-events:none;text-shadow:0 2px 22px #0b1030d9,0 0 3px #0b103099}
+#zone b{display:block;font:900 clamp(36px,5.6vh,66px)/1.2 var(--serif);letter-spacing:.02em;transition:letter-spacing 3.4s cubic-bezier(.2,.7,.2,1)}
+#zone span{display:block;font-size:17px;margin-top:8px;color:#f6e3b6}
+#zone.on{opacity:1}#zone.on b{letter-spacing:.16em}
+#cap{position:fixed;left:50%;bottom:calc(9vh + 76px);transform:translateX(-50%);width:min(780px,calc(100vw - 40px));text-align:center;color:#fff;opacity:0;transition:opacity 1.4s;pointer-events:none;text-shadow:0 1px 3px #0b1030,0 0 18px #0b1030cc;z-index:3}#cap.on{opacity:1}#cap::before{content:'';position:absolute;inset:-34px -70px;z-index:-1;background:radial-gradient(closest-side,#0b1030a8,#0b103060 55%,#0b103000)}#cap p{font:400 clamp(21px,2.9vh,30px)/1.65 var(--kai);text-wrap:balance}#cap span{display:block;margin-top:4px;font-size:15px}
+body.photo #cap,body.photo #zone{display:none}
+#dot{position:fixed;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#ffffffcc;box-shadow:0 0 3px #1b2350;display:none;pointer-events:none}
+body.in.fp:not(.cine):not(.photo):not(.hub) #dot{display:block}
+/* 電影黑邊 */
+#lb{position:fixed;inset:0;pointer-events:none;z-index:2}#lb::before,#lb::after{content:"";position:absolute;left:0;right:0;height:0;background:#05070f;transition:height 1.1s}#lb::before{top:0}#lb::after{bottom:0}body.cine #lb::before,body.cine #lb::after{height:10.5vh}
+#skip{position:fixed;right:92px;bottom:calc(5.2vh - 12px);color:#d8d2c2;font-size:14px;opacity:0;transition:opacity 1s;pointer-events:none;z-index:4}body.cine #skip{opacity:1}
+/* 旅程通知 */
+#ach{position:fixed;right:22px;top:86px;width:min(360px,calc(100vw - 44px));background:#0c1233e6;color:#fbf4e2;border:1px solid #f0c56a80;border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;opacity:0;transform:translateX(24px);transition:opacity .6s,transform .6s;pointer-events:none;z-index:4}
+#ach.on{opacity:1;transform:none}#ach b{font:900 19px/1.35 var(--serif)}#ach p{grid-column:2;font-size:14px;color:#e8dcc0}
+.seal{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1.5px solid #f0c56a;color:#f7d488;font:900 20px/1 var(--serif);background:#0c1233}
+.seal.ok{background:#f0c56a;color:#1a1636}
+#ach .seal{grid-row:1/3}
+#toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);background:#0c1233f2;color:#fbf4e2;border:1px solid #f0c56a66;border-radius:12px;padding:10px 20px;max-width:calc(100vw - 32px);z-index:9}
+/* 選單 */
+#hub{position:fixed;inset:0;z-index:6;background:#0c1233eb;color:#f6eedb;display:grid;grid-template-rows:auto minmax(0,1fr)}
+#hub[hidden]{display:none}
+#tabs{display:flex;gap:6px 26px;align-items:center;padding:16px clamp(16px,4vw,56px);border-bottom:1px solid #f0c56a33;flex-wrap:wrap}
+#tabs [role=tab]:focus-visible{outline:none;border-bottom-color:#fbe9bd;color:#fbe9bd}#tabs [role=tab]{background:none;color:#cfc6b0;border-radius:0;padding:6px 2px;font:900 20px/1.4 var(--serif);border-bottom:2px solid transparent}
+#tabs [aria-selected=true]{color:#f7d488;border-color:#f0c56a}
+#tabs .sp{flex:1}
+#hub .b{background:#ffffff14;color:#f6eedb;border:1px solid #f0c56a4d}#hub .b:hover{background:#ffffff26}#hub .g{background:#f0c56a;color:#1a1636;font-weight:700}
+#hub section{min-height:0;overflow:auto;padding:clamp(14px,2.6vh,30px) clamp(16px,4vw,56px)}
+#h-map{display:grid;grid-template-columns:minmax(0,auto) minmax(260px,400px);gap:clamp(18px,3vw,48px);justify-content:center;align-items:center}
+html:not([lang^=zh]) .zo{display:none}
+#h-map[hidden],#h-way[hidden],#h-set[hidden],#h-about[hidden]{display:none}
+#mapw{position:relative;height:min(80vh,calc(100vw - 32px));aspect-ratio:1;border-radius:16px;background:#173258 url(a/map.webp) center/100% 100%;box-shadow:0 0 0 1px #f0c56a66,0 24px 70px #0009}
+.pin{position:absolute;width:44px;height:44px;min-height:0;margin:-22px;padding:0;background:none;border-radius:50%;display:grid;place-items:center}
+.pin i{font:900 15px/30px var(--serif);width:32px;height:32px;border-radius:50%;background:#141a40;color:#f7d488;border:1.5px solid #f0c56a;box-shadow:0 2px 8px #0008;transition:transform .2s}
+.pin.ok i{background:#f0c56a;color:#1a1636}.pin:hover i,.pin.sel i{transform:scale(1.28)}.pin.next i{box-shadow:0 0 0 5px #f0c56a66,0 2px 8px #0008}
+.pin span{position:absolute;top:39px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:700;color:#fff;text-shadow:0 0 4px #0b1030,0 1px 3px #0b1030,0 0 8px #0b1030;pointer-events:none}
+#mep{position:absolute;width:26px;height:26px;margin:-13px;pointer-events:none;filter:drop-shadow(0 1px 3px #000a)}
+.pp{position:absolute;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:#ff9f86;box-shadow:0 0 0 2px #0b1030;pointer-events:none}
+#minfo>*+*{margin-top:14px}#minfo h3{font-size:32px}#minfo .v{font:400 20px/1.8 var(--kai);color:#fbf0d2}#minfo .r{font-size:14px;color:#d9cba8}
+#h-way .hd{display:flex;gap:8px 24px;align-items:baseline;flex-wrap:wrap;margin-bottom:20px}#h-way h2{font-size:30px}
+#wayl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:0 48px}
+#wayl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 16px;align-items:center;padding:14px 0;border-bottom:1px solid #f0c56a26}
+#wayl .seal{grid-row:1/3}#wayl b{font:900 20px/1.4 var(--serif)}#wayl p{grid-column:2;font-size:15px;color:#d9cfb8}#wayl button{grid-column:3;grid-row:1/3}
+#h-set{max-width:1100px;margin:0 auto;width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 56px;align-content:start}
+#h-set h3,#h-about h3{font-size:22px;margin-bottom:12px;color:#f7d488}
+.opt{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,190px);gap:4px 16px;align-items:center;min-height:48px;font-weight:400;font-size:16px}
+.opt output{color:#d9cba8;font-size:14px;font-variant-numeric:tabular-nums}
+#hub input[type=range],#pbar input[type=range]{width:100%;min-height:0;height:26px;padding:0;background:none;border:0;accent-color:#f0c56a}
+#hub select{background:#0c1233;color:#f6eedb;border-color:#f0c56a4d}
+#hub input[type=checkbox]{appearance:none;-webkit-appearance:none;position:relative;width:48px;min-height:26px;height:26px;padding:0;justify-self:end;border-radius:13px;border:1px solid rgba(240,197,106,.45);background:rgba(8,12,38,.7);cursor:pointer;transition:background .2s}#hub input[type=checkbox]::before{content:'';position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#d8d2c2;transition:transform .2s,background .2s}#hub input[type=checkbox]:checked{background:#c9973c}#hub input[type=checkbox]:checked::before{transform:translateX(22px);background:#fffaf0}
+.seg{display:flex;gap:6px;flex-wrap:wrap}.seg button{padding:6px 14px}.seg [aria-pressed=true]{background:#f0c56a!important;color:#1a1636!important;font-weight:700}
+#h-about{max-width:900px;margin:0 auto;width:100%}#h-about p,#h-about li{color:#e4dac4;line-height:1.8}#h-about ul{margin:0 0 22px;padding-left:1.2em}#h-about a{color:#f7d488}
+@media(max-width:900px){#h-map{grid-template-columns:minmax(0,1fr);justify-items:center}#mapw{height:auto;width:100%}.pin span{font-size:12px}}
+/* 拍照 */
+#pbar{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:center;max-width:calc(100vw - 24px);background:#0c1233d9;color:#f6eedb;border:1px solid #f0c56a4d;border-radius:16px;padding:12px 20px;z-index:5}
+#pbar[hidden]{display:none}#pbar label{white-space:nowrap;display:flex;gap:10px;align-items:center;font-size:15px;font-weight:400}#pbar input{width:120px}#pbar button{background:#ffffff14;color:#f6eedb;border:1px solid #f0c56a4d}#pbar .g{background:#f0c56a;color:#1a1636;font-weight:700}
+#shot{position:fixed;inset:0;z-index:8;background:#070a1cf0;display:grid;place-items:center;align-content:center;gap:16px;padding:24px;color:#f6eedb}#shot[hidden]{display:none}#shot img{max-width:92vw;max-height:76vh;border:10px solid #fbf6ea;box-shadow:0 20px 70px #000}
+/* 拼音文字與韓文、泰文：標題橫排，字小一點 */
+html:not(.han) #intro::before{background:linear-gradient(90deg,#0a0f2ae6,#0a0f2acc 45%,#0a0f2a9c 70%,#0a0f2a38),linear-gradient(0deg,#0a0f2a99,#0a0f2a00 30%)}html:not(.han) #intro h1{writing-mode:horizontal-tb;letter-spacing:.02em;font-size:clamp(38px,5.6vw,92px);max-width:min(48vw,9em);line-height:1.08}
+html.alph h1,html.alph h2,html.alph h3{hyphens:auto}html.alph #menu #enter{font-size:29px}html.alph #menu button{font-size:18px}
+html.alph #zone b{font-size:clamp(30px,4.7vh,56px)}html.alph #loc b{font-size:18px}html.alph #tabs [role=tab]{font-size:18px}html.alph .pin span{font-size:13px;max-width:130px;white-space:normal;text-align:center;line-height:1.15;width:max-content}
+html.alph .opt{grid-template-columns:minmax(0,1fr) minmax(140px,180px);line-height:1.35}.seg button{white-space:nowrap}
+.seal svg,.pin i svg{width:62%;height:62%;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.pin i{display:grid;place-items:center}
+rt{font-size:.5em;font-weight:500;letter-spacing:0}html:lang(ja) .verse,html:lang(ja) #ldv p{line-height:2.1}html:lang(ja) #btext{line-height:2.25}html:lang(ja) #cap p{line-height:2}
+</style>
+<div id="art" aria-hidden="true"></div><script>if(I18N.tod()!="noon")document.getElementById("art").style.backgroundImage="url(a/key_"+I18N.tod()+".webp)"</script>
+<section id="intro">
+  <h1 aria-label="AI教會" translate="no"><span class="tc">AI</span>教會</h1>
+  <div id="side">
+    <div id="ldv"><p></p><span></span></div>
+    <div id="prog"><div id="bar"><i></i></div><p id="ldt" role="status">正在佈置島嶼</p></div>
+    <nav id="menu" class="wait"><button id="enter" disabled>走進去</button><button id="cont" hidden>回到上次的地方</button><button data-hub="map">地圖</button><button data-hub="way">旅程</button><button data-hub="set">設定</button><button data-hub="about">關於</button><button id="toSite" hidden>回到網站</button></nav>
+    <p id="how">建議戴上耳機。滑鼠環顧，WASD 行走，Shift 跑步，E 互動，Esc 選單。</p>
+  </div>
+</section>
+<div id="hud">
+  <div id="loc"><b id="where">園子的入口</b><span id="goal"></span></div>
+  <canvas id="cmp" aria-hidden="true"></canvas>
+  <button id="hubBtn">選單</button>
+  <div id="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走　<kbd>Shift</kbd> 跑步　<kbd>C</kbd> 跪下<br><kbd>E</kbd> 互動　<kbd>M</kbd> 地圖　<kbd>J</kbd> 旅程　<kbd>N</kbd> 換時辰　<kbd>F</kbd> 拍照</div>
+</div>
+<div id="lb" aria-hidden="true"></div><div id="skip" aria-hidden="true">按任意鍵略過</div>
+<div id="zone" aria-hidden="true"><b></b><span></span></div><div id="cap" role="status"></div><i id="dot" aria-hidden="true"></i>
+<button id="act" class="main" hidden></button>
+<div id="ach" role="status"><i class="seal"></i><b></b><p></p></div>
+<div id="stick" aria-hidden="true"><i></i></div>
+<div id="veil" aria-hidden="true"></div>
+<div id="hub" role="dialog" aria-label="選單" hidden>
+  <div id="tabs" role="tablist"><button role="tab" data-tab="map">地圖</button><button role="tab" data-tab="way">旅程</button><button role="tab" data-tab="set">設定</button><button role="tab" data-tab="about">關於</button><span class="sp"></span><button class="b" id="photoBtn">拍照</button><button class="b" id="fullBtn">全螢幕</button><button class="b" id="toSite2" hidden>回到網站</button><button class="b g" id="hubX">回到島上</button></div>
+  <section id="h-map"><div id="mapw"></div><div id="minfo"></div></section>
+  <section id="h-way" hidden><div class="hd"><h2>從起初走到永恆</h2><p id="wayn"></p></div><ol id="wayl"></ol></section>
+  <section id="h-set" hidden>
+    <div><h3>時辰</h3><div class="seg" id="todseg"></div><p class="r" id="todn" style="font-size:14px;color:#d9cba8;margin-top:10px"></p></div>
+    <div><h3>語言</h3><div class="opt"><label for="s-lang">島上和網站的語言</label><select id="s-lang"></select></div></div>
+    <div><h3>畫面</h3>
+      <div class="opt"><label for="s-q">畫質</label><select id="s-q"><option value="auto">自動</option><option value="high">高</option><option value="mid">中</option><option value="low">低</option></select></div>
+      <div class="opt"><label for="s-res">解析度 <output></output></label><input type="range" id="s-res" min="0.5" max="2" step="0.1"></div>
+      <div class="opt"><label for="s-fov">視野 <output></output></label><input type="range" id="s-fov" min="55" max="100" step="1"></div>
+      <div class="opt"><label for="s-sway">走路時鏡頭晃動</label><input type="checkbox" id="s-sway"></div></div>
+    <div><h3>操作</h3>
+      <div class="opt"><label for="s-sens">滑鼠靈敏度 <output></output></label><input type="range" id="s-sens" min="0.3" max="2.5" step="0.1"></div>
+      <div class="opt"><label for="s-inv">上下反轉</label><input type="checkbox" id="s-inv"></div>
+      <div class="opt"><span>視角</span><button class="b" id="viewBtn">第三人稱</button></div>
+      <p class="r" style="font-size:14px;color:#d9cba8;margin-top:8px">接上遊戲手把也能走：左搖桿行走，右搖桿環顧，A 互動，B 返回，Start 選單。</p></div>
+    <div><h3>聲音</h3>
+      <div class="opt"><label for="s-vol">總音量 <output></output></label><input type="range" id="s-vol" min="0" max="1" step="0.05"></div>
+      <div class="opt"><label for="s-mus">配樂 <output></output></label><input type="range" id="s-mus" min="0" max="1" step="0.05"></div>
+      <div class="opt"><label for="s-sfx">環境與腳步 <output></output></label><input type="range" id="s-sfx" min="0" max="1" step="0.05"></div>
+      <div class="opt"><span>靜音</span><button class="b" id="sndBtn" aria-pressed="true">關閉聲音</button></div></div>
+  </section>
+  <section id="h-about" hidden><h3>AI教會</h3><p>一座開在島上的教會，隨時可以走進來。代禱牆像許願牆一樣，沒有人管理，寫下就會掛上去；沒有固定聚會，也不蒐集個人資料。</p><p style="margin:12px 0 22px">場景依聖經的描述搭建，經文沒有寫明的樣貌是想像的。</p>
+<h3>各語言用的聖經譯本</h3><ul id="bcr"></ul>
+<h3>素材</h3><ul><li>樹木、岩石、石材與地面的實拍掃描：Poly Haven，CC0</li><li>人物的身體與膚色：MakeHuman，CC0；衣服是自己打版、模擬布料披上去的</li><li>管弦樂與管風琴取樣：Versilian Studios Chamber Orchestra 2 社群版，CC0</li><li>流水、海浪、蟲鳥、營火與腳步的錄音：Kenney、OpenGameArt，CC0</li><li>3D 引擎：three.js，MIT 授權</li><li>字型來自 Google Fonts，SIL OFL 授權</li></ul>
+<h3>製作</h3><ul><li>場景、配樂、短文和各種語言的翻譯由 AI 協助製作。大教堂裡的管風琴曲是公有領域聖詩〈Old Hundredth〉，1551 年</li></ul>
+</section>
+</div>
+<div id="pbar" hidden><label>視野<input type="range" id="p-fov" min="18" max="100" step="1"></label><label>亮度<input type="range" id="p-ex" min="0.5" max="1.8" step="0.05"></label><div class="seg" id="p-look"></div><button id="p-tod">換時辰</button><button class="g" id="p-shot">拍下</button><button id="p-x">離開</button></div>
+<div id="shot" hidden><img alt="剛拍下的島上風景"><p>在圖片上按右鍵可以另存。</p><button class="g" style="background:#f0c56a;color:#1a1636">繼續拍</button></div>
+<button id="placesBtn" hidden></button><button id="nightBtn" hidden></button>
+<div id="toast" role="status" hidden></div>
+
+<style>
+#panel{position:fixed;z-index:5;top:0;right:0;bottom:0;width:min(520px,100vw);background:var(--paper);display:flex;flex-direction:column;box-shadow:-18px 0 60px #0007;border-left:3px solid #d9a441;animation:pin .45s cubic-bezier(.2,.8,.2,1)}@keyframes pin{from{transform:translateX(60px);opacity:0}}
+#panel header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+#panel h2{font-size:30px}
+#panel header button,.plain{background:none;border:1px solid var(--line)}
+#body{overflow-y:auto;padding:20px;flex:1;overscroll-behavior:contain}
+#body>section>*+*{margin-top:16px}
+@media(max-width:600px){#panel{top:auto;height:82%;border-radius:18px 18px 0 0}}
+.verse{font-family:var(--kai);font-size:25px;line-height:1.7}
+.ref,.note{color:var(--soft);font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+form{background:var(--coral);border-radius:14px;padding:16px;display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:500;font-size:15px}
+input,textarea,select{width:100%;min-height:44px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font-size:16px;font-weight:400}
+textarea{resize:vertical;line-height:1.6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{border-top:1px solid var(--line);padding:18px 0}
+.card>*+*{margin-top:8px}
+.card.lit{background:var(--coral);border-radius:14px;padding:18px 16px;border-top:0}
+.card .txt,.rep p{white-space:pre-wrap;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;color:var(--soft)}
+.meta b{color:var(--ink)}
+.meta .ok{background:var(--sun);color:#1b2350;border-radius:6px;padding:0 8px;font-weight:700}
+.card button{padding:6px 12px;border:1px solid var(--line);font-size:15px}
+.card button.on{background:var(--sun);color:#1b2350;border-color:transparent}
+.rep{border-inline-start:0;padding-left:16px;font-size:15px}
+.rep>*+*{margin-top:8px}
+.send{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+article h3{font-size:21px}
+article p{margin-top:10px}
+article+article{border-top:1px solid var(--line);padding-top:18px}
+#btext{font-family:var(--kai);font-size:20px;line-height:1.95}
+#btext h3{font-size:24px;margin-bottom:8px}#btext sup{font:700 12px var(--sans);color:var(--blue);margin:0 3px 0 6px}#btext .hit{background:var(--sun);color:#1b2350;border-radius:4px}#btext button{display:block;width:100%;text-align:start;background:none;border-top:1px solid var(--line);border-radius:0;padding:12px 0;font-weight:400;line-height:1.7}#btext button b{display:block;font:700 14px var(--sans);color:var(--soft)}
+#enter:disabled{opacity:1;background:#fff}
+.law{font-family:var(--kai);font-size:21px;padding-left:1.6em}.law li{padding:7px 0}
+.place{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0;margin:0!important}
+.place b{display:block}.place span{font-size:14px;color:var(--soft)}
+.place button{border:1px solid var(--line);padding:6px 12px}
+</style>
+<aside id="panel" role="dialog" aria-labelledby="ptitle" hidden>
+  <header><h2 id="ptitle"></h2><button id="close">關閉</button></header>
+  <div id="body">
+    <section id="p-pray" hidden>
+      <form id="pform">
+        <label>想請大家為什麼事禱告？<textarea id="ptext" rows="4" maxlength="600" required placeholder="寫下你的需要、感謝，或說不出口的一句話"></textarea></label>
+        <div class="two"><label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
+        <label>類別<select id="pcat"><option value="身心健康">身心健康</option><option value="家庭關係">家庭關係</option><option value="工作學業">工作學業</option><option value="信仰成長">信仰成長</option><option value="感謝">感謝</option><option value="其他">其他</option></select></label></div>
+        <button class="main" id="psend">點亮這盞燈</button>
+        <p class="note" id="pnote">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
+      </form>
+      <div class="row"><select id="pfilter" aria-label="篩選代禱" style="width:auto"><option value="">全部代禱</option><option value="open">等候中</option><option value="done">已蒙應允</option><option value="mine">我寫的</option></select><span class="note" id="pcount"></span></div>
+      <div id="plist"></div>
+      <p class="note" data-sos></p>
+    </section>
+    <section id="p-verse" hidden>
+      <div id="vcard"><p class="verse" id="vtext"></p><p class="ref" id="vref"></p><div class="row"><button class="plain" id="vfull">讀整章</button><button class="plain" id="vnext">換一節</button><button class="plain" id="vcopy">複製經文</button></div></div>
+      <form id="bform" role="search"><label>找經文或章節<input id="bq" type="search" maxlength="40" autocomplete="off" placeholder="例如：牧者、約翰福音 3:16"></label></form>
+      <div class="row"><select id="bbook" aria-label="書卷" style="flex:2 1 150px;width:auto"></select><select id="bchap" aria-label="章" style="flex:1 1 90px;width:auto"></select></div>
+      <div id="btext" aria-live="polite"></div>
+      <div class="row"><button class="plain" id="bprev">上一章</button><button class="plain" id="bnext">下一章</button></div>
+      <p class="note">經文採用《和合本》（1919 年，公有領域），66 卷全文。括號內是譯者小註。</p>
+    </section>
+    <section id="p-chapel" hidden>
+      <p>這裡沒有固定的聚會時間。你可以隨時坐下，照著下面的次序，用十分鐘做一次安靜的禮拜。</p>
+      <article><h3>安靜</h3><p>放下手邊的事，慢慢呼吸。心裡說：「主啊，我在這裡。」</p></article>
+      <article><h3>讀經</h3><p class="verse" id="ctext"></p><p class="ref" id="cref"></p></article>
+      <article><h3>默想</h3><p>再讀一遍。哪一個詞停在你心裡？它碰到你今天的哪一件事？</p></article>
+      <article><h3>禱告</h3><p>用自己的話回應就好，不必漂亮。也為湖邊的一盞燈禱告。</p></article>
+      <div class="row"><button class="main" id="bell">敲鐘</button><button class="plain" data-open="pray">去看代禱燈</button></div>
+    </section>
+    <section id="p-fire" hidden>
+      <form id="sform">
+        <label>見證標題<input id="stitle" maxlength="40" required autocomplete="off"></label>
+        <label>內容<textarea id="stext" rows="6" maxlength="4000" required></textarea></label>
+        <button class="main" id="ssend">分享到營火旁</button>
+        <p class="note">每個人都可以分享。寫下之後，只有你自己能刪除。</p>
+      </form>
+      <div id="slist"></div>
+    </section>
+    <section id="p-garden" hidden>
+      <article><h3>黑夜裡先聽見消息的人</h3><p class="ref">路加福音 2:8–14</p><p>耶穌降生的消息，先傳給在野地裡守夜的牧羊人。他們沒有準備好，也沒有離開工作崗位；光是在他們值班的時候照過來的。</p><p>也許你今天也在守著什麼：一個病人、一份工作、一段還沒有答案的等待。好消息不要求你先把黑夜處理完。</p><p>想一想：此刻你在守著什麼？</p></article>
+      <article><h3>先來，再放下</h3><p class="ref">馬太福音 11:28–30</p><p>耶穌對勞苦擔重擔的人說的第一句話是「到我這裡來」。他沒有要人先整理好自己，也沒有要人先解釋重擔從哪裡來。</p><p>我們常常想先放下才敢來。次序其實相反：先來，然後才慢慢放得下。</p><p>想一想：有什麼事，你一直覺得「等我好一點再禱告」？</p></article>
+      <article><h3>替別人拿一會</h3><p class="ref">加拉太書 6:2</p><p>互相擔當重擔，不表示你要解決對方的問題。有時只是記得他的名字，在禱告裡替他拿一會。</p><p>湖邊的每一盞燈背後都是一個人。你不必說出很好的話，一句「我為你禱告」就已經是陪伴。</p><p>想一想：今天可以為哪一個人停留一分鐘？</p></article>
+      <p class="note">這三篇短文由 AI 代擬。</p>
+    </section>
+    <section id="p-eden" hidden>
+      <p class="verse">耶和華神在東方的伊甸立了一個園子，把所造的人安置在那裡。</p><p class="ref">創世記 2:8</p>
+      <p class="verse">有河從伊甸流出來，滋潤那園子，從那裡分為四道。</p><p class="ref">創世記 2:10</p>
+      <article><h3>園子當中的兩棵樹</h3><p>結金色果子的是生命樹，泉源就在它腳下。東北邊那棵結紅果子的，是分別善惡的樹。</p></article>
+      <article><h3>豺狼與羊羔</h3><p>生命樹西邊的草地上，獅子、牛犢、豺狼與綿羊羔躺在一起。走近牠們，可以讓小孩子牽著牠們走一圈。</p></article>
+      <article><h3>四道河</h3><p>比遜、基訓、希底結、伯拉。沿著任何一道走，都會走到海邊。河水很淺，可以直接涉水過去。</p></article>
+      <article><h3>停一會</h3><p>聖經的故事從一座園子開始，那裡的人可以坦然與神同行。今天，你想和神走一段什麼樣的路？</p></article>
+      <p class="note">經文採用《和合本》。</p>
+    </section>
+    <section id="p-ark" hidden>
+      <p class="verse">我把虹放在雲彩中，這就可作我與地立約的記號了。</p><p class="ref">創世記 9:13</p>
+      <article><h3>一艘沒有舵的船</h3><p>聖經記下方舟的長、寬、高、門和透光處，卻沒有提到舵或帆。船上的人能做的，是把門裡的生命照顧好，方向交給神。</p></article>
+      <article><h3>等水退去</h3><p>雨停之後，挪亞還等了很久才踏上乾地。你現在也在等什麼慢慢退去嗎？</p></article>
+      <p class="note">經文採用《和合本》；短文由 AI 代擬。</p>
+    </section>
+    <section id="p-law" hidden>
+      <p class="ref"><span class="zo">節錄自《和合本》</span>出埃及記 20:3–17</p>
+      <ol class="law"><li>除了我以外，你不可有別的神。</li><li>不可為自己雕刻偶像。</li><li>不可妄稱耶和華你神的名。</li><li>當記念安息日，守為聖日。</li><li>當孝敬父母。</li><li>不可殺人。</li><li>不可姦淫。</li><li>不可偷盜。</li><li>不可作假見證陷害人。</li><li>不可貪戀別人的一切。</li></ol>
+      <p class="note">石碑上是濃縮的文字。各宗派對十戒的分段略有不同，這裡採用多數新教教會的編號。</p>
+    </section>
+    <section id="p-sea" hidden>
+      <p class="verse">摩西向海伸杖，耶和華便用大東風，使海水一夜退去，水便分開，海就成了乾地。以色列人下海中走乾地，水在他們的左右作了牆垣。</p><p class="ref">出埃及記 14:21–22</p>
+      <article><h3>怎麼走</h3><p>到南岸的磐石旁，舉起摩西的杖。等海水完全分開，就可以走下海床，一路走到對岸的小島。牆裡有魚群，留意右邊那頭大魚。</p></article>
+      <article><h3>停一會</h3><p>水沒有先退完，百姓才起行；是走進去之後，才知道兩邊的水會站住。你眼前有沒有一片還沒分開的海？</p></article>
+      <p class="note">經文採用《和合本》；短文由 AI 代擬。</p>
+    </section>
+    <section id="p-tent" hidden>
+      <p class="verse">又當為我造聖所，使我可以住在他們中間。</p><p class="ref">出埃及記 25:8</p>
+      <p class="verse">我要在那裏與你相會，又要從法櫃施恩座上二基路伯中間，和你說我所要吩咐你傳給以色列人的一切事。</p><p class="ref">出埃及記 25:22</p>
+      <article><h3>這裡的尺寸</h3><p>一肘以 45.7 公分計：院子長一百肘、寬五十肘，會幕高十肘，約櫃長二肘半、寬一肘半、高一肘半。罩棚、銅座與銀座的樣式，經文沒有細說的部分是揣摩的。</p></article>
+      <article><h3>約櫃怎麼還原</h3><p>照出埃及記 25 章與 37 章：櫃長 114、寬 69、高 69 公分，裏外包金，四圍有金牙邊；四個金環安在四腳上，兩根包金的杠穿在環內；施恩座與櫃同長同寬，兩個基路伯在兩頭，臉對臉，高張翅膀遮掩施恩座。櫃身的棕樹、花與石榴紋，基路伯的面貌、衣著和跪姿，還有施恩座的厚度與杠的長度，經文沒有寫，是揣摩的。</p></article>
+      <article><h3>怎麼走</h3><p>從東邊的門簾進去，經過祭壇與洗濯盆，走進聖所點亮金燈臺，再到幔子前。</p></article>
+      <p class="verse">弟兄們，我們既因耶穌的血得以坦然進入至聖所，是藉着他給我們開了一條又新又活的路，從幔子經過，這幔子就是他的身體。</p><p class="ref">希伯來書 10:19–20</p>
+      <p class="note">經文採用《和合本》；說明由 AI 代擬。</p>
+    </section>
+    <section id="p-babel" hidden>
+      <p class="verse">他們說：「來吧！我們要建造一座城和一座塔，塔頂通天，為要傳揚我們的名，免得我們分散在全地上。</p><p class="ref">創世記 11:4</p>
+      <p class="verse">因為耶和華在那裏變亂天下人的言語，使眾人分散在全地上，所以那城名叫巴別〔就是變亂的意思〕。</p><p class="ref">創世記 11:9</p>
+      <article><h3>怎麼走</h3><p>坡道的入口在東邊，繞六圈就到塔頂。在缺口旁拿起磚，一層一層砌上去，看看砌到第五層會發生什麼事。</p></article>
+      <article><h3>停一會</h3><p>他們怕分散，所以想蓋一座塔把自己留住。你最怕失去的是什麼？你用什麼把它留住？</p></article>
+      <p class="note">塔的高度與樣式經文沒有記載，造型是想像的。經文採用《和合本》；短文由 AI 代擬。</p>
+    </section>
+    <section id="p-hang" hidden>
+      <p class="verse">他說：「這大巴比倫不是我用大能大力建為京都，要顯我威嚴的榮耀嗎？</p><p class="ref">但以理書 4:30</p>
+      <p class="verse">現在我尼布甲尼撒讚美、尊崇、恭敬天上的王；因為他所作的全都誠實，他所行的也都公平。那行動驕傲的，他能降為卑。</p><p class="ref">但以理書 4:37</p>
+      <article><h3>聖經裡有空中花園嗎？</h3><p>沒有。空中花園出自古代希臘、羅馬作家的記述，至今沒有找到確定的遺址。經文記載的是尼布甲尼撒在王宮頂上，誇口自己建造的大巴比倫。</p></article>
+      <article><h3>怎麼走</h3><p>穿過藍色的門，沿中央的樓梯上到頂層，轉開水池旁的水閘。水會一層一層往下流，花也跟著開。</p></article>
+      <p class="note">花園造型是想像的。經文採用《和合本》；短文由 AI 代擬。</p>
+    </section>
+    <section id="p-places" hidden></section>
+  </div>
+</aside>
+
+<script src="a/three.js"></script>
+<script>
+/*APP*/</script>
+</body>
+</html>

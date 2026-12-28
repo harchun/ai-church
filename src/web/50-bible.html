@@ -1,0 +1,37 @@
+<div class="view" id="bible" hidden>
+<style>
+/* ---- 讀經：石桌上攤開的一本 ---- */
+#bbody{background:radial-gradient(80vw 720px at 50% 260px,#ffcf8a24,#0000),url(s/u/dark.webp) 50% 0/900px #1b1918;padding:54px 0 120px}
+#bk{color-scheme:light;color:#2b2622;display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);background:linear-gradient(90deg,#e6dcc8,#f6f1e6 12%,#f6f1e6 36%,#e2d7c0 44.6%,#bfae8c 45.05%,#e4d9c3 45.6%,#f6f1e6 56%,#f6f1e6 92%,#e6dcc8);box-shadow:0 2px 0 #d2c5a8,0 5px 0 #ece3d0,0 8px 0 #c6b794,0 11px 0 #4a2a1c,0 40px 90px #000d}
+#day{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:22px;padding:clamp(22px,3vw,52px)}
+#day h2,#rd h2{font-size:22px;color:#6f4f1c}
+#day blockquote{writing-mode:vertical-rl;font:700 clamp(27px,3.9vh,40px)/1.95 var(--kai);max-height:15.4em;justify-self:center;align-self:center}
+#day blockquote span{display:block;text-wrap:balance}
+#vt,#wv p,#big .tx p,#pd .ve{word-break:keep-all;overflow-wrap:anywhere}
+#day cite{font:400 16px/1.9 var(--sans);margin-block-start:.6em;display:block;color:#7b5b20}
+#bk .rw{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+#bk .ln{min-height:44px;border:1px solid #a08c66;padding:8px 18px;font-size:16px}#bk .ln:hover{background:#fff6dc}#bk .ln:disabled{opacity:.45;cursor:default}
+#rd{padding:clamp(20px,2.8vw,46px);display:grid;gap:12px;align-content:start}
+#rd input,#rd select{width:100%;min-height:44px;font-size:16px;background:#fffef9;border:1px solid #b9a782;padding:9px 12px}
+#rd .pick{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+#bt{font:400 20px/2 var(--kai);height:clamp(300px,48vh,560px);overflow-y:auto;padding-right:10px;border-block:1px solid #cdbd99}
+#bt h3{font-size:26px;margin:14px 0 6px}#bt sup{font:700 13px/1 var(--sans);color:#8a5a14;margin:0 3px 0 7px}#bt .hit{background:#ffe19a}
+#bt button{display:block;width:100%;text-align:left;padding:10px 0;border-bottom:1px dashed #cdbd99;font:400 18px/1.8 var(--kai)}#bt button b{display:block;font:700 14px/1.6 var(--sans);color:#8a5a14}
+#rd .rw{justify-content:space-between}#rd .sm{font-size:14.5px;color:#6c5f4d}
+@media(max-width:899px){#bk{grid-template-columns:minmax(0,1fr);background:#f6f1e6}#day{border-bottom:1px solid #cdbd99}#day blockquote{font-size:25px}}
+html:not(.han) #day blockquote{writing-mode:horizontal-tb;max-height:none;font-size:clamp(24px,2.1vw,34px);line-height:1.6;text-align:center;font-weight:600}html:not(.han) #day cite{margin-top:1em}
+html.alph #bt{line-height:1.8}html.alph #rd .pick{grid-template-columns:minmax(0,1fr) minmax(130px,auto)}html.alph #rd select{padding-right:4px}html:lang(ja) #bt{line-height:2.3}#bt rt{font-size:.5em}html:lang(ja) #day blockquote{font-size:clamp(23px,3.2vh,33px);line-height:2.3}
+</style>
+<div class="ph" style="--p:50% 46%"><img data-src="s/p/verse.webp" alt=""><div><h1 class="mt">讀經</h1><p>島上的聖經圖書館裡，也是這一本</p></div></div>
+<section id="bbody"><div class="in"><div id="bk">
+  <div id="day"><h2>今天的經文</h2><blockquote><span id="vt"></span><cite id="vr"></cite></blockquote>
+    <div class="rw"><button class="ln" id="vf">讀整章</button><button class="ln" id="vx">換一節</button><button class="ln" id="vc">複製經文</button></div></div>
+  <div id="rd"><h2>整本聖經</h2>
+    <form id="bf" role="search"><input id="bq" type="search" maxlength="40" autocomplete="off" aria-label="找經文或章節" placeholder="找經文或章節，例如：牧者、約翰福音 3:16"></form>
+    <div class="pick"><select id="bbook" aria-label="書卷"></select><select id="bchap" aria-label="章"></select></div>
+    <div id="bt" tabindex="0" aria-live="polite" aria-label="經文"></div>
+    <div class="rw"><button class="ln" id="bp">上一章</button><button class="ln" id="bn">下一章</button></div>
+    <p class="sm" id="bver"></p>
+  </div>
+</div></div></section>
+</div>

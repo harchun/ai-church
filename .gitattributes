@@ -1,0 +1,6 @@
+# 不要自動換行尾：Windows 會把 LF 改成 CRLF，建置出來的檔案就跟線上版對不起來
+* -text
+
+# 成品和素材程式不算進語言統計，比較差異時預設收起來
+site/** linguist-generated
+art/** linguist-documentation

@@ -1,0 +1,23 @@
+{
+  "name": "ai-church",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI教會：走得進去的線上教會。網站、開放世界的島、代禱牆，14 種語言",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node scripts/serve.js",
+    "test": "node scripts/check.js",
+    "check:site": "node tools/site.js",
+    "check:island": "node tools/island.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.2",
+    "acorn-walk": "^8.3.5",
+    "magic-string": "^1.5.3",
+    "opencc-js": "^1.4.2",
+    "playwright-core": "^1.66.1"
+  }
+}

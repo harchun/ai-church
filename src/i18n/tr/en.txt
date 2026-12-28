@@ -1,0 +1,761 @@
+0|Opening…
+1|The island of AI Church
+2|Open it another way
+3|The island hasn’t opened yet.
+4|It still won’t open. Check your connection and reload the page.
+5|The cathedral above the garden at dawn, with mountains on either side
+6|The cathedral above the garden by day, with mountains on either side
+7|The cathedral above the garden at dusk, with mountains on either side
+8|The cathedral above the garden at night, with mountains on either side
+9|Cathedral
+10|155 metres high, with twelve stained-glass windows along its sides. Sit down for a while, or light a candle.
+11|Sit quietly, light a candle
+12|Prayer Lake
+13|The stone wall by the lake holds everyone’s prayers. Each one lights a lamp on the water.
+14|Write a prayer, pray for others
+15|Bible Library
+16|All 66 books of the Bible are on the shelves, to read and to search.
+17|Open the whole Bible
+18|Testimony Fire
+19|Sit by the coals, read what others have shared, or share your own story.
+20|Read testimonies, share your own
+21|Quiet Garden
+22|Three short reflections wait among the roses.
+23|Read a short reflection
+24|Tree of Life
+25|The tree in the middle of the garden. Four rivers begin here.
+26|See where the four rivers begin
+27|Noah’s Ark
+28|Moored in the bay to the southeast. Walk up the gangplank into the hold, then climb to the deck.
+29|Go inside, climb to the deck
+30|Ten Commandments Mountain
+31|Behind the cathedral, to the right. Climb the stone steps to the tablets at the summit.
+32|Climb up to the tablets
+33|Red Sea Crossing
+34|Raise Moses’ staff on the south shore and the water parts, so you can walk the seabed to the other side.
+35|Raise the staff, cross on the seabed
+36|Tabernacle and Ark
+37|A tabernacle built to the measurements in Exodus. Light the lampstand and walk up to the ark of the covenant.
+38|Light the lampstand, stand before the ark
+39|Tower of Babel
+40|Follow the ramp to the top, 66 metres up, and lay bricks with your own hands.
+41|Walk to the top, lay a brick
+42|Hanging Gardens
+43|Climb five terraces, open the sluice, and the gardens bloom.
+44|Open the sluice, watch it bloom
+45|{0} sec
+46|{0} min {1} sec
+47|{0} min
+48|North
+49|Northeast
+50|East
+51|Southeast
+52|South
+53|Southwest
+54|West
+55|Northwest
+56|{0} on the island
+57|Start walking here
+61|{0} m
+62|The cathedral
+63|People of the Bible
+64|Prayer Wall
+65|Twelve Windows
+66|Pause the banner
+67|Play the banner
+68|Today’s verse
+69|{0} on foot
+70|{0} m from the entrance
+71|The website has a new look
+72|The home page now runs from banner to news, prayers, places and stained glass. The island tour has a world map with flags that turns from dawn to night, and you can look at the cathedral’s statues one by one. The Prayer Wall, the Bible and the twelve windows each have a page of their own.
+73|See the island
+74|Online Church is now AI Church
+75|The name has changed. The island, the Prayer Wall and the prayers you wrote are all where they were. From now on, this website is the way in.
+76|Enter the church
+77|A bronze sea in the plaza, a pillar of cloud and fire over the tabernacle
+78|Twelve bronze oxen carry the bronze sea described in 1 Kings 7. By day a pillar of cloud stands over the tabernacle, and by night a pillar of fire, as in Exodus 13.
+79|Start at the cathedral
+80|All twelve stained-glass windows repainted
+81|From creation to Pentecost, the figures, folds and lead lines of all twelve windows have been painted again. When the sun comes through, the colours of the glass fall on the floor.
+82|See the twelve windows
+83|Eight marble statues in the cathedral nave
+84|Peter, Paul, Moses, David, Isaiah, Elijah, John and Andrew. Walk up to read the words on each pedestal.
+85|Meet the eight figures
+86|Ten Bible scenes on the bronze doors
+87|The cathedral’s main doors are now bronze, with ten reliefs. They open by themselves as you come near.
+88|Every animal on the island remade
+89|Lions, elephants, giraffes, camels, sheep and doves have new coats and new ways of walking. In one corner of the garden the wolf lies with the lamb, as in Isaiah 11.
+90|Start at the Tree of Life
+91|Music, a journey and a camera
+92|Every place has its own music. Press J to walk twelve stops in the order of the Bible, and F to take pictures.
+93|See the controls
+94|New sky, plants and light
+95|The clouds, grass, trees, water and distant hills were all rebuilt, and the day now moves from dawn to daytime, dusk and night.
+96|See the world map
+97|The Red Sea, tabernacle, Tower of Babel and Hanging Gardens open
+98|Raise Moses’ staff and the sea parts. The tabernacle follows the measurements in Exodus. You can walk to the top of the Tower of Babel, and the Hanging Gardens bloom once you open the sluice.
+99|See the places
+100|The Bible Library opens
+101|All 66 books are on the shelves, to read and to search.
+102|Bible
+103|Eden and Noah’s Ark appear on the island
+104|The land around the church became a wide garden with four rivers flowing out of it, and the ark lies in the bay to the southeast.
+105|Online Church opens
+106|One church, one Prayer Wall, a campfire and a garden. That day it was still called Online Church.
+107|Go to the Prayer Wall
+108|The ones who heard the news at night
+109|The news of Jesus’ birth came first to shepherds keeping watch in the fields. They had not prepared for it, and they had not left their work. The light found them on their shift.
+110|Perhaps you are keeping watch over something today: someone who is ill, a piece of work, a wait with no answer yet. The good news doesn’t ask you to deal with the night first.
+111|To think about: what are you keeping watch over right now?
+112|Come first, then lay it down
+113|The first thing Jesus says to people who are weary and burdened is “Come to Me.” He doesn’t ask them to put themselves in order first, or to explain where the burden came from.
+114|We often want to put it down before we dare to come. It works the other way round: come first, and little by little you will be able to let go.
+115|To think about: what do you keep telling yourself you’ll pray about “once I’m doing better”?
+116|Holding it for someone else
+117|Carrying one another’s burdens doesn’t mean solving the other person’s problem. Sometimes it is only remembering their name, and holding it for a moment in prayer.
+118|Behind every lamp on the lake is a person. You don’t need fine words. “I’m praying for you” is already company.
+119|To think about: who could you stop for today, just for a minute?
+120|Reflection
+121|From the sky into the cathedral
+122|The camera drops from above the island, crosses the garden, passes the bronze sea in the plaza, goes through the bronze doors and looks up at last into the dome.
+123|The Red Sea parts
+124|The water stands up like walls on both sides and the people walk through on dry ground.
+125|Start at the Red Sea shore
+126|Noah’s Ark on the shore
+127|The bay at dusk, with a rainbow over the ark.
+128|Start at Noah’s Ark
+129|Prayer Lake at night
+130|Lamps drift on the lake. Write a prayer on the wall and there is one more.
+131|Start at Prayer Lake
+132|Films
+133|A dove, sun and moon, the sea and the animals
+134|Creation
+135|The Tree of Life heavy with fruit
+136|The ark, the rainbow and Noah at the altar
+137|The Ark and the Rainbow
+138|Abraham under the stars
+139|Abraham Counts the Stars
+140|Moses with the two tablets
+141|The Ten Commandments
+142|David playing the harp among his sheep
+143|David
+144|The manger in Bethlehem
+145|Bethlehem
+146|Five Loaves and Two Fish
+147|A shepherd with a sheep on his shoulders
+148|The Good Shepherd
+149|The Cross
+150|The risen Jesus and the empty tomb
+151|The Resurrection
+152|Pentecost, with flames above the disciples
+153|Pentecost
+154|Old Testament
+155|New Testament
+156|Dawn
+157|Day
+158|Dusk
+159|Night
+160|The whole island seen from the air
+161|{0} (now)
+162|Peter
+163|The fisherman who was given the keys
+164|His name was Simon, and he fished the Sea of Galilee. Jesus called him Cephas, which means Peter.
+166|A fisherman casting his net
+168|Walking on the water
+170|“You are the Christ”
+172|Before the rooster crowed
+174|“Feed My sheep”
+175|Paul
+176|From persecuting the church to preaching the gospel
+177|Once called Saul, he met Jesus on the road to Damascus and spent the rest of his life travelling with the news. Many of the New Testament letters are his.
+179|Persecuting the church
+181|The road to Damascus
+183|Sent out on a long journey
+185|Letters written in chains
+187|The race finished
+188|Moses
+189|He led Israel out of Egypt
+190|He grew up in the Egyptian court. At eighty he stood before Pharaoh and led the people through the Red Sea.
+192|A baby in a papyrus basket
+194|The burning bush
+197|Receiving the tablets
+199|Seeing the promised land from afar
+200|A shepherd boy who became king
+201|Jesse’s youngest son. He played the harp and wrote many of the psalms. As king he sinned greatly, and grieved over it deeply.
+203|The boy with the sheep
+205|Anointed
+206|Facing Goliath
+208|King of Israel
+210|The king who wrote songs
+211|Isaiah
+212|The prophet who saw the throne
+213|He was a prophet in Judah through the reigns of four kings. He confronted the people with their sin and foretold one who would be called Immanuel.
+215|A throne high and lifted up
+217|The burning coal
+219|“Send me!”
+221|The sign of Immanuel
+223|“Comfort My people”
+224|Elijah
+225|He met God in a still, small voice
+226|A prophet in the days of King Ahab. He called down fire on Mount Carmel, and later sat under a broom tree and wanted to give up.
+228|Fed by ravens
+229|Fire from heaven
+231|A still, small voice
+233|His cloak on Elisha’s shoulders
+235|Taken up in a whirlwind
+236|John
+237|He wrote “God is love”
+238|A son of Zebedee. By church tradition he is “the disciple whom Jesus loved” in the Gospel of John.
+240|Mending nets in the boat
+242|Close beside Jesus
+244|Entrusted with a mother
+246|First to reach the tomb
+248|The island of Patmos
+249|Andrew
+250|Always bringing someone to Jesus
+251|Peter’s brother. He fetched his brother, he found the boy with the loaves and fish, and he passed on the request of some Greeks who wanted to see Jesus.
+253|Following Jesus
+255|Finding his brother Simon
+256|Leaving the nets at once
+258|The boy with five loaves
+260|Telling Jesus
+261|Marble statue of {0}
+262|Walking to the lake…
+263|It wasn’t posted. This link isn’t open for you to write on yet. Your words are still here, so you can copy them.
+264|This link isn’t open for you to write on yet.
+265|The wall is full, so nothing can be added for now.
+266|It wasn’t sent. Try again in a moment.
+267|Sign in to Claude to write on the wall.
+268|a link
+269|an email address
+270|a phone number
+271|an ID number
+272|This seems to contain {0}. Take it out and send it again.
+273|Press again to delete
+274|Reply
+275|Leave a word of encouragement
+276|Reply to this prayer
+277|Delete
+278|A brother or sister
+279|Other
+280|Answered
+281|{0} person is praying for this|{0} people are praying for this
+282|You’re praying
+283|I’m praying for you
+284|Mark as waiting
+285|Mark as answered
+286|{0} lamp on the lake|{0} lamps on the lake
+287|Nothing here yet.
+288|No name
+289|Write a prayer
+290|One lamp on the water for every prayer
+291|{0} lamp|{0} lamps
+292|Waiting for the first lamp
+293|Sign in to see them
+294|Latest: {0}
+295|Write a prayer to light it
+296|Use your Claude account
+297|It’s on the wall, and there’s one more lamp on the lake
+298|Still not connected to the wall. Wait a moment, or check that you’re signed in to Claude.
+299|Sign in to Claude to read everyone’s prayers here.
+300|You need to be signed in to Claude to see this wall. Sign in, reload this page, and everyone’s prayers will be here.
+301|You can read the prayers on the wall and pray for them quietly. This link isn’t open for you to write on yet.
+302|Nobody has written on the wall yet.
+303|Nobody has written on the wall yet. You can put up the first prayer.
+304|The connection dropped. Reload the page.
+307|{0}, today’s verse
+308|Verse copied
+309|Couldn’t copy. Select the text instead.
+310|Opening the Bible…
+311|The Bible text didn’t load. Check your connection and try again.
+312|Psalm {0}
+313|Chapter {0}
+314|“{1}” appears in {0} verses. Here are the first 200.
+315|“{1}” appears in {0} verse|“{1}” appears in {0} verses
+316|No results for “{0}”
+318|Scripture: {0}.
+320|{0}, all 66 books.
+321|Walk forward
+322|Walk left
+323|Step back
+324|Walk right
+325|Run, held together with a direction key
+326|Interact: open doors, light lamps, pick things up, talk to people
+327|Kneel
+328|Open the map and pick a place
+329|Journey: twelve stops in the order of the Bible
+330|Change the time of day: dawn, day, dusk, night
+331|Take a picture
+332|Free the mouse and open the menu
+333|Mouse to look around, W A S D to walk
+334|Press a key on your keyboard, or tap one of these.
+335|AI Church
+336|Taking the Bible off the shelf…
+337|Hanging Gardens of Babylon
+338|Where to?
+339|Building the island
+340|Preparing the light
+341|Lighting the lamps
+342|The space is full. Please tell the person who runs this page.
+343|You can only view this page for now. Ask the person who runs it to let you take part.
+344|You need to be signed in to Claude and online to post.
+345|Send
+346|Delete reply
+347|{0} lamp by the lake|{0} lamps by the lake
+348|Connecting…
+349|A lamp by the lake and a candle in the cathedral are lit for you
+350|The fire is burning and nobody has spoken yet. The first testimony will appear here.
+351|Testimony shared
+352|Turn sound off
+353|Turn sound on
+354|A dome 155 metres high, stained glass, and a candle to light
+355|Light a lamp, pray, answer others
+356|All 66 books, to read and to search
+357|Hear other people’s stories
+358|Three short reflections
+359|The middle of Eden, where four rivers begin
+360|Moored in the bay to the southeast. Go up the gangplank, into the hold and up to the deck
+361|Behind the cathedral to the right. Climb the steps to the Ten Commandments
+362|Raise Moses’ staff on the south shore and walk the seabed to the other side
+363|A tabernacle built to the measurements in Exodus. Light the lamps and stand before the ark
+364|Follow the ramp 66 metres up to the top and lay bricks
+365|Climb five terraces and open the sluice to make the gardens bloom
+366|Go
+367|Open
+368|The Law
+369|History
+370|Poetry and Wisdom
+371|Major Prophets
+372|Minor Prophets
+373|Gospels and Acts
+374|Letters of Paul
+375|Other Letters and Revelation
+380|You shall have no other gods before Me.
+381|You shall not make for yourself an idol.
+382|You shall not take the name of the LORD your God in vain.
+383|Remember the Sabbath day by keeping it holy.
+384|Honor your father and mother.
+385|You shall not murder.
+386|You shall not commit adultery.
+387|You shall not steal.
+388|You shall not bear false witness.
+389|You shall not covet.
+416|Lion
+417|Lioness
+418|Leopard
+419|Wolf
+420|Goat
+421|Deer
+422|Ox
+423|Donkey
+424|Camel
+425|Giraffe
+426|Elephant
+427|Rabbit
+428|Stroke: {0}
+429|Animal
+430|Peacock
+431|Lamb
+432|Ram
+433|Kid
+434|Fawn
+435|Stag
+436|Calf
+437|Young donkey
+438|Young giraffe
+439|Young elephant
+441|Prayer
+442|Lower the staff and let the sea return
+443|Raise Moses’ staff
+444|Pick up Miriam’s tambourine
+445|Light the golden lampstand
+446|Go to the veil
+447|Light the golden lampstand, then go to the veil
+448|Be still before the ark
+449|Brick
+450|Lay another course of bricks
+451|Pick up a brick and lay it
+452|Open the sluice
+453|Read the pedestal
+454|Look at this window
+455|Look at the ten scenes on the bronze doors
+456|Look up at the mosaic in the vault
+457|Read the Bible on the altar
+458|Read the sign on the door
+459|Cup the water in your hands
+460|Look at the bronze sea
+461|Listen to Noah
+462|Receive the priest’s blessing
+463|Listen to the scribe
+464|Kneel beside her
+465|Listen to the elder
+466|Listen to her
+467|Listen to the old man
+468|Listen to the mother
+469|Listen to him
+470|Listen to the shepherd
+471|Listen to the foreman
+472|Fattened calf
+473|Lamb
+474|Young goat
+475|Let the child lead them
+476|Third person
+477|First person
+478|Full screen isn’t available here. Open the page in its own tab.
+479|Look at this prayer lamp
+480|Open {0}
+481|Read the Bible
+482|Light a candle and write a prayer
+483|Sit by the fire
+484|Spend a quiet moment in the garden
+485|Rest under the tree
+486|Look out to sea from the deck
+487|Sit in the hold for a while
+488|Read the Ten Commandments
+489|Sit down to worship
+490|Tower of Babel, {0} m to the top
+491|Mountain steps, {0} m to the summit
+492|, {0} other person on the island|, {0} other people on the island
+503|In the beginning
+504|Walk to the Tree of Life in the middle of the garden
+505|Flood and rainbow
+506|Climb to the deck of the ark
+507|Babel
+508|Follow the ramp to the top of the tower
+509|Through the sea
+510|Raise the staff and cross the seabed
+511|The covenant
+512|Climb the steps to the top of the mountain
+513|God among us
+514|Enter the tabernacle and stand before the ark
+515|The Word
+516|Open the Bible in the library
+517|Exile
+518|Climb to the top of the Hanging Gardens
+519|Rest
+520|Sit down among the roses to reflect
+521|A charcoal fire at dawn
+522|Interceding
+523|Pray for one person at the Prayer Wall
+524|Worship
+525|Walk into the cathedral and stand under the dome
+529|{0}. Stops so far: {1}
+530|All twelve stops are done
+531|Next stop: {0}
+532|N|E|S|W
+533|{0}, {1} m
+534|Open this place
+535|{0}. You’ve been here
+536|{0} of {1} stops visited
+537|Twelve stops in the order of the Bible. Take them in any order; each one is remembered when you get there.
+538|Back to the island
+539|Back
+540|about {0}×{1}
+541|Automatic
+542|Automatic follows the sun where you are. Your time of day now: {0}.
+544|The island’s doors stay open. Come back and walk whenever you like.
+545|Start at the garden entrance
+546|Start here: {0}
+547|Drag to frame the picture, WASD to move, Q down, E up
+548|{0} file didn’t load, so the view may be incomplete|{0} files didn’t load, so the view may be incomplete
+549|This device can’t show 3D
+550|This device can’t show the 3D island. You can open everything from here instead.
+551|Open the list of places
+552|The bell strikes {0}:00
+553|Prayers haven’t connected yet. Wait a moment, or check that you’re signed in.
+554|Sign in to Claude to see the prayers by the lake.
+555|The connection dropped. Reload the page.
+556|No lamps by the lake yet. You can light the first one.
+557|Automatic ({0})
+558|If you are in danger or thinking about hurting yourself, please don’t only leave a message here. You can call {0}. In an emergency, call {1}.
+559|If you are in danger or thinking about hurting yourself, please don’t only leave a message here. Call your local emergency number, or find a helpline near you at findahelpline.com.
+560|Emergency
+561|These numbers are for {0}. If you are somewhere else, findahelpline.com lists helplines near you.
+562|Call your local emergency number, or find a helpline near you at findahelpline.com.
+563|public domain
+564|copyright expired
+565|The far shore
+566|Dry ground in the sea
+567|Red Sea shore
+568|The Most Holy Place
+569|The Holy Place
+570|The tabernacle court
+571|Top of the Tower of Babel
+572|Top of the gardens
+573|The mountain summit
+574|Inside the cathedral
+575|The deck of the ark
+576|Inside the ark
+577|The gangplank
+578|Under the Tree of Life
+579|The tree of knowledge
+580|The colonnade
+581|The garden entrance
+582|The avenue
+583|Outside the Bible Library
+584|Foot of the mountain
+585|Outside the tabernacle
+586|Building site of Babel
+587|Babylon’s Processional Way
+588|The bay of the ark
+589|Eden
+590|Mountain steps
+599|Natural
+600|Rich
+601|Soft
+602|Old photo
+603|Black and white
+604|Main menu
+605|The Island
+606|Into the cathedral
+607|World map
+608|People
+609|Highlights
+610|How to walk
+611|Places
+612|Read prayers
+613|Write a prayer
+614|Mine
+615|The whole Bible
+616|Short reflections
+617|News
+618|About
+619|Language
+620|My prayers
+621|I need someone to talk to
+622|Menu
+623|Back to top
+624|Banner
+625|Banner, scrolls sideways
+626|AI Church, a church you can walk into
+627|See more
+628|Four marble statues: Paul, Peter, David and Elijah
+629|Eight statues stand in the cathedral nave
+630|The ark of the covenant in the tabernacle, two cherubim facing each other with wings spread
+631|The ark, built to the measurements in Exodus, inside the tabernacle
+632|The sea stands like walls on both sides while the people walk on dry ground
+633|Raise Moses’ staff and cross the seabed to the other shore
+634|Noah’s Ark on the shore at dusk
+635|Board Noah’s Ark, walk its hold and climb to the deck
+636|A statue of Moses holding the tablets, the mountain behind him
+637|Climb the stone steps to the two tablets on the summit
+638|The Prayer Wall by the lake at night, lamps floating on the water
+639|Write a prayer and one more lamp shines on the lake
+640|Sunlight through the cathedral’s stained glass
+641|Twelve stained-glass windows, from Genesis to Acts
+642|Previous banner
+643|Next banner
+644|All news
+645|Go to the Prayer Wall
+646|Filter prayers
+647|Latest
+648|Waiting
+649|Open the world map
+650|Place
+651|Verse
+652|What you can do
+653|From the entrance
+654|On foot
+655|Direction
+656|Straight-line distance from the garden entrance. Walking times use the walking speed on the island.
+657|Stained glass
+658|See all twelve windows
+659|Go to the Bible
+660|Parts of the island tour
+661|A garden, an ark, a mountain and a parted sea, all on one island
+662|Play the film: from the sky into the cathedral
+663|Statue of Moses with the tablets and his staff
+664|From the sky all the way into the cathedral
+665|The island from the air: the cathedral in the middle of the garden, the mountain behind it
+666|Scroll down to drop from the sky into the garden and follow the path into the cathedral.
+667|The garden
+668|The path begins here. Flowers grow on both sides and sheep are grazing. Walk up to the people on the way and they will speak to you.
+669|The ivy-covered stone wall on your left holds everyone’s prayers. What you write on this website hangs there too.
+670|The bronze sea
+671|Twelve bronze oxen carry the bronze sea described in 1 Kings 7. Water falls from its lily-shaped rim, and you can cup it in your hands.
+672|The bronze doors
+673|Ten Bible scenes are cast into the doors. They open by themselves as you come near.
+674|Twelve stained-glass windows line both sides. By day the sun throws their colours onto the floor.
+675|The dome
+676|The cathedral is 155 metres high, and this is what you see when you look up. Stay as long as you like, and light a candle if you want to.
+677|Pick a flag to see a place, turn the dial to change the time of day
+678|Time of day
+679|Eight statues stand in the cathedral. Walk up to read the words on each pedestal
+680|Choose a figure
+681|See the statues in the cathedral
+682|Where Scripture gives measurements we follow them. The rest is imagined
+683|The tablets
+684|Climb the steps to a summit 180 metres up
+685|The ark of the covenant
+686|Two and a half cubits long, a cubit and a half wide, a cubit and a half high
+687|The golden lampstand
+688|Go into the Holy Place, light the seven lamps yourself, then come to the veil
+689|All 66 books are in the library, to read and to search
+690|Prayer lamps
+691|Every prayer on the wall adds a lamp to the lake
+692|Try the keys on your keyboard
+693|On a computer
+694|You need a computer with a keyboard and mouse to walk the island. It has been tested in Chrome on desktop. Other browsers haven’t been checked one by one.
+695|Your first visit
+696|About 55 MB of scenery downloads first, with a progress bar. Headphones are a good idea.
+697|On a phone
+698|The island isn’t ready for phones yet. The stained glass, the Prayer Wall and the Bible on this website all work on a phone.
+699|The cathedral’s bronze doors stand open, a red carpet leading to the altar
+700|The door is open
+701|They hang along both sides of the cathedral, from Genesis to Acts. Pick one to see it larger
+702|Previous window
+703|Next window
+704|Twelve stained-glass windows, scrolls sideways
+705|The Prayer Wall at night, candlelight on the lake
+706|This wall stands by the lake on the island. What you write here hangs there too, and one more lamp shines on the water
+707|What would you like people to pray for?
+708|Write a need, a thank-you, or something you can’t say out loud
+709|Name (optional)
+710|About
+711|Health
+712|Family
+713|Work and school
+714|Faith
+715|Thanks
+716|Put it on the wall
+717|Think of this as a wall of wishes. Nobody moderates it. What you write goes up at once and everyone who can open this page can read it. Only you can delete it. Please don’t write other people’s full names or medical details. Even without a name, the time of posting may give someone away.
+718|All prayers
+719|The same Bible that’s in the island’s library
+720|Read the chapter
+721|Another verse
+722|Copy verse
+723|Find a verse or chapter
+724|Book
+725|Chapter
+726|Previous chapter
+727|Next chapter
+728|What has changed on the island and this website
+729|What kind of church this is
+730|What AI did here
+731|AI helped make the scenery, the music, the website, the reflections and the translations. Scripture is quoted as it stands from a published Bible in each language and has not been rewritten. Nothing on the Prayer Wall replies automatically.
+732|Meeting and joining
+733|There are no fixed services and no membership. Walk in at any time and stay as long as you like.
+734|Where the scenery comes from
+735|Where Scripture gives measurements for the tabernacle, the ark of the covenant and Noah’s Ark, we follow them, counting a cubit as 45.7 cm. What Scripture leaves out is imagined.
+736|The statues are imagined too. Peter’s keys, Paul’s sword and Andrew’s diagonal cross come from the long tradition of church art.
+737|Materials
+738|The scanned trees, rocks and stone come from Poly Haven (CC0), the bodies of the figures from MakeHuman (CC0), and the 3D engine is three.js (MIT). The full list is under “About” in the island’s menu.
+739|When you need someone to help
+740|Read the Bible
+741|Scenery, music and website made with the help of AI.
+742|Close
+743|Show on the map
+744|This reflection was drafted by AI.
+745|Read this passage
+746|Stained-glass window, enlarged
+747|See this window in the cathedral
+748|The island needs a computer
+749|The 3D island needs a keyboard and mouse, and the phone version isn’t ready. You can look at the windows, read the Bible and write a prayer here, then open the same link on a computer.
+750|Stay on the website
+751|Go in anyway
+752|If you are in danger or thinking about hurting yourself, please call now. If no one answers, try the next number.
+753|A church you can walk into. A garden, an ark, a mountain and a parted sea, all on one island.
+754|The 3D island of AI Church. Walk with the arrow keys, or open everything from the list of places.
+755|Enter
+756|Back to where I was
+757|Map
+758|Journey
+759|Settings
+760|Back to the website
+761|Headphones are a good idea. Mouse to look, WASD to walk, Shift to run, E to interact, Esc for the menu.
+762|Walk
+763|Run
+764|Interact
+765|Time of day
+766|Press any key to skip
+767|Full screen
+768|From the beginning to eternity
+769|Language of the island and website
+770|Display
+771|Quality
+772|High
+773|Medium
+774|Low
+775|Resolution
+776|Field of view
+777|Camera sway while walking
+778|Controls
+779|Mouse sensitivity
+780|Invert up and down
+781|View
+782|A gamepad works too: left stick to walk, right stick to look, A to interact, B to go back, Start for the menu.
+783|Sound
+784|Master volume
+785|Music
+786|Surroundings and footsteps
+787|Mute
+788|A church on an island, open at any hour. The Prayer Wall is like a wall of wishes: nobody moderates it, and what you write goes up at once. There are no fixed services and no personal data is collected.
+789|The places are built from the Bible’s descriptions. Whatever Scripture doesn’t describe is imagined.
+790|Scanned trees, rocks, stone and ground: Poly Haven, CC0
+791|Bodies and skin of the figures: MakeHuman, CC0. Their clothes were cut and draped with cloth simulation for this island
+792|Orchestra and organ samples: Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+793|Recordings of water, waves, birds and insects, fire and footsteps: Kenney and OpenGameArt, CC0
+794|3D engine: three.js, MIT licence
+795|Typefaces from Google Fonts, SIL OFL licence
+796|How it was made
+797|AI helped make the scenery, music, reflections and translations. The organ piece in the cathedral is the hymn tune “Old Hundredth” from 1551, in the public domain
+798|Brightness
+799|Shoot
+800|Leave
+801|The picture you just took of the island
+802|Right-click the picture to save it.
+803|Keep shooting
+804|Close
+805|Light this lamp
+806|Scripture from the Berean Standard Bible, public domain, all 66 books.
+807|There is no fixed service here. Sit down whenever you like and follow the steps below for ten quiet minutes of worship.
+808|Be still
+809|Put down what you’re doing and breathe slowly. Say in your heart, “Lord, I am here.”
+810|Reflect
+811|Read it once more. Which word stays with you? What in your day does it touch?
+812|Answer in your own words; they don’t have to be beautiful. Pray for one of the lamps by the lake too.
+813|Ring the bell
+814|See the prayer lamps
+815|Title
+816|Your story
+817|Share by the fire
+818|Anyone can share. Once it’s up, only you can delete it.
+819|These three reflections were drafted by AI.
+820|Two trees in the middle of the garden
+821|The one with golden fruit is the Tree of Life, and the spring rises at its foot. The one to the northeast with red fruit is the tree of the knowledge of good and evil.
+822|The wolf and the lamb
+823|On the grass west of the Tree of Life, the lion, the calf, the wolf and the lamb lie down together. Walk up to them and the child will lead them round once.
+824|Four rivers
+825|Pishon, Gihon, Tigris and Euphrates. Follow any of them and you will reach the sea. They are shallow, so you can wade across.
+826|Pause here
+827|The Bible’s story begins in a garden where people could walk with God without fear. What road would you like to walk with God today?
+828|Scripture from the Berean Standard Bible.
+829|A ship without a rudder
+830|The Bible gives the ark’s length, width, height, door and window, but never mentions a rudder or a sail. The people on board could look after the life inside the door. The direction was up to God.
+831|Waiting for the water to go down
+832|After the rain stopped, Noah still waited a long time before he stood on dry land. Is there something you are waiting to see recede?
+833|Scripture from the Berean Standard Bible. The reflection was drafted by AI.
+834|The wording on the tablets is shortened. Churches divide the Ten Commandments slightly differently; this follows the numbering most Protestant churches use.
+835|Go to the rock on the south shore and raise Moses’ staff. When the water has fully parted, walk down onto the seabed and across to the small island opposite. There are fish in the walls of water. Watch for the big one on the right.
+836|The people didn’t wait for the water to be gone before they set out. Only once they were in did they find that the sea would stand on both sides. Is there a sea in front of you that hasn’t parted yet?
+837|The measurements here
+838|A cubit is counted as 45.7 cm. The court is a hundred cubits long and fifty wide, the tabernacle ten cubits high, and the ark two and a half cubits long, one and a half wide and one and a half high. The coverings and the bronze and silver bases are our best guess where Scripture gives no detail.
+839|How the ark was rebuilt
+840|After Exodus 25 and 37: a chest 114 cm long, 69 wide and 69 high, overlaid with gold inside and out, with a gold moulding around it, four gold rings at its four feet, and two gold-covered poles through the rings. The mercy seat is as long and wide as the chest. Two cherubim stand at its ends, face to face, their wings spread over it. The palm, flower and pomegranate patterns, the cherubim’s faces, clothing and kneeling posture, the thickness of the mercy seat and the length of the poles are not described in Scripture and are our best guess.
+841|Go in through the curtain on the east side, past the altar and the basin, into the Holy Place. Light the golden lampstand, then come to the veil.
+842|Scripture from the Berean Standard Bible. The explanation was drafted by AI.
+843|The ramp starts on the east side and reaches the top after six turns. Pick up a brick by the gap and lay course after course. See what happens at the fifth.
+844|They were afraid of being scattered, so they set out to build a tower that would hold them together. What are you most afraid of losing? What do you use to hold on to it?
+845|Scripture doesn’t say how high the tower was or what it looked like, so its shape is imagined. Scripture from the Berean Standard Bible. The reflection was drafted by AI.
+846|Are the Hanging Gardens in the Bible?
+847|No. They come from ancient Greek and Roman writers, and no certain remains have been found. What the Bible does record is Nebuchadnezzar on the roof of his palace, boasting of the great Babylon he had built.
+848|Go through the blue gate, take the central stairs to the top terrace and turn the sluice by the pool. The water runs down from level to level and the flowers open with it.
+849|The gardens are imagined. Scripture from the Berean Standard Bible. The reflection was drafted by AI.
+851|The website and the island now speak 14 languages
+852|The language follows your browser, and you can choose another with the globe at the top right. The words carved on the island, the captions in the stained glass and the whole Bible all switch to a published translation in that language.
+853|See the Bible translations
+854|The sky on the island follows your sun
+855|Dawn, day, dusk and night follow your own time zone, and the banner, the world map and the island all share the same hour. To stay at one time of day, choose it under Settings in the island’s menu.
+856|Bible translations used here
+857|Find a verse or chapter, such as: shepherd, John 3:16
+858|Such as: shepherd, John 3:16

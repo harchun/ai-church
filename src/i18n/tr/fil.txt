@@ -1,0 +1,761 @@
+0|Binubuksan…
+1|Ang isla ng AI Church
+2|Buksan sa ibang paraan
+3|Hindi pa nagbukas ang isla.
+4|Hindi pa rin mabuksan. Tingnan ang koneksiyon mo, saka i-reload ang page.
+5|Ang katedral sa itaas ng halamanan sa bukang-liwayway, may matataas na bundok sa magkabilang panig
+6|Ang katedral sa itaas ng halamanan sa araw, may matataas na bundok sa magkabilang panig
+7|Ang katedral sa itaas ng halamanan sa takipsilim, may matataas na bundok sa magkabilang panig
+8|Ang katedral sa itaas ng halamanan sa gabi, may matataas na bundok sa magkabilang panig
+9|Katedral
+10|Taas na 155 metro, may labindalawang stained glass sa magkabilang gilid. Puwedeng umupo muna o magsindi ng kandila.
+11|Umupo nang tahimik, magsindi ng kandila
+12|Lawa ng Panalangin
+13|Nakasabit sa pader na bato sa tabi ng lawa ang panalangin ng lahat. Bawat panalangin ay nagsisindi ng isang ilaw sa tubig.
+14|Sumulat ng panalangin, ipanalangin ang iba
+15|Aklatan ng Biblia
+16|Nasa istante ang lahat ng 66 na aklat ng Biblia, puwedeng basahin at hanapan.
+17|Buksan ang buong Biblia
+18|Siga ng Patotoo
+19|Umupo sa tabi ng baga, basahin ang patotoo ng iba, o isulat ang sa iyo.
+20|Magbasa ng patotoo, isulat ang sa iyo
+21|Hardin ng Katahimikan
+22|May tatlong maikling pagninilay na naghihintay sa hardin ng rosas.
+23|Magbasa ng maikling pagninilay
+24|Punongkahoy ng Buhay
+25|Ang punongkahoy sa gitna ng halamanan. Dito nagsasanga ang apat na ilog.
+26|Tingnan ang bukal ng apat na ilog
+27|Arka ni Noe
+28|Nakadaong sa look sa timog-silangan. Umakyat sa tulay, pumasok sa loob, at makakarating ka hanggang sa kubyerta.
+29|Lakarin ang loob ng arka, umakyat sa kubyerta
+30|Bundok ng Sampung Utos
+31|Nasa likod ng katedral, sa kanan. Paakyat ang mga baitang na bato hanggang sa mga tapyas sa tuktok.
+32|Umakyat hanggang sa mga tapyas
+33|Pagtawid sa Dagat na Pula
+34|Itaas ang tungkod ni Moises sa timog na pampang at mahahati ang dagat; makakatawid ka sa ilalim hanggang sa kabila.
+35|Itaas ang tungkod, tumawid sa ilalim ng dagat
+36|Tabernakulo at kaban
+37|Tabernakulong ayon sa sukat sa Exodo. Sindihan ang kandelero at lumapit hanggang sa kaban ng tipan.
+38|Sindihan ang kandelero, humarap sa kaban
+39|Tore ng Babel
+40|Sundan ang rampa hanggang sa tuktok, 66 metro ang taas, at maglatag ng ladrilyo gamit ang sarili mong kamay.
+41|Umakyat sa tuktok, maglatag ng ladrilyo
+42|Nakabiting Halamanan
+43|Umakyat sa limang palapag, buksan ang pinto ng tubig, at mamumulaklak ang halamanan.
+44|Buksan ang pinto ng tubig, panoorin ang pamumulaklak
+45|{0} seg
+46|{0} min {1} seg
+47|{0} min
+48|Hilaga
+49|Hilagang-silangan
+50|Silangan
+51|Timog-silangan
+52|Timog
+53|Timog-kanluran
+54|Kanluran
+55|Hilagang-kanluran
+56|{0} ng isla
+57|Magsimula rito
+61|{0} m
+62|Sa katedral
+63|Mga tauhan ng Biblia
+64|Pader ng Panalangin
+65|Labindalawang bintana
+66|Ihinto ang paglipat ng larawan
+67|Ituloy ang paglipat ng larawan
+68|Talata ngayong araw
+69|{0} lakad
+70|{0} m mula sa pasukan
+71|May bagong anyo ang website
+72|Mula sa malaking larawan, sunod na sa home page ang balita, mga panalangin, mga lugar at ang stained glass. May mapa ng mundo na may mga bandila sa pagpapakilala ng isla, naiikot mula bukang-liwayway hanggang gabi, at isa-isa nang makikita ang mga estatwa sa katedral. May sariling page na ang Pader ng Panalangin, ang Biblia at ang labindalawang bintana.
+73|Tingnan ang isla
+74|Ang Online Church ay AI Church na
+75|Pangalan lang ang nagbago. Nasa dati pa ring lugar ang isla, ang Pader ng Panalangin at ang mga panalanging isinulat mo. Mula ngayon, sa website na ito ang pasok sa isla.
+76|Pumasok sa simbahan
+77|May dagat na tanso sa plasa, may haliging ulap at apoy sa ibabaw ng tabernakulo
+78|Labindalawang bakang tanso ang pumapasan sa dagat na binubo na nasa 1 Mga Hari 7. Sa araw ay may haliging ulap sa ibabaw ng tabernakulo, sa gabi ay haliging apoy, gaya sa Exodo 13.
+79|Magsimula sa katedral
+80|Iginuhit muli ang lahat ng labindalawang stained glass
+81|Mula sa paglalang hanggang Pentecostes, iginuhit muli ang mga tauhan, tupi ng damit at guhit na tingga ng labindalawang bintana. Kapag pumasok ang araw, lumalapag sa sahig ang mga kulay ng salamin.
+82|Tingnan ang labindalawang bintana
+83|Walong estatwang marmol sa loob ng katedral
+84|Sina Pedro, Pablo, Moises, David, Isaias, Elias, Juan at Andres. Lumapit para mabasa ang nakasulat sa patungan.
+85|Kilalanin ang walong tauhan
+86|Sampung tagpo ng Biblia sa mga pintong tanso
+87|Tanso na ang malaking pinto ng katedral, may sampung nakaukit na tagpo. Kusa itong bumubukas kapag lumapit ka.
+88|Ginawang muli ang lahat ng hayop sa isla
+89|May bagong lakad at balahibo ang mga leon, elepante, dyirap, kamelyo, tupa at kalapati. Sa isang sulok ng halamanan, kasama ng kordero ang lobo, gaya sa Isaias 11.
+90|Magsimula sa Punongkahoy ng Buhay
+91|Musika, paglalakbay at pagkuha ng litrato
+92|May sariling musika ang bawat lugar. Pindutin ang J para lakarin ang labindalawang hinto ayon sa ayos ng Biblia, at F para kumuha ng litrato.
+93|Tingnan kung paano maglakad
+94|Bago ang langit, halaman at liwanag
+95|Ginawang muli ang mga ulap, damo, puno, tubig at malalayong bundok, at may bukang-liwayway, araw, takipsilim at gabi na ang maghapon.
+96|Tingnan ang mapa ng mundo
+97|Bukas na ang Dagat na Pula, tabernakulo, Tore ng Babel at Nakabiting Halamanan
+98|Itaas ang tungkod ni Moises at mahahati ang dagat. Ayon sa sukat sa Exodo ang tabernakulo. Maaakyat hanggang tuktok ang Tore ng Babel, at namumulaklak ang Nakabiting Halamanan kapag binuksan ang pinto ng tubig.
+99|Tingnan ang mga lugar
+100|Bukas na ang Aklatan ng Biblia
+101|Nasa istante ang lahat ng 66 na aklat ng Biblia, puwedeng basahin at hanapan.
+102|Biblia
+103|Lumitaw sa isla ang Halamanan ng Eden at ang Arka ni Noe
+104|Malawak na halamanan na ang paligid ng simbahan, may apat na ilog na umaagos mula sa gitna, at nakadaong ang arka sa look sa timog-silangan.
+105|Bukas na ang Online Church
+106|Isang simbahan, isang pader ng panalangin, isang siga at isang hardin. Online Church pa ang pangalan nito noong araw na iyon.
+107|Sa Pader ng Panalangin
+108|Ang mga unang nakarinig sa gabi
+109|Unang dumating ang balita ng pagsilang ni Jesus sa mga pastol na nagbabantay sa parang. Hindi sila naghanda, at hindi rin nila iniwan ang trabaho. Inabot sila ng liwanag habang nagbabantay.
+110|Baka ngayon ay may binabantayan ka rin: isang maysakit, isang trabaho, isang paghihintay na wala pang sagot. Hindi hinihingi ng mabuting balita na ayusin mo muna ang gabi.
+111|Pag-isipan: ano ang binabantayan mo ngayon?
+112|Lumapit muna, saka ibaba
+113|Ang unang sinabi ni Jesus sa mga napapagal at nabibigatang lubha ay “Magsiparito sa akin”. Hindi niya sila inutusang ayusin muna ang sarili, o ipaliwanag kung saan galing ang pasanin.
+114|Madalas gusto nating ibaba muna ang pasanin bago tayo maglakas-loob na lumapit. Baligtad ang ayos: lumapit muna, at unti-unti mo itong maibababa.
+115|Pag-isipan: ano ang lagi mong sinasabing “ipapanalangin ko kapag mas maayos na ako”?
+116|Saglit na buhatin para sa iba
+117|Ang magdala ng pasanin ng isa’t isa ay hindi paglutas sa problema ng iba. Minsan ay pag-alala lang sa pangalan niya, at saglit na pagdala sa kaniya sa panalangin.
+118|Sa likod ng bawat ilaw sa lawa ay may isang tao. Hindi kailangan ng magagandang salita. Ang “ipinapanalangin kita” ay pagsama na.
+119|Pag-isipan: para kanino ka makakahinto nang isang minuto ngayon?
+120|Pagninilay
+121|Mula sa langit hanggang sa loob ng katedral
+122|Bumababa ang kamera mula sa itaas ng isla, dumaraan sa halamanan, sa dagat na tanso sa plasa, pumapasok sa mga pintong tanso, at sa huli ay tumitingala sa simboryo.
+123|Nahahati ang Dagat na Pula
+124|Nakatayo ang tubig na parang pader sa magkabilang panig, at dumaraan ang bayan sa tuyong lupa.
+125|Magsimula sa pampang ng Dagat na Pula
+126|Ang Arka ni Noe sa pampang
+127|Ang look sa takipsilim, may bahaghari sa ibabaw ng arka.
+128|Magsimula sa Arka ni Noe
+129|Ang Lawa ng Panalangin sa gabi
+130|Lumulutang sa lawa ang mga ilaw. Sumulat ng isang panalangin sa pader at madaragdagan ito ng isa.
+131|Magsimula sa Lawa ng Panalangin
+132|Mga video
+133|Kalapati, araw at buwan, dagat at mga hayop
+134|Ang paglalang
+135|Ang Punongkahoy ng Buhay na hitik sa bunga
+136|Ang arka, ang bahaghari at si Noe na naghahandog
+137|Ang arka at ang bahaghari
+138|Si Abraham sa ilalim ng mga bituin
+139|Binibilang ni Abraham ang mga bituin
+140|Si Moises at ang dalawang tapyas
+141|Ang Sampung Utos
+142|Tumutugtog ng alpa si David kasama ang mga tupa
+143|David
+144|Ang sabsaban sa Bethlehem
+145|Bethlehem
+146|Limang tinapay at dalawang isda
+147|Pastol na may pasang tupa sa balikat
+148|Ang mabuting pastor
+149|Ang krus
+150|Si Jesus na nabuhay na muli at ang libingang walang laman
+151|Ang pagkabuhay na muli
+152|Pentecostes, may mga dilang apoy sa ibabaw ng mga alagad
+153|Pentecostes
+154|Lumang Tipan
+155|Bagong Tipan
+156|Bukang-liwayway
+157|Araw
+158|Takipsilim
+159|Gabi
+160|Ang buong isla mula sa himpapawid
+161|{0} (ngayon)
+162|Pedro
+163|Ang mangingisdang binigyan ng mga susi
+164|Simon ang dati niyang pangalan, at nangingisda siya sa dagat ng Galilea. Tinawag siya ni Jesus na Cefas, na ang kahulugan ay Pedro.
+166|Mangingisdang naghahagis ng lambat
+168|Lumakad sa ibabaw ng tubig
+170|“Ikaw ang Cristo”
+172|Bago tumilaok ang manok
+174|Pakanin mo ang aking mga tupa
+175|Pablo
+176|Mula sa pag-uusig sa iglesia hanggang sa pangangaral ng ebanghelyo
+177|Saulo ang dati niyang pangalan. Nakatagpo niya si Jesus sa daan papuntang Damasco, at mula noon ay naglakbay siya sa maraming lupain. Marami sa mga sulat sa Bagong Tipan ay sa kaniya.
+179|Inusig ang iglesia
+181|Ang daan papuntang Damasco
+183|Isinugo sa malayo
+185|Mga sulat mula sa bilangguan
+187|Natapos ang takbo
+188|Moises
+189|Ang naglabas sa Israel mula sa Egipto
+190|Lumaki siya sa palasyo ng Egipto. Walumpung taong gulang siya nang humarap kay Faraon at pangunahan ang bayan sa pagtawid sa Dagat na Pula.
+192|Ang sanggol sa takbang yantok
+194|Ang nagniningas na puno
+197|Tinanggap ang mga tapyas
+199|Tinanaw mula sa malayo ang lupang pangako
+200|Ang batang pastol na naging hari
+201|Bunsong anak ni Isai. Tumutugtog siya ng alpa at sumulat ng maraming awit. Nang maging hari, nagkasala siya nang mabigat at buong pusong nagsisi.
+203|Ang batang nag-aalaga ng tupa
+205|Pinahiran ng langis
+206|Humarap kay Goliath
+208|Hari ng Israel
+210|Ang haring sumusulat ng awit
+211|Isaias
+212|Ang propetang nakakita sa trono
+213|Propeta siya sa Juda sa panahon ng apat na hari. Sinaway niya ang kasalanan ng bayan at ipinahayag ang isang tatawaging Emmanuel.
+215|Nakita ang mataas na luklukan
+217|Ang baga sa labi
+219|“Suguin mo ako”
+221|Ang tanda ng Emmanuel
+223|“Aliwin ninyo ang aking bayan”
+224|Elias
+225|Nakatagpo niya ang Dios sa isang marahang bulong na tinig
+226|Propeta sa panahon ni Haring Achab. Humingi siya ng apoy mula sa langit sa bundok ng Carmelo, at minsan ding umupo sa ilalim ng isang punong enebro na ayaw nang mabuhay.
+228|Dinalhan siya ng mga uwak ng tinapay at karne
+229|Apoy mula sa langit
+231|Isang marahang bulong na tinig
+233|Ang balabal niya kay Eliseo
+235|Umakyat sa isang ipoipo
+236|Juan
+237|Sumulat ng “Ang Dios ay pag-ibig”
+238|Anak ni Zebedeo. Ayon sa tradisyon ng iglesia, siya ang “alagad na minamahal ni Jesus” sa Ebanghelyo ni Juan.
+240|Naghahayuma ng lambat sa daong
+242|Nakahilig sa dibdib ni Jesus
+244|Ipinagkatiwala sa kaniya ang isang ina
+246|Unang dumating sa libingan
+248|Ang pulo ng Patmos
+249|Andres
+250|Laging may dinadala kay Jesus
+251|Kapatid ni Pedro. Dinala niya ang kapatid niya, nakita ang batang may tinapay at isda, at ipinarating kay Jesus ang hiling ng mga Griegong gustong makita siya.
+253|Sumunod kay Jesus
+255|Nakita ang kapatid niyang si Simon
+256|Agad iniwan ang mga lambat
+258|Ang batang may limang tinapay
+260|Sinabi kay Jesus
+261|Estatwang marmol ni {0}
+262|Papunta sa lawa…
+263|Hindi naisabit. Hindi pa puwedeng magsulat gamit ang link na ito. Nandito pa rin ang isinulat mo, puwede mo munang kopyahin.
+264|Hindi pa puwedeng magsulat gamit ang link na ito.
+265|Puno na ang pader, hindi muna puwedeng magdagdag.
+266|Hindi naipadala. Subukan ulit mamaya.
+267|Mag-sign in sa Claude para makapagsulat sa pader.
+268|link
+269|email address
+270|numero ng telepono
+271|numero ng ID
+272|Mukhang may {0} sa isinulat mo. Alisin ito, saka ipadala ulit.
+273|Pindutin ulit para burahin
+274|Sumagot
+275|Mag-iwan ng pampalakas ng loob
+276|Sagutin ang panalanging ito
+277|Burahin
+278|Isang kapatid
+279|Iba pa
+280|Sinagot na
+281|{0} ang nananalangin para dito
+282|Ipinapanalangin mo
+283|Manalangin din
+284|Ibalik sa naghihintay
+285|Markahang sinagot na
+286|{0} ilaw sa lawa
+287|Wala pang laman dito.
+288|Walang pangalan
+289|Sumulat ng panalangin
+290|Isang ilaw sa tubig sa bawat panalangin
+291|{0} ilaw
+292|Hinihintay ang unang ilaw
+293|Mag-sign in para makita
+294|Huling dagdag: {0}
+295|Sumulat ng panalangin at iilaw ito
+296|Gamit ang Claude account mo
+297|Nakasabit na sa pader, at may dagdag na ilaw sa lawa ng isla
+298|Hindi pa nakakonekta sa pader. Maghintay sandali o tingnan kung naka-sign in ka sa Claude.
+299|Mag-sign in sa Claude para mabasa rito ang panalangin ng lahat.
+300|Kailangang naka-sign in sa Claude para makita ang pader na ito. Mag-sign in, saka i-reload ang page para mabasa ang panalangin ng lahat.
+301|Puwede mong basahin ang mga panalangin sa pader at ipanalangin nang tahimik. Hindi pa puwedeng magsulat gamit ang link na ito.
+302|Wala pang nakasulat sa pader.
+303|Wala pang nakasulat sa pader. Puwede mong isabit ang unang panalangin.
+304|Naputol ang koneksiyon. I-reload ang page.
+307|{0}, talata ngayong araw
+308|Nakopya na ang talata
+309|Hindi makopya. Piliin mo na lang ang teksto
+310|Binubuksan ang Biblia…
+311|Hindi na-load ang teksto ng Biblia. Tingnan ang koneksiyon mo at subukan ulit.
+312|Awit {0}
+313|Kapitulo {0}
+314|Nasa {0} talata ang “{1}”. Ito ang unang 200
+315|Nasa {0} talata ang “{1}”
+316|Walang nakita para sa “{0}”
+318|Teksto ng Biblia: {0}.
+320|{0}, kumpletong 66 na aklat.
+321|Lumakad pasulong
+322|Lumakad pakaliwa
+323|Umatras
+324|Lumakad pakanan
+325|Tumakbo, sabay sa isang direksiyon
+326|Kumilos: magbukas ng pinto, magsindi ng ilaw, kumuha ng bagay, makipag-usap
+327|Lumuhod
+328|Buksan ang mapa at pumili ng lugar
+329|Paglalakbay: labindalawang hinto ayon sa ayos ng Biblia
+330|Palitan ang oras: bukang-liwayway, araw, takipsilim, gabi
+331|Kumuha ng litrato
+332|Bitawan ang mouse at buksan ang menu
+333|Mouse para tumingin, W A S D para lumakad
+334|Pumindot ng key sa keyboard mo o mag-tap ng isa rito.
+335|AI Church
+336|Kinukuha ang Biblia sa istante…
+337|Nakabiting Halamanan ng Babilonia
+338|Saan tayo pupunta?
+339|Inihahanda ang isla
+340|Inihahanda ang liwanag
+341|Sinisindihan ang mga ilaw
+342|Puno na ang espasyo. Sabihan ang namamahala.
+343|Tingin lang muna sa ngayon. Para makapagsulat, humingi ng pahintulot sa namamahala.
+344|Para makapagsulat, kailangang naka-sign in sa Claude at online.
+345|Ipadala
+346|Burahin ang sagot
+347|{0} ilaw sa tabi ng lawa
+348|Kumokonekta…
+349|May ilaw sa tabi ng lawa at kandila sa katedral na nagniningas para sa iyo
+350|May apoy na pero wala pang nagsasalita. Dito lalabas ang unang patotoo.
+351|Naibahagi na ang patotoo
+352|Patayin ang tunog
+353|Buksan ang tunog
+354|Simboryong 155 metro ang taas, stained glass, at isang kandilang sisindihan
+355|Magsindi ng ilaw, manalangin, sumagot sa iba
+356|Kumpletong 66 na aklat ng Biblia, puwedeng basahin at hanapan
+357|Makinig sa kuwento ng iba
+358|Tatlong maikling pagninilay
+359|Gitna ng Halamanan ng Eden, bukal ng apat na ilog
+360|Nasa look sa timog-silangan. Sa tulay papasok sa loob, saka sa kubyerta
+361|Nasa likod ng simbahan, sa kanan. Umakyat sa mga baitang hanggang sa mga tapyas
+362|Itaas ang tungkod ni Moises sa timog na pampang at tumawid sa ilalim ng dagat
+363|Tabernakulong ayon sa sukat sa Exodo. Sindihan ang mga ilaw at humarap sa kaban
+364|Umakyat sa rampa hanggang 66 metro at maglatag ng ladrilyo
+365|Umakyat sa limang palapag at buksan ang pinto ng tubig para mamulaklak ang halamanan
+366|Pumunta
+367|Buksan
+368|Kautusan
+369|Kasaysayan
+370|Tula at karunungan
+371|Malalaking propeta
+372|Maliliit na propeta
+373|Mga Ebanghelyo at Mga Gawa
+374|Mga sulat ni Pablo
+375|Iba pang sulat at Apocalipsis
+380|Huwag kang magkakaroon ng ibang mga dios sa harap ko.
+381|Huwag kang gagawa para sa iyo ng larawang inanyuan.
+382|Huwag mong babanggitin ang pangalan ng Panginoon mong Dios sa walang kabuluhan.
+383|Alalahanin mo ang araw ng sabbath upang ipangilin.
+384|Igalang mo ang iyong ama at ang iyong ina.
+385|Huwag kang papatay.
+386|Huwag kang mangangalunya.
+387|Huwag kang magnanakaw.
+388|Huwag kang magbibintang.
+389|Huwag mong iimbutin ang sa iyong kapuwa.
+416|Leon
+417|Babaeng leon
+418|Leopardo
+419|Lobo
+420|Kambing
+421|Usa
+422|Baka
+423|Asno
+424|Kamelyo
+425|Dyirap
+426|Elepante
+427|Kuneho
+428|Himasin: {0}
+429|Hayop
+430|Paboreal
+431|Munting kordero
+432|Tupang lalaki
+433|Batang kambing
+434|Batang usa
+435|Lalaking usa
+436|Guya
+437|Batang asno
+438|Batang dyirap
+439|Batang elepante
+441|Panalangin
+442|Ibaba ang tungkod at pabalikin ang dagat
+443|Itaas ang tungkod ni Moises
+444|Kunin ang pandereta ni Miriam
+445|Sindihan ang kandelerong ginto
+446|Lumapit sa tabing
+447|Sindihan muna ang kandelerong ginto, saka lumapit sa tabing
+448|Tumahimik sa harap ng kaban
+449|Ladrilyo
+450|Maglatag pa ng isang hanay ng ladrilyo
+451|Kumuha ng ladrilyo at ilatag
+452|Buksan ang pinto ng tubig
+453|Basahin ang nakasulat sa patungan
+454|Tingnan ang bintanang ito
+455|Tingnan ang sampung tagpo sa mga pintong tanso
+456|Tumingala sa mosaic sa arko
+457|Basahin ang Biblia sa altar
+458|Basahin ang tanda sa pinto
+459|Sumalok ng tubig sa mga kamay
+460|Tingnan ang dagat na tanso
+461|Makinig kay Noe
+462|Tanggapin ang pagpapala ng saserdote
+463|Makinig sa eskriba
+464|Lumuhod sa tabi niya
+465|Makinig sa matanda ng iglesia
+466|Makinig sa kaniya
+467|Makinig sa matandang lalaki
+468|Makinig sa inang ito
+469|Makinig sa kaniya
+470|Makinig sa pastol
+471|Makinig sa kapatas
+472|Patabaing hayop
+473|Kordero
+474|Batang kambing
+475|Ipaakay sila sa isang munting bata
+476|Ikatlong panauhan
+477|Unang panauhan
+478|Hindi puwede ang full screen dito. Buksan sa sariling tab.
+479|Tingnan ang ilaw ng panalanging ito
+480|Buksan ang “{0}”
+481|Basahin ang Biblia
+482|Magsindi ng kandila at sumulat ng panalangin
+483|Umupo sa tabi ng siga
+484|Tumahimik sa hardin
+485|Magpahinga sa ilalim ng puno
+486|Tanawin ang dagat mula sa kubyerta
+487|Umupo sandali sa loob ng arka
+488|Basahin ang Sampung Utos
+489|Umupo para sumamba
+490|Tore ng Babel, {0} m pa hanggang tuktok
+491|Mga baitang ng bundok, {0} m pa hanggang tuktok
+492|, may {0} pang tao sa isla
+503|Nang pasimula
+504|Pumunta sa Punongkahoy ng Buhay sa gitna ng halamanan
+505|Ang baha at ang bahaghari
+506|Umakyat sa kubyerta ng arka
+507|Babel
+508|Sundan ang rampa hanggang sa tuktok ng tore
+509|Sa gitna ng dagat
+510|Itaas ang tungkod at tumawid sa ilalim ng dagat hanggang sa kabila
+511|Ang tipan
+512|Umakyat sa mga baitang hanggang sa tuktok ng bundok
+513|Ang Dios ay kasama natin
+514|Pumasok sa tabernakulo at humarap sa kaban
+515|Ang Salita
+516|Buksan ang Biblia sa aklatan
+517|Ang pagkabihag
+518|Umakyat sa pinakamataas na palapag ng Nakabiting Halamanan
+519|Kapahingahan
+520|Umupo at magnilay sa hardin ng rosas
+521|Mga baga sa madaling-araw
+522|Pamamagitan
+523|Ipanalangin ang isang tao sa harap ng Pader ng Panalangin
+524|Pagsamba
+525|Pumasok sa katedral, sa ilalim ng simboryo
+529|{0}. Napuntahan nang hinto: {1}
+530|Nalakad na ang lahat ng labindalawang hinto
+531|Susunod: {0}
+532|H|S|T|K
+533|{0}, {1} m
+534|Buksan ang nilalaman
+535|{0}. Napuntahan mo na
+536|Nalakad na ang {0} sa {1} hinto
+537|Labindalawang hinto ayon sa ayos ng Biblia. Kahit anong pagkakasunod ay puwede; itinatala ang bawat isa pagdating mo.
+538|Bumalik sa isla
+539|Bumalik
+540|mga {0}×{1}
+541|Awtomatiko
+542|Sinusundan ng awtomatiko ang araw sa kinaroroonan mo. Diyan, ngayon ay: {0}.
+544|Laging bukas ang mga pinto ng isla. Bumalik at maglakad kahit kailan.
+545|Magsimula sa pasukan ng halamanan
+546|Magsimula sa: {0}
+547|I-drag para sa kuha, WASD para gumalaw, Q pababa, E pataas
+548|May {0} file na hindi na-load, baka kulang ang tanawin
+549|Hindi maipakita ng device na ito ang 3D
+550|Hindi maipakita ng device na ito ang 3D na isla. Mabubuksan mo rito ang lahat ng nilalaman.
+551|Buksan ang listahan ng mga lugar
+552|Tumunog ang kampana: {0}:00
+553|Hindi pa nakakonekta sa mga panalangin. Maghintay sandali o tingnan kung naka-sign in ka.
+554|Mag-sign in sa Claude para makita ang mga panalangin sa tabi ng lawa.
+555|Naputol ang koneksiyon. I-reload ang page.
+556|Wala pang ilaw sa tabi ng lawa. Puwede mong sindihan ang una.
+557|Awtomatiko ({0})
+558|Kung nasa panganib ka o naiisip mong saktan ang sarili mo, huwag lang sanang mag-iwan ng mensahe rito. Puwede kang tumawag sa {0}. Kung emergency, tumawag sa {1}.
+559|Kung nasa panganib ka o naiisip mong saktan ang sarili mo, huwag lang sanang mag-iwan ng mensahe rito. Tumawag sa emergency number sa lugar mo, o humanap ng malapit na helpline sa findahelpline.com.
+560|Emergency
+561|Mga numero ito para sa {0}. Kung nasa ibang lugar ka, may malalapit na helpline sa findahelpline.com.
+562|Tumawag sa emergency number sa lugar mo, o humanap ng malapit na helpline sa findahelpline.com.
+563|public domain
+564|tapos na ang bisa ng karapatang-ari
+565|Kabilang pampang ng Dagat na Pula
+566|Tuyong lupa sa gitna ng dagat
+567|Pampang ng Dagat na Pula
+568|Kabanalbanalang dako
+569|Dakong banal
+570|Looban ng tabernakulo
+571|Tuktok ng Tore ng Babel
+572|Pinakamataas na palapag ng halamanan
+573|Tuktok ng Bundok ng Sampung Utos
+574|Sa loob ng katedral
+575|Kubyerta ng arka
+576|Sa loob ng arka
+577|Tulay paakyat sa arka
+578|Sa ilalim ng Punongkahoy ng Buhay
+579|Punongkahoy ng pagkakilala ng mabuti at masama
+580|Plasa ng mga haligi
+581|Pasukan ng halamanan
+582|Daang may mga puno
+583|Harap ng Aklatan ng Biblia
+584|Paanan ng Bundok ng Sampung Utos
+585|Labas ng tabernakulo
+586|Pinagtatayuan ng Tore ng Babel
+587|Daan ng Prusisyon ng Babilonia
+588|Look na daungan ng arka
+589|Halamanan ng Eden
+590|Mga baitang ng bundok
+599|Natural
+600|Matingkad
+601|Malambot
+602|Lumang litrato
+603|Itim at puti
+604|Pangunahing menu
+605|Ang isla
+606|Papasok sa katedral
+607|Mapa ng mundo
+608|Mga tauhan
+609|Mga tampok
+610|Paano maglakad
+611|Mga lugar
+612|Basahin ang mga panalangin
+613|Sumulat ng panalangin
+614|Sa akin
+615|Buong Biblia
+616|Maikling pagninilay
+617|Balita
+618|Tungkol
+619|Wika
+620|Mga panalangin ko
+621|Kailangan ko ng tulong
+622|Menu
+623|Bumalik sa itaas
+624|Malaking larawan
+625|Malaking larawan, naii-swipe pakaliwa at pakanan
+626|AI Church, simbahang mapapasok mo
+627|Tingnan pa
+628|Apat na estatwang marmol: Pablo, Pedro, David at Elias
+629|Walong estatwa sa loob ng katedral
+630|Ang kaban ng tipan sa tabernakulo, dalawang querubin na magkaharap at nakabuka ang mga pakpak
+631|Ang kaban ng tipan na ayon sa sukat sa Exodo, nasa loob ng tabernakulo
+632|Nakatayo ang dagat na parang pader sa magkabilang panig, at lumalakad ang bayan sa tuyong lupa
+633|Itaas ang tungkod ni Moises at tumawid sa ilalim ng dagat
+634|Ang Arka ni Noe sa pampang sa takipsilim
+635|Sumakay sa Arka ni Noe, lakarin ang loob hanggang sa kubyerta
+636|Estatwa ni Moises na hawak ang mga tapyas, nasa likod ang bundok
+637|Umakyat sa mga baitang na bato, nasa tuktok ang dalawang tapyas
+638|Ang Pader ng Panalangin sa tabi ng lawa sa gabi, may mga ilaw sa tubig
+639|Sumulat ng isang panalangin at may dagdag na ilaw sa lawa
+640|Sikat ng araw na tumatagos sa stained glass ng katedral
+641|Labindalawang stained glass, mula Genesis hanggang Mga Gawa
+642|Nakaraang larawan
+643|Susunod na larawan
+644|Lahat ng balita
+645|Pumunta sa Pader ng Panalangin
+646|Salain ang mga panalangin
+647|Pinakabago
+648|Naghihintay
+649|Buksan ang mapa ng mundo
+650|Lugar
+651|Talata
+652|Magagawa rito
+653|Mula pasukan
+654|Lakad
+655|Direksiyon
+656|Tuwid na layo mula sa pasukan ng halamanan. Ang oras ng lakad ay ayon sa bilis ng paglakad sa isla.
+657|Stained glass
+658|Tingnan ang lahat ng labindalawang bintana
+659|Magbasa ng Biblia
+660|Mga bahagi ng pagpapakilala sa isla
+661|Halamanan, arka, bundok at nahating dagat, lahat ay nasa iisang isla
+662|I-play ang video: mula sa langit hanggang sa loob ng katedral
+663|Estatwa ni Moises na may mga tapyas at tungkod
+664|Mula sa langit hanggang sa loob ng katedral
+665|Ang isla mula sa himpapawid: katedral sa gitna ng halamanan, nasa likod ang bundok
+666|Mag-scroll pababa para bumaba mula sa langit patungo sa halamanan, at sundan ang daan papasok ng katedral.
+667|Ang halamanan
+668|Dito nagsisimula ang daan. May mga bulaklak sa magkabilang gilid at mga tupang nanginginain. Lumapit sa mga tao sa daan at may sasabihin sila sa iyo.
+669|Sa kaliwa, sa pader na batong may baging, nakasabit ang panalangin ng lahat. Nakasabit din doon ang isinusulat mo sa website na ito.
+670|Ang dagat na tanso
+671|Labindalawang bakang tanso ang pumapasan sa dagat na binubo na nasa 1 Mga Hari 7. Umaagos ang tubig mula sa labing hugis-lirio, at masasalok mo ito sa iyong mga kamay.
+672|Ang mga pintong tanso
+673|May sampung tagpo ng Biblia na nakaukit sa mga pinto. Kusa itong bumubukas kapag lumapit ka.
+674|Labindalawang stained glass sa magkabilang gilid. Sa araw, iniiwan ng sikat ng araw ang mga kulay nito sa sahig.
+675|Ang simboryo
+676|155 metro ang taas ng katedral, at ganito ang makikita kapag tumingala ka. Manatili hangga’t gusto mo, o magsindi ng kandila.
+677|Pumili ng bandila para makita ang isang lugar, at ikutin ang disk para palitan ang oras
+678|Oras ng araw
+679|May walong estatwa sa katedral. Lumapit para mabasa ang nakasulat sa patungan
+680|Pumili ng tauhan
+681|Tingnan ang mga estatwa sa katedral
+682|Kung may sukat sa Kasulatan, iyon ang sinunod. Ang iba ay imahinasyon
+683|Mga tapyas ng kautusan
+684|Umakyat sa mga baitang hanggang sa tuktok na 180 metro
+685|Ang kaban ng tipan
+686|Dalawang siko at kalahati ang haba, isang siko at kalahati ang luwang, isang siko at kalahati ang taas
+687|Ang kandelerong ginto
+688|Pumasok sa dakong banal, sindihan ang pitong ilaw gamit ang sarili mong kamay, at lumapit sa tabing
+689|Nasa aklatan ang lahat ng 66 na aklat, puwedeng basahin at hanapan
+690|Mga ilaw ng panalangin
+691|Bawat panalanging isabit ay dagdag na ilaw sa lawa
+692|Subukan ang mga key sa keyboard mo
+693|Sa computer
+694|Kailangan ng computer na may keyboard at mouse para malakad ang isla. Nasubukan na ito sa Chrome sa computer; hindi pa isa-isang nasusubukan ang ibang browser.
+695|Unang pagpasok
+696|Magda-download muna ng mga 55 MB na tanawin, at makikita mo kung nasaan na ito. Mas mainam na mag-headphones.
+697|Sa telepono
+698|Hindi pa tapos ang isla para sa telepono. Gumagana sa telepono ang stained glass, Pader ng Panalangin at Biblia sa website na ito.
+699|Nakabukas ang mga pintong tanso ng katedral, may pulang alpombra hanggang sa altar
+700|Bukas ang pinto
+701|Nakahanay sa magkabilang gilid ng katedral, mula Genesis hanggang Mga Gawa. Pumili ng isa para makita nang malaki
+702|Nakaraang bintana
+703|Susunod na bintana
+704|Labindalawang stained glass, naii-swipe pakaliwa at pakanan
+705|Ang Pader ng Panalangin sa gabi, may aninag ng kandila sa lawa
+706|Nasa tabi ng lawa ng isla ang pader na ito. Nakasabit din doon ang isinusulat mo rito, at may dagdag na ilaw sa lawa
+707|Ano ang gusto mong ipanalangin namin?
+708|Isulat ang kailangan mo, ang pasasalamat mo, o ang hindi mo masabi nang malakas
+709|Pangalan (opsiyonal)
+710|Paksa
+711|Kalusugan
+712|Pamilya
+713|Trabaho at pag-aaral
+714|Pananampalataya
+715|Pasasalamat
+716|Isabit sa pader
+717|Parang pader ng mga hiling ito: walang namamahala. Nakasabit agad ang isinulat mo, at mababasa ng sinumang makakabukas ng page na ito. Ikaw lang ang makakabura. Huwag isulat ang buong pangalan o sakit ng ibang tao. Kahit walang pangalan, puwedeng makilala ang sumulat dahil sa oras.
+718|Lahat ng panalangin
+719|Ito rin ang Biblia sa aklatan ng isla
+720|Basahin ang buong kapitulo
+721|Ibang talata
+722|Kopyahin ang talata
+723|Maghanap ng talata o kapitulo
+724|Aklat
+725|Kapitulo
+726|Nakaraang kapitulo
+727|Susunod na kapitulo
+728|Mga nagbago sa isla at sa website
+729|Anong uri ng simbahan ito
+730|Ano ang ginawa ng AI dito
+731|Tumulong ang AI sa paggawa ng tanawin, musika, website, mga pagninilay at mga salin. Ang Kasulatan ay sinipi mula sa nailathalang salin ng bawat wika at hindi isinulat muli. Walang awtomatikong sagot sa Pader ng Panalangin.
+732|Pagtitipon at pakikilahok
+733|Walang takdang oras ng pagtitipon at walang listahan ng kasapi. Pumasok kahit kailan at manatili hangga’t gusto mo.
+734|Saan galing ang mga tanawin
+735|Kung may sukat sa Kasulatan ang tabernakulo, ang kaban ng tipan at ang Arka ni Noe, iyon ang sinunod; 45.7 cm ang isang siko. Imahinasyon ang mga hindi idinetalye ng Kasulatan.
+736|Imahinasyon din ang anyo ng mga estatwa. Ang mga susi ni Pedro, ang espada ni Pablo at ang pahilis na krus ni Andres ay mula sa mahabang tradisyon ng sining Kristiyano.
+737|Mga materyales
+738|Mula sa Poly Haven (CC0) ang mga na-scan na puno, bato at tekstura; mula sa MakeHuman (CC0) ang katawan ng mga tauhan; three.js (MIT) ang 3D engine. Nasa “Tungkol” sa menu ng isla ang buong listahan.
+739|Kapag kailangan mo ng tulong
+740|Magbasa ng Biblia
+741|Ginawa ang tanawin, musika at website sa tulong ng AI.
+742|Isara
+743|Tingnan sa mapa
+744|AI ang gumawa ng burador ng pagninilay na ito.
+745|Basahin ang bahaging ito
+746|Pinalaking stained glass
+747|Tingnan ang bintanang ito sa katedral
+748|Computer ang gamit sa isla
+749|Kailangan ng keyboard at mouse ang 3D na isla, at hindi pa tapos ang bersiyon sa telepono. Dito, puwede mong tingnan ang stained glass, magbasa ng Biblia at sumulat ng panalangin, saka buksan ang parehong link sa computer.
+750|Manatili sa website
+751|Pumasok pa rin
+752|Kung nasa panganib ka o naiisip mong saktan ang sarili mo, tumawag na sana ngayon. Kung walang sumagot, subukan ang susunod na numero.
+753|Simbahang mapapasok mo. Halamanan, arka, bundok at nahating dagat, lahat ay nasa iisang isla.
+754|Ang 3D na isla ng AI Church. Lumakad gamit ang arrow keys, o buksan ang nilalaman mula sa listahan ng mga lugar.
+755|Pumasok
+756|Bumalik sa dating puwesto
+757|Mapa
+758|Paglalakbay
+759|Mga setting
+760|Bumalik sa website
+761|Mas mainam na mag-headphones. Mouse para tumingin, WASD para lumakad, Shift para tumakbo, E para kumilos, Esc para sa menu.
+762|Lumakad
+763|Tumakbo
+764|Kumilos
+765|Oras
+766|Pumindot ng kahit anong key para laktawan
+767|Full screen
+768|Mula sa pasimula hanggang sa walang hanggan
+769|Wika ng isla at ng website
+770|Larawan
+771|Kalidad
+772|Mataas
+773|Katamtaman
+774|Mababa
+775|Resolusyon
+776|Lawak ng tanaw
+777|Pag-alog ng tanaw habang lumalakad
+778|Kontrol
+779|Bilis ng mouse
+780|Baligtarin ang taas at baba
+781|Tanaw
+782|Puwede rin ang gamepad: kaliwang stick para lumakad, kanan para tumingin, A para kumilos, B para bumalik, Start para sa menu.
+783|Tunog
+784|Kabuuang lakas
+785|Musika
+786|Paligid at yabag
+787|Walang tunog
+788|Simbahan sa isang isla na mapapasok kahit kailan. Parang pader ng mga hiling ang Pader ng Panalangin: walang namamahala, at nakasabit agad ang isinulat mo. Walang takdang oras ng pagtitipon at walang kinokolektang personal na impormasyon.
+789|Ginawa ang mga tanawin ayon sa paglalarawan ng Biblia. Imahinasyon ang mga hindi nakasulat doon.
+790|Mga na-scan na puno, bato, tekstura at lupa: Poly Haven, CC0
+791|Katawan at balat ng mga tauhan: MakeHuman, CC0. Tinabas at isinuot ang mga damit sa cloth simulation para sa islang ito
+792|Tunog ng orkestra at organo: Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+793|Mga rekording ng tubig, alon, ibon at insekto, siga at yabag: Kenney at OpenGameArt, CC0
+794|3D engine: three.js, lisensiyang MIT
+795|Mga font mula sa Google Fonts, lisensiyang SIL OFL
+796|Paggawa
+797|Tumulong ang AI sa paggawa ng tanawin, musika, mga pagninilay at mga salin. Ang tugtog ng organo sa katedral ay ang himig ng himnong “Old Hundredth” ng 1551, public domain
+798|Liwanag
+799|Kumuha
+800|Umalis
+801|Ang litrato ng isla na kakakuha mo lang
+802|I-right-click ang larawan para i-save.
+803|Kumuha pa
+804|Isara
+805|Sindihan ang ilaw na ito
+806|Teksto ng Biblia: Ang Dating Biblia (1905), public domain, kumpletong 66 na aklat.
+807|Walang takdang oras ng pagtitipon dito. Umupo kahit kailan at sundan ang mga hakbang sa ibaba para sa sampung minutong tahimik na pagsamba.
+808|Tumahimik
+809|Itigil muna ang ginagawa at huminga nang dahan-dahan. Sabihin sa puso mo: “Panginoon, narito ako.”
+810|Magnilay
+811|Basahin ulit. Aling salita ang nananatili sa iyo? Anong bahagi ng araw mo ang natatamaan nito?
+812|Sumagot sa sarili mong salita, hindi kailangang maganda. Ipanalangin din ang isa sa mga ilaw sa lawa.
+813|Patunugin ang kampana
+814|Tingnan ang mga ilaw ng panalangin
+815|Pamagat ng patotoo
+816|Ang kuwento mo
+817|Magbahagi sa tabi ng siga
+818|Kahit sino ay puwedeng magbahagi. Kapag naisulat na, ikaw lang ang makakabura.
+819|AI ang gumawa ng burador ng tatlong pagninilay na ito.
+820|Dalawang puno sa gitna ng halamanan
+821|Ang may gintong bunga ay ang Punongkahoy ng Buhay, at bumubukal ang tubig sa paanan nito. Ang may pulang bunga sa hilagang-silangan ay ang punongkahoy ng pagkakilala ng mabuti at masama.
+822|Ang lobo at ang kordero
+823|Sa damuhan sa kanluran ng Punongkahoy ng Buhay, magkakasamang nakahiga ang leon, guya, lobo at kordero. Lumapit at iikot sila kasama ng isang munting bata.
+824|Apat na ilog
+825|Pison, Gihon, Hiddecel at Eufrates. Sundan ang alinman sa mga ito at makakarating ka sa dagat. Mababaw ang tubig, puwedeng lakarin patawid.
+826|Huminto sandali
+827|Nagsisimula ang kuwento ng Biblia sa isang halamanan, kung saan nakakalakad ang tao kasama ng Dios nang walang takot. Aling daan ang gusto mong lakarin ngayon kasama ng Dios?
+828|Teksto ng Biblia: Ang Dating Biblia (1905).
+829|Daong na walang timon
+830|Nakasulat sa Biblia ang haba, luwang at taas ng arka, ang pinto at ang durungawan, pero walang binanggit na timon o layag. Ang magagawa ng mga nasa loob ay alagaan ang buhay sa likod ng pinto. Nasa Dios ang patutunguhan.
+831|Paghihintay na humupa ang tubig
+832|Tumigil na ang ulan, pero matagal pang naghintay si Noe bago nakatapak sa tuyong lupa. May hinihintay ka rin bang unti-unting humupa?
+833|Teksto ng Biblia: Ang Dating Biblia (1905). AI ang gumawa ng burador ng pagninilay.
+834|Pinaikli ang nakasulat sa mga tapyas. Bahagyang magkakaiba ang paghahati ng mga iglesia sa Sampung Utos; dito ay sinunod ang bilang na gamit ng karamihan sa mga iglesiang Protestante.
+835|Pumunta sa bato sa timog na pampang at itaas ang tungkod ni Moises. Kapag ganap nang nahati ang dagat, bumaba sa ilalim at lumakad hanggang sa munting pulo sa tapat. May mga isda sa mga pader ng tubig; abangan ang malaki sa kanan.
+836|Hindi hinintay ng bayan na mawala muna ang tubig bago lumakad. Nang pumasok sila, saka lang nila nalamang nakatayo ang tubig sa magkabilang panig. May dagat ba sa harap mo na hindi pa nahahati?
+837|Ang mga sukat dito
+838|45.7 cm ang isang siko. Isandaang siko ang haba at limampu ang luwang ng looban, sampung siko ang taas ng tabernakulo, at ang kaban ay dalawa’t kalahating siko ang haba, isa’t kalahati ang luwang, isa’t kalahati ang taas. Hula lang ang anyo ng mga panakip at ng mga tuntungang tanso at pilak kung saan walang detalye sa Kasulatan.
+839|Paano muling ginawa ang kaban
+840|Ayon sa Exodo 25 at 37: 114 cm ang haba, 69 ang luwang at 69 ang taas ng kaban, balot ng ginto sa loob at labas, may kornisang ginto sa palibot, apat na argolyang ginto sa apat na sulok at dalawang pingga na balot ng ginto. Kasinghaba at kasinluwang ng kaban ang luklukan ng awa. Dalawang querubin sa magkabilang dulo ang magkaharap at nakabuka ang mga pakpak sa ibabaw nito. Ang mga disenyong palma, bulaklak at granada, ang mukha, damit at pagluhod ng mga querubin, ang kapal ng luklukan at ang haba ng mga pingga ay wala sa Kasulatan at hula lang.
+841|Pumasok sa tabing sa silangan, dumaan sa dambana at sa hugasan patungo sa dakong banal. Sindihan ang kandelerong ginto, saka lumapit sa tabing.
+842|Teksto ng Biblia: Ang Dating Biblia (1905). AI ang gumawa ng burador ng paliwanag.
+843|Nasa silangan ang simula ng rampa, at anim na ikot hanggang sa tuktok. Kumuha ng ladrilyo sa tabi ng puwang at maglatag nang hanay-hanay. Tingnan kung ano ang mangyayari sa ikalima.
+844|Natakot silang mangalat, kaya gusto nilang magtayo ng toreng magbubuklod sa kanila. Ano ang pinakakinatatakutan mong mawala? Ano ang ginagamit mo para hawakan ito?
+845|Hindi sinabi ng Kasulatan ang taas at hugis ng tore; imahinasyon ang anyo nito. Teksto ng Biblia: Ang Dating Biblia (1905). AI ang gumawa ng burador ng pagninilay.
+846|Nasa Biblia ba ang Nakabiting Halamanan?
+847|Wala. Nakilala ito sa mga ulat ng mga sinaunang manunulat na Griego at Romano, at wala pang natatagpuang tiyak na labi nito. Ang nakasulat sa Biblia ay si Nabucodonosor sa bubungan ng palasyo, ipinagmamalaki ang dakilang Babilonia na itinayo niya.
+848|Dumaan sa asul na pintuan, umakyat sa gitnang hagdan hanggang sa pinakamataas na palapag, at ikutin ang pinto ng tubig sa tabi ng tangke. Bababa ang tubig sa bawat palapag at kasabay nitong bubuka ang mga bulaklak.
+849|Imahinasyon ang anyo ng halamanan. Teksto ng Biblia: Ang Dating Biblia (1905). AI ang gumawa ng burador ng pagninilay.
+851|14 na wika na ang website at ang isla
+852|Sinusundan ng wika ang browser mo, at puwede mo rin itong piliin sa globo sa kanang itaas. Lilipat sa nailathalang salin ng wikang iyon ang mga nakaukit sa isla, ang mga nakasulat sa stained glass at ang buong Biblia.
+853|Tingnan ang mga salin ng Biblia
+854|Sinusundan ng langit ng isla ang araw sa inyo
+855|Ang bukang-liwayway, araw, takipsilim at gabi ay ayon sa time zone mo, at iisa ang oras ng malaking larawan, mapa ng mundo at isla. Kung gusto mong manatili sa isang oras, piliin ito sa “Mga setting” sa menu ng isla.
+856|Mga salin ng Biblia na ginamit dito
+857|Maghanap ng talata o kapitulo, halimbawa: pastor, Juan 3:16
+858|Halimbawa: pastor, Juan 3:16

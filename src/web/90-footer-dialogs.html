@@ -1,0 +1,61 @@
+<style>
+footer{background:#1c1b1a;color:#cfc8be;padding:30px 0 34px;font-size:15px}
+footer .bs{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-bottom:34px}
+footer .bs>*{display:flex;align-items:center;justify-content:center;gap:14px;width:212px;min-height:62px;background:linear-gradient(#2a2826,#000 58%);color:#fff;text-decoration:none;font-size:18px;font-weight:500}
+footer .bs>*:hover{background:linear-gradient(#4a4038,#120e0b 70%)}footer .bs svg{width:28px;height:28px;color:var(--gold)}
+footer .lk{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;max-width:760px;margin:auto}
+footer .lk b{font:900 24px/1.2 var(--serif);color:#e2dcd4;letter-spacing:.05em;margin-right:6px}
+footer .lk a,footer .lk button{padding:9px 0;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}footer .lk a:hover,footer .lk button:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+footer .lk i{width:5px;height:5px;background:#8d857a;transform:rotate(45deg)}
+@media(max-width:699px){footer .bs{gap:10px}footer .bs>*{width:100%}footer .lk{gap:0 22px}footer .lk i{display:none}footer .lk b{width:100%}}
+footer .cp{text-wrap:balance;border-top:1px solid #ffffff1a;margin-top:26px;padding:24px 20px 0;text-align:center;color:#a79f95;font-size:14.5px}
+/* ---- 彈出的框 ---- */
+dialog{color:var(--txt);border:0;padding:0;margin:auto;max-width:none;max-height:none;background:none}
+dialog::backdrop{background:#000000cc}
+.bx2{background:url(s/u/dark.webp) 50%/800px #1e1b19;border:1px solid #a38d64;box-shadow:inset 0 0 0 3px #13100e,inset 0 0 0 4px #5e4e34,0 40px 100px #000}
+.xx{position:absolute;z-index:3;top:12px;right:12px;width:48px;height:48px;display:grid;place-items:center;background:#000a;color:#fff}.xx:hover{background:#7a2b27}.xx svg{width:22px;height:22px;stroke-width:4}
+#pd{width:min(1120px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto}
+#pd .g{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);padding:12px}
+#pd .g>img{width:100%;height:100%;min-height:440px;object-fit:cover}
+#pd .g>div{padding:clamp(20px,2.6vw,44px);display:grid;gap:14px;align-content:center;justify-items:start}
+#pd h2{font-size:38px;line-height:1.3;display:flex;align-items:center;gap:14px}#pd h2 .co{width:46px;height:46px}
+#pd .ve{font:700 21px/1.85 var(--serif);border-left:2px solid #b89a63;padding-left:18px;color:#f4e6c6;margin-top:4px}#pd .re{color:var(--sub);font-size:16px;padding-left:20px}
+#pd .rw{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+@media(max-width:799px){#pd .g{grid-template-columns:minmax(0,1fr)}#pd .g>img{min-height:0;aspect-ratio:16/10}#pd h2{font-size:30px}}
+#vd{width:min(1280px,calc(100vw - 32px));max-height:calc(100dvh - 24px);overflow:auto}#vd .g{padding:12px}#vd video{width:100%;max-height:calc(100dvh - 170px);background:#000}
+#vd .tx{padding:16px 12px 10px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}#vd h2{font-size:23px;margin-right:auto}#vd p{color:#d5cfc6;flex-basis:100%;order:3}
+#ad{width:min(820px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;color:var(--ink);color-scheme:light}#ad .g{background:url(s/u/grey.webp) 50%/900px #d6d3cd;padding:clamp(26px,5vw,64px)}
+#ad h2{font-size:32px;line-height:1.4;padding-right:40px}#ad .re{color:#75624a;font-weight:700;margin:6px 0 20px}#ad .g>div p{font-size:19px;line-height:2}#ad .g>div p+p{margin-top:14px}#ad .nt{text-align:left;color:var(--mut);margin-top:26px}#ad .bt{margin-top:20px}
+#big{width:100vw;height:100vh;height:100dvh;background:#080605f5;overflow:auto}
+#big .fr{min-height:100%;display:grid;grid-template-columns:auto minmax(0,22em);gap:clamp(20px,4vw,64px);justify-content:center;align-items:center;padding:24px 20px}
+#big .wi{height:calc(100vh - 48px);aspect-ratio:1/3}#big img{width:100%;height:100%;cursor:zoom-in}
+#big.z .wi{height:auto;width:min(768px,calc(100vw - 40px))}#big.z img{cursor:zoom-out}#big.z .fr{align-items:start}#big.z .tx{position:sticky;top:40px}
+#big .tx{display:grid;gap:14px;justify-items:start}#big .tx p{font:700 25px/1.8 var(--serif);text-wrap:balance}#big .tx span{color:var(--gold)}
+#big .xx{position:fixed}
+@media(max-width:899px){#big .fr{grid-template-columns:minmax(0,1fr);justify-items:center;padding-top:70px}#big .wi{height:auto;width:min(100%,420px)}#big.z .wi{width:768px;max-width:none}#big.z .fr{justify-items:start}}
+#ask,#sos{width:min(480px,calc(100vw - 32px))}#ask .g,#sos .g{padding:34px 32px 30px}#ask h2,#sos h2{font-size:27px;margin-bottom:10px;padding-right:36px}.g .rw{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#sos dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin-top:14px;font-size:18px}#sos dt{font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums}
+#play{position:fixed;inset:0;z-index:50;background:#0b0908 url(a/key.webp) 58% 50%/cover;animation:wi .6s}
+@keyframes wi{from{opacity:0}}
+#play iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .5s}#play iframe.ok{opacity:1}
+#play p{position:absolute;left:max(20px,50% - 660px);bottom:12vh;max-width:24em;text-shadow:0 1px 10px #000}#play .bt{margin-top:12px}
+html.in,html.in body{overflow:hidden}html.in main,html.in footer,html.in #bar,html.in #fab{visibility:hidden}
+#toast{position:fixed;z-index:60;left:50%;bottom:28px;transform:translate(-50%,20px);background:#f4efe6;color:var(--ink);padding:12px 24px;border:1px solid #b89a63;box-shadow:0 10px 40px #000c;opacity:0;pointer-events:none;transition:.3s;max-width:calc(100vw - 32px);font-size:16px}#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<footer><div class="in">
+  <div class="bs"><button data-go><svg aria-hidden="true"><use href="#i-chapel"/></svg>走進教會</button><a href="#pf" data-pf><svg aria-hidden="true"><use href="#i-pray"/></svg>寫代禱</a><a href="#bible"><svg aria-hidden="true"><use href="#i-verse"/></svg>讀聖經</a></div>
+  <div class="lk"><b>AI教會</b><a href="#island">島嶼介紹</a><i></i><a href="#windows">十二扇窗</a><i></i><a href="#news">最新消息</a></div>
+  <div class="lk"><a href="#about-ai">AI 在這裡做了什麼</a><i></i><a href="#about-join">聚會與加入</a><i></i><a href="#about-src">素材</a><i></i><button id="sosb2">需要有人幫忙</button></div>
+</div><p class="cp">場景、配樂與網站由 AI 協助製作。<span id="bv"></span></p></footer>
+
+<dialog id="pd" class="bx2" aria-labelledby="pdh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><img alt=""><div><h2 id="pdh"></h2><p class="d"></p><p class="ve"></p><p class="re"></p><div class="rw"><button class="bt au go"></button><a class="bt mp" href="#map">在地圖上看</a></div></div></div></dialog>
+<dialog id="vd" class="bx2" aria-labelledby="vdh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><video controls playsinline preload="metadata"></video><div class="tx"><h2 id="vdh"></h2><button class="bt au go"></button><p></p></div></div></dialog>
+<dialog id="ad" aria-labelledby="adh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><h2 id="adh"></h2><p class="re"></p><div></div><p class="nt">這篇短文由 AI 代擬。</p><button class="bt">讀這段經文</button></div></dialog>
+<dialog id="big" aria-label="放大的彩繪玻璃"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="fr"><span class="wi"><img alt=""></span><div class="tx"><p></p><span></span><button class="bt au" data-go="chapel">到大教堂看這扇窗</button></div></div></dialog>
+<dialog id="ask" class="bx2" aria-labelledby="askh"><div class="g"><h2 id="askh">島要用電腦走</h2><p>3D 的島需要鍵盤和滑鼠，手機版還沒有做好。你可以先在這裡看彩繪玻璃、讀經、寫代禱，再用電腦打開同一個連結。</p><div class="rw"><button class="bt" id="ask0">先留在網站</button><button class="bt pl" id="ask1">還是要進去</button></div></div></dialog>
+<dialog id="sos" class="bx2" aria-labelledby="sosh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><h2 id="sosh">需要有人幫忙</h2><p>如果你正處在危險中，或有傷害自己的念頭，請直接打電話。一支沒有人接，就打下一支。</p><dl id="sosl"></dl><p id="sosn" style="margin-top:14px"></p></div></dialog>
+<div id="play" hidden></div>
+<div id="toast" role="status"></div>
+<script src="site.js"></script>
+</body>
+</html>

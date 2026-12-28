@@ -1,0 +1,761 @@
+0|Đang mở…
+1|Hòn đảo của Hội Thánh AI
+2|Mở bằng cách khác
+3|Hòn đảo chưa mở được.
+4|Vẫn chưa mở được. Hãy kiểm tra kết nối mạng rồi tải lại trang.
+5|Thánh đường trên khu vườn lúc bình minh, hai bên là núi cao
+6|Thánh đường trên khu vườn vào ban ngày, hai bên là núi cao
+7|Thánh đường trên khu vườn lúc hoàng hôn, hai bên là núi cao
+8|Thánh đường trên khu vườn vào ban đêm, hai bên là núi cao
+9|Thánh đường
+10|Cao 155 mét, hai bên có mười hai ô cửa kính màu. Bạn có thể ngồi một lát hoặc thắp một ngọn nến.
+11|Ngồi tĩnh lặng, thắp một ngọn nến
+12|Hồ Cầu nguyện
+13|Trên bức tường đá bên hồ treo lời cầu nguyện của mọi người. Mỗi lời cầu nguyện thắp một ngọn đèn trên mặt nước.
+14|Viết lời cầu nguyện, cầu nguyện cho người khác
+15|Thư viện Kinh Thánh
+16|Trọn 66 sách Kinh Thánh nằm trên kệ, đọc được và tìm được.
+17|Mở trọn bộ Kinh Thánh
+18|Lửa trại Làm chứng
+19|Ngồi bên than hồng, đọc lời làm chứng của người khác hoặc viết lời của bạn.
+20|Đọc lời làm chứng, viết lời của bạn
+21|Vườn Tĩnh nguyện
+22|Ba bài suy ngẫm ngắn đang chờ giữa vườn hồng.
+23|Đọc một bài suy ngẫm ngắn
+24|Cây Sự sống
+25|Cây ở giữa vườn. Bốn con sông tỏa ra từ đây.
+26|Xem nguồn của bốn con sông
+27|Tàu Nô-ê
+28|Neo ở vịnh phía đông nam. Đi theo ván cầu vào khoang tàu rồi lên tới boong.
+29|Đi trong tàu, lên boong
+30|Núi Mười Điều Răn
+31|Phía sau bên phải thánh đường. Bậc đá dẫn lên tới hai bảng đá trên đỉnh núi.
+32|Lên đỉnh xem hai bảng đá
+33|Vượt Biển Đỏ
+34|Giơ cây gậy của Môi-se ở bờ nam, biển sẽ rẽ ra để bạn đi dưới đáy biển sang bờ bên kia.
+35|Giơ gậy, đi dưới đáy biển
+36|Đền tạm và Hòm Giao ước
+37|Đền tạm dựng theo kích thước trong sách Xuất Ê-díp-tô Ký. Thắp chân đèn rồi bước tới trước Hòm Giao ước.
+38|Thắp chân đèn, đến trước Hòm Giao ước
+39|Tháp Ba-bên
+40|Theo con dốc lên tới đỉnh cao 66 mét và tự tay đặt gạch.
+41|Lên đỉnh tháp, đặt một viên gạch
+42|Vườn treo
+43|Lên năm tầng vườn, mở cửa nước, khu vườn sẽ nở hoa.
+44|Mở cửa nước, ngắm hoa nở
+45|{0} giây
+46|{0} phút {1} giây
+47|{0} phút
+48|Bắc
+49|Đông bắc
+50|Đông
+51|Đông nam
+52|Nam
+53|Tây nam
+54|Tây
+55|Tây bắc
+56|Phía {0} của đảo
+57|Bắt đầu từ đây
+61|{0} m
+62|Vào thánh đường
+63|Nhân vật Kinh Thánh
+64|Tường Cầu nguyện
+65|Mười hai ô kính
+66|Dừng tự chuyển ảnh
+67|Tiếp tục tự chuyển ảnh
+68|Câu Kinh Thánh hôm nay
+69|Đi bộ {0}
+70|Cách lối vào {0} m
+71|Trang web có diện mạo mới
+72|Trang chủ nay đi từ ảnh lớn tới tin tức, lời cầu nguyện, các địa điểm và cửa kính màu. Phần giới thiệu đảo có thêm bản đồ thế giới cắm cờ, xoay được từ bình minh tới đêm, và bạn có thể xem từng bức tượng trong thánh đường. Tường Cầu nguyện, Kinh Thánh và mười hai ô kính đều có trang riêng.
+73|Xem hòn đảo
+74|Hội Thánh trực tuyến nay là Hội Thánh AI
+75|Chỉ có tên là đổi. Hòn đảo, Tường Cầu nguyện và những lời cầu nguyện bạn đã viết vẫn ở chỗ cũ. Từ nay bạn vào đảo qua trang web này.
+76|Vào nhà thờ
+77|Biển bằng đồng trên quảng trường, trụ mây và trụ lửa trên đền tạm
+78|Mười hai con bò đồng đỡ biển đồng được chép ở 1 Các Vua đoạn 7. Ban ngày có trụ mây trên đền tạm, ban đêm là trụ lửa, như trong Xuất Ê-díp-tô Ký đoạn 13.
+79|Bắt đầu từ thánh đường
+80|Vẽ lại trọn mười hai ô kính màu
+81|Từ sáng thế đến lễ Ngũ Tuần, nhân vật, nếp áo và đường chì của mười hai ô kính đều được vẽ lại. Ban ngày khi nắng rọi vào, sắc kính in xuống sàn.
+82|Xem mười hai ô kính
+83|Tám bức tượng cẩm thạch trong thánh đường
+84|Phi-e-rơ, Phao-lô, Môi-se, Đa-vít, Ê-sai, Ê-li, Giăng và Anh-rê. Lại gần để đọc dòng chữ trên bệ tượng.
+85|Gặp tám nhân vật
+86|Mười cảnh Kinh Thánh trên cửa đồng
+87|Cửa chính của thánh đường nay bằng đồng, có mười bức phù điêu. Cửa tự mở khi bạn đến gần.
+88|Làm lại mọi con vật trên đảo
+89|Sư tử, voi, hươu cao cổ, lạc đà, chiên và bồ câu có bộ lông mới và dáng đi mới. Ở một góc vườn, muông sói nằm bên chiên con, như trong Ê-sai đoạn 11.
+90|Bắt đầu từ Cây Sự sống
+91|Âm nhạc, hành trình và máy ảnh
+92|Mỗi nơi có nhạc riêng. Nhấn J để đi mười hai chặng theo thứ tự Kinh Thánh, nhấn F để chụp ảnh.
+93|Xem cách di chuyển
+94|Trời, cây cỏ và ánh sáng được làm mới
+95|Mây, cỏ, cây, mặt nước và núi xa đều được làm lại; một ngày nay có bình minh, ban ngày, hoàng hôn và đêm.
+96|Xem bản đồ thế giới
+97|Biển Đỏ, đền tạm, Tháp Ba-bên và Vườn treo đã mở
+98|Giơ cây gậy của Môi-se thì biển rẽ ra. Đền tạm theo đúng kích thước trong Xuất Ê-díp-tô Ký. Bạn có thể đi lên tới đỉnh Tháp Ba-bên, còn Vườn treo nở hoa khi bạn mở cửa nước.
+99|Xem các địa điểm
+100|Thư viện Kinh Thánh đã mở
+101|Trọn 66 sách Kinh Thánh nằm trên kệ, đọc được và tìm được.
+102|Kinh Thánh
+103|Vườn Ê-đen và Tàu Nô-ê xuất hiện trên đảo
+104|Quanh nhà thờ nay là một khu vườn rộng, từ đó chảy ra bốn con sông, và con tàu neo ở vịnh phía đông nam.
+105|Hội Thánh trực tuyến đã mở
+106|Một nhà thờ, một bức tường cầu nguyện, một đống lửa và một khu vườn. Ngày đó tên vẫn là Hội Thánh trực tuyến.
+107|Đến Tường Cầu nguyện
+108|Những người nghe tin giữa đêm
+109|Tin Đức Chúa Jêsus giáng sinh đến trước hết với những người chăn chiên đang thức đêm ngoài đồng. Họ không hề chuẩn bị, cũng không rời công việc. Ánh sáng đến với họ ngay trong phiên canh của mình.
+110|Có lẽ hôm nay bạn cũng đang canh giữ điều gì: một người bệnh, một công việc, một sự chờ đợi chưa có câu trả lời. Tin lành không đòi bạn phải giải quyết xong bóng đêm trước.
+111|Suy nghĩ: lúc này bạn đang canh giữ điều gì?
+112|Đến trước, rồi mới đặt xuống
+113|Điều đầu tiên Đức Chúa Jêsus nói với người mệt mỏi và gánh nặng là “Hãy đến cùng ta”. Ngài không bảo họ phải chỉnh đốn mình trước, cũng không bắt giải thích gánh nặng từ đâu mà có.
+114|Chúng ta thường muốn đặt gánh nặng xuống rồi mới dám đến. Thứ tự thì ngược lại: đến trước, rồi dần dần mới đặt xuống được.
+115|Suy nghĩ: có chuyện gì bạn vẫn luôn tự nhủ “khi nào khá hơn tôi sẽ cầu nguyện”?
+116|Mang giúp một lúc
+117|Mang lấy gánh nặng cho nhau không có nghĩa là giải quyết vấn đề của người kia. Đôi khi chỉ là nhớ tên họ và nâng đỡ họ một lúc trong lời cầu nguyện.
+118|Sau mỗi ngọn đèn trên hồ là một con người. Không cần lời lẽ hay ho. “Tôi đang cầu nguyện cho bạn” đã là đồng hành rồi.
+119|Suy nghĩ: hôm nay bạn có thể dừng lại một phút vì ai?
+120|Suy ngẫm
+121|Từ bầu trời vào tận thánh đường
+122|Máy quay hạ xuống từ trên đảo, băng qua khu vườn, đi ngang biển đồng trên quảng trường, vào cửa đồng, rồi cuối cùng ngước nhìn mái vòm.
+123|Biển Đỏ rẽ ra
+124|Nước dựng như bức tường ở hai bên, dân sự đi qua trên đất khô.
+125|Bắt đầu từ bờ Biển Đỏ
+126|Tàu Nô-ê bên bờ
+127|Vịnh lúc hoàng hôn, cầu vồng bắc trên con tàu.
+128|Bắt đầu từ Tàu Nô-ê
+129|Hồ Cầu nguyện về đêm
+130|Đèn trôi trên hồ. Viết một lời cầu nguyện lên tường, mặt nước sẽ thêm một ngọn đèn.
+131|Bắt đầu từ Hồ Cầu nguyện
+132|Video
+133|Chim bồ câu, mặt trời và mặt trăng, biển và muông thú
+134|Sáng thế
+135|Cây Sự sống trĩu quả
+136|Con tàu, cầu vồng và Nô-ê bên bàn thờ
+137|Con tàu và cầu vồng
+138|Áp-ra-ham dưới trời sao
+139|Áp-ra-ham đếm sao
+140|Môi-se và hai bảng đá
+141|Mười Điều Răn
+142|Đa-vít gảy đàn giữa bầy chiên
+143|Đa-vít
+144|Máng cỏ ở Bết-lê-hem
+145|Bết-lê-hem
+146|Năm cái bánh và hai con cá
+147|Người chăn vác chiên trên vai
+148|Người chăn hiền lành
+149|Thập tự giá
+150|Đức Chúa Jêsus sống lại và ngôi mộ trống
+151|Sự phục sinh
+152|Lễ Ngũ Tuần, lưỡi lửa trên các môn đồ
+153|Lễ Ngũ Tuần
+154|Cựu Ước
+155|Tân Ước
+156|Bình minh
+157|Ban ngày
+158|Hoàng hôn
+159|Đêm
+160|Toàn cảnh đảo nhìn từ trên cao
+161|{0} (bây giờ)
+162|Phi-e-rơ
+163|Người đánh cá được trao chìa khóa
+164|Ông tên là Si-môn, đánh cá trên biển Ga-li-lê. Đức Chúa Jêsus gọi ông là Sê-pha, nghĩa là Phi-e-rơ.
+166|Người đánh cá quăng lưới
+168|Đi trên mặt nước
+170|“Thầy là Đấng Christ”
+172|Trước khi gà gáy
+174|Hãy chăn chiên ta
+175|Phao-lô
+176|Từ người bắt bớ hội thánh thành người rao Tin lành
+177|Trước kia ông tên là Sau-lơ. Trên đường đến Đa-mách ông gặp Đức Chúa Jêsus, rồi từ đó đi khắp nhiều nơi. Nhiều thư tín trong Tân Ước là của ông.
+179|Bắt bớ hội thánh
+181|Đường đến Đa-mách
+183|Được sai đi xa
+185|Viết thư trong ngục
+187|Chạy xong cuộc đua
+188|Môi-se
+189|Người dẫn Y-sơ-ra-ên ra khỏi Ai Cập
+190|Ông lớn lên trong cung Ai Cập. Tám mươi tuổi, ông đứng trước Pha-ra-ôn và dẫn dân sự vượt Biển Đỏ.
+192|Đứa trẻ trong rương mây
+194|Bụi gai cháy
+197|Nhận hai bảng đá
+199|Nhìn đất hứa từ xa
+200|Cậu bé chăn chiên trở thành vua
+201|Con út của Y-sai. Ông gảy đàn cầm và viết nhiều thi thiên. Khi làm vua, ông phạm tội nặng rồi ăn năn đau đớn.
+203|Cậu bé chăn chiên
+205|Được xức dầu
+206|Đối mặt Gô-li-át
+208|Vua Y-sơ-ra-ên
+210|Vị vua viết thơ
+211|Ê-sai
+212|Nhà tiên tri thấy ngôi báu
+213|Ông làm tiên tri ở Giu-đa qua bốn đời vua. Ông quở trách tội của dân và báo trước một Đấng sẽ được gọi là Em-ma-nu-ên.
+215|Thấy ngôi cao sang
+217|Than lửa đỏ
+219|“Xin hãy sai tôi”
+221|Dấu hiệu Em-ma-nu-ên
+223|“Hãy yên ủi dân ta”
+224|Ê-li
+225|Người gặp Đức Chúa Trời trong tiếng êm dịu nhỏ nhẹ
+226|Tiên tri thời vua A-háp. Ông cầu lửa từ trời trên núi Cạt-mên, và cũng từng ngồi dưới cây giếng giêng, không còn muốn sống.
+228|Quạ mang bánh và thịt đến
+229|Lửa từ trời
+231|Tiếng êm dịu nhỏ nhẹ
+233|Áo tơi phủ trên Ê-li-sê
+235|Lên trời trong cơn gió lốc
+236|Giăng
+237|Người viết “Đức Chúa Trời là sự yêu thương”
+238|Con của Xê-bê-đê. Theo truyền thống hội thánh, ông chính là “môn đồ mà Đức Chúa Jêsus yêu” trong Tin lành Giăng.
+240|Vá lưới trong thuyền
+242|Nghiêng bên ngực Đức Chúa Jêsus
+244|Được giao phó một người mẹ
+246|Đến mộ trước
+248|Đảo Bát-mô
+249|Anh-rê
+250|Luôn đưa người khác đến với Đức Chúa Jêsus
+251|Em của Phi-e-rơ. Ông đưa anh mình đến, tìm ra cậu bé có bánh và cá, và chuyển lời của mấy người Hy Lạp muốn gặp Đức Chúa Jêsus.
+253|Đi theo Đức Chúa Jêsus
+255|Tìm anh mình là Si-môn
+256|Bỏ lưới ngay lập tức
+258|Cậu bé có năm cái bánh
+260|Thưa lại với Đức Chúa Jêsus
+261|Tượng cẩm thạch {0}
+262|Đang đi tới hồ…
+263|Chưa treo được. Liên kết này chưa cho phép viết. Chữ bạn viết vẫn còn đây, bạn có thể sao chép lại.
+264|Liên kết này chưa cho phép viết.
+265|Tường đã đầy, tạm thời chưa treo thêm được.
+266|Chưa gửi được. Hãy thử lại sau giây lát.
+267|Hãy đăng nhập Claude để viết lên tường.
+268|liên kết
+269|địa chỉ email
+270|số điện thoại
+271|số giấy tờ tùy thân
+272|Nội dung có vẻ chứa {0}. Hãy bỏ đi rồi gửi lại.
+273|Nhấn lần nữa để xóa
+274|Trả lời
+275|Để lại một lời khích lệ
+276|Trả lời lời cầu nguyện này
+277|Xóa
+278|Một anh chị em
+279|Khác
+280|Đã được nhậm
+281|{0} người cầu nguyện cho việc này
+282|Bạn đang cầu nguyện
+283|Cùng cầu nguyện
+284|Chuyển về đang chờ
+285|Đánh dấu đã được nhậm
+286|Trên hồ có {0} ngọn đèn
+287|Ở đây chưa có gì.
+288|Không để tên
+289|Viết lời cầu nguyện
+290|Mỗi lời cầu nguyện, một ngọn đèn trên nước
+291|{0} ngọn đèn
+292|Đang chờ ngọn đèn đầu tiên
+293|Đăng nhập để xem
+294|Mới nhất: {0}
+295|Viết lời cầu nguyện, đèn sẽ sáng
+296|Bằng tài khoản Claude
+297|Đã treo lên tường, và hồ trên đảo thêm một ngọn đèn
+298|Tường chưa kết nối được. Hãy chờ một lát hoặc kiểm tra bạn đã đăng nhập Claude chưa.
+299|Đăng nhập Claude để đọc lời cầu nguyện của mọi người tại đây.
+300|Cần đăng nhập Claude để xem bức tường này. Đăng nhập xong hãy tải lại trang để đọc lời cầu nguyện của mọi người.
+301|Bạn có thể đọc lời cầu nguyện trên tường và thầm cầu nguyện theo. Liên kết này chưa cho phép viết.
+302|Trên tường chưa có ai viết.
+303|Trên tường chưa có ai viết. Bạn có thể treo lời cầu nguyện đầu tiên.
+304|Mất kết nối. Hãy tải lại trang.
+307|{0}, câu Kinh Thánh hôm nay
+308|Đã sao chép câu Kinh Thánh
+309|Không sao chép được. Hãy tự chọn đoạn chữ
+310|Đang mở Kinh Thánh…
+311|Chưa tải được Kinh Thánh. Hãy kiểm tra kết nối mạng rồi thử lại.
+312|Thi-thiên {0}
+313|Đoạn {0}
+314|“{1}” có trong {0} câu. Đây là 200 câu đầu
+315|“{1}” có trong {0} câu
+316|Không tìm thấy “{0}”
+318|Bản Kinh Thánh: {0}.
+320|{0}, trọn 66 sách.
+321|Đi tới
+322|Đi sang trái
+323|Đi lùi
+324|Đi sang phải
+325|Chạy, nhấn cùng phím di chuyển
+326|Tương tác: mở cửa, thắp đèn, cầm đồ vật, trò chuyện
+327|Quỳ xuống
+328|Mở bản đồ và chọn địa điểm
+329|Hành trình: mười hai chặng theo thứ tự Kinh Thánh
+330|Đổi giờ: bình minh, ban ngày, hoàng hôn, đêm
+331|Chụp ảnh
+332|Thả chuột và mở trình đơn
+333|Chuột để nhìn quanh, W A S D để đi
+334|Nhấn một phím trên bàn phím hoặc chạm vào một phím ở đây.
+335|Hội Thánh AI
+336|Đang lấy Kinh Thánh từ trên kệ…
+337|Vườn treo Ba-by-lôn
+338|Bạn muốn đi đâu?
+339|Đang chuẩn bị hòn đảo
+340|Đang chuẩn bị ánh sáng
+341|Đang thắp đèn
+342|Đã hết chỗ. Hãy báo cho người quản lý trang này.
+343|Hiện bạn chỉ xem được. Muốn viết, hãy nhờ người quản lý trang cho phép bạn tham gia.
+344|Muốn viết, bạn cần đăng nhập Claude và có kết nối mạng.
+345|Gửi
+346|Xóa câu trả lời
+347|Bên hồ có {0} ngọn đèn
+348|Đang kết nối…
+349|Một ngọn đèn bên hồ và một ngọn nến trong thánh đường đang cháy vì bạn
+350|Lửa đã cháy mà chưa ai lên tiếng. Lời làm chứng đầu tiên sẽ hiện ở đây.
+351|Đã chia sẻ lời làm chứng
+352|Tắt tiếng
+353|Bật tiếng
+354|Mái vòm cao 155 mét, cửa kính màu và một ngọn nến để thắp
+355|Thắp đèn, cầu nguyện, trả lời người khác
+356|Trọn 66 sách Kinh Thánh, đọc và tìm
+357|Lắng nghe câu chuyện của người khác
+358|Ba bài suy ngẫm ngắn
+359|Giữa vườn Ê-đen, nơi bốn con sông bắt nguồn
+360|Ở vịnh phía đông nam. Theo ván cầu vào khoang tàu rồi lên boong
+361|Phía sau bên phải thánh đường. Leo bậc đá lên hai bảng đá
+362|Giơ gậy của Môi-se ở bờ nam rồi đi qua dưới đáy biển
+363|Đền tạm theo kích thước trong Xuất Ê-díp-tô Ký. Thắp đèn rồi đến trước Hòm Giao ước
+364|Theo con dốc lên cao 66 mét và đặt gạch
+365|Lên năm tầng vườn, mở cửa nước cho hoa nở
+366|Đi
+367|Mở
+368|Luật pháp
+369|Lịch sử
+370|Thi ca và khôn ngoan
+371|Đại tiên tri
+372|Tiểu tiên tri
+373|Tin lành và Công vụ
+374|Thư tín Phao-lô
+375|Thư tín chung và Khải huyền
+380|Trước mặt ta, ngươi chớ có các thần khác.
+381|Ngươi chớ làm tượng chạm cho mình.
+382|Ngươi chớ lấy danh Giê-hô-va Đức Chúa Trời ngươi mà làm chơi.
+383|Hãy nhớ ngày nghỉ đặng làm nên ngày thánh.
+384|Hãy hiếu kính cha mẹ ngươi.
+385|Ngươi chớ giết người.
+386|Ngươi chớ phạm tội tà dâm.
+387|Ngươi chớ trộm cướp.
+388|Ngươi chớ nói chứng dối.
+389|Ngươi chớ tham của người.
+416|Sư tử
+417|Sư tử cái
+418|Báo
+419|Muông sói
+420|Dê
+421|Nai
+422|Bò
+423|Lừa
+424|Lạc đà
+425|Hươu cao cổ
+426|Voi
+427|Thỏ
+428|Vuốt ve: {0}
+429|Con vật
+430|Công
+431|Chiên con
+432|Chiên đực
+433|Dê con
+434|Nai con
+435|Nai đực
+436|Bò con
+437|Lừa con
+438|Hươu cao cổ con
+439|Voi con
+441|Lời cầu nguyện
+442|Hạ gậy cho biển trở lại
+443|Giơ cây gậy của Môi-se
+444|Cầm trống cơm của Mi-ri-am
+445|Thắp chân đèn bằng vàng
+446|Đến trước bức màn
+447|Thắp chân đèn bằng vàng trước, rồi đến trước bức màn
+448|Lặng yên trước Hòm Giao ước
+449|Viên gạch
+450|Đặt thêm một hàng gạch
+451|Cầm một viên gạch và đặt lên
+452|Mở cửa nước
+453|Đọc chữ trên bệ tượng
+454|Ngắm ô kính này
+455|Xem mười cảnh trên cửa đồng
+456|Ngước nhìn tranh khảm trong vòm
+457|Đọc Kinh Thánh trên bàn thờ
+458|Đọc dấu hiệu trên cửa
+459|Vốc nước bằng hai tay
+460|Xem biển bằng đồng
+461|Nghe Nô-ê kể
+462|Nhận lời chúc phước của thầy tế lễ
+463|Nghe thầy thông giáo nói
+464|Quỳ xuống bên cạnh cô
+465|Nghe trưởng lão nói
+466|Nghe cô nói
+467|Nghe cụ già kể
+468|Nghe người mẹ này nói
+469|Nghe anh nói
+470|Nghe người chăn chiên kể
+471|Nghe đốc công nói
+472|Bò mập
+473|Chiên con
+474|Dê con
+475|Để một đứa trẻ dắt chúng đi
+476|Góc nhìn thứ ba
+477|Góc nhìn thứ nhất
+478|Ở đây không dùng được toàn màn hình. Hãy mở trang trong thẻ riêng.
+479|Xem ngọn đèn cầu nguyện này
+480|Mở “{0}”
+481|Đọc Kinh Thánh
+482|Thắp nến và viết lời cầu nguyện
+483|Ngồi bên đống lửa
+484|Tĩnh lặng trong vườn
+485|Nghỉ dưới bóng cây
+486|Ngắm biển từ boong tàu
+487|Ngồi một lát trong khoang tàu
+488|Đọc Mười Điều Răn
+489|Ngồi xuống thờ phượng
+490|Tháp Ba-bên, còn {0} m tới đỉnh
+491|Bậc đá lên núi, còn {0} m tới đỉnh
+492|, trên đảo còn {0} người nữa
+503|Ban đầu
+504|Đến Cây Sự sống ở giữa vườn
+505|Nước lụt và cầu vồng
+506|Lên boong tàu
+507|Ba-bên
+508|Theo con dốc lên đỉnh tháp
+509|Qua lòng biển
+510|Giơ gậy, đi dưới đáy biển sang bờ bên kia
+511|Giao ước
+512|Theo bậc đá lên đỉnh núi
+513|Đức Chúa Trời ở cùng
+514|Vào đền tạm, đến trước Hòm Giao ước
+515|Lời Chúa
+516|Mở Kinh Thánh trong thư viện
+517|Nơi lưu đày
+518|Lên tầng cao nhất của Vườn treo
+519|Yên nghỉ
+520|Ngồi suy ngẫm giữa vườn hồng
+521|Than hồng lúc rạng đông
+522|Cầu thay
+523|Cầu nguyện cho một người trước Tường Cầu nguyện
+524|Thờ phượng
+525|Bước vào thánh đường, đến dưới mái vòm
+529|{0}. Đã qua {1} chặng
+530|Đã đi trọn mười hai chặng
+531|Chặng tiếp theo: {0}
+532|B|Đ|N|T
+533|{0}, {1} m
+534|Mở nội dung
+535|{0}. Bạn đã đến đây
+536|Đã đi {0} trên {1} chặng
+537|Mười hai chặng theo thứ tự Kinh Thánh. Bạn đi theo thứ tự nào cũng được; đến nơi sẽ được ghi lại.
+538|Trở lại đảo
+539|Quay lại
+540|khoảng {0}×{1}
+541|Tự động
+542|Chế độ tự động theo mặt trời nơi bạn đang ở. Ở đó bây giờ là: {0}.
+544|Cửa của hòn đảo luôn mở. Hãy trở lại bất cứ lúc nào.
+545|Bắt đầu từ lối vào vườn
+546|Bắt đầu từ: {0}
+547|Kéo để chọn góc, WASD để di chuyển, Q đi xuống, E đi lên
+548|{0} tệp chưa tải được, khung cảnh có thể thiếu
+549|Thiết bị này không hiển thị được 3D
+550|Thiết bị này không hiển thị được hòn đảo 3D. Từ đây bạn có thể mở mọi nội dung.
+551|Mở danh sách địa điểm
+552|Chuông điểm {0} giờ
+553|Chưa kết nối được với lời cầu nguyện. Hãy chờ một lát hoặc kiểm tra bạn đã đăng nhập chưa.
+554|Đăng nhập Claude để xem lời cầu nguyện bên hồ.
+555|Mất kết nối. Hãy tải lại trang.
+556|Bên hồ chưa có ngọn đèn nào. Bạn có thể thắp ngọn đèn đầu tiên.
+557|Tự động ({0})
+558|Nếu bạn đang gặp nguy hiểm hoặc nghĩ đến việc làm hại bản thân, xin đừng chỉ để lại lời nhắn ở đây. Bạn có thể gọi {0}. Khi khẩn cấp hãy gọi {1}.
+559|Nếu bạn đang gặp nguy hiểm hoặc nghĩ đến việc làm hại bản thân, xin đừng chỉ để lại lời nhắn ở đây. Hãy gọi số khẩn cấp nơi bạn ở, hoặc tìm đường dây hỗ trợ gần bạn tại findahelpline.com.
+560|Khẩn cấp
+561|Đây là các số của: {0}. Nếu bạn ở nơi khác, findahelpline.com có đường dây hỗ trợ gần bạn.
+562|Hãy gọi số khẩn cấp nơi bạn ở, hoặc tìm đường dây hỗ trợ gần bạn tại findahelpline.com.
+563|phạm vi công cộng
+564|hết thời hạn bảo hộ quyền tác giả
+565|Bờ bên kia Biển Đỏ
+566|Đất khô giữa lòng biển
+567|Bờ Biển Đỏ
+568|Nơi chí thánh
+569|Nơi thánh
+570|Hành lang đền tạm
+571|Đỉnh Tháp Ba-bên
+572|Tầng cao nhất của vườn
+573|Đỉnh núi Mười Điều Răn
+574|Trong thánh đường
+575|Boong tàu Nô-ê
+576|Trong tàu Nô-ê
+577|Ván cầu lên tàu
+578|Dưới Cây Sự sống
+579|Cây biết điều thiện và điều ác
+580|Quảng trường hàng cột
+581|Lối vào vườn
+582|Con đường rợp cây
+583|Trước Thư viện Kinh Thánh
+584|Chân núi Mười Điều Răn
+585|Ngoài cửa đền tạm
+586|Công trường Tháp Ba-bên
+587|Đại lộ Diễu hành Ba-by-lôn
+588|Vịnh neo tàu
+589|Vườn Ê-đen
+590|Bậc đá lên núi
+599|Tự nhiên
+600|Rực rỡ
+601|Dịu nhẹ
+602|Ảnh xưa
+603|Đen trắng
+604|Trình đơn chính
+605|Hòn đảo
+606|Bước vào thánh đường
+607|Bản đồ thế giới
+608|Nhân vật
+609|Điểm nổi bật
+610|Cách di chuyển
+611|Địa điểm
+612|Đọc lời cầu nguyện
+613|Viết lời cầu nguyện
+614|Của tôi
+615|Trọn bộ Kinh Thánh
+616|Suy ngẫm ngắn
+617|Tin tức
+618|Giới thiệu
+619|Ngôn ngữ
+620|Lời cầu nguyện của tôi
+621|Tôi cần giúp đỡ
+622|Trình đơn
+623|Lên đầu trang
+624|Ảnh lớn
+625|Ảnh lớn, vuốt sang hai bên
+626|Hội Thánh AI, nhà thờ mà bạn có thể bước vào
+627|Xem thêm
+628|Bốn bức tượng cẩm thạch: Phao-lô, Phi-e-rơ, Đa-vít và Ê-li
+629|Tám bức tượng trong thánh đường
+630|Hòm Giao ước trong đền tạm, hai chê-ru-bim đối mặt nhau, cánh giương ra
+631|Hòm Giao ước làm theo kích thước trong Xuất Ê-díp-tô Ký, đặt trong đền tạm
+632|Nước biển dựng như tường ở hai bên, dân sự đi trên đất khô ở giữa
+633|Giơ cây gậy của Môi-se, đi dưới đáy biển sang bờ bên kia
+634|Tàu Nô-ê bên bờ lúc hoàng hôn
+635|Lên Tàu Nô-ê, đi qua khoang tàu ra tới boong
+636|Tượng Môi-se cầm hai bảng đá, phía sau là ngọn núi
+637|Leo bậc đá lên Núi Mười Điều Răn, trên đỉnh có hai bảng đá
+638|Tường Cầu nguyện bên hồ về đêm, đèn trôi trên mặt nước
+639|Viết một lời cầu nguyện, hồ thêm một ngọn đèn
+640|Nắng xuyên qua cửa kính màu của thánh đường
+641|Mười hai ô kính màu, từ Sáng-thế Ký đến Công-vụ
+642|Ảnh trước
+643|Ảnh sau
+644|Tất cả tin tức
+645|Đến Tường Cầu nguyện
+646|Lọc lời cầu nguyện
+647|Mới nhất
+648|Đang chờ
+649|Mở bản đồ thế giới
+650|Địa điểm
+651|Câu Kinh Thánh
+652|Bạn có thể làm gì
+653|Từ lối vào
+654|Đi bộ
+655|Hướng
+656|Khoảng cách tính theo đường thẳng từ lối vào vườn. Thời gian đi bộ tính theo tốc độ đi trên đảo.
+657|Cửa kính màu
+658|Xem trọn mười hai ô kính
+659|Đọc Kinh Thánh
+660|Các phần giới thiệu đảo
+661|Khu vườn, con tàu, ngọn núi và biển rẽ ra, tất cả trên một hòn đảo
+662|Phát video: từ bầu trời vào tận thánh đường
+663|Tượng Môi-se cầm bảng đá và cây gậy
+664|Từ bầu trời vào tận trong thánh đường
+665|Hòn đảo nhìn từ trên cao: thánh đường giữa vườn, phía sau là ngọn núi
+666|Cuộn xuống để từ trên trời đáp xuống khu vườn, rồi theo con đường vào tận thánh đường.
+667|Khu vườn
+668|Con đường bắt đầu từ đây. Hai bên hoa nở, bầy chiên gặm cỏ. Hãy đến gần những người trên đường, họ sẽ nói với bạn vài lời.
+669|Bên trái, trên bức tường đá phủ dây leo, treo lời cầu nguyện của mọi người. Lời bạn viết trên trang web này cũng được treo ở đó.
+670|Biển bằng đồng
+671|Mười hai con bò đồng đỡ biển đồng được chép ở 1 Các Vua đoạn 7. Nước chảy từ vành hình hoa huệ, bạn có thể vốc bằng hai tay.
+672|Cửa đồng
+673|Trên cửa khắc mười cảnh Kinh Thánh. Cửa tự mở khi bạn đến gần.
+674|Mười hai ô kính màu ở hai bên. Ban ngày, nắng in sắc kính xuống sàn.
+675|Mái vòm
+676|Thánh đường cao 155 mét, và đây là cảnh bạn thấy khi ngước lên. Bạn có thể ở lại bao lâu tùy ý, hoặc thắp một ngọn nến.
+677|Chọn một lá cờ để xem địa điểm, xoay đĩa để đổi giờ trong ngày
+678|Giờ trong ngày
+679|Trong thánh đường có tám bức tượng. Lại gần để đọc dòng chữ trên bệ tượng
+680|Chọn nhân vật
+681|Xem tượng trong thánh đường
+682|Chỗ nào Kinh Thánh ghi kích thước thì theo đúng kích thước. Phần còn lại là tưởng tượng
+683|Hai bảng luật pháp
+684|Leo bậc đá lên đỉnh cao 180 mét
+685|Hòm Giao ước
+686|Dài hai thước rưỡi, rộng một thước rưỡi, cao một thước rưỡi
+687|Chân đèn bằng vàng
+688|Vào nơi thánh, tự tay thắp bảy ngọn đèn rồi đến trước bức màn
+689|Trọn 66 sách ở trong thư viện, đọc được và tìm được
+690|Đèn cầu nguyện
+691|Mỗi lời cầu nguyện treo lên, hồ thêm một ngọn đèn
+692|Thử nhấn các phím trên bàn phím của bạn
+693|Trên máy tính
+694|Để đi trên đảo bạn cần máy tính có bàn phím và chuột. Đã thử với Chrome trên máy tính; các trình duyệt khác chưa được thử từng cái.
+695|Lần đầu vào
+696|Trước tiên sẽ tải khoảng 55 MB phong cảnh, bạn sẽ thấy tiến độ. Nên đeo tai nghe.
+697|Trên điện thoại
+698|Hòn đảo chưa có bản cho điện thoại. Cửa kính màu, Tường Cầu nguyện và Kinh Thánh trên trang web này dùng được trên điện thoại.
+699|Cửa đồng của thánh đường mở rộng, thảm đỏ dẫn tới bàn thờ
+700|Cửa đang mở
+701|Ở hai bên thánh đường, từ Sáng-thế Ký đến Công-vụ. Chọn một ô để xem lớn
+702|Ô kính trước
+703|Ô kính sau
+704|Mười hai ô kính màu, vuốt sang hai bên
+705|Tường Cầu nguyện về đêm, ánh nến in trên mặt hồ
+706|Bức tường này ở bên hồ trên đảo. Lời bạn viết ở đây cũng được treo ở đó, và hồ thêm một ngọn đèn
+707|Bạn muốn chúng tôi cầu nguyện cho điều gì?
+708|Viết điều bạn cần, lời tạ ơn, hoặc một câu khó nói thành lời
+709|Tên (không bắt buộc)
+710|Chủ đề
+711|Sức khỏe
+712|Gia đình
+713|Việc làm và học tập
+714|Đức tin
+715|Tạ ơn
+716|Treo lên tường
+717|Đây giống như một bức tường ước nguyện, không có ai quản lý. Viết xong là treo ngay, và ai mở được trang này đều đọc được. Chỉ chính bạn mới xóa được. Xin đừng viết tên đầy đủ hay bệnh tình của người khác. Dù không để tên, giờ viết cũng có thể khiến người ta nhận ra.
+718|Tất cả lời cầu nguyện
+719|Cũng là bộ Kinh Thánh trong thư viện trên đảo
+720|Đọc cả đoạn
+721|Câu khác
+722|Sao chép câu
+723|Tìm câu hoặc đoạn Kinh Thánh
+724|Sách
+725|Đoạn
+726|Đoạn trước
+727|Đoạn sau
+728|Những thay đổi trên đảo và trang web
+729|Đây là hội thánh như thế nào
+730|AI đã làm gì ở đây
+731|AI đã giúp tạo phong cảnh, âm nhạc, trang web, các bài suy ngẫm và bản dịch. Lời Kinh Thánh được trích nguyên văn từ bản dịch đã xuất bản của từng ngôn ngữ, không viết lại. Trên Tường Cầu nguyện không có câu trả lời tự động.
+732|Nhóm họp và tham gia
+733|Không có giờ nhóm cố định, cũng không có danh sách thành viên. Bạn có thể vào bất cứ lúc nào và ở lại bao lâu tùy ý.
+734|Phong cảnh đến từ đâu
+735|Đền tạm, Hòm Giao ước và Tàu Nô-ê: chỗ nào Kinh Thánh ghi kích thước thì theo đúng kích thước, một thước tính là 45,7 cm. Chỗ Kinh Thánh không nói rõ là tưởng tượng.
+736|Dáng vẻ các bức tượng cũng là tưởng tượng. Chìa khóa của Phi-e-rơ, thanh gươm của Phao-lô và thập tự chéo của Anh-rê theo truyền thống lâu đời của mỹ thuật Cơ Đốc.
+737|Vật liệu
+738|Cây, đá và vân đá quét từ vật thật là của Poly Haven (CC0), thân hình nhân vật của MakeHuman (CC0), bộ máy 3D là three.js (MIT). Danh sách đầy đủ ở mục “Giới thiệu” trong trình đơn của đảo.
+739|Khi bạn cần giúp đỡ
+740|Đọc Kinh Thánh
+741|Phong cảnh, âm nhạc và trang web được làm với sự trợ giúp của AI.
+742|Đóng
+743|Xem trên bản đồ
+744|Bài suy ngẫm này do AI soạn bản nháp.
+745|Đọc phân đoạn này
+746|Ô kính màu phóng to
+747|Xem ô kính này trong thánh đường
+748|Hòn đảo cần máy tính
+749|Hòn đảo 3D cần bàn phím và chuột, bản cho điện thoại chưa làm xong. Ở đây bạn có thể xem cửa kính màu, đọc Kinh Thánh, viết lời cầu nguyện, rồi mở cùng liên kết này trên máy tính.
+750|Ở lại trang web
+751|Vẫn vào
+752|Nếu bạn đang gặp nguy hiểm hoặc nghĩ đến việc làm hại bản thân, xin hãy gọi ngay. Nếu không có ai nghe máy, hãy thử số tiếp theo.
+753|Nhà thờ mà bạn có thể bước vào. Khu vườn, con tàu, ngọn núi và biển rẽ ra, tất cả trên một hòn đảo.
+754|Hòn đảo 3D của Hội Thánh AI. Đi bằng các phím mũi tên, hoặc mở nội dung từ danh sách địa điểm.
+755|Bước vào
+756|Trở lại chỗ lần trước
+757|Bản đồ
+758|Hành trình
+759|Cài đặt
+760|Về trang web
+761|Nên đeo tai nghe. Chuột để nhìn, WASD để đi, Shift để chạy, E để tương tác, Esc mở trình đơn.
+762|Đi
+763|Chạy
+764|Tương tác
+765|Đổi giờ
+766|Nhấn phím bất kỳ để bỏ qua
+767|Toàn màn hình
+768|Từ ban đầu đến đời đời
+769|Ngôn ngữ của đảo và trang web
+770|Hình ảnh
+771|Chất lượng
+772|Cao
+773|Vừa
+774|Thấp
+775|Độ phân giải
+776|Góc nhìn
+777|Rung hình khi đi
+778|Điều khiển
+779|Độ nhạy chuột
+780|Đảo chiều lên xuống
+781|Góc nhìn nhân vật
+782|Tay cầm chơi game cũng dùng được: cần trái để đi, cần phải để nhìn, A tương tác, B quay lại, Start mở trình đơn.
+783|Âm thanh
+784|Âm lượng chung
+785|Âm nhạc
+786|Tiếng môi trường và bước chân
+787|Tắt tiếng
+788|Một nhà thờ dựng trên đảo, lúc nào cũng có thể vào. Tường Cầu nguyện giống như bức tường ước nguyện, không có ai quản lý, viết xong là treo ngay. Không có giờ nhóm cố định và không thu thập dữ liệu cá nhân.
+789|Phong cảnh dựng theo lời mô tả của Kinh Thánh. Chỗ Kinh Thánh không ghi là tưởng tượng.
+790|Cây, đá, vân đá và mặt đất quét từ vật thật: Poly Haven, CC0
+791|Thân hình và da nhân vật: MakeHuman, CC0. Quần áo được cắt và mặc bằng mô phỏng vải riêng cho đảo này
+792|Tiếng dàn nhạc và đàn ống: Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+793|Bản ghi tiếng nước, sóng, chim và côn trùng, lửa và bước chân: Kenney và OpenGameArt, CC0
+794|Bộ máy 3D: three.js, giấy phép MIT
+795|Phông chữ của Google Fonts, giấy phép SIL OFL
+796|Cách thực hiện
+797|AI đã giúp tạo phong cảnh, âm nhạc, các bài suy ngẫm và bản dịch. Khúc đàn ống trong thánh đường là giai điệu thánh ca “Old Hundredth” năm 1551, thuộc phạm vi công cộng
+798|Độ sáng
+799|Chụp
+800|Thoát
+801|Ảnh hòn đảo bạn vừa chụp
+802|Nhấp chuột phải vào ảnh để lưu.
+803|Chụp tiếp
+804|Đóng
+805|Thắp ngọn đèn này
+806|Bản Kinh Thánh: Bản Truyền Thống 1934, phạm vi công cộng, trọn 66 sách.
+807|Ở đây không có giờ nhóm cố định. Lúc nào bạn cũng có thể ngồi xuống và theo thứ tự dưới đây thờ phượng tĩnh lặng mười phút.
+808|Lắng lòng
+809|Gác việc đang làm lại, thở chậm. Thầm nói: “Lạy Chúa, con đây.”
+810|Suy ngẫm
+811|Đọc lại một lần nữa. Lời nào ở lại với bạn? Lời ấy chạm đến điều gì trong ngày hôm nay của bạn?
+812|Đáp lại bằng lời của chính bạn, không cần phải hay. Cũng hãy cầu nguyện cho một ngọn đèn trên hồ.
+813|Rung chuông
+814|Đi xem đèn cầu nguyện
+815|Tiêu đề lời làm chứng
+816|Câu chuyện của bạn
+817|Chia sẻ bên đống lửa
+818|Ai cũng có thể chia sẻ. Sau khi viết, chỉ chính bạn mới xóa được.
+819|Ba bài suy ngẫm này do AI soạn bản nháp.
+820|Hai cây ở giữa vườn
+821|Cây có quả vàng là Cây Sự sống, dòng suối phun lên dưới gốc cây. Cây có quả đỏ ở phía đông bắc là cây biết điều thiện và điều ác.
+822|Muông sói và chiên con
+823|Trên bãi cỏ phía tây Cây Sự sống, sư tử, bò con, muông sói và chiên con nằm chung với nhau. Hãy đến gần, một đứa trẻ sẽ dắt chúng đi một vòng.
+824|Bốn con sông
+825|Bi-sôn, Ghi-hôn, Hi-đê-ke và Ơ-phơ-rát. Đi theo con sông nào cũng ra tới biển. Nước cạn, có thể lội qua.
+826|Dừng lại một chút
+827|Câu chuyện Kinh Thánh bắt đầu trong một khu vườn, nơi con người đi cùng Đức Chúa Trời mà không sợ hãi. Hôm nay bạn muốn đi cùng Ngài đoạn đường nào?
+828|Bản Kinh Thánh: Bản Truyền Thống 1934.
+829|Con tàu không bánh lái
+830|Kinh Thánh chép chiều dài, rộng, cao của tàu, cửa và cửa sổ, nhưng không nhắc tới bánh lái hay buồm. Người trên tàu có thể chăm sóc sự sống sau cánh cửa. Còn hướng đi ở trong tay Đức Chúa Trời.
+831|Chờ nước rút
+832|Mưa tạnh rồi, Nô-ê còn chờ rất lâu mới đặt chân lên đất khô. Bạn có đang chờ điều gì từ từ rút xuống không?
+833|Bản Kinh Thánh: Bản Truyền Thống 1934. Bài suy ngẫm do AI soạn bản nháp.
+834|Chữ trên bảng đá là câu rút gọn. Các hội thánh chia Mười Điều Răn hơi khác nhau; ở đây theo cách đánh số của phần lớn hội thánh Tin Lành.
+835|Đến tảng đá ở bờ nam và giơ cây gậy của Môi-se. Khi biển đã rẽ hẳn, hãy xuống đáy biển và đi tới hòn đảo nhỏ phía trước. Trong hai bức tường nước có đàn cá; hãy để ý con cá lớn bên phải.
+836|Dân sự không đợi nước rút hết mới bắt đầu đi. Chỉ khi bước vào, họ mới biết nước đứng yên ở hai bên. Trước mặt bạn có một biển nào chưa rẽ ra không?
+837|Kích thước ở đây
+838|Một thước tính là 45,7 cm. Hành lang dài một trăm thước, rộng năm mươi thước; đền tạm cao mười thước; Hòm Giao ước dài hai thước rưỡi, rộng một thước rưỡi, cao một thước rưỡi. Hình dáng các lớp màn phủ và các lỗ trụ bằng đồng, bằng bạc là phỏng đoán ở chỗ Kinh Thánh không tả rõ.
+839|Hòm Giao ước được phục dựng thế nào
+840|Theo Xuất Ê-díp-tô Ký đoạn 25 và 37: hòm dài 114 cm, rộng 69, cao 69, bọc vàng trong lẫn ngoài, chung quanh có đường viền vàng, bốn khoen vàng ở bốn góc và hai đòn bọc vàng xỏ qua khoen. Nắp thi ân dài rộng bằng hòm. Hai chê-ru-bim ở hai đầu, mặt đối mặt, giương cánh che trên nắp. Hoa văn chà là, bông hoa và trái lựu, gương mặt, áo và tư thế quỳ của chê-ru-bim, độ dày của nắp và chiều dài đòn khiêng không có chép trong Kinh Thánh, là phỏng đoán.
+841|Vào qua bức màn phía đông, đi ngang bàn thờ và thùng rửa rồi vào nơi thánh. Thắp chân đèn bằng vàng, sau đó đến trước bức màn.
+842|Bản Kinh Thánh: Bản Truyền Thống 1934. Phần giải thích do AI soạn bản nháp.
+843|Con dốc bắt đầu ở phía đông, đi sáu vòng thì tới đỉnh. Cầm một viên gạch bên chỗ khuyết rồi đặt từng hàng. Hãy xem điều gì xảy ra ở hàng thứ năm.
+844|Họ sợ bị tản lạc nên muốn xây một ngọn tháp giữ họ lại với nhau. Điều bạn sợ mất nhất là gì? Bạn đang dùng gì để giữ nó?
+845|Kinh Thánh không ghi chiều cao hay hình dáng của tháp; hình dáng ở đây là tưởng tượng. Bản Kinh Thánh: Bản Truyền Thống 1934. Bài suy ngẫm do AI soạn bản nháp.
+846|Vườn treo có trong Kinh Thánh không?
+847|Không. Chúng ta biết đến vườn qua các tác giả Hy Lạp và La Mã cổ đại, và đến nay chưa tìm thấy di tích chắc chắn. Điều Kinh Thánh chép là Nê-bu-cát-nết-sa đứng trên mái cung điện khoe thành Ba-by-lôn lớn mà ông đã xây.
+848|Đi qua cổng xanh, theo cầu thang giữa lên tầng cao nhất và xoay cửa nước bên hồ. Nước chảy xuống từng tầng, hoa cũng nở theo.
+849|Dáng vẻ của khu vườn là tưởng tượng. Bản Kinh Thánh: Bản Truyền Thống 1934. Bài suy ngẫm do AI soạn bản nháp.
+851|Trang web và hòn đảo nay có 14 ngôn ngữ
+852|Ngôn ngữ tự theo trình duyệt của bạn, và bạn cũng có thể tự chọn ở biểu tượng quả địa cầu phía trên bên phải. Chữ khắc trên đảo, dòng chữ trên cửa kính và trọn bộ Kinh Thánh đều đổi sang bản dịch đã xuất bản của ngôn ngữ đó.
+853|Xem các bản dịch Kinh Thánh
+854|Bầu trời trên đảo theo mặt trời nơi bạn ở
+855|Bình minh, ban ngày, hoàng hôn và đêm theo múi giờ của bạn; ảnh lớn, bản đồ thế giới và hòn đảo cùng một giờ. Nếu muốn ở lại một thời điểm, hãy chọn trong “Cài đặt” ở trình đơn của đảo.
+856|Các bản Kinh Thánh được dùng
+857|Tìm câu hoặc đoạn Kinh Thánh, ví dụ: người chăn chiên, Giăng 3:16
+858|Ví dụ: người chăn chiên, Giăng 3:16

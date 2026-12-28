@@ -1,0 +1,145 @@
+<div class="view" id="top">
+<style>
+/* ---- 橫幅輪播 ---- */
+#hero{position:relative;padding-top:var(--bar);background:#0d0b0a;--bh:clamp(430px,calc(50vh + 71px),680px)}
+#hs{display:flex;height:var(--bh);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+#hs::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden}
+.sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--p,72% 40%);transform:scale(1.001);transition:transform 9s linear}
+.sl.on img{transform:scale(1.055)}
+.sl::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0a08e8 4%,#0d0a08a8 30%,#0d0a0800 58%),linear-gradient(0deg,#0d0a0880,#0d0a0800 46%)}
+.sl .tx{position:absolute;z-index:1;inset:0 0 71px;width:var(--w);margin:auto;display:grid;align-content:center;justify-items:start;gap:28px}
+.sl h1,.sl h2{font-size:clamp(30px,2.45vw,47px);line-height:1.4;max-width:15.5em;text-shadow:0 2px 16px #000c;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+#em{position:absolute;inset:var(--bar) 0 auto;height:var(--bh);width:100%;pointer-events:none}
+#cnt{position:absolute;z-index:2;left:50%;width:var(--w);transform:translateX(-50%);top:calc(var(--bar) + var(--bh) - 71px - 48px);display:flex;justify-content:flex-end;align-items:center;gap:4px;font:500 17px/1 var(--sans);color:#e9e4dc;text-shadow:0 1px 6px #000;pointer-events:none}
+#cnt button{pointer-events:auto;width:44px;height:44px;display:grid;place-items:center}#cnt svg{width:19px;height:19px;stroke-width:5}
+#strip{position:absolute;z-index:2;left:0;right:0;top:calc(var(--bar) + var(--bh) - 71px);height:71px;background:#000000b8}
+#strip .in{display:flex;justify-content:space-between;pointer-events:none}#strip .ar{pointer-events:auto}
+#strip .ar{width:48px;height:71px;margin-inline:-16px;display:grid;place-items:center;z-index:1}#strip .ar svg{width:27px;height:27px;stroke-width:3}#strip .ar:hover{color:var(--gold)}
+#ht{position:absolute;inset:0;overflow:hidden}
+#ht button{position:absolute;left:50%;top:0;width:236px;height:71px;margin-left:-118px;padding:0 10px;font:700 17px/1.4 var(--sans);color:#b1aaa0;transform:translateX(var(--x));transition:transform .55s cubic-bezier(.3,.7,.2,1),opacity .4s,color .3s}
+#ht button::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#8d714b00,#94774fb8 36%,#94774fb8 64%,#8d714b00);opacity:0;transition:opacity .4s}
+#ht [aria-current=true]{color:#f0ddb8}#ht [aria-current=true]::before{opacity:1}#ht button:hover{color:#fff}
+/* 狀態列與徽章 */
+#stat{position:relative;z-index:3;height:88px;background:linear-gradient(#ffffff0d,#fff0 30%),url(s/u/dark.webp) 0 60%/700px #1b1a19;border-top:1px solid #000}
+#stat .in{height:100%;display:grid;grid-template-columns:1fr 1fr;gap:256px;align-items:center}
+#stat a{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:0 14px;text-decoration:none;font-size:18px;line-height:1.5;height:100%}
+#stat .co{width:42px;height:42px}
+#stat b{font-weight:700;white-space:nowrap}#stat small{font-size:15px;color:var(--sub);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stat .mid{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#stat .rt{text-align:right;justify-self:end}
+#tk{transition:opacity .35s}#tk.f{opacity:0}#stat .gr{width:48px;height:48px;color:#e8c27a;stroke-width:1.2}
+.co{display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 34% 26%,color-mix(in srgb,var(--c,#c99a4b),#fff 58%),var(--c,#c99a4b) 42%,color-mix(in srgb,var(--c,#c99a4b),#000 58%) 78%);box-shadow:inset 0 0 0 1.5px #fff5,inset 0 0 0 4px #0003,0 2px 5px #0009;color:#1d130a}
+.co svg{width:62%;height:62%;stroke-width:3.6}
+#medal{position:absolute;z-index:4;left:50%;top:4px;width:214px;height:214px;margin:-107px 0 0 -107px;border-radius:50%;filter:drop-shadow(0 6px 14px #000b);transition:filter .3s,transform .3s}
+#medal img{width:100%;height:100%}#medal::after{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,#ffdf9a66,#ffdf9a00 66%);opacity:0;transition:opacity .35s;mix-blend-mode:screen}
+#medal:hover{transform:scale(1.035);filter:drop-shadow(0 6px 22px #e3a84a99)}#medal:hover::after{opacity:1}
+@media(max-width:1199px){#ht button{width:172px;margin-left:-86px;font-size:16px}#stat .gr,#stat .gx{display:none}#stat .in{gap:236px}#stat a{grid-template-columns:auto minmax(0,1fr) auto;font-size:16px}#stat .mid{display:none}}
+@media(max-width:899px){#hero{--bh:clamp(440px,68vh,600px)}.sl .tx{align-content:end;padding-bottom:64px;gap:18px}.sl::after{background:linear-gradient(0deg,#0d0a08f2 12%,#0d0a08a8 40%,#0d0a0800 72%)}.sl h1,.sl h2{font-size:clamp(27px,5.6vw,40px)}#cnt{top:calc(var(--bar) + 6px)}
+#ht{display:none}
+#stat{height:auto;padding:118px 0 22px}#stat .in{grid-template-columns:1fr;gap:16px;height:auto}#stat a{height:auto}#medal{top:0;width:196px;height:196px;margin:-86px 0 0 -98px}}
+
+/* ---- 淺色區：最新消息、代禱牆 ---- */
+#two{position:relative;background:url(s/u/light.webp) 50% 0/cover #efedea;padding:78px 0 236px}
+#two .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
+#two h2{color:#1a1816}
+.nl a,.pr a:not(.bt){display:grid;align-items:center;min-height:43px;text-decoration:none;font-size:18px;line-height:1.5}
+.nl a{grid-template-columns:32px minmax(0,1fr) auto;gap:0}
+.nl a>span,.pr a>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nl a:hover>span:nth-child(2),.pr a:hover>.x{text-decoration:underline;text-underline-offset:4px}
+.nl time,.pr time{font-size:16px;color:var(--mut);padding-left:16px;font-variant-numeric:tabular-nums}
+.bd{width:22px;height:25px;clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%);display:grid;place-items:center;padding-bottom:4px;color:#fff;background:#7b5526}.bd svg{width:14px;height:14px;stroke-width:5}
+.bd.r{background:#86201d}.bd.g{background:#3c5a37}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#c9c5bf;margin-bottom:14px}
+.tabs button{min-height:44px;font-size:16px;color:#4a453f;display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap}
+.tabs button::before,.tabs button::after{content:"";width:13px;height:7px;background:linear-gradient(currentColor,currentColor) 50%/100% 1px no-repeat,linear-gradient(currentColor,currentColor) 72% 50%/1px 100% no-repeat;opacity:.75}
+.tabs button::after{transform:scaleX(-1)}
+.tabs [aria-pressed=true]{background:var(--red);color:#fff;font-weight:700}.tabs button:not([aria-pressed=true]):hover{background:#d8d4ce;color:#2b2825}
+.pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 104px 104px auto;gap:0;min-height:40px}
+.pr .lp{width:27px;height:27px;--c:#d9a441}.pr .c{font-size:16px;color:#3d3934;padding-left:14px;background:radial-gradient(circle,#a79f94 2px,#0000 2.6px) 0 50%/8px 8px no-repeat}
+.pr .none{padding:26px 0 6px;display:grid;gap:18px;justify-items:start}.pr .none p{font-size:18px;max-width:26em}
+@media(max-width:899px){#two .in{grid-template-columns:minmax(0,1fr)}#two{padding-top:46px;padding-bottom:210px}}
+@media(max-width:599px){.pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) auto}.pr .c{display:none}.tabs button{font-size:15px;gap:0}.tabs button::before,.tabs button::after{display:none}.nl a,.pr a:not(.bt){font-size:17px}.nl a{padding:5px 0}.nl a>span:nth-child(2){white-space:normal;text-wrap:pretty}}
+
+/* ---- 深色區：地方的表、彩繪玻璃的卡 ---- */
+#places{position:relative;padding:44px 0 236px}
+#tb{width:100%;border-collapse:collapse;border-top:1px solid #a39b90}
+#tb th{font-weight:400;font-size:16px;text-align:left;color:var(--sub);padding:12px 10px;border-bottom:1px solid #ffffff1f}
+#tb td{padding:10px;height:74px;border-bottom:1px solid #ffffff1a;font-size:18px;line-height:1.45;vertical-align:middle}
+#tb tbody tr{cursor:pointer;transition:background .15s}#tb tbody tr:hover{background:#ffffff0d}
+#tb td small{display:block;font-size:14px;color:var(--sub)}#tb b{font-weight:700}
+#tb .n{display:flex;align-items:center;gap:14px;width:100%;text-align:left;min-height:44px}#tb .n b{font-size:19px;display:block}
+#tb .co{width:36px;height:36px;flex:none}
+#tb .c6{white-space:nowrap}#tb .gr{width:46px;height:46px;display:inline-block;vertical-align:middle;margin-right:14px;stroke-width:1.2;color:#e8c27a}#tb .wd{font-size:16px;color:#d8d2c9}
+.nt{font-size:14.5px;color:var(--sub);margin-top:12px;text-align:right;text-wrap:balance}
+#cards{margin-top:84px}
+#cg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:15px}
+.cd{position:relative;display:grid;grid-template-rows:auto 1fr auto;text-align:center;background:#12100f;isolation:isolate;transition:transform .25s,filter .25s;width:100%}
+.cd:hover{transform:translateY(-6px);filter:brightness(1.12)}
+.cd::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--c),#fff 52%),var(--c) 46%,color-mix(in srgb,var(--c),#fff 34%));-webkit-mask:url(s/u/cardm.webp) 50%/100% 100%;mask:url(s/u/cardm.webp) 50%/100% 100%}
+.cd .im{display:block;height:0;padding-bottom:128%;position:relative;margin:8px 8px 0;overflow:hidden;background:#070606}
+.cd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 40%)}
+.cd .pq{display:grid;align-content:center;gap:1px;margin:0 8px;padding:20px 6px 12px;background:radial-gradient(120% 120% at 50% 0,#fff2,#fff0 60%),url(s/u/dark.webp) 50%/420px,var(--c);background-blend-mode:normal,overlay,normal;line-height:1.5}
+.cd .pq{position:relative}.cd .pq::before{content:"";position:absolute;z-index:3;left:0;right:0;top:-8px;height:16px;background:linear-gradient(color-mix(in srgb,var(--c),#fff 60%),color-mix(in srgb,var(--c),#fff 26%));-webkit-mask:url(s/u/divm.webp) 50%/100% 100%;mask:url(s/u/divm.webp) 50%/100% 100%}.cd .pq i{font-style:normal;font-size:14px;color:#ffffffc9}.cd .pq b{font-size:23px}.cd .pq span{font-size:14.5px;color:#ffffffe0}
+.cd .ft{font-size:14px;font-weight:500;padding:7px 4px 9px;margin:0 8px 8px;background:#0c0b0a}
+@media(max-width:1099px){#cg{grid-template-columns:repeat(3,minmax(0,1fr))}#tb .c2,#tb .c3{display:none}}
+@media(max-width:699px){#places{padding:0 0 190px}#cards{margin-top:60px}#cg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#tb .c5{display:none}#tb .gr{width:38px;height:38px;margin-right:8px}#tb td,#tb th{padding-inline:4px}#tb td{font-size:17px}.cd .pq b{font-size:20px}}
+
+/* ---- 灰紙區：靈修短文、影片 ---- */
+#read,#films{position:relative}
+#gy{position:relative;color-scheme:light;color:var(--ink);background:url(s/u/grey.webp) 50% 0/1000px #cbc8c3;padding:20px 0 110px;overflow:hidden}
+.rw4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.ca{text-decoration:none;display:grid;align-content:start;text-align:left;width:100%}
+.ca .im{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border:2px solid #a29a8e;background:#221e1b}
+.ca .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.ca:hover .im img{transform:scale(1.05)}
+.ca .im svg{position:absolute;inset:0;margin:auto;width:58px;height:58px;color:#fffffff0;stroke-width:2.2;filter:drop-shadow(0 2px 6px #000b)}
+.ca .lb{font-size:16px;font-weight:700;color:#75624a;margin-top:16px}
+.ca b{font-weight:500;font-size:19px;line-height:1.5;margin-top:3px;text-wrap:pretty}
+.ca:hover b{text-decoration:underline;text-underline-offset:4px}
+.ca .me{font-size:15px;color:#5f5952;margin-top:9px;display:flex;justify-content:space-between;gap:10px}
+#gy hr{border:0;border-top:1px solid #8f887e;margin:62px 0 66px}
+.ol{position:absolute;pointer-events:none;width:300px}.ol.a{left:calc(50% - 960px);top:300px}.ol.b{left:calc(50% + 640px);bottom:20px;width:340px}
+@media(max-width:1500px){.ol{display:none}}
+@media(min-width:760px){.rw4.one{display:block}.rw4.one .ca{width:100%;display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:44px}.rw4.one .im{grid-row:1/6}.rw4.one .lb{grid-row:2}.rw4.one b{grid-row:3;font-size:26px}.rw4.one .me{grid-row:4}}
+@media(max-width:999px){.rw4{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}}
+@media(max-width:519px){.ca b{font-size:17px}.rw4{gap:26px 14px}.ca .me span+span{display:none}}
+</style>
+<section id="hero" aria-label="橫幅">
+  <ul id="hs" tabindex="0" aria-label="橫幅，可以左右捲動">
+    <li class="sl on" style="--p:70% 42%"><img id="hb" alt="" fetchpriority="high"><script>document.getElementById('hb').src='s/b/main_'+I18N.tod()+'.webp'</script><div class="tx"><h1>AI教會，一座走得進去的教會</h1><a class="bt" href="#island">查看詳情</a></div></li>
+    <li class="sl" style="--p:80% 24%"><img data-src="s/b/people.webp" alt="四尊大理石像：保羅、彼得、大衛、以利亞"><div class="tx"><h2>八尊石像立在大教堂中殿</h2><a class="bt" href="#people">查看詳情</a></div></li>
+    <li class="sl" style="--p:74% 40%"><img data-src="s/b/tent.webp" alt="會幕裡的約櫃，施恩座上兩個基路伯相對展開翅膀"><div class="tx"><h2>約櫃照出埃及記的尺寸做，就在會幕裡</h2><button class="bt" data-pl="tent">查看詳情</button></div></li>
+    <li class="sl" style="--p:78% 40%"><img data-src="s/b/sea.webp" alt="海水在兩旁立起成牆，百姓走在中間的乾地"><div class="tx"><h2>舉起摩西的杖，從海底走到對岸</h2><button class="bt" data-pl="sea">查看詳情</button></div></li>
+    <li class="sl" style="--p:80% 46%"><img data-src="s/b/ark.webp" alt="黃昏停在岸邊的諾亞方舟"><div class="tx"><h2>登上諾亞方舟，走進船艙，再爬上甲板</h2><button class="bt" data-pl="ark">查看詳情</button></div></li>
+    <li class="sl" style="--p:76% 22%"><img data-src="s/b/law.webp" alt="手持石版的摩西像，背後是十戒山"><div class="tx"><h2>沿石階登上十戒山，山頂立著兩塊石版</h2><button class="bt" data-pl="law">查看詳情</button></div></li>
+    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的代禱牆，水面上漂著燈"><div class="tx"><h2>寫下一則代禱，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
+    <li class="sl" style="--p:74% 40%"><img data-src="s/b/glass.webp" alt="陽光穿過大教堂的彩繪玻璃"><div class="tx"><h2>十二扇彩繪玻璃，從創世記排到使徒行傳</h2><a class="bt" href="#windows">查看詳情</a></div></li>
+  </ul>
+  <canvas id="em" aria-hidden="true"></canvas>
+  <div id="cnt"><span></span><button aria-label="暫停輪播"><svg aria-hidden="true"><use href="#i-pause"/></svg></button></div>
+  <div id="strip"><div id="ht"></div><div class="in"><button class="ar" id="hp" aria-label="上一張橫幅"><svg aria-hidden="true"><use href="#i-l"/></svg></button><button class="ar" id="hn" aria-label="下一張橫幅"><svg aria-hidden="true"><use href="#i-r"/></svg></button></div></div>
+  <div id="stat"><div class="in">
+    <a id="tk" href="#bible"></a>
+    <a id="lamps" href="#wall"><span class="co" style="--c:#d9a441"><svg aria-hidden="true"><use href="#i-pray"/></svg></span><b>代禱湖</b><span class="mid"></span><span class="rt"><b></b><small></small></span></a>
+  </div><button id="medal" data-go aria-label="走進教會"><img id="mdi" alt="" width="428" height="428"><script>document.getElementById('mdi').src='s/u/medal'+(I18N.src?'':'_'+I18N.lang)+'.webp'</script></button></div>
+</section>
+
+<section id="two" class="paper"><div class="in">
+  <div><div class="h"><h2>最新消息</h2><a class="mr" href="#news" aria-label="全部最新消息"></a></div><ul class="nl" id="nh"></ul></div>
+  <div><div class="h"><h2>代禱牆</h2><a class="mr" href="#wall" aria-label="走到代禱牆"></a></div>
+    <div class="tabs" id="pt" role="group" aria-label="篩選代禱"><button data-f="">最新</button><button data-f="open">等候中</button><button data-f="done">已蒙應允</button><button data-f="mine">我寫的</button></div>
+    <ul class="pr" id="ph" aria-live="polite"></ul></div>
+</div><div class="t1"></div></section>
+
+<section id="places" class="dark"><div class="in">
+  <div class="h"><h2>島上的地方</h2><a class="mr" href="#map" aria-label="打開世界地圖"></a></div>
+  <table id="tb"><thead><tr><th scope="col">地方</th><th scope="col" class="c2">經文</th><th scope="col" class="c3">可以做的事</th><th scope="col" class="c4">離入口</th><th scope="col" class="c5">走過去</th><th scope="col">往哪裡走</th></tr></thead><tbody></tbody></table>
+  <p class="nt">從園子入口量的直線距離。走路以島上的步行速度計算。</p>
+  <div id="cards"><div class="h"><h2>彩繪玻璃</h2><a class="mr" href="#windows" aria-label="看全部十二扇窗"></a></div><div id="cg"></div></div>
+</div><div class="t2"></div></section>
+
+<div id="gy"><img class="ol a" src="s/u/ol1.webp" alt="" loading="lazy"><img class="ol b" src="s/u/ol2.webp" alt="" loading="lazy"><div class="in">
+  <section id="read"><div class="h"><h2>靈修短文</h2><a class="mr" href="#bible" aria-label="到讀經"></a></div><div class="rw4" id="rl"></div></section>
+  <hr>
+  <section id="films"><div class="h"><h2>影片</h2><a class="mr" href="#island" aria-label="看島嶼介紹"></a></div><div class="rw4" id="fl4"></div></section>
+</div></div>
+</div>

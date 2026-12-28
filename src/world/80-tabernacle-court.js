@@ -1,0 +1,23 @@
+/* ======== 會幕院子：包銅的燔祭壇（出 27:1-8）與洗濯盆（出 30:18） ======== */
+{const M=FTN.bz('g',{}),ax=TAB.x+14,Z=TAB.z,P=[],B=(w,h,d,x,y,z,ry=0,rz=0,rx=0)=>P.push(pcl(new T.BoxGeometry(w,h,d),'#fff',1,ax+x,y,Z+z,ry,rz,rx)),G=(g,x,y,z,ry=0,rz=0,rx=0,sx=1,sy=1,sz=1)=>P.push(pcl(g,'#fff',1,ax+x,y,Z+z,ry,rz,rx,sx,sy,sz));
+/* 台基、內壇身、上半的銅板、四角的立柱、上緣 */B(2.42,.10,2.42,0,.05,0);B(2.34,.05,2.34,0,.125,0);B(2.10,1.16,2.10,0,.72,0);B(2.26,.52,2.26,0,1.06,0);for(const a of [-1,1])for(const b of [-1,1]){B(.17,1.22,.17,a*1.065,.74,b*1.065);G(new T.CylinderGeometry(.035,.035,1.16,10),a*1.155,.74,b*1.155)}
+for(const s of [-1,1]){B(2.44,.09,.16,0,1.365,s*1.14);B(.16,.09,2.12,s*1.14,1.365,0);B(2.36,.035,.06,0,1.302,s*1.165);B(.06,.035,2.36,s*1.165,1.302,0)}
+/* 圍腰板與托座 */B(2.66,.045,2.66,0,.765,0);B(2.54,.035,2.54,0,.725,0);
+/* 圍腰板下的銅網 */const w=1.94,h=.54,st=.118,br=(L,x,y,q,a)=>{for(let k=0;k<4;k++){const c=Math.cos(k*Math.PI/2),s=Math.sin(k*Math.PI/2),u=x-w/2,d=1.075+(q>0?.010:0);const g=new T.BoxGeometry(L,.017,.012);g.rotateZ(a);g.translate(u,y,d);g.rotateY(k*Math.PI/2);P.push(pcl(g,'#fff',1,ax,.165,Z))}};
+for(let c=-h+st*.5;c<w;c+=st){const x0=Math.max(c,0),x1=Math.min(c+h,w),L=(x1-x0)*Math.SQRT2;if(L<.05)continue;const mx=(x0+x1)/2,my=mx-c;br(L,mx,my,1,Math.PI/4);br(L,w-mx,my,-1,-Math.PI/4)}
+/* 鉚釘 */const rv=new T.IcosahedronGeometry(.019,1);for(let k=0;k<4;k++)for(const y of [.84,1.255])for(let i=0;i<11;i++){const u=-.90+i*.18,c=Math.cos(k*Math.PI/2),s=Math.sin(k*Math.PI/2),x=u*c+1.132*s,z=-u*s+1.132*c;P.push(pcl(rv,'#fff',1,ax+x,y,Z+z,0,0,0,1,1,1))}
+/* 四個拐角上的角，與壇接連一塊 */for(const a of [-1,1])for(const b of [-1,1]){const n=11,m=12,V=[],X=[],ct=t=>[a*(1.06+.17*t*t),1.38+.44*t-.05*t*t,b*(1.06+.17*t*t)],R=t=>.118*(1-Math.pow(t,1.35)*.88);for(let i=0;i<=n;i++){const t=i/n,c=ct(t),r=R(t);for(let j=0;j<=m;j++){const q=j/m*TAU;V.push(c[0]+Math.cos(q)*r,c[1]+Math.sin(q)*r*.10*a*0,c[2]+Math.sin(q)*r)}}for(let i=0;i<n;i++)for(let j=0;j<m;j++){const p=i*(m+1)+j,q=p+m+1;X.push(p,q,p+1,p+1,q,q+1)}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(V,3));g.setIndex(X);g.computeVertexNormals();P.push(pcl(g,'#fff',1,ax,0,Z))}
+/* 抬壇的銅環 */for(const a of [-1,1])for(const b of [-1,1])G(new T.TorusGeometry(.082,.019,8,20),a*.98,.95,b*1.262,Math.PI/2);
+/* 盆、鏟子、肉鍤子、收灰的盆 */const L_=p=>new T.LatheGeometry(p.map(q=>new T.Vector2(...q)),28);G(L_([[0,0],[.15,0],[.17,.03],[.23,.16],[.245,.26],[.235,.285],[.222,.27],[.21,.17],[.14,.05],[0,.04]]),-1.95,.01,1.72);G(L_([[0,0],[.13,0],[.15,.02],[.20,.12],[.215,.20],[.20,.205],[.185,.13],[.12,.04],[0,.03]]),-2.42,.01,1.38);G(L_([[0,0],[.18,0],[.24,.05],[.27,.09],[.262,.10],[.22,.062],[0,.03]]),-1.62,.01,2.18);
+/* 靠在壇邊的鏟子與肉鍤子 */G(new T.CylinderGeometry(.014,.016,1.5,8),-.62,.80,1.415,0,0,-.256);G(new T.BoxGeometry(.21,.27,.012),-.62,.135,1.592,0,0,-.256);G(new T.CylinderGeometry(.012,.013,1.46,8),.56,.735,1.432,0,0,-.256);for(const u of [-1,0,1])G(new T.CylinderGeometry(.004,.008,.22,6),.56+u*.032,1.545,1.218,0,u*-.16,-.256);G(new T.BoxGeometry(.085,.016,.016),.56,1.445,1.244,0,0,-.256);
+put1(P,M);
+/* 壇上的灰與炭 */const ash=add(new T.BoxGeometry(2.08,.05,2.08),mt('#2a2521',{roughness:1}),ax,1.375,Z,{cast:false});
+/* 洗濯盆 */const lx=TAB.x+6,Q=[],rvl=(p,n,md)=>{const V=[],X=[];p.forEach((q,j)=>{for(let i=0;i<=n;i++){const a=(i%n)/n*TAU;let [r,y]=q;if(md)r=md(r,y,a,j);V.push(Math.sin(a)*r,y,Math.cos(a)*r)}});for(let j=0;j<p.length-1;j++)for(let i=0;i<n;i++){const a=j*(n+1)+i,b=a+n+1;X.push(a,a+1,b,a+1,b+1,b)}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(V,3));g.setIndex(X);g.computeVertexNormals();return g};
+Q.push(pcl(rvl([[.62,0],[.62,.05],[.60,.07],[.56,.085],[.54,.11],[.46,.16],[.30,.22],[.20,.30],[.155,.42],[.17,.52],[.215,.565],[.225,.60],[.21,.635],[.17,.67],[.16,.72],[.22,.78],[.34,.82]],72,(r,y,a)=>y>.12&&y<.5?r*(1+.05*Math.cos(a*12)):r),'#fff',1,lx,.02,Z));
+Q.push(pcl(rvl([[.20,.80],[.42,.83],[.62,.92],[.80,1.05],[.92,1.20],[.97,1.31],[.975,1.35],[1.03,1.375],[1.045,1.40],[1.03,1.425],[.985,1.43],[.955,1.40],[.93,1.30],[.86,1.18],[.70,1.04],[0,.95]],96,(r,y,a,j)=>j>0&&j<5?r+.022*Math.sin(Math.PI*(y-.80)/.45)*(Math.pow(Math.abs(Math.cos(a*12)),.6)-.5)*2:r),'#fff',1,lx,.02,Z));
+for(let i=0;i<4;i++){const a=(i+.5)*Math.PI/2,s=Math.sin(a),c=Math.cos(a);Q.push(pcl(new T.CylinderGeometry(.028,.036,.20,10),'#fff',1,lx+s*.86,1.02,Z+c*.86,a,0,1.25),pcl(new T.SphereGeometry(.042,12,8),'#fff',1,lx+s*.80,1.06,Z+c*.80));Q.push(pcl(new T.TorusGeometry(.10,.020,8,20),'#fff',1,lx+Math.sin(a+.785)*1.05,1.24,Z+Math.cos(a+.785)*1.05,a+.785))}
+put1(Q,M)}
+founL.position.set(0,10.2,-69);founL.color.set('#ffcf96');
+/* 湖面常亮的小燈（裝飾） */
+const lakeL=new T.PointLight('#ffc46b',0,30,1.6);lakeL.position.set(LAKE.x,3,LAKE.z);sc.add(lakeL);
+

@@ -1,0 +1,761 @@
+0|Abriendo…
+1|La isla de Iglesia AI
+2|Abrir de otra manera
+3|La isla todavía no se ha abierto.
+4|Sigue sin abrirse. Revisa la conexión y vuelve a cargar la página.
+5|La catedral sobre el jardín al amanecer, con montañas a ambos lados
+6|La catedral sobre el jardín de día, con montañas a ambos lados
+7|La catedral sobre el jardín al atardecer, con montañas a ambos lados
+8|La catedral sobre el jardín de noche, con montañas a ambos lados
+9|Catedral
+10|Mide 155 metros de alto y tiene doce vidrieras a los lados. Puedes sentarte un rato o encender una vela.
+11|Sentarse en silencio, encender una vela
+12|Lago de Oración
+13|En el muro de piedra junto al lago cuelgan las oraciones de todos. Cada una enciende una lámpara sobre el agua.
+14|Escribir una oración, orar por otros
+15|Biblioteca Bíblica
+16|Los 66 libros de la Biblia están en los estantes, para leer y para buscar.
+17|Abrir la Biblia completa
+18|Fogata de Testimonios
+19|Siéntate junto a las brasas, lee los testimonios de otros o comparte el tuyo.
+20|Leer testimonios, compartir el tuyo
+21|Jardín de Quietud
+22|Tres breves reflexiones te esperan entre las rosas.
+23|Leer una breve reflexión
+24|Árbol de la Vida
+25|El árbol en medio del huerto. De aquí salen cuatro ríos.
+26|Ver dónde nacen los cuatro ríos
+27|Arca de Noé
+28|Descansa en la bahía del sureste. Sube por la pasarela, entra en la bodega y llega hasta la cubierta.
+29|Entrar en el arca, subir a cubierta
+30|Monte de los Diez Mandamientos
+31|Detrás de la catedral, a la derecha. Los escalones de piedra llevan hasta las tablas, en la cima.
+32|Subir hasta las tablas
+33|Cruce del Mar Rojo
+34|Levanta la vara de Moisés en la orilla sur y el mar se abre: podrás cruzar por el fondo hasta el otro lado.
+35|Levantar la vara, cruzar por el fondo
+36|Tabernáculo y arca
+37|Un tabernáculo con las medidas del Éxodo. Enciende el candelero y camina hasta el arca del pacto.
+38|Encender el candelero, llegar ante el arca
+39|Torre de Babel
+40|Sigue la rampa hasta la cima, a 66 metros de altura, y pon ladrillos con tus propias manos.
+41|Subir a la cima, poner un ladrillo
+42|Jardines Colgantes
+43|Sube cinco terrazas, abre la compuerta y los jardines florecen.
+44|Abrir la compuerta, verlos florecer
+45|{0} s
+46|{0} min {1} s
+47|{0} min
+48|Norte
+49|Noreste
+50|Este
+51|Sureste
+52|Sur
+53|Suroeste
+54|Oeste
+55|Noroeste
+56|{0}, en la isla
+57|Empezar aquí
+61|{0} m
+62|La catedral
+63|Personajes bíblicos
+64|Muro de Oración
+65|Doce vidrieras
+66|Detener el carrusel
+67|Reanudar el carrusel
+68|Versículo de hoy
+69|A pie, {0}
+70|A {0} m de la entrada
+71|El sitio web tiene un nuevo aspecto
+72|La página de inicio va ahora del carrusel a las noticias, las oraciones, los lugares y las vidrieras. La visita a la isla incluye un mapa del mundo con banderas que gira del amanecer a la noche, y puedes ver una por una las estatuas de la catedral. El Muro de Oración, la Biblia y las doce vidrieras tienen cada uno su propia página.
+73|Ver la isla
+74|Iglesia en línea ahora se llama Iglesia AI
+75|Ha cambiado el nombre. La isla, el Muro de Oración y las oraciones que escribiste siguen donde estaban. A partir de ahora se entra a la isla desde este sitio web.
+76|Entrar en la iglesia
+77|Un mar de bronce en la plaza y una columna de nube y de fuego sobre el tabernáculo
+78|Doce bueyes de bronce cargan el mar de bronce descrito en 1 Reyes 7. De día hay una columna de nube sobre el tabernáculo y de noche una columna de fuego, como en Éxodo 13.
+79|Empezar en la catedral
+80|Las doce vidrieras, pintadas de nuevo
+81|De la creación a Pentecostés, se han vuelto a pintar las figuras, los pliegues y los plomos de las doce vidrieras. Cuando entra el sol, los colores del vidrio caen sobre el suelo.
+82|Ver las doce vidrieras
+83|Ocho estatuas de mármol en la nave de la catedral
+84|Pedro, Pablo, Moisés, David, Isaías, Elías, Juan y Andrés. Acércate para leer las palabras del pedestal.
+85|Conocer a los ocho personajes
+86|Diez escenas bíblicas en las puertas de bronce
+87|La puerta principal de la catedral ahora es de bronce, con diez relieves. Se abre sola cuando te acercas.
+88|Todos los animales de la isla, hechos de nuevo
+89|Leones, elefantes, jirafas, camellos, ovejas y palomas tienen nuevo pelaje y nuevos andares. En un rincón del jardín el lobo está junto al cordero, como en Isaías 11.
+90|Empezar en el Árbol de la Vida
+91|Música, un recorrido y una cámara
+92|Cada lugar tiene su propia música. Pulsa J para recorrer doce paradas en el orden de la Biblia y F para hacer fotos.
+93|Ver los controles
+94|Cielo, plantas y luz renovados
+95|Las nubes, la hierba, los árboles, el agua y las montañas lejanas se han rehecho, y el día pasa ahora por el amanecer, el día, el atardecer y la noche.
+96|Ver el mapa del mundo
+97|Abren el Mar Rojo, el tabernáculo, la Torre de Babel y los Jardines Colgantes
+98|Levanta la vara de Moisés y el mar se abre. El tabernáculo sigue las medidas del Éxodo. Puedes subir hasta la cima de la Torre de Babel, y los Jardines Colgantes florecen cuando abres la compuerta.
+99|Ver los lugares
+100|Abre la Biblioteca Bíblica
+101|Los 66 libros están en los estantes, para leer y para buscar.
+102|Biblia
+103|El Edén y el Arca de Noé aparecen en la isla
+104|Alrededor de la iglesia hay ahora un gran jardín del que salen cuatro ríos, y el arca descansa en la bahía del sureste.
+105|Abre la Iglesia en línea
+106|Una iglesia, un muro de oración, una fogata y un jardín. Aquel día todavía se llamaba Iglesia en línea.
+107|Ir al Muro de Oración
+108|Los que oyeron la noticia de noche
+109|La noticia del nacimiento de Jesús llegó primero a unos pastores que velaban en el campo. No se habían preparado ni habían dejado su trabajo. La luz los encontró en su turno.
+110|Quizá hoy tú también velas por algo: una persona enferma, un trabajo, una espera sin respuesta. La buena noticia no te pide que resuelvas antes la noche.
+111|Para pensar: ¿por qué velas en este momento?
+112|Primero ven, después suelta
+113|Lo primero que Jesús dice a los cansados y cargados es «Venid a mí». No les pide que se pongan en orden antes, ni que expliquen de dónde viene la carga.
+114|Muchas veces queremos soltar la carga antes de atrevernos a ir. El orden es al revés: primero ir, y poco a poco se puede soltar.
+115|Para pensar: ¿de qué dices siempre «oraré cuando esté mejor»?
+116|Sostenerlo un rato por otro
+117|Llevar las cargas los unos de los otros no significa resolver el problema del otro. A veces es solo recordar su nombre y sostenerlo un momento en oración.
+118|Detrás de cada lámpara del lago hay una persona. No hacen falta grandes palabras. «Estoy orando por ti» ya es compañía.
+119|Para pensar: ¿por quién podrías detenerte hoy un minuto?
+120|Reflexión
+121|Del cielo a la catedral
+122|La cámara desciende sobre la isla, cruza el jardín, pasa junto al mar de bronce de la plaza, entra por las puertas de bronce y al final mira hacia la cúpula.
+123|El Mar Rojo se abre
+124|El agua se alza como un muro a cada lado y el pueblo pasa por tierra seca.
+125|Empezar en la orilla del Mar Rojo
+126|El Arca de Noé en la orilla
+127|La bahía al atardecer, con un arcoíris sobre el arca.
+128|Empezar en el Arca de Noé
+129|El Lago de Oración de noche
+130|Las lámparas flotan en el lago. Escribe una oración en el muro y habrá una más.
+131|Empezar en el Lago de Oración
+132|Vídeos
+133|Una paloma, el sol y la luna, el mar y los animales
+134|La creación
+135|El Árbol de la Vida cargado de fruto
+136|El arca, el arcoíris y Noé ante el altar
+137|El arca y el arcoíris
+138|Abraham bajo las estrellas
+139|Abraham cuenta las estrellas
+140|Moisés con las dos tablas
+141|Los Diez Mandamientos
+142|David toca el arpa entre sus ovejas
+143|David
+144|El pesebre de Belén
+145|Belén
+146|Cinco panes y dos peces
+147|Un pastor con una oveja sobre los hombros
+148|El buen pastor
+149|La cruz
+150|Jesús resucitado y el sepulcro vacío
+151|La resurrección
+152|Pentecostés, con llamas sobre los discípulos
+153|Pentecostés
+154|Antiguo Testamento
+155|Nuevo Testamento
+156|Amanecer
+157|Día
+158|Atardecer
+159|Noche
+160|La isla entera vista desde el aire
+161|{0} (ahora)
+162|Pedro
+163|El pescador que recibió las llaves
+164|Se llamaba Simón y pescaba en el mar de Galilea. Jesús lo llamó Cefas, que quiere decir Pedro.
+166|Un pescador que echa la red
+168|Camina sobre el agua
+170|«Tú eres el Cristo»
+172|Antes de que cante el gallo
+174|Apacienta mis ovejas
+175|Pablo
+176|De perseguir a la iglesia a anunciar el evangelio
+177|Antes se llamaba Saulo. Encontró a Jesús en el camino a Damasco y desde entonces recorrió muchas tierras. Muchas cartas del Nuevo Testamento son suyas.
+179|Persigue a la iglesia
+181|El camino a Damasco
+183|Enviado lejos
+185|Cartas desde la prisión
+187|La carrera acabada
+188|Moisés
+189|Sacó a Israel de Egipto
+190|Creció en la corte de Egipto. A los ochenta años se presentó ante Faraón y guio al pueblo a través del Mar Rojo.
+192|El niño en la arquilla de juncos
+194|La zarza ardiente
+197|Recibe las tablas
+199|Ve de lejos la tierra prometida
+200|El joven pastor que llegó a ser rey
+201|El hijo menor de Isaí. Tocaba el arpa y escribió muchos salmos. Siendo rey pecó gravemente y se arrepintió con dolor.
+203|El muchacho de las ovejas
+205|Ungido
+206|Frente a Goliat
+208|Rey de Israel
+210|El rey que escribía cantos
+211|Isaías
+212|El profeta que vio el trono
+213|Fue profeta en Judá durante cuatro reinados. Reprendió el pecado del pueblo y anunció a uno que se llamaría Emanuel.
+215|Ve un trono alto
+217|El carbón encendido
+219|«Envíame a mí»
+221|La señal de Emanuel
+223|«Consolad a mi pueblo»
+224|Elías
+225|Encontró a Dios en un silbo apacible
+226|Profeta en tiempos del rey Acab. Pidió fuego del cielo en el monte Carmelo, y también se sentó bajo un enebro sin ganas de vivir.
+228|Los cuervos le traen pan y carne
+229|Fuego del cielo
+231|Un silbo apacible
+233|Su manto sobre Eliseo
+235|Sube en un torbellino
+236|Juan
+237|Escribió «Dios es amor»
+238|Hijo de Zebedeo. Según la tradición de la iglesia, es «el discípulo al que Jesús amaba» del Evangelio de Juan.
+240|Remienda redes en la barca
+242|Junto al pecho de Jesús
+244|Recibe a una madre
+246|Llega primero al sepulcro
+248|La isla de Patmos
+249|Andrés
+250|Siempre llevaba a alguien a Jesús
+251|Hermano de Pedro. Trajo a su hermano, encontró al muchacho de los panes y los peces, y llevó a Jesús la petición de unos griegos que querían verlo.
+253|Sigue a Jesús
+255|Encuentra a su hermano Simón
+256|Deja al instante las redes
+258|El muchacho de los cinco panes
+260|Se lo dice a Jesús
+261|Estatua de mármol de {0}
+262|Caminando hacia el lago…
+263|No se ha colgado. Este enlace todavía no te permite escribir. Tu texto sigue aquí; puedes copiarlo.
+264|Este enlace todavía no te permite escribir.
+265|El muro está lleno y por ahora no se puede añadir nada.
+266|No se ha enviado. Inténtalo de nuevo en un momento.
+267|Inicia sesión en Claude para escribir en el muro.
+268|un enlace
+269|una dirección de correo
+270|un número de teléfono
+271|un número de identidad
+272|Parece que el texto contiene {0}. Quítalo y vuelve a enviarlo.
+273|Pulsa otra vez para eliminar
+274|Responder
+275|Deja unas palabras de ánimo
+276|Responder a esta oración
+277|Eliminar
+278|Un hermano o una hermana
+279|Otros
+280|Respondida
+281|{0} persona ora por esto|{0} personas oran por esto
+282|Estás orando
+283|Oro por ti
+284|Marcar como en espera
+285|Marcar como respondida
+286|{0} lámpara en el lago|{0} lámparas en el lago
+287|Aquí todavía no hay nada.
+288|Sin nombre
+289|Escribir una oración
+290|Una lámpara en el agua por cada oración
+291|{0} lámpara|{0} lámparas
+292|A la espera de la primera lámpara
+293|Inicia sesión para verlas
+294|Última: {0}
+295|Escribe una oración y se enciende
+296|Usa tu cuenta de Claude
+297|Ya está en el muro, y el lago tiene una lámpara más
+298|Aún no hay conexión con el muro. Espera un momento o comprueba que has iniciado sesión en Claude.
+299|Inicia sesión en Claude para leer aquí las oraciones de todos.
+300|Para ver este muro hay que iniciar sesión en Claude. Después vuelve a cargar la página y podrás leer las oraciones de todos.
+301|Puedes leer las oraciones del muro y orar por ellas en silencio. Este enlace todavía no te permite escribir.
+302|Todavía nadie ha escrito en el muro.
+303|Todavía nadie ha escrito en el muro. Puedes colgar la primera oración.
+304|Se ha perdido la conexión. Vuelve a cargar la página.
+307|{0}, versículo de hoy
+308|Versículo copiado
+309|No se pudo copiar. Selecciona el texto
+310|Abriendo la Biblia…
+311|No se ha cargado el texto de la Biblia. Revisa la conexión e inténtalo de nuevo.
+312|Salmo {0}
+313|Capítulo {0}
+314|«{1}» aparece en {0} versículos. Estos son los primeros 200
+315|«{1}» aparece en {0} versículo|«{1}» aparece en {0} versículos
+316|Sin resultados para «{0}»
+318|Texto bíblico: {0}.
+320|{0}, los 66 libros completos.
+321|Avanzar
+322|Ir a la izquierda
+323|Retroceder
+324|Ir a la derecha
+325|Correr, junto con una tecla de dirección
+326|Interactuar: abrir puertas, encender lámparas, tomar cosas, hablar
+327|Arrodillarse
+328|Abrir el mapa y elegir un lugar
+329|Recorrido: doce paradas en el orden de la Biblia
+330|Cambiar la hora: amanecer, día, atardecer, noche
+331|Hacer una foto
+332|Soltar el ratón y abrir el menú
+333|Ratón para mirar, W A S D para caminar
+334|Pulsa una tecla de tu teclado o toca una de estas.
+335|Iglesia AI
+336|Tomando la Biblia del estante…
+337|Jardines Colgantes de Babilonia
+338|¿Adónde vamos?
+339|Preparando la isla
+340|Preparando la luz
+341|Encendiendo las lámparas
+342|No queda espacio. Avisa a quien administra esta página.
+343|Por ahora solo puedes mirar. Pide a quien administra la página que te permita participar.
+344|Para escribir hay que iniciar sesión en Claude y estar en línea.
+345|Enviar
+346|Eliminar respuesta
+347|{0} lámpara junto al lago|{0} lámparas junto al lago
+348|Conectando…
+349|Una lámpara junto al lago y una vela en la catedral arden por ti
+350|El fuego ya arde y nadie ha hablado todavía. El primer testimonio aparecerá aquí.
+351|Testimonio compartido
+352|Quitar el sonido
+353|Poner el sonido
+354|Una cúpula de 155 metros, vidrieras y una vela por encender
+355|Encender una lámpara, orar, responder a otros
+356|Los 66 libros de la Biblia, para leer y buscar
+357|Escuchar las historias de otros
+358|Tres breves reflexiones
+359|El centro del Edén, donde nacen cuatro ríos
+360|En la bahía del sureste. Por la pasarela a la bodega y de ahí a la cubierta
+361|Detrás de la catedral, a la derecha. Sube los escalones hasta las tablas
+362|Levanta la vara de Moisés en la orilla sur y cruza por el fondo
+363|Un tabernáculo con las medidas del Éxodo. Enciende las lámparas y llega ante el arca
+364|Sube por la rampa hasta 66 metros de altura y pon ladrillos
+365|Sube cinco terrazas y abre la compuerta para que florezcan los jardines
+366|Ir
+367|Abrir
+368|La Ley
+369|Libros históricos
+370|Poesía y sabiduría
+371|Profetas mayores
+372|Profetas menores
+373|Evangelios y Hechos
+374|Cartas de Pablo
+375|Cartas generales y Apocalipsis
+380|No tendrás dioses ajenos delante de mí.
+381|No te harás imagen.
+382|No tomarás el nombre de Jehová tu Dios en vano.
+383|Acordarte has del día del reposo, para santificarlo.
+384|Honra a tu padre y a tu madre.
+385|No matarás.
+386|No cometerás adulterio.
+387|No hurtarás.
+388|No hablarás falso testimonio.
+389|No codiciarás.
+416|León
+417|Leona
+418|Leopardo
+419|Lobo
+420|Cabra
+421|Ciervo
+422|Buey
+423|Asno
+424|Camello
+425|Jirafa
+426|Elefante
+427|Conejo
+428|Acariciar: {0}
+429|Animal
+430|Pavo real
+431|Corderito
+432|Carnero
+433|Cabrito
+434|Cervatillo
+435|Ciervo macho
+436|Ternero
+437|Pollino
+438|Cría de jirafa
+439|Cría de elefante
+441|Oración
+442|Bajar la vara y dejar que vuelva el mar
+443|Levantar la vara de Moisés
+444|Tomar el pandero de María
+445|Encender el candelero de oro
+446|Ir hasta el velo
+447|Encender el candelero de oro y después ir hasta el velo
+448|Guardar silencio ante el arca
+449|Ladrillo
+450|Poner otra hilada de ladrillos
+451|Tomar un ladrillo y colocarlo
+452|Abrir la compuerta
+453|Leer el pedestal
+454|Mirar esta vidriera
+455|Mirar las diez escenas de las puertas de bronce
+456|Mirar arriba, el mosaico de la bóveda
+457|Leer la Biblia del altar
+458|Leer la señal de la puerta
+459|Tomar agua con las manos
+460|Mirar el mar de bronce
+461|Escuchar a Noé
+462|Recibir la bendición del sacerdote
+463|Escuchar al escriba
+464|Arrodillarse a su lado
+465|Escuchar al anciano
+466|Escucharla
+467|Escuchar al hombre mayor
+468|Escuchar a esta madre
+469|Escucharlo
+470|Escuchar al pastor
+471|Escuchar al capataz
+472|Becerro engordado
+473|Cordero
+474|Cabrito
+475|Dejar que el niño los guíe
+476|Tercera persona
+477|Primera persona
+478|Aquí no se puede usar la pantalla completa. Abre la página en su propia pestaña.
+479|Mirar esta lámpara de oración
+480|Abrir «{0}»
+481|Leer la Biblia
+482|Encender una vela y escribir una oración
+483|Sentarse junto al fuego
+484|Pasar un rato en silencio en el jardín
+485|Descansar bajo el árbol
+486|Mirar el mar desde la cubierta
+487|Sentarse un rato en la bodega
+488|Leer los Diez Mandamientos
+489|Sentarse a adorar
+490|Torre de Babel, faltan {0} m para la cima
+491|Escalones del monte, faltan {0} m para la cima
+492|, {0} persona más en la isla|, {0} personas más en la isla
+503|En el principio
+504|Llegar al Árbol de la Vida, en medio del jardín
+505|El diluvio y el arcoíris
+506|Subir a la cubierta del arca
+507|Babel
+508|Seguir la rampa hasta la cima de la torre
+509|A través del mar
+510|Levantar la vara y cruzar por el fondo del mar
+511|El pacto
+512|Subir los escalones hasta la cima del monte
+513|Dios con nosotros
+514|Entrar en el tabernáculo y llegar ante el arca
+515|La Palabra
+516|Abrir la Biblia en la biblioteca
+517|El exilio
+518|Subir a lo alto de los Jardines Colgantes
+519|Descanso
+520|Sentarse a reflexionar entre las rosas
+521|Brasas al amanecer
+522|Interceder
+523|Orar por una persona ante el Muro de Oración
+524|Adoración
+525|Entrar en la catedral, bajo la cúpula
+529|{0}. Paradas hasta ahora: {1}
+530|Las doce paradas están completas
+531|Próxima parada: {0}
+532|N|E|S|O
+533|{0}, {1} m
+534|Abrir el contenido
+535|{0}. Ya has estado aquí
+536|{0} de {1} paradas recorridas
+537|Doce paradas en el orden de la Biblia. Puedes hacerlas en cualquier orden; cada una queda anotada cuando llegas.
+538|Volver a la isla
+539|Volver
+540|unos {0}×{1}
+541|Automático
+542|El modo automático sigue el sol del lugar donde estás. Allí ahora es: {0}.
+544|Las puertas de la isla siguen abiertas. Vuelve a caminar cuando quieras.
+545|Empezar en la entrada del jardín
+546|Empezar en: {0}
+547|Arrastra para encuadrar, WASD para moverte, Q baja, E sube
+548|{0} archivo no se ha cargado y la vista puede estar incompleta|{0} archivos no se han cargado y la vista puede estar incompleta
+549|Este dispositivo no puede mostrar 3D
+550|Este dispositivo no puede mostrar la isla en 3D. Desde aquí puedes abrir todo el contenido.
+551|Abrir la lista de lugares
+552|La campana da las {0}:00
+553|Aún no hay conexión con las oraciones. Espera un momento o comprueba que has iniciado sesión.
+554|Inicia sesión en Claude para ver las oraciones junto al lago.
+555|Se ha perdido la conexión. Vuelve a cargar la página.
+556|Todavía no hay lámparas junto al lago. Puedes encender la primera.
+557|Automático ({0})
+558|Si estás en peligro o piensas en hacerte daño, por favor no te limites a dejar un mensaje aquí. Puedes llamar al {0}. En caso de emergencia, llama al {1}.
+559|Si estás en peligro o piensas en hacerte daño, por favor no te limites a dejar un mensaje aquí. Llama al número de emergencias de tu país o busca una línea de ayuda cercana en findahelpline.com.
+560|Emergencias
+561|Estos números son de {0}. Si estás en otro lugar, en findahelpline.com encontrarás líneas de ayuda cercanas.
+562|Llama al número de emergencias de tu país o busca una línea de ayuda cercana en findahelpline.com.
+563|dominio público
+564|derechos de autor vencidos
+565|La otra orilla del Mar Rojo
+566|Tierra seca en medio del mar
+567|Orilla del Mar Rojo
+568|El Lugar Santísimo
+569|El Lugar Santo
+570|El atrio del tabernáculo
+571|Cima de la Torre de Babel
+572|Lo alto de los jardines
+573|Cima del monte
+574|Dentro de la catedral
+575|La cubierta del arca
+576|Dentro del arca
+577|La pasarela
+578|Bajo el Árbol de la Vida
+579|El árbol de la ciencia
+580|La plaza de las columnas
+581|Entrada del jardín
+582|La avenida
+583|Ante la Biblioteca Bíblica
+584|Al pie del monte
+585|Fuera del tabernáculo
+586|Obras de la Torre de Babel
+587|La Vía Procesional de Babilonia
+588|La bahía del arca
+589|Edén
+590|Escalones del monte
+599|Natural
+600|Intenso
+601|Suave
+602|Foto antigua
+603|Blanco y negro
+604|Menú principal
+605|La isla
+606|Hacia la catedral
+607|Mapa del mundo
+608|Personajes
+609|Lo más destacado
+610|Cómo caminar
+611|Lugares
+612|Leer oraciones
+613|Escribir una oración
+614|Mis oraciones
+615|La Biblia completa
+616|Breves reflexiones
+617|Noticias
+618|Acerca de
+619|Idioma
+620|Mis oraciones
+621|Necesito hablar con alguien
+622|Menú
+623|Volver arriba
+624|Carrusel
+625|Carrusel, se desplaza hacia los lados
+626|Iglesia AI, una iglesia en la que puedes entrar
+627|Ver más
+628|Cuatro estatuas de mármol: Pablo, Pedro, David y Elías
+629|Ocho estatuas en la nave de la catedral
+630|El arca del pacto en el tabernáculo, con dos querubines frente a frente y las alas extendidas
+631|El arca, hecha con las medidas del Éxodo, dentro del tabernáculo
+632|El mar se alza como un muro a cada lado y el pueblo camina por tierra seca
+633|Levanta la vara de Moisés y cruza el mar por el fondo
+634|El Arca de Noé en la orilla al atardecer
+635|Sube al Arca de Noé, recorre la bodega y sal a la cubierta
+636|Estatua de Moisés con las tablas y el monte detrás
+637|Sube los escalones de piedra hasta las dos tablas de la cima
+638|El Muro de Oración junto al lago de noche, con lámparas sobre el agua
+639|Escribe una oración y el lago tendrá una lámpara más
+640|La luz del sol a través de las vidrieras de la catedral
+641|Doce vidrieras, del Génesis a los Hechos
+642|Imagen anterior
+643|Imagen siguiente
+644|Todas las noticias
+645|Ir al Muro de Oración
+646|Filtrar oraciones
+647|Recientes
+648|En espera
+649|Abrir el mapa del mundo
+650|Lugar
+651|Versículo
+652|Qué puedes hacer
+653|Desde la entrada
+654|A pie
+655|Dirección
+656|Distancia en línea recta desde la entrada del jardín. El tiempo a pie usa la velocidad de caminar de la isla.
+657|Vidrieras
+658|Ver las doce vidrieras
+659|Ir a la Biblia
+660|Partes de la visita a la isla
+661|Un jardín, un arca, un monte y un mar abierto, todo en una misma isla
+662|Reproducir el vídeo: del cielo a la catedral
+663|Estatua de Moisés con las tablas y la vara
+664|Del cielo hasta el interior de la catedral
+665|La isla desde el aire: la catedral en medio del jardín y el monte detrás
+666|Desplázate hacia abajo para bajar del cielo al jardín y seguir el camino hasta la catedral.
+667|El jardín
+668|El camino empieza aquí. Hay flores a los lados y ovejas pastando. Acércate a las personas del camino y te dirán unas palabras.
+669|En el muro de piedra cubierto de hiedra, a tu izquierda, cuelgan las oraciones de todos. Lo que escribes en este sitio web también se cuelga allí.
+670|El mar de bronce
+671|Doce bueyes de bronce cargan el mar de bronce descrito en 1 Reyes 7. El agua cae de su borde en forma de lirio y puedes tomarla con las manos.
+672|Las puertas de bronce
+673|En las puertas hay diez escenas bíblicas en relieve. Se abren solas cuando te acercas.
+674|Doce vidrieras recorren los dos lados. De día el sol deja sus colores en el suelo.
+675|La cúpula
+676|La catedral mide 155 metros, y esto es lo que se ve al mirar hacia arriba. Quédate cuanto quieras y, si te apetece, enciende una vela.
+677|Elige una bandera para ver un lugar y gira el disco para cambiar la hora
+678|Hora del día
+679|En la catedral hay ocho estatuas. Acércate para leer las palabras del pedestal
+680|Elegir un personaje
+681|Ver las estatuas en la catedral
+682|Donde la Escritura da medidas, las seguimos. Lo demás es imaginado
+683|Las tablas de la ley
+684|Sube los escalones hasta una cima de 180 metros
+685|El arca del pacto
+686|Dos codos y medio de largo, codo y medio de ancho y codo y medio de alto
+687|El candelero de oro
+688|Entra en el Lugar Santo, enciende las siete lámparas y llega hasta el velo
+689|Los 66 libros están en la biblioteca, para leer y buscar
+690|Lámparas de oración
+691|Cada oración en el muro suma una lámpara al lago
+692|Prueba las teclas de tu teclado
+693|En un ordenador
+694|Para recorrer la isla hace falta un ordenador con teclado y ratón. Se ha probado en Chrome de escritorio; los demás navegadores aún no se han probado uno por uno.
+695|La primera visita
+696|Primero se descargan unos 55 MB de escenario y verás el progreso. Se recomiendan auriculares.
+697|En el teléfono
+698|La isla aún no está lista para teléfonos. Las vidrieras, el Muro de Oración y la Biblia de este sitio web sí funcionan en el teléfono.
+699|Las puertas de bronce de la catedral abiertas, con una alfombra roja hacia el altar
+700|La puerta está abierta
+701|Están a ambos lados de la catedral, del Génesis a los Hechos. Elige una para verla en grande
+702|Vidriera anterior
+703|Vidriera siguiente
+704|Doce vidrieras, se desplazan hacia los lados
+705|El Muro de Oración de noche, con la luz de las velas en el lago
+706|Este muro está junto al lago de la isla. Lo que escribes aquí también se cuelga allí, y el lago tiene una lámpara más
+707|¿Por qué te gustaría que oráramos?
+708|Escribe una necesidad, un agradecimiento o algo que no te atreves a decir en voz alta
+709|Nombre (opcional)
+710|Tema
+711|Salud
+712|Familia
+713|Trabajo y estudios
+714|Fe
+715|Gratitud
+716|Colgar en el muro
+717|Esto es como un muro de los deseos: nadie lo modera. Lo que escribes se cuelga al momento y puede leerlo cualquiera que abra esta página. Solo tú puedes eliminarlo. No escribas el nombre completo ni los datos médicos de otras personas. Aun sin nombre, la hora puede delatar a alguien.
+718|Todas las oraciones
+719|La misma Biblia que hay en la biblioteca de la isla
+720|Leer el capítulo
+721|Otro versículo
+722|Copiar versículo
+723|Buscar un versículo o capítulo
+724|Libro
+725|Capítulo
+726|Capítulo anterior
+727|Capítulo siguiente
+728|Lo que ha cambiado en la isla y en este sitio web
+729|Qué clase de iglesia es esta
+730|Qué ha hecho aquí la IA
+731|La IA ayudó a crear los escenarios, la música, el sitio web, las reflexiones y las traducciones. La Escritura se cita tal como aparece en una versión publicada en cada idioma, sin reescribirla. En el Muro de Oración no hay respuestas automáticas.
+732|Reuniones y participación
+733|No hay cultos con hora fija ni membresía. Entra cuando quieras y quédate el tiempo que quieras.
+734|De dónde vienen los escenarios
+735|Cuando la Escritura da medidas para el tabernáculo, el arca del pacto y el arca de Noé, las seguimos, contando un codo como 45,7 cm. Lo que la Escritura no detalla es imaginado.
+736|Las estatuas también son imaginadas. Las llaves de Pedro, la espada de Pablo y la cruz diagonal de Andrés vienen de la larga tradición del arte cristiano.
+737|Materiales
+738|Los árboles, las rocas y la piedra escaneados son de Poly Haven (CC0); los cuerpos de las figuras, de MakeHuman (CC0); el motor 3D es three.js (MIT). La lista completa está en «Acerca de», en el menú de la isla.
+739|Cuando necesitas ayuda
+740|Leer la Biblia
+741|Escenarios, música y sitio web creados con ayuda de la IA.
+742|Cerrar
+743|Ver en el mapa
+744|Esta reflexión la redactó la IA.
+745|Leer este pasaje
+746|Vidriera ampliada
+747|Ver esta vidriera en la catedral
+748|La isla necesita un ordenador
+749|La isla en 3D necesita teclado y ratón, y la versión para teléfonos aún no está lista. Aquí puedes ver las vidrieras, leer la Biblia y escribir una oración, y después abrir el mismo enlace en un ordenador.
+750|Quedarme en el sitio web
+751|Entrar de todos modos
+752|Si estás en peligro o piensas en hacerte daño, por favor llama ahora. Si no contestan, prueba con el siguiente número.
+753|Una iglesia en la que puedes entrar. Un jardín, un arca, un monte y un mar abierto, todo en una misma isla.
+754|La isla en 3D de Iglesia AI. Camina con las flechas o abre todo desde la lista de lugares.
+755|Entrar
+756|Volver a donde estaba
+757|Mapa
+758|Recorrido
+759|Ajustes
+760|Volver al sitio web
+761|Se recomiendan auriculares. Ratón para mirar, WASD para caminar, Shift para correr, E para interactuar, Esc para el menú.
+762|Caminar
+763|Correr
+764|Interactuar
+765|Cambiar la hora
+766|Pulsa cualquier tecla para saltar
+767|Pantalla completa
+768|Del principio a la eternidad
+769|Idioma de la isla y del sitio web
+770|Pantalla
+771|Calidad
+772|Alta
+773|Media
+774|Baja
+775|Resolución
+776|Campo de visión
+777|Balanceo de cámara al caminar
+778|Controles
+779|Sensibilidad del ratón
+780|Invertir arriba y abajo
+781|Vista
+782|También funciona un mando: palanca izquierda para caminar, derecha para mirar, A para interactuar, B para volver, Start para el menú.
+783|Sonido
+784|Volumen general
+785|Música
+786|Ambiente y pasos
+787|Silencio
+788|Una iglesia en una isla, abierta a cualquier hora. El Muro de Oración es como un muro de los deseos: nadie lo modera y lo que escribes se cuelga al momento. No hay cultos con hora fija ni se recogen datos personales.
+789|Los lugares se construyeron a partir de las descripciones de la Biblia. Lo que la Escritura no describe es imaginado.
+790|Árboles, rocas, piedra y suelo escaneados: Poly Haven, CC0
+791|Cuerpos y piel de las figuras: MakeHuman, CC0. La ropa se cortó y se colocó con simulación de tela para esta isla
+792|Muestras de orquesta y órgano: Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+793|Grabaciones de agua, olas, aves e insectos, fuego y pasos: Kenney y OpenGameArt, CC0
+794|Motor 3D: three.js, licencia MIT
+795|Tipografías de Google Fonts, licencia SIL OFL
+796|Cómo se hizo
+797|La IA ayudó a crear los escenarios, la música, las reflexiones y las traducciones. La pieza de órgano de la catedral es la melodía de himno «Old Hundredth», de 1551, de dominio público
+798|Brillo
+799|Hacer foto
+800|Salir
+801|La foto de la isla que acabas de hacer
+802|Haz clic derecho en la imagen para guardarla.
+803|Seguir haciendo fotos
+804|Cerrar
+805|Encender esta lámpara
+806|Texto bíblico: Reina-Valera 1909, dominio público, los 66 libros completos.
+807|Aquí no hay cultos con hora fija. Siéntate cuando quieras y sigue estos pasos para diez minutos de adoración en silencio.
+808|Silencio
+809|Deja lo que estás haciendo y respira despacio. Di en tu corazón: «Señor, aquí estoy».
+810|Meditación
+811|Léelo otra vez. ¿Qué palabra se queda contigo? ¿Qué parte de tu día toca?
+812|Responde con tus propias palabras; no tienen que ser bonitas. Ora también por una de las lámparas del lago.
+813|Tocar la campana
+814|Ver las lámparas de oración
+815|Título del testimonio
+816|Tu historia
+817|Compartir junto al fuego
+818|Cualquiera puede compartir. Una vez publicado, solo tú puedes eliminarlo.
+819|Estas tres reflexiones las redactó la IA.
+820|Dos árboles en medio del jardín
+821|El que da fruto dorado es el Árbol de la Vida, y el manantial brota a su pie. El del noreste, con fruto rojo, es el árbol de la ciencia del bien y del mal.
+822|El lobo y el cordero
+823|En la hierba, al oeste del Árbol de la Vida, el león, el becerro, el lobo y el cordero descansan juntos. Acércate y un niño los guiará dando una vuelta.
+824|Cuatro ríos
+825|Pisón, Gihón, Hidekel y Éufrates. Sigue cualquiera de ellos y llegarás al mar. Son poco profundos y se pueden cruzar a pie.
+826|Una pausa
+827|La historia de la Biblia comienza en un huerto donde las personas podían caminar con Dios sin temor. ¿Qué camino te gustaría recorrer hoy con Dios?
+828|Texto bíblico: Reina-Valera 1909.
+829|Un barco sin timón
+830|La Biblia da el largo, el ancho y el alto del arca, la puerta y la ventana, pero no menciona timón ni velas. Quienes iban a bordo podían cuidar la vida que había dentro. El rumbo quedaba en manos de Dios.
+831|Esperar a que baje el agua
+832|Cuando dejó de llover, Noé aún esperó mucho antes de pisar tierra seca. ¿Hay algo que estés esperando que se retire poco a poco?
+833|Texto bíblico: Reina-Valera 1909. La reflexión la redactó la IA.
+834|El texto de las tablas está abreviado. Las iglesias dividen los Diez Mandamientos de formas algo distintas; aquí se sigue la numeración que usa la mayoría de las iglesias protestantes.
+835|Ve a la roca de la orilla sur y levanta la vara de Moisés. Cuando el mar se haya abierto del todo, baja al fondo y camina hasta el islote de enfrente. En los muros de agua hay peces; fíjate en el grande, a la derecha.
+836|El pueblo no esperó a que el agua se retirara para ponerse en marcha. Solo al entrar supo que el mar se mantendría en pie a los dos lados. ¿Tienes delante un mar que todavía no se ha abierto?
+837|Las medidas
+838|Un codo se cuenta como 45,7 cm. El atrio mide cien codos de largo y cincuenta de ancho; el tabernáculo, diez de alto; y el arca, dos y medio de largo, uno y medio de ancho y uno y medio de alto. La forma de las cubiertas y de las basas de bronce y plata es una suposición donde la Escritura no da detalles.
+839|Cómo se reconstruyó el arca
+840|Según Éxodo 25 y 37: un cofre de 114 cm de largo, 69 de ancho y 69 de alto, cubierto de oro por dentro y por fuera, con una cornisa de oro alrededor, cuatro anillos de oro en sus cuatro esquinas y dos varas cubiertas de oro que pasan por ellos. El propiciatorio es tan largo y ancho como el cofre. Dos querubines, en los extremos y cara a cara, lo cubren con las alas extendidas. Los adornos de palmas, flores y granadas, el rostro, la ropa y la postura de rodillas de los querubines, el grosor del propiciatorio y el largo de las varas no están en la Escritura y son una suposición.
+841|Entra por la cortina del lado este, pasa junto al altar y la fuente y llega al Lugar Santo. Enciende el candelero de oro y después acércate al velo.
+842|Texto bíblico: Reina-Valera 1909. La explicación la redactó la IA.
+843|La rampa empieza en el lado este y llega a la cima tras seis vueltas. Toma un ladrillo junto al hueco y ve poniendo hilada tras hilada. Mira lo que pasa en la quinta.
+844|Tenían miedo de ser dispersados y por eso quisieron levantar una torre que los mantuviera unidos. ¿Qué es lo que más temes perder? ¿Con qué intentas retenerlo?
+845|La Escritura no dice la altura ni el aspecto de la torre; su forma es imaginada. Texto bíblico: Reina-Valera 1909. La reflexión la redactó la IA.
+846|¿Aparecen los Jardines Colgantes en la Biblia?
+847|No. Los conocemos por escritores griegos y romanos antiguos, y todavía no se han encontrado restos seguros. Lo que sí cuenta la Biblia es a Nabucodonosor en lo alto de su palacio, jactándose de la gran Babilonia que había construido.
+848|Cruza la puerta azul, sube por la escalera central hasta la terraza más alta y gira la compuerta junto al estanque. El agua baja de nivel en nivel y las flores se abren con ella.
+849|El aspecto de los jardines es imaginado. Texto bíblico: Reina-Valera 1909. La reflexión la redactó la IA.
+851|El sitio web y la isla ya hablan 14 idiomas
+852|El idioma sigue el de tu navegador y también puedes elegirlo con el globo de arriba a la derecha. Las palabras grabadas en la isla, los rótulos de las vidrieras y la Biblia completa cambian a una versión publicada en ese idioma.
+853|Ver las versiones de la Biblia
+854|El cielo de la isla sigue tu sol
+855|El amanecer, el día, el atardecer y la noche siguen tu zona horaria, y el carrusel, el mapa del mundo y la isla comparten la misma hora. Si quieres quedarte en un momento del día, elígelo en «Ajustes», en el menú de la isla.
+856|Versiones de la Biblia que se usan aquí
+857|Buscar un versículo o capítulo, por ejemplo: pastor, Juan 3:16
+858|Por ejemplo: pastor, Juan 3:16

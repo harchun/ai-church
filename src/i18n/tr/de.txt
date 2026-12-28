@@ -1,0 +1,761 @@
+0|Wird geöffnet …
+1|Die Insel von AI Kirche
+2|Anders öffnen
+3|Die Insel ist noch nicht geöffnet.
+4|Sie öffnet sich noch immer nicht. Prüfe deine Verbindung und lade die Seite neu.
+5|Die Kathedrale über dem Garten in der Morgendämmerung, hohe Berge zu beiden Seiten
+6|Die Kathedrale über dem Garten am Tag, hohe Berge zu beiden Seiten
+7|Die Kathedrale über dem Garten in der Abenddämmerung, hohe Berge zu beiden Seiten
+8|Die Kathedrale über dem Garten bei Nacht, hohe Berge zu beiden Seiten
+9|Kathedrale
+10|155 Meter hoch, mit zwölf Buntglasfenstern an den Seiten. Setz dich eine Weile hin oder zünde eine Kerze an.
+11|Still sitzen, eine Kerze anzünden
+12|Gebetssee
+13|An der Steinmauer am Seeufer hängen die Gebete aller. Für jedes Gebet leuchtet ein Licht auf dem Wasser.
+14|Ein Gebet schreiben, für andere beten
+15|Bibelbibliothek
+16|Alle 66 Bücher der Bibel stehen im Regal, zum Lesen und zum Durchsuchen.
+17|Die ganze Bibel öffnen
+18|Feuer der Zeugnisse
+19|Setz dich an die Glut, lies, was andere erlebt haben, oder erzähle selbst.
+20|Zeugnisse lesen, selbst erzählen
+21|Garten der Stille
+22|Zwischen den Rosen warten drei kurze Andachten.
+23|Eine kurze Andacht lesen
+24|Baum des Lebens
+25|Der Baum mitten im Garten. Vier Ströme gehen von hier aus.
+26|Sehen, wo die vier Ströme entspringen
+27|Arche Noah
+28|Sie liegt in der südöstlichen Bucht. Über die Rampe geht es in den Laderaum und bis hinauf aufs Deck.
+29|Durch die Arche gehen, aufs Deck steigen
+30|Berg der Zehn Gebote
+31|Rechts hinter der Kathedrale. Steinstufen führen bis zu den Tafeln auf dem Gipfel.
+32|Zu den Tafeln hinaufsteigen
+33|Durch das Rote Meer
+34|Hebe am Südufer den Stab des Mose, und das Meer teilt sich: Über den Meeresgrund kommst du ans andere Ufer.
+35|Den Stab heben, über den Meeresgrund gehen
+36|Stiftshütte und Lade
+37|Eine Stiftshütte nach den Maßen im 2. Buch Mose. Zünde den Leuchter an und geh bis vor die Bundeslade.
+38|Den Leuchter anzünden, vor die Lade treten
+39|Turm zu Babel
+40|Folge der Rampe bis zur Spitze in 66 Metern Höhe und setze selbst Ziegel.
+41|Zur Spitze steigen, einen Ziegel setzen
+42|Hängende Gärten
+43|Steig fünf Terrassen hinauf, öffne das Wassertor, und die Gärten erblühen.
+44|Das Wassertor öffnen, die Gärten blühen sehen
+45|{0} s
+46|{0} min {1} s
+47|{0} min
+48|Norden
+49|Nordosten
+50|Osten
+51|Südosten
+52|Süden
+53|Südwesten
+54|Westen
+55|Nordwesten
+56|{0} der Insel
+57|Hier beginnen
+61|{0} m
+62|Zur Kathedrale
+63|Gestalten der Bibel
+64|Gebetswand
+65|Zwölf Fenster
+66|Bildwechsel anhalten
+67|Bildwechsel fortsetzen
+68|Vers des Tages
+69|Zu Fuß {0}
+70|{0} m vom Eingang
+71|Die Website hat ein neues Gesicht
+72|Die Startseite führt jetzt vom Banner über Neuigkeiten und Gebete zu den Orten und Fenstern. Zur Insel gehört eine Weltkarte mit Fähnchen, die sich vom Morgengrauen bis in die Nacht drehen lässt, und die Statuen der Kathedrale sind einzeln zu sehen. Gebetswand, Bibel und die zwölf Fenster haben je eine eigene Seite.
+73|Die Insel ansehen
+74|Online-Kirche heißt jetzt AI Kirche
+75|Nur der Name ist neu. Die Insel, die Gebetswand und die Gebete, die du geschrieben hast, sind noch an ihrem Platz. Ab jetzt führt der Weg zur Insel über diese Website.
+76|Eintreten
+77|Ein ehernes Meer auf dem Platz, Wolken- und Feuersäule über der Stiftshütte
+78|Zwölf eherne Rinder tragen das eherne Meer aus 1. Könige 7. Am Tag steht eine Wolkensäule über der Stiftshütte, in der Nacht eine Feuersäule, wie in 2. Mose 13.
+79|An der Kathedrale beginnen
+80|Alle zwölf Buntglasfenster neu gemalt
+81|Von der Schöpfung bis Pfingsten: Figuren, Gewänder und Bleiruten der zwölf Fenster sind neu gezeichnet. Fällt am Tag die Sonne herein, liegen die Farben des Glases auf dem Boden.
+82|Die zwölf Fenster ansehen
+83|Acht Marmorstatuen im Kirchenschiff
+84|Petrus, Paulus, Mose, David, Jesaja, Elia, Johannes und Andreas. Geh näher heran, um die Worte auf dem Sockel zu lesen.
+85|Die acht Gestalten kennenlernen
+86|Zehn biblische Szenen auf den Bronzetüren
+87|Das Hauptportal der Kathedrale ist jetzt aus Bronze und trägt zehn Reliefs. Es öffnet sich von selbst, wenn du näher kommst.
+88|Alle Tiere der Insel neu geschaffen
+89|Löwen, Elefanten, Giraffen, Kamele, Schafe und Tauben haben ein neues Fell und einen neuen Gang. In einer Ecke des Gartens liegt der Wolf beim Lamm, wie in Jesaja 11.
+90|Am Baum des Lebens beginnen
+91|Musik, ein Rundgang und eine Kamera
+92|Jeder Ort hat seine eigene Musik. Mit J gehst du zwölf Stationen in der Reihenfolge der Bibel, mit F machst du Fotos.
+93|Steuerung ansehen
+94|Himmel, Pflanzen und Licht erneuert
+95|Wolken, Gras, Bäume, Wasser und ferne Berge sind neu, und der Tag hat jetzt Morgendämmerung, Tag, Abenddämmerung und Nacht.
+96|Die Weltkarte ansehen
+97|Rotes Meer, Stiftshütte, Turm zu Babel und Hängende Gärten sind offen
+98|Hebe den Stab des Mose, und das Meer teilt sich. Die Stiftshütte folgt den Maßen im 2. Buch Mose. Auf den Turm zu Babel kannst du bis zur Spitze steigen, und die Hängenden Gärten erblühen, sobald du das Wassertor öffnest.
+99|Die Orte ansehen
+100|Die Bibelbibliothek ist offen
+101|Alle 66 Bücher stehen im Regal, zum Lesen und zum Durchsuchen.
+102|Bibel
+103|Eden und die Arche Noah erscheinen auf der Insel
+104|Rund um die Kirche liegt jetzt ein großer Garten, aus dem vier Ströme fließen, und die Arche liegt in der südöstlichen Bucht.
+105|Die Online-Kirche ist offen
+106|Eine Kirche, eine Gebetswand, ein Feuer und ein Garten. An jenem Tag hieß sie noch Online-Kirche.
+107|Zur Gebetswand
+108|Die es in der Nacht erfuhren
+109|Die Nachricht von der Geburt Jesu kam zuerst zu Hirten, die nachts auf dem Feld wachten. Sie hatten sich nicht vorbereitet und ihre Arbeit nicht verlassen. Das Licht traf sie mitten in ihrer Wache.
+110|Vielleicht wachst auch du heute über etwas: einen Kranken, eine Arbeit, ein Warten ohne Antwort. Die gute Nachricht verlangt nicht, dass du erst mit der Nacht fertig wirst.
+111|Zum Nachdenken: Worüber wachst du gerade?
+112|Erst kommen, dann ablegen
+113|Das Erste, was Jesus den Mühseligen und Beladenen sagt, ist: „Kommet her zu mir.“ Sie sollen sich nicht vorher in Ordnung bringen und nicht erklären, woher die Last kommt.
+114|Oft wollen wir die Last erst loswerden, bevor wir uns trauen zu kommen. Es ist umgekehrt: Erst kommen, und nach und nach lässt sie sich ablegen.
+115|Zum Nachdenken: Wobei sagst du immer: „Ich bete, wenn es mir besser geht“?
+116|Eine Weile mittragen
+117|Einer des anderen Last zu tragen heißt nicht, sein Problem zu lösen. Manchmal heißt es nur, sich den Namen zu merken und ihn eine Weile im Gebet zu halten.
+118|Hinter jedem Licht auf dem See steht ein Mensch. Es braucht keine großen Worte. „Ich bete für dich“ ist schon Beistand.
+119|Zum Nachdenken: Für wen könntest du heute eine Minute innehalten?
+120|Andacht
+121|Vom Himmel bis in die Kathedrale
+122|Die Kamera sinkt über der Insel herab, zieht durch den Garten, am ehernen Meer auf dem Platz vorbei, durch die Bronzetüren und blickt am Ende hinauf in die Kuppel.
+123|Das Rote Meer teilt sich
+124|Das Wasser steht zu beiden Seiten wie eine Mauer, und das Volk geht trocken hindurch.
+125|Am Ufer des Roten Meeres beginnen
+126|Die Arche Noah am Ufer
+127|Die Bucht in der Abenddämmerung, über der Arche ein Regenbogen.
+128|An der Arche Noah beginnen
+129|Der Gebetssee bei Nacht
+130|Lichter schwimmen auf dem See. Schreibe ein Gebet an die Wand, und es wird eines mehr.
+131|Am Gebetssee beginnen
+132|Videos
+133|Eine Taube, Sonne und Mond, das Meer und die Tiere
+134|Die Schöpfung
+135|Der Baum des Lebens voller Früchte
+136|Die Arche, der Regenbogen und Noah am Altar
+137|Arche und Regenbogen
+138|Abraham unter dem Sternenhimmel
+139|Abraham zählt die Sterne
+140|Mose mit den zwei Tafeln
+141|Die Zehn Gebote
+142|David spielt Harfe bei seinen Schafen
+143|David
+144|Die Krippe in Bethlehem
+145|Bethlehem
+146|Fünf Brote und zwei Fische
+147|Ein Hirte mit einem Schaf auf den Schultern
+148|Der gute Hirte
+149|Das Kreuz
+150|Der auferstandene Jesus und das leere Grab
+151|Die Auferstehung
+152|Pfingsten, Flammen über den Jüngern
+153|Pfingsten
+154|Altes Testament
+155|Neues Testament
+156|Morgendämmerung
+157|Tag
+158|Abenddämmerung
+159|Nacht
+160|Die ganze Insel aus der Luft
+161|{0} (jetzt)
+162|Petrus
+163|Der Fischer, der die Schlüssel bekam
+164|Er hieß Simon und fischte am See Genezareth. Jesus nannte ihn Kephas, das heißt Petrus.
+166|Ein Fischer wirft sein Netz aus
+168|Er geht auf dem Wasser
+170|„Du bist Christus“
+172|Ehe der Hahn kräht
+174|Weide meine Schafe
+175|Paulus
+176|Vom Verfolger der Gemeinde zum Boten des Evangeliums
+177|Er hieß zuerst Saulus. Auf dem Weg nach Damaskus begegnete er Jesus und zog danach durch viele Länder. Viele Briefe im Neuen Testament stammen von ihm.
+179|Er verfolgt die Gemeinde
+181|Der Weg nach Damaskus
+183|In die Ferne gesandt
+185|Briefe aus dem Gefängnis
+187|Den Lauf vollendet
+188|Mose
+189|Er führte Israel aus Ägypten
+190|Er wuchs am Hof Ägyptens auf. Mit achtzig Jahren trat er vor den Pharao und führte das Volk durch das Rote Meer.
+192|Das Kind im Kästlein aus Rohr
+194|Der brennende Busch
+197|Er empfängt die Tafeln
+199|Er sieht das verheißene Land von fern
+200|Der Hirtenjunge, der König wurde
+201|Der jüngste Sohn Isais. Er spielte Harfe und schrieb viele Psalmen. Als König lud er schwere Schuld auf sich und bereute sie tief.
+203|Der Junge bei den Schafen
+205|Gesalbt
+206|Vor Goliath
+208|König über Israel
+210|Der König, der Lieder schrieb
+211|Jesaja
+212|Der Prophet, der den Thron sah
+213|Prophet in Juda unter vier Königen. Er nannte die Sünde des Volkes beim Namen und kündigte einen an, der Immanuel heißen werde.
+215|Er sieht einen hohen Thron
+217|Die glühende Kohle
+219|„Sende mich“
+221|Das Zeichen Immanuel
+223|„Tröstet mein Volk“
+224|Elia
+225|Er begegnete Gott in einem stillen, sanften Sausen
+226|Prophet zur Zeit des Königs Ahab. Er bat auf dem Karmel um Feuer vom Himmel und saß auch einmal unter einem Wacholder und wollte nicht mehr leben.
+228|Raben bringen ihm Brot und Fleisch
+229|Feuer vom Himmel
+231|Ein stilles, sanftes Sausen
+233|Sein Mantel über Elisa
+235|Er fährt im Wetter hinauf
+236|Johannes
+237|Er schrieb „Gott ist Liebe“
+238|Sohn des Zebedäus. Nach kirchlicher Überlieferung ist er „der Jünger, den Jesus lieb hatte“ im Johannesevangelium.
+240|Er flickt Netze im Boot
+242|An der Brust Jesu
+244|Eine Mutter wird ihm anvertraut
+246|Als Erster am Grab
+248|Die Insel Patmos
+249|Andreas
+250|Immer brachte er jemanden zu Jesus
+251|Bruder des Petrus. Er holte seinen Bruder, fand den Jungen mit den Broten und Fischen und brachte die Bitte der Griechen vor, die Jesus sehen wollten.
+253|Er folgt Jesus
+255|Er findet seinen Bruder Simon
+256|Er verlässt sofort die Netze
+258|Der Junge mit den fünf Broten
+260|Er sagt es Jesus
+261|Marmorstatue: {0}
+262|Auf dem Weg zum See …
+263|Nicht aufgehängt. Über diesen Link kann man noch nicht schreiben. Dein Text steht noch hier, du kannst ihn kopieren.
+264|Über diesen Link kann man noch nicht schreiben.
+265|Die Wand ist voll, im Moment lässt sich nichts hinzufügen.
+266|Nicht gesendet. Versuche es gleich noch einmal.
+267|Melde dich bei Claude an, um an die Wand zu schreiben.
+268|einen Link
+269|eine E-Mail-Adresse
+270|eine Telefonnummer
+271|eine Ausweisnummer
+272|Dein Text enthält offenbar {0}. Entferne das und sende ihn dann noch einmal.
+273|Noch einmal drücken, um zu löschen
+274|Antworten
+275|Schreibe ein ermutigendes Wort
+276|Auf dieses Gebet antworten
+277|Löschen
+278|Ein Bruder oder eine Schwester
+279|Sonstiges
+280|Erhört
+281|{0} Person betet dafür|{0} Personen beten dafür
+282|Du betest dafür
+283|Ich bete mit
+284|Als wartend markieren
+285|Als erhört markieren
+286|{0} Licht auf dem See|{0} Lichter auf dem See
+287|Hier ist noch nichts.
+288|Ohne Namen
+289|Ein Gebet schreiben
+290|Ein Licht auf dem Wasser für jedes Gebet
+291|{0} Licht|{0} Lichter
+292|Noch wartet das erste Licht
+293|Nach der Anmeldung sichtbar
+294|Zuletzt: {0}
+295|Schreibe ein Gebet, und es leuchtet
+296|Mit deinem Claude-Konto
+297|Es hängt an der Wand, und auf dem See leuchtet ein Licht mehr
+298|Noch keine Verbindung zur Wand. Warte einen Moment oder prüfe, ob du bei Claude angemeldet bist.
+299|Melde dich bei Claude an, um hier die Gebete aller zu lesen.
+300|Um diese Wand zu sehen, musst du bei Claude angemeldet sein. Melde dich an und lade die Seite neu, dann kannst du die Gebete aller lesen.
+301|Du kannst die Gebete an der Wand lesen und still mitbeten. Über diesen Link kann man noch nicht schreiben.
+302|Noch hat niemand an die Wand geschrieben.
+303|Noch hat niemand an die Wand geschrieben. Du kannst das erste Gebet aufhängen.
+304|Die Verbindung ist unterbrochen. Lade die Seite neu.
+307|{0}, Vers des Tages
+308|Vers kopiert
+309|Kopieren nicht möglich. Markiere den Text
+310|Die Bibel wird geöffnet …
+311|Der Bibeltext wurde nicht geladen. Prüfe deine Verbindung und versuche es noch einmal.
+312|Psalm {0}
+313|Kapitel {0}
+314|„{1}“ steht in {0} Versen. Hier sind die ersten 200
+315|„{1}“ steht in {0} Vers|„{1}“ steht in {0} Versen
+316|Nichts gefunden für „{0}“
+318|Bibeltext: {0}.
+320|{0}, alle 66 Bücher vollständig.
+321|Vorwärts gehen
+322|Nach links gehen
+323|Rückwärts gehen
+324|Nach rechts gehen
+325|Laufen, zusammen mit einer Richtungstaste
+326|Handeln: Türen öffnen, Lichter anzünden, Dinge nehmen, Leute ansprechen
+327|Niederknien
+328|Karte öffnen und einen Ort wählen
+329|Rundgang: zwölf Stationen in der Reihenfolge der Bibel
+330|Tageszeit wechseln: Morgendämmerung, Tag, Abenddämmerung, Nacht
+331|Ein Foto machen
+332|Maus freigeben und Menü öffnen
+333|Mit der Maus umsehen, mit W A S D gehen
+334|Drücke eine Taste auf deiner Tastatur oder tippe hier auf eine.
+335|AI Kirche
+336|Die Bibel wird aus dem Regal geholt …
+337|Hängende Gärten von Babylon
+338|Wohin geht es?
+339|Die Insel wird vorbereitet
+340|Das Licht wird vorbereitet
+341|Die Lampen werden angezündet
+342|Es ist kein Platz mehr. Bitte sage der Person Bescheid, die diese Seite verwaltet.
+343|Im Moment kannst du nur ansehen. Zum Schreiben brauchst du die Erlaubnis der Person, die diese Seite verwaltet.
+344|Zum Schreiben musst du bei Claude angemeldet und online sein.
+345|Senden
+346|Antwort löschen
+347|{0} Licht am See|{0} Lichter am See
+348|Verbindung wird aufgebaut …
+349|Ein Licht am See und eine Kerze in der Kathedrale brennen für dich
+350|Das Feuer brennt schon, und noch hat niemand erzählt. Das erste Zeugnis erscheint hier.
+351|Zeugnis geteilt
+352|Ton aus
+353|Ton an
+354|Eine 155 Meter hohe Kuppel, Buntglas und eine Kerze zum Anzünden
+355|Ein Licht anzünden, beten, anderen antworten
+356|Alle 66 Bücher der Bibel, durchsuchbar
+357|Hören, was andere erlebt haben
+358|Drei kurze Andachten
+359|Die Mitte von Eden, wo vier Ströme entspringen
+360|In der südöstlichen Bucht. Über die Rampe in den Laderaum und weiter aufs Deck
+361|Rechts hinter der Kathedrale. Über die Stufen hinauf zu den Tafeln
+362|Hebe am Südufer den Stab des Mose und geh über den Meeresgrund
+363|Eine Stiftshütte nach den Maßen im 2. Buch Mose. Zünde die Lampen an und tritt vor die Lade
+364|Über die Rampe auf 66 Meter Höhe steigen und Ziegel setzen
+365|Fünf Terrassen hinaufsteigen und das Wassertor öffnen, damit die Gärten blühen
+366|Hingehen
+367|Öffnen
+368|Das Gesetz
+369|Geschichtsbücher
+370|Poesie und Weisheit
+371|Große Propheten
+372|Kleine Propheten
+373|Evangelien und Apostelgeschichte
+374|Briefe des Paulus
+375|Weitere Briefe und Offenbarung
+380|Du sollst keine anderen Götter neben mir haben.
+381|Du sollst dir kein Bildnis machen.
+382|Du sollst den Namen des Herrn, deines Gottes, nicht mißbrauchen.
+383|Gedenke des Sabbattags, daß du ihn heiligest.
+384|Du sollst deinen Vater und deine Mutter ehren.
+385|Du sollst nicht töten.
+386|Du sollst nicht ehebrechen.
+387|Du sollst nicht stehlen.
+388|Du sollst kein falsch Zeugnis reden.
+389|Laß dich nicht gelüsten.
+416|Löwe
+417|Löwin
+418|Leopard
+419|Wolf
+420|Ziege
+421|Hirsch
+422|Rind
+423|Esel
+424|Kamel
+425|Giraffe
+426|Elefant
+427|Kaninchen
+428|Streicheln: {0}
+429|Tier
+430|Pfau
+431|Kleines Lamm
+432|Widder
+433|Zicklein
+434|Hirschkalb
+435|Hirschbock
+436|Kalb
+437|Eselsfohlen
+438|Giraffenkalb
+439|Elefantenkalb
+441|Gebet
+442|Den Stab senken und das Meer zurückkehren lassen
+443|Den Stab des Mose heben
+444|Mirjams Pauke nehmen
+445|Den goldenen Leuchter anzünden
+446|Vor den Vorhang treten
+447|Erst den goldenen Leuchter anzünden, dann vor den Vorhang treten
+448|Still vor der Lade stehen
+449|Ziegel
+450|Noch eine Reihe Ziegel setzen
+451|Einen Ziegel nehmen und setzen
+452|Das Wassertor öffnen
+453|Den Sockel lesen
+454|Dieses Fenster ansehen
+455|Die zehn Szenen auf den Bronzetüren ansehen
+456|Zum Mosaik im Bogen aufschauen
+457|Die Bibel auf dem Altar lesen
+458|Das Zeichen an der Tür lesen
+459|Wasser mit den Händen schöpfen
+460|Das eherne Meer ansehen
+461|Noah zuhören
+462|Den Segen des Priesters empfangen
+463|Dem Schreiber zuhören
+464|Neben ihr niederknien
+465|Dem Ältesten zuhören
+466|Ihr zuhören
+467|Dem alten Mann zuhören
+468|Dieser Mutter zuhören
+469|Ihm zuhören
+470|Dem Hirten zuhören
+471|Dem Vorarbeiter zuhören
+472|Mastvieh
+473|Lamm
+474|Böcklein
+475|Sich vom kleinen Knaben führen lassen
+476|Dritte Person
+477|Erste Person
+478|Hier ist kein Vollbild möglich. Öffne die Seite in einem eigenen Tab.
+479|Dieses Gebetslicht ansehen
+480|„{0}“ aufschlagen
+481|Die Bibel lesen
+482|Eine Kerze anzünden und ein Gebet schreiben
+483|Ans Feuer setzen
+484|Im Garten still werden
+485|Unter dem Baum ausruhen
+486|Vom Deck aufs Meer schauen
+487|Eine Weile im Laderaum sitzen
+488|Die Zehn Gebote lesen
+489|Zur Andacht setzen
+490|Turm zu Babel, noch {0} m bis zur Spitze
+491|Bergstufen, noch {0} m bis zum Gipfel
+492|, noch {0} Person auf der Insel|, noch {0} Personen auf der Insel
+503|Am Anfang
+504|Zum Baum des Lebens mitten im Garten gehen
+505|Flut und Regenbogen
+506|Auf das Deck der Arche steigen
+507|Babel
+508|Der Rampe bis zur Turmspitze folgen
+509|Durch das Meer
+510|Den Stab heben und über den Meeresgrund ans andere Ufer
+511|Der Bund
+512|Über die Stufen auf den Gipfel des Berges
+513|Gott wohnt bei uns
+514|In die Stiftshütte gehen, bis vor die Lade
+515|Das Wort
+516|In der Bibliothek die Bibel aufschlagen
+517|Die Verbannung
+518|Auf die oberste Terrasse der Hängenden Gärten
+519|Ruhe
+520|Zwischen den Rosen sitzen und still werden
+521|Glut am Morgen
+522|Fürbitte
+523|An der Gebetswand für einen Menschen beten
+524|Anbetung
+525|In die Kathedrale gehen, bis unter die Kuppel
+529|{0}. Stationen bisher: {1}
+530|Alle zwölf Stationen sind geschafft
+531|Nächste Station: {0}
+532|N|O|S|W
+533|{0}, {1} m
+534|Inhalt öffnen
+535|{0}. Hier warst du schon
+536|{0} von {1} Stationen besucht
+537|Zwölf Stationen in der Reihenfolge der Bibel. Du kannst sie besuchen, wie du willst; bei der Ankunft wird jede vermerkt.
+538|Zurück zur Insel
+539|Zurück
+540|ca. {0}×{1}
+541|Automatisch
+542|Die Automatik folgt der Sonne an deinem Ort. Dort ist es gerade: {0}.
+544|Die Türen der Insel bleiben offen. Komm wieder, wann immer du willst.
+545|Am Garteneingang beginnen
+546|Start: {0}
+547|Ziehen für den Bildausschnitt, WASD zum Bewegen, Q nach unten, E nach oben
+548|{0} Datei wurde nicht geladen, die Ansicht ist vielleicht unvollständig|{0} Dateien wurden nicht geladen, die Ansicht ist vielleicht unvollständig
+549|Dieses Gerät kann kein 3D anzeigen
+550|Dieses Gerät kann die 3D-Insel nicht anzeigen. Von hier aus kannst du alle Inhalte öffnen.
+551|Liste der Orte öffnen
+552|Die Glocke schlägt {0} Uhr
+553|Noch keine Verbindung zu den Gebeten. Warte einen Moment oder prüfe, ob du angemeldet bist.
+554|Melde dich bei Claude an, um die Gebete am See zu sehen.
+555|Die Verbindung ist unterbrochen. Lade die Seite neu.
+556|Am See leuchtet noch kein Licht. Du kannst das erste anzünden.
+557|Automatisch ({0})
+558|Wenn du in Gefahr bist oder daran denkst, dir etwas anzutun, lass es bitte nicht bei einer Nachricht hier. Du kannst {0} anrufen. Im Notfall wähle {1}.
+559|Wenn du in Gefahr bist oder daran denkst, dir etwas anzutun, lass es bitte nicht bei einer Nachricht hier. Ruf den Notruf an deinem Ort an oder suche auf findahelpline.com ein Hilfetelefon in deiner Nähe.
+560|Notruf
+561|Diese Nummern gelten für: {0}. Bist du woanders, findest du auf findahelpline.com ein Hilfetelefon in deiner Nähe.
+562|Ruf den Notruf an deinem Ort an oder suche auf findahelpline.com ein Hilfetelefon in deiner Nähe.
+563|gemeinfrei
+564|Schutzfrist abgelaufen
+565|Das andere Ufer des Roten Meeres
+566|Trockener Grund mitten im Meer
+567|Ufer des Roten Meeres
+568|Das Allerheiligste
+569|Das Heilige
+570|Vorhof der Stiftshütte
+571|Spitze des Turms zu Babel
+572|Oberste Terrasse der Gärten
+573|Gipfel des Berges
+574|In der Kathedrale
+575|Deck der Arche
+576|In der Arche
+577|Rampe der Arche
+578|Unter dem Baum des Lebens
+579|Baum der Erkenntnis
+580|Der Säulenplatz
+581|Garteneingang
+582|Die Allee
+583|Vor der Bibelbibliothek
+584|Am Fuß des Berges
+585|Vor der Stiftshütte
+586|Baustelle am Turm zu Babel
+587|Die Prozessionsstraße von Babylon
+588|Die Bucht der Arche
+589|Eden
+590|Bergstufen
+599|Natürlich
+600|Kräftig
+601|Weich
+602|Altes Foto
+603|Schwarzweiß
+604|Hauptmenü
+605|Die Insel
+606|Zur Kathedrale
+607|Weltkarte
+608|Gestalten
+609|Höhepunkte
+610|Steuerung
+611|Orte
+612|Gebete lesen
+613|Gebet schreiben
+614|Meine Gebete
+615|Die ganze Bibel
+616|Kurze Andachten
+617|Neues
+618|Über uns
+619|Sprache
+620|Meine Gebete
+621|Ich brauche Hilfe
+622|Menü
+623|Nach oben
+624|Banner
+625|Banner, seitlich verschiebbar
+626|AI Kirche, eine Kirche zum Hineingehen
+627|Mehr erfahren
+628|Vier Marmorstatuen: Paulus, Petrus, David und Elia
+629|Acht Statuen im Schiff der Kathedrale
+630|Die Bundeslade in der Stiftshütte, zwei Cherubim einander zugewandt mit ausgebreiteten Flügeln
+631|Die Bundeslade nach den Maßen im 2. Buch Mose, in der Stiftshütte
+632|Das Meer steht auf beiden Seiten wie eine Mauer, dazwischen geht das Volk trocken hindurch
+633|Hebe den Stab des Mose und geh über den Meeresgrund ans andere Ufer
+634|Die Arche Noah am Ufer in der Abenddämmerung
+635|Geh an Bord der Arche Noah, durch den Laderaum und hinauf aufs Deck
+636|Mosestatue mit den Tafeln, dahinter der Berg
+637|Steig die Steinstufen hinauf, auf dem Gipfel stehen zwei Tafeln
+638|Die Gebetswand am See bei Nacht, Lichter auf dem Wasser
+639|Schreibe ein Gebet, und auf dem See leuchtet ein Licht mehr
+640|Sonnenlicht fällt durch die Buntglasfenster der Kathedrale
+641|Zwölf Buntglasfenster von 1. Mose bis zur Apostelgeschichte
+642|Voriges Bild
+643|Nächstes Bild
+644|Alle Neuigkeiten
+645|Zur Gebetswand
+646|Gebete filtern
+647|Neueste
+648|Wartend
+649|Weltkarte öffnen
+650|Ort
+651|Vers
+652|Was du tun kannst
+653|Vom Eingang
+654|Zu Fuß
+655|Richtung
+656|Luftlinie vom Garteneingang. Die Gehzeit rechnet mit dem Gehtempo auf der Insel.
+657|Buntglasfenster
+658|Alle zwölf Fenster ansehen
+659|Zur Bibel
+660|Abschnitte der Inselseite
+661|Ein Garten, eine Arche, ein Berg und ein geteiltes Meer, alles auf einer Insel
+662|Video abspielen: vom Himmel bis in die Kathedrale
+663|Steinstatue des Mose mit Tafeln und Stab
+664|Vom Himmel bis in die Kathedrale
+665|Die Insel aus der Luft: die Kathedrale mitten im Garten, dahinter der Berg
+666|Scrolle nach unten: vom Himmel in den Garten und den Weg entlang bis in die Kathedrale.
+667|Der Garten
+668|Hier beginnt der Weg. An den Seiten blühen Blumen, Schafe grasen. Geh auf die Menschen am Weg zu, sie sagen dir ein paar Worte.
+669|Links, an der efeubewachsenen Steinmauer, hängen die Gebete aller. Was du auf dieser Website schreibst, hängt auch dort.
+670|Das eherne Meer
+671|Zwölf eherne Rinder tragen das eherne Meer aus 1. Könige 7. Vom Rand, der wie eine Lilie geformt ist, fällt Wasser, das du mit den Händen auffangen kannst.
+672|Die Bronzetüren
+673|Auf den Türen sind zehn biblische Szenen dargestellt. Sie öffnen sich von selbst, wenn du näher kommst.
+674|Zwölf Buntglasfenster an beiden Seiten. Am Tag legt die Sonne ihre Farben auf den Boden.
+675|Die Kuppel
+676|Die Kathedrale ist 155 Meter hoch, und so sieht es aus, wenn du hinaufblickst. Bleib, solange du willst, oder zünde eine Kerze an.
+677|Wähle ein Fähnchen, um einen Ort zu sehen, und dreh die Scheibe, um die Tageszeit zu ändern
+678|Tageszeit
+679|In der Kathedrale stehen acht Statuen. Geh näher heran, um die Worte auf dem Sockel zu lesen
+680|Gestalt wählen
+681|Die Statuen in der Kathedrale ansehen
+682|Wo die Bibel Maße nennt, halten wir uns daran. Der Rest ist erdacht
+683|Die Gesetzestafeln
+684|Über die Stufen auf den 180 Meter hohen Gipfel
+685|Die Bundeslade
+686|Zweieinhalb Ellen lang, anderthalb Ellen breit und anderthalb Ellen hoch
+687|Der goldene Leuchter
+688|Geh ins Heilige, zünde selbst die sieben Lampen an und tritt vor den Vorhang
+689|Alle 66 Bücher stehen in der Bibliothek, zum Lesen und Durchsuchen
+690|Gebetslichter
+691|Jedes Gebet an der Wand bringt dem See ein Licht mehr
+692|Probiere die Tasten deiner Tastatur aus
+693|Am Computer
+694|Für die Insel brauchst du einen Computer mit Tastatur und Maus. Getestet wurde sie mit Chrome am Computer; andere Browser wurden noch nicht einzeln getestet.
+695|Der erste Besuch
+696|Zuerst werden rund 55 MB Landschaft geladen, den Fortschritt siehst du dabei. Kopfhörer sind empfehlenswert.
+697|Auf dem Handy
+698|Für Handys ist die Insel noch nicht fertig. Buntglasfenster, Gebetswand und Bibel auf dieser Website funktionieren auch auf dem Handy.
+699|Die geöffneten Bronzetüren der Kathedrale, ein roter Teppich führt zum Altar
+700|Die Tür steht offen
+701|Sie säumen beide Seiten der Kathedrale, von 1. Mose bis zur Apostelgeschichte. Wähle eines, um es groß zu sehen
+702|Voriges Fenster
+703|Nächstes Fenster
+704|Zwölf Buntglasfenster, seitlich verschiebbar
+705|Die Gebetswand bei Nacht, Kerzenlicht spiegelt sich im See
+706|Diese Wand steht am Seeufer der Insel. Was du hier schreibst, hängt auch dort, und auf dem See leuchtet ein Licht mehr
+707|Wofür sollen wir beten?
+708|Schreibe, was du brauchst, wofür du dankbar bist oder was du nicht aussprechen kannst
+709|Name (freiwillig)
+710|Thema
+711|Gesundheit
+712|Familie
+713|Arbeit und Schule
+714|Glaube
+715|Dank
+716|An die Wand hängen
+717|Das hier ist wie eine Wunschwand: Niemand moderiert. Was du schreibst, hängt sofort dort und ist für alle lesbar, die diese Seite öffnen. Nur du selbst kannst es löschen. Schreibe keine vollen Namen und keine Krankheiten anderer Menschen. Auch ohne Namen kann die Uhrzeit verraten, wer es war.
+718|Alle Gebete
+719|Dieselbe Bibel wie in der Bibliothek auf der Insel
+720|Das Kapitel lesen
+721|Anderer Vers
+722|Vers kopieren
+723|Vers oder Kapitel suchen
+724|Buch
+725|Kapitel
+726|Voriges Kapitel
+727|Nächstes Kapitel
+728|Was sich auf der Insel und auf dieser Website geändert hat
+729|Was für eine Kirche ist das?
+730|Was die KI hier getan hat
+731|KI hat bei Landschaften, Musik, Website, Andachten und Übersetzungen geholfen. Die Bibel wird in jeder Sprache aus einer veröffentlichten Übersetzung zitiert und nicht umgeschrieben. An der Gebetswand gibt es keine automatischen Antworten.
+732|Treffen und Teilnahme
+733|Es gibt keine festen Gottesdienstzeiten und keine Mitgliedschaft. Komm herein, wann du willst, und bleib, solange du willst.
+734|Woher die Orte stammen
+735|Wo die Bibel für Stiftshütte, Bundeslade und Arche Noah Maße nennt, halten wir uns daran und rechnen eine Elle mit 45,7 cm. Was die Bibel offenlässt, ist erdacht.
+736|Auch das Aussehen der Statuen ist erdacht. Die Schlüssel des Petrus, das Schwert des Paulus und das schräge Kreuz des Andreas stammen aus der langen Tradition christlicher Kunst.
+737|Material
+738|Gescannte Bäume, Felsen und Steine stammen von Poly Haven (CC0), die Körper der Figuren von MakeHuman (CC0), die 3D-Engine ist three.js (MIT). Die ganze Liste steht im Menü der Insel unter „Über uns“.
+739|Wenn du Hilfe brauchst
+740|Die Bibel lesen
+741|Landschaften, Musik und Website sind mit Hilfe von KI entstanden.
+742|Schließen
+743|Auf der Karte zeigen
+744|Diese Andacht hat die KI entworfen.
+745|Diesen Abschnitt lesen
+746|Vergrößertes Buntglasfenster
+747|Dieses Fenster in der Kathedrale ansehen
+748|Die Insel läuft am Computer
+749|Die 3D-Insel braucht Tastatur und Maus, eine Handyversion ist noch nicht fertig. Du kannst hier die Fenster ansehen, die Bibel lesen und ein Gebet schreiben und denselben Link später am Computer öffnen.
+750|Auf der Website bleiben
+751|Trotzdem eintreten
+752|Wenn du in Gefahr bist oder daran denkst, dir etwas anzutun, ruf bitte jetzt an. Geht niemand dran, versuch die nächste Nummer.
+753|Eine Kirche zum Hineingehen. Ein Garten, eine Arche, ein Berg und ein geteiltes Meer, alles auf einer Insel.
+754|Die 3D-Insel von AI Kirche. Geh mit den Pfeiltasten oder öffne alle Inhalte über die Liste der Orte.
+755|Eintreten
+756|Zurück an meinen letzten Ort
+757|Karte
+758|Rundgang
+759|Einstellungen
+760|Zur Website
+761|Kopfhörer sind empfehlenswert. Maus zum Umsehen, WASD zum Gehen, Umschalt zum Laufen, E zum Handeln, Esc für das Menü.
+762|Gehen
+763|Laufen
+764|Handeln
+765|Tageszeit
+766|Beliebige Taste zum Überspringen
+767|Vollbild
+768|Vom Anfang bis in Ewigkeit
+769|Sprache der Insel und der Website
+770|Bild
+771|Bildqualität
+772|Hoch
+773|Mittel
+774|Niedrig
+775|Auflösung
+776|Sichtfeld
+777|Kameraschwanken beim Gehen
+778|Bedienung
+779|Mausempfindlichkeit
+780|Oben und unten vertauschen
+781|Ansicht
+782|Ein Gamepad geht auch: linker Stick zum Gehen, rechter zum Umsehen, A zum Handeln, B für zurück, Start für das Menü.
+783|Ton
+784|Gesamtlautstärke
+785|Musik
+786|Umgebung und Schritte
+787|Stumm
+788|Eine Kirche auf einer Insel, jederzeit offen. Die Gebetswand ist wie eine Wunschwand: Niemand moderiert, und was du schreibst, hängt sofort dort. Es gibt keine festen Gottesdienstzeiten, und persönliche Daten werden nicht gesammelt.
+789|Die Orte sind nach den Beschreibungen der Bibel gebaut. Was dort nicht steht, ist erdacht.
+790|Gescannte Bäume, Felsen, Steine und Böden: Poly Haven, CC0
+791|Körper und Haut der Figuren: MakeHuman, CC0. Die Kleidung wurde für diese Insel geschnitten und mit Stoffsimulation angelegt
+792|Orchester- und Orgelklänge: Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+793|Aufnahmen von Wasser, Wellen, Vögeln und Insekten, Feuer und Schritten: Kenney und OpenGameArt, CC0
+794|3D-Engine: three.js, MIT-Lizenz
+795|Schriften von Google Fonts, SIL-OFL-Lizenz
+796|Entstehung
+797|KI hat bei Landschaften, Musik, Andachten und Übersetzungen geholfen. Das Orgelstück in der Kathedrale ist die Kirchenliedmelodie „Old Hundredth“ von 1551, gemeinfrei
+798|Helligkeit
+799|Aufnehmen
+800|Beenden
+801|Dein gerade aufgenommenes Bild der Insel
+802|Zum Speichern mit der rechten Maustaste auf das Bild klicken.
+803|Weiter fotografieren
+804|Schließen
+805|Dieses Licht anzünden
+806|Bibeltext: Lutherbibel 1912, gemeinfrei, alle 66 Bücher vollständig.
+807|Hier gibt es keine festen Gottesdienstzeiten. Setz dich, wann du willst, und folge den Schritten für zehn stille Minuten.
+808|Still werden
+809|Leg beiseite, was du gerade tust, und atme langsam. Sag im Herzen: „Herr, hier bin ich.“
+810|Nachsinnen
+811|Lies es noch einmal. Welches Wort bleibt bei dir? Was in deinem heutigen Tag berührt es?
+812|Antworte mit eigenen Worten, sie müssen nicht schön sein. Bete auch für eines der Lichter auf dem See.
+813|Die Glocke läuten
+814|Die Gebetslichter ansehen
+815|Titel des Zeugnisses
+816|Deine Geschichte
+817|Am Feuer erzählen
+818|Hier kann jeder erzählen. Danach kannst nur du selbst es wieder löschen.
+819|Diese drei Andachten hat die KI entworfen.
+820|Zwei Bäume mitten im Garten
+821|Der mit den goldenen Früchten ist der Baum des Lebens; an seinem Fuß entspringt die Quelle. Der im Nordosten mit den roten Früchten ist der Baum der Erkenntnis des Guten und Bösen.
+822|Wolf und Lamm
+823|Im Gras westlich vom Baum des Lebens liegen Löwe, Kalb, Wolf und Lamm beieinander. Geh näher heran, und ein kleiner Knabe führt sie einmal im Kreis.
+824|Vier Ströme
+825|Pison, Gihon, Hiddekel und Euphrat. Folge einem davon, und du kommst ans Meer. Das Wasser ist flach, du kannst einfach hindurchgehen.
+826|Eine Pause
+827|Die Geschichte der Bibel beginnt in einem Garten, in dem Menschen ohne Furcht mit Gott gehen konnten. Welchen Weg möchtest du heute mit Gott gehen?
+828|Bibeltext: Lutherbibel 1912.
+829|Ein Schiff ohne Ruder
+830|Die Bibel nennt Länge, Breite und Höhe der Arche, Tür und Fenster, aber kein Ruder und kein Segel. Die Menschen an Bord konnten für das Leben hinter der Tür sorgen. Die Richtung lag bei Gott.
+831|Warten, bis das Wasser fällt
+832|Als der Regen aufhörte, wartete Noah noch lange, bis er trockenen Boden betrat. Wartest auch du darauf, dass etwas langsam zurückgeht?
+833|Bibeltext: Lutherbibel 1912. Die Andacht hat die KI entworfen.
+834|Der Text auf den Tafeln ist gekürzt. Die Kirchen zählen die Zehn Gebote etwas unterschiedlich; hier gilt die Zählung der reformierten Tradition.
+835|Geh zum Felsen am Südufer und hebe den Stab des Mose. Wenn das Meer ganz geteilt ist, kannst du auf den Meeresgrund hinabsteigen und zur kleinen Insel gegenüber gehen. In den Wasserwänden schwimmen Fische; achte auf den großen rechts.
+836|Das Volk wartete nicht, bis das Wasser verschwunden war. Erst als sie hineingingen, wussten sie, dass es zu beiden Seiten stehen bleibt. Liegt vor dir ein Meer, das sich noch nicht geteilt hat?
+837|Die Maße
+838|Eine Elle ist mit 45,7 cm gerechnet. Der Vorhof ist hundert Ellen lang und fünfzig breit, die Stiftshütte zehn Ellen hoch, die Lade zweieinhalb Ellen lang, anderthalb breit und anderthalb hoch. Die Form der Decken und der Füße aus Bronze und Silber ist vermutet, wo die Bibel nichts Genaues sagt.
+839|Wie die Lade nachgebaut wurde
+840|Nach 2. Mose 25 und 37: eine Truhe, 114 cm lang, 69 cm breit und 69 cm hoch, innen und außen mit Gold überzogen, mit einem goldenen Kranz umher, vier goldenen Ringen an den vier Ecken und zwei goldüberzogenen Stangen darin. Der Gnadenstuhl ist so lang und breit wie die Truhe. Zwei Cherubim stehen an seinen Enden, die Gesichter einander zugewandt, und bedecken ihn mit ausgebreiteten Flügeln. Palmen, Blumen und Granatäpfel, Gesicht, Gewand und kniende Haltung der Cherubim, die Dicke des Gnadenstuhls und die Länge der Stangen stehen nicht in der Bibel und sind vermutet.
+841|Geh durch den Vorhang auf der Ostseite, am Altar und am Becken vorbei ins Heilige. Zünde den goldenen Leuchter an und tritt dann vor den Vorhang.
+842|Bibeltext: Lutherbibel 1912. Die Erklärung hat die KI entworfen.
+843|Die Rampe beginnt im Osten und erreicht nach sechs Runden die Spitze. Nimm neben der Lücke einen Ziegel und setze Reihe um Reihe. Sieh, was bei der fünften geschieht.
+844|Sie hatten Angst, zerstreut zu werden, und wollten einen Turm bauen, der sie zusammenhält. Was möchtest du auf keinen Fall verlieren? Womit hältst du es fest?
+845|Die Bibel sagt nichts über Höhe und Aussehen des Turms; seine Gestalt ist erdacht. Bibeltext: Lutherbibel 1912. Die Andacht hat die KI entworfen.
+846|Kommen die Hängenden Gärten in der Bibel vor?
+847|Nein. Wir kennen sie aus Berichten griechischer und römischer Schriftsteller der Antike, und sichere Überreste wurden bis heute nicht gefunden. Die Bibel erzählt von Nebukadnezar, der auf dem Dach seines Palastes mit dem großen Babel prahlte, das er gebaut hatte.
+848|Geh durch das blaue Tor, steig die mittlere Treppe zur obersten Terrasse hinauf und drehe das Wassertor am Becken auf. Das Wasser fließt von Stufe zu Stufe, und die Blumen öffnen sich mit ihm.
+849|Das Aussehen der Gärten ist erdacht. Bibeltext: Lutherbibel 1912. Die Andacht hat die KI entworfen.
+851|Website und Insel sprechen jetzt 14 Sprachen
+852|Die Sprache richtet sich nach deinem Browser, und du kannst sie oben rechts am Globus auch selbst wählen. Inschriften auf der Insel, die Zeilen in den Fenstern und die ganze Bibel erscheinen dann in einer veröffentlichten Übersetzung dieser Sprache.
+853|Die Bibelübersetzungen ansehen
+854|Der Himmel der Insel folgt deiner Sonne
+855|Morgendämmerung, Tag, Abenddämmerung und Nacht richten sich nach deiner Zeitzone, und Banner, Weltkarte und Insel zeigen dieselbe Stunde. Wenn du bei einer Tageszeit bleiben möchtest, wähle sie im Menü der Insel unter „Einstellungen“.
+856|Verwendete Bibelübersetzungen
+857|Vers oder Kapitel suchen, zum Beispiel: Hirte, Johannes 3:16
+858|Zum Beispiel: Hirte, Johannes 3:16

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>AI教會</title>
+<meta name="claude:search" content="AI教會 (AI Church) is the website of an online church built as a walkable first-person 3D island. It opens in one of 14 languages chosen from the browser, and dawn, day, dusk and night follow the visitor's local time. It has a banner carousel, a bronze medallion that opens the world in the same page, update notes, a shared prayer wall, a table of twelve biblical places, twelve stained-glass windows, devotionals and films, an island tour with a day-to-night map and eight marble statues, and a complete, searchable 66-book Bible in every language.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="一座走得進去的教會。園子、方舟、十戒山和分開的紅海，都在同一座島上。">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="i18n.js"></script>
+<style>
+/* 黑鐵、古銅、石灰牆、撕開的紙 */
+:root{color-scheme:dark;--bar:70px;--ink:#1c1a18;--mut:#69625a;--txt:#f4f0ea;--sub:#aca59b;--red:#7a2b27;--brl:#cbb68f;--gold:#dab46d;--w:min(1320px,100% - 40px);
+--serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--kai:"LXGW WenKai TC","BiauKai","DFKai-SB",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media(min-width:1100px) and (max-width:1640px){:root{--w:min(1320px,100% - 176px)}}
+*{box-sizing:border-box;min-width:0}
+html{background:#000;scroll-padding-top:var(--bar)}
+body{margin:0;font:400 17px/1.75 var(--sans);color:var(--txt);overflow-x:clip}
+h1,h2,h3,p,ol,ul,dl,dd,figure,blockquote{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2,h3{font-weight:700;text-wrap:balance}
+a{color:inherit}img,video{display:block;max-width:100%}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+svg{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.in{width:var(--w);margin-inline:auto;position:relative}
+.dark{background:url(s/u/dark.webp) 50% 0/900px #1e1b19}
+.paper{color-scheme:light;color:var(--ink)}
+.kai{font-family:var(--kai)}
+/* 金屬感的大標 */
+.mt{font-size:clamp(38px,3.5vw,66px);line-height:1.28;letter-spacing:.02em;background:linear-gradient(180deg,#fff 24%,#e6e2dd 46%,#8f8880 76%,#d6d0c8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 5px #000d)}
+/* 古銅按鈕 */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:8px 24px;background:linear-gradient(#7c6a54,#57483a);border:1px solid var(--brl);box-shadow:inset 0 0 0 2px #342a21;color:#fff;font:700 16px/1.35 var(--sans);text-decoration:none;text-align:center;transition:background-color .2s,filter .2s}
+.bt:hover{filter:brightness(1.22)}.bt:disabled{filter:grayscale(1) brightness(.7);cursor:default}
+.bt svg{width:18px;height:18px}
+.bt.au{background:url(s/u/foil.webp) 50%/cover;color:#241505;border-color:#ffe2a4;box-shadow:none;text-shadow:0 1px 0 #ffe9b6b0,0 0 9px #ffdf9c}
+.bt.pl{background:none;box-shadow:none;border-color:currentColor;color:inherit}
+/* 區塊標題與右邊的菱形「更多」 */
+.h{display:flex;align-items:center;gap:18px;margin-bottom:24px}
+.h h2{font-size:30px;line-height:1.35;margin-right:auto}
+.mr{width:44px;height:44px;margin:-6px;display:grid;place-items:center;flex:none;transition:transform .25s}
+.mr:hover{transform:rotate(90deg)}
+.mr::before{content:"";width:32px;height:32px;background:linear-gradient(#26231f,#26231f) 50%/1.5px 15px no-repeat,linear-gradient(#26231f,#26231f) 50%/15px 1.5px no-repeat,#b9ae9c;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+/* 撕開的紙邊：下一張紙用遮罩接上，毛邊與影子另外一層 */
+.t1,.t2{position:absolute;left:0;right:0;bottom:0;height:150px;z-index:1;pointer-events:none}
+.t1::before,.t2::before,.t1::after,.t2::after{content:"";position:absolute;inset:0;background:50% 0/2400px 150px}
+.t1::before{background:url(s/u/dark.webp) 50% 100%/900px;-webkit-mask:url(s/u/tear1m.webp) 50% 0/2400px 150px;mask:url(s/u/tear1m.webp) 50% 0/2400px 150px}.t1::after{background-image:url(s/u/tear1.webp)}
+.t2::before{background:url(s/u/grey.webp) 50% 100%/1000px;-webkit-mask:url(s/u/tear2m.webp) 50% 0/2400px 150px;mask:url(s/u/tear2m.webp) 50% 0/2400px 150px}.t2::after{background-image:url(s/u/tear2.webp)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---- 頂欄 ---- */
+#bar{position:fixed;inset:0 0 auto;z-index:30;height:var(--bar);background:#000;display:flex;align-items:stretch}
+.logo{display:flex;align-items:center;gap:10px;padding:0 clamp(14px,2vw,40px) 0 clamp(16px,1.6vw,30px);font:900 27px/1 var(--serif);letter-spacing:.05em;color:#fff;text-decoration:none;white-space:nowrap}
+.logo svg{width:33px;height:33px;color:var(--gold);stroke-width:2.8}
+#nav{display:flex;justify-content:space-evenly;flex:1;max-width:1080px}
+#nav>div{position:relative;display:flex}
+#nav>div>a{display:flex;align-items:center;padding:0 6px;font-weight:700;font-size:clamp(15px,.94vw,18px);text-decoration:none;white-space:nowrap;color:#fff}
+#nav>div>a:hover,#nav>div>a[aria-current]{color:#e8c98d}
+#nav p{position:absolute;top:100%;left:50%;transform:translateX(-50%);display:grid;padding:12px 0 16px;min-width:158px;background:#000c;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+#nav p a{padding:7px 20px;font-size:16px;text-align:center;text-decoration:none;white-space:nowrap;color:#beb7ad}
+#nav p a:hover{color:#fff}
+@media(min-width:1100px){#nav>div:hover p{opacity:1;visibility:visible}#nav>div:has(:focus-visible) p{opacity:1;visibility:visible}}
+#ic{display:flex;align-items:center;margin-left:auto;padding-right:clamp(6px,1vw,20px)}
+#ic>*{width:46px;height:46px;display:grid;place-items:center;color:#cfc9c1}#ic>*:hover{color:#fff}#ic svg{width:25px;height:25px;stroke-width:3.2}
+.start{position:relative;width:clamp(150px,11.6vw,222px);flex:none;overflow:hidden;background:url(s/u/foil.webp) 50%/cover;color:#241405;font:900 clamp(20px,1.5vw,28px)/1 var(--serif);letter-spacing:.1em;padding-left:.1em;text-shadow:0 1px 1px #ffeabd,0 0 12px #ffdc92,0 0 22px #ffdc92}
+.start::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#fff0 38%,#fffbe8b0 50%,#fff0 62%) -160% 0/60% 100% no-repeat;transition:background-position .7s}
+.start:hover::after{background-position:260% 0}.start:hover{filter:brightness(1.1)}
+#more{display:none}
+@media(max-width:1279px){#ic{display:none}}
+@media(max-width:1099px){:root{--bar:60px}.logo{margin-right:auto;font-size:24px}.start{width:138px;font-size:20px}#more{display:grid;place-items:center;width:58px;order:3}#more svg{width:27px;height:27px;stroke-width:3.4}
+#nav{position:fixed;inset:var(--bar) 0 0;max-width:none;display:none;background:#0b0a09;overflow:auto;padding:14px 20px 40px}#nav.open{display:block}#nav>div{display:block;border-bottom:1px solid #ffffff1f;padding:6px 0 10px}#nav>div>a{font-size:20px;padding:10px 0}#nav p{position:static;transform:none;opacity:1;visibility:visible;background:none;padding:0;display:flex;flex-wrap:wrap;gap:0 20px;min-width:0}#nav p a{padding:9px 0;text-align:left}}
+@media(max-width:379px){.logo svg{display:none}.start{width:120px;font-size:18px}}
+
+/* ---- 右側菱形按鈕 ---- */
+#fab{position:fixed;z-index:20;bottom:46px;left:calc(50% + 694px);display:grid;gap:12px;pointer-events:none}#fab>*{pointer-events:auto}
+#fab>*{width:90px;height:90px;display:grid;place-items:center;color:#4a443d;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90'%3E%3Cpath d='M45 1L89 45 45 89 1 45z' fill='%23fbfaf8' stroke='%23443e37' stroke-width='1'/%3E%3Cpath d='M45 6L84 45 45 84 6 45z' fill='none' stroke='%23443e37' stroke-width='1.4'/%3E%3C/svg%3E") 50%/100% 100%;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);transition:filter .2s}
+#fab svg{position:relative;width:30px;height:30px;z-index:1;stroke-width:3}
+#fab>*:hover{filter:sepia(.55) saturate(1.6) brightness(1.02)}
+#fab .up{transition:opacity .3s,visibility .3s}#fab .up.no{opacity:0;visibility:hidden}
+html:is([data-v=island],[data-v=windows]) #fab>:not(.up){display:none}html:is([data-v=island],[data-v=windows]) #fab{left:auto;right:34px;bottom:26px}html:is([data-v=island],[data-v=windows]) #fab .up{width:62px;height:62px;color:#efd9a6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90'%3E%3Cpath d='M45 1L89 45 45 89 1 45z' fill='%232b231a' stroke='%23c4a466' stroke-width='1.6'/%3E%3Cpath d='M45 7L83 45 45 83 7 45z' fill='none' stroke='%23846a3c' stroke-width='1.4'/%3E%3C/svg%3E")}html:is([data-v=island],[data-v=windows]) #fab svg{width:24px;height:24px}
+@media(max-width:1640px){#fab{left:auto;right:10px;bottom:20px;gap:4px}#fab>*{width:64px;height:64px}#fab svg{width:23px;height:23px}}
+@media(max-width:1279px){#fab>:not(.up){display:none}}
+@media(max-width:899px){#fab>*{width:58px;height:58px}html:is([data-v=island],[data-v=windows]) #fab{right:10px;bottom:14px}}
+
+/* ---- 語言 ---- */
+#lgb{display:grid;place-items:center;width:50px;flex:none;color:#cfc9c1}#lgb:hover,#lgb[aria-expanded=true]{color:#f0ddb8}#lgb svg{width:26px;height:26px;stroke-width:3}
+#lgp{position:fixed;z-index:29;top:var(--bar);right:0;width:min(440px,100vw);max-height:calc(100dvh - var(--bar));overflow:auto;padding:14px 18px 20px;background:#0b0a09f2;border:1px solid #57482f;border-width:0 0 1px 1px;display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+#lgp button,#lgm button{position:relative;min-height:44px;padding:7px 12px 7px 32px;text-align:left;font-size:17px;color:#d6d0c7}#lgp button:first-child{grid-column:1/-1;border-bottom:1px solid #ffffff1f;margin-bottom:6px}
+#lgp button:hover,#lgm button:hover{color:#fff;background:#ffffff0f}#lgp [aria-pressed=true],#lgm [aria-pressed=true]{color:#f0ddb8;font-weight:700}
+#lgp button::before,#lgm button::before{content:"";position:absolute;left:12px;top:50%;width:8px;height:8px;margin-top:-4px;transform:rotate(45deg);background:#5d564c}#lgp [aria-pressed=true]::before,#lgm [aria-pressed=true]::before{background:#f2d595;box-shadow:0 0 9px 1px #e3b35f}
+#nav .lgm{display:none}
+@media(max-width:1099px){#lgb{display:none}#lgp{display:none}#nav .lgm{display:block;border:0;padding-top:14px}#nav .lgm b{font-size:16px;font-weight:500;color:#aca59b}#nav .lgm p{gap:0 6px;margin-top:4px}#lgm button{padding-left:28px;padding-right:14px;font-size:16px}#lgm button::before{left:9px}}
+/* 彩繪玻璃下面牌子上的字 */
+.wi{position:relative;display:block}.wi .pt{position:absolute;left:10.94%;top:93.8%;width:78.125%;height:auto;pointer-events:none}
+/* 拼音文字的字比較長：標題與按鈕小一號，長字可以斷開 */
+html.alph body{font-size:17px;line-height:1.62}
+html.alph :is(h1,h2,h3,p,b,span,small,a,button,dd,td){overflow-wrap:break-word}html:is(:lang(de),:lang(ru),:lang(fil)) :is(p,dd,h2,h3){hyphens:auto}
+html.alph .logo{font-size:23px;letter-spacing:.02em;gap:9px;padding-right:clamp(10px,1.2vw,24px)}html.alph .logo svg{width:29px;height:29px}
+html.alph #nav>div>a{font-size:var(--nf,clamp(14px,.88vw,17px));padding-inline:4px}
+html.alph .start{font-size:clamp(14px,1vw,18.5px);line-height:1.22;letter-spacing:.02em;padding:0 clamp(12px,1.3vw,26px);text-wrap:balance}
+html.alph .mt{font-size:clamp(32px,3vw,58px);letter-spacing:.01em;line-height:1.2}
+html.alph .h h2{font-size:28px}
+@media(min-width:900px) and (max-width:1420px){#strip .in{width:100%}#strip .ar{width:38px;margin-inline:0}}
+html.alph #ht button{font-size:clamp(14px,1vw,17px);line-height:1.25;padding:0 38px;text-wrap:balance}@media(max-width:1199px){html.alph #ht button{padding:0 14px}}
+#arc{pointer-events:none}.vw{max-width:11em;text-align:center;text-wrap:balance}html.alph .vw{font-size:16px;line-height:1.35}
+html.alph .nc b{font-size:clamp(18px,1.45vw,23px);line-height:1.22;text-wrap:balance}html.alph .nc small{font-size:14.5px;line-height:1.45}html.alph .nc.p img{top:calc(var(--t,16%) - 6%);width:calc(var(--s,70%) - 10%)}
+@media(max-width:1500px){html.alph .tabs button{font-size:15px;padding-inline:4px}html.alph .tabs button::before,html.alph .tabs button::after{display:none}}
+html.alph #map .tt p{max-width:21em}
+@media(max-width:699px){html.alph #tb td{font-size:15px}html.alph #tb th{font-size:14px;line-height:1.25}html.alph #tb .n{gap:10px}html.alph #tb .n b{font-size:16.5px;line-height:1.25}html.alph #tb .co{width:32px;height:32px}html.alph #tb .c4{white-space:nowrap}html.alph #tb .c6{white-space:normal}html.alph #tb .gr{display:none}html.alph #tb .wd{font-size:14px;line-height:1.3}
+html.alph #map .tt{padding-top:14px}html.alph #map .tt p{font-size:15px;line-height:1.35;max-width:none;margin-top:2px}html.alph .nc.p small{display:none}html.alph .nc b{font-size:18px}
+html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font-size:14px;line-height:1.2;white-space:normal}}
+#pi li button{text-shadow:0 0 3px #000,0 0 6px #000,0 0 14px #000,0 1px 2px #000}html.alph #pi li button{padding-inline:3px}
+@media(min-width:1200px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px 124px auto}}
+@media(min-width:600px) and (max-width:1199px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px auto}html.alph .pr .c+.c{display:none}}
+@media(max-width:1099px){html.alph .logo{font-size:20px}html.alph .start{width:126px;font-size:14px;padding:0 8px}html.alph #nav>div>a{font-size:19px}}
+@media(max-width:429px){html.alph .logo svg{display:none}html.alph .logo{font-size:19px}html.alph #more{width:50px}}
+</style>
+</head>
+<body>
+<!--SPRITE-->
+<header id="bar">
+  <a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-chapel"/></svg>AI教會</a>
+  <nav id="nav" aria-label="主選單">
+    <div><a href="#island" data-v="island">島嶼介紹</a><p><a href="#island">AI教會</a><a href="#walk">走進教堂</a><a href="#map">世界地圖</a><a href="#people">人物</a><a href="#feat">主要特點</a><a href="#how">怎麼走</a></p></div>
+    <div><a href="#places">島上的地方</a></div>
+    <div><a href="#windows" data-v="windows">十二扇窗</a></div>
+    <div><a href="#wall" data-v="wall">代禱牆</a><p><a href="#wall">讀代禱</a><a href="#pf" data-pf>寫代禱</a><a href="#wall" data-mine>我寫的</a></p></div>
+    <div><a href="#bible" data-v="bible">讀經</a><p><a href="#bible">今天的經文</a><a href="#rd">整本聖經</a><a href="#read">靈修短文</a></p></div>
+    <div><a href="#films">影片</a></div>
+    <div><a href="#news" data-v="news">最新消息</a></div>
+    <div><a href="#about" data-v="about">關於</a></div>
+    <div class="lgm"><b>語言</b><p id="lgm" role="group" aria-label="語言"></p></div>
+  </nav>
+  <div id="ic"><a href="#wall" data-mine aria-label="我寫的代禱" title="我寫的代禱"><svg aria-hidden="true"><use href="#i-user"/></svg></a><a href="#bible" aria-label="今天的經文" title="今天的經文"><svg aria-hidden="true"><use href="#i-verse"/></svg></a><button id="sosb" aria-label="需要有人幫忙" title="需要有人幫忙"><svg aria-hidden="true"><use href="#i-sos"/></svg></button></div>
+  <button id="lgb" aria-expanded="false" aria-controls="lgp" aria-label="語言" title="語言"><svg aria-hidden="true"><use href="#i-globe"/></svg></button>
+  <button class="start" data-go>走進教會</button>
+  <button id="more" aria-expanded="false" aria-controls="nav" aria-label="選單"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+</header>
+<div id="lgp" role="group" aria-label="語言" hidden></div>
+<div id="fab"><a href="#pf" data-pf aria-label="寫一則代禱" title="寫一則代禱"><svg aria-hidden="true"><use href="#i-pray"/></svg></a><a href="#bible" aria-label="讀經" title="讀經"><svg aria-hidden="true"><use href="#i-verse"/></svg></a><button class="up no" aria-label="回到最上面" title="回到最上面"><svg aria-hidden="true"><use href="#i-up"/></svg></button></div>
+<main>

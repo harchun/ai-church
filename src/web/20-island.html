@@ -1,0 +1,200 @@
+<div class="view" id="island" hidden>
+<style>
+.sec{position:relative;min-height:calc(100vh - var(--bar));min-height:calc(100svh - var(--bar));overflow:hidden;overflow:clip;background:url(s/u/dark.webp) 50% 0/900px #1b1918}
+#island{padding-top:var(--bar)}
+.tt{position:relative;z-index:3;text-align:center;padding:clamp(28px,4.6vh,54px) 20px 0;pointer-events:none}
+.tt p{font-size:clamp(17px,1.2vw,23px);color:#e2ddd5;margin-top:8px;text-shadow:0 2px 8px #000;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+/* 左側菱形導覽 */
+#dots{position:fixed;z-index:12;left:clamp(16px,2.6vw,52px);top:50%;transform:translateY(-50%);display:grid;gap:5px}
+#dots::after{content:"";position:absolute;z-index:-1;inset:-80px -110px -80px -60px;background:linear-gradient(90deg,#0b0908d6 50%,#0b090800);-webkit-mask:linear-gradient(#0000,#000 28% 72%,#0000);mask:linear-gradient(#0000,#000 28% 72%,#0000);pointer-events:none}
+#dots::before{content:"";position:absolute;left:9px;top:22px;bottom:22px;width:1px;background:#ffffff30}
+#dots a{position:relative;display:flex;align-items:center;min-height:44px;padding-left:34px;font-size:17px;text-decoration:none;color:#d9d3c9;text-shadow:0 0 3px #000,0 1px 6px #000,0 0 14px #000;transition:color .2s;white-space:nowrap}
+#dots a::before{content:"";position:absolute;left:5px;width:9px;height:9px;transform:rotate(45deg);background:#a59d92;box-shadow:0 0 0 3px #1b1918}
+#dots a:hover{color:#fff}#dots a[aria-current]{color:#f1dcb0;font-weight:700}
+#dots a[aria-current]::before{background:#fbe9c2;box-shadow:0 0 0 3px #1b1918,0 0 0 4.5px #e3c68d,0 0 14px 4px #e3b35f80}
+@media(max-width:1479px){#dots{display:none}}
+
+/* ---- 開場 ---- */
+#intro{display:grid;grid-template-rows:auto 1fr;background:#0b0908}
+#intro .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#intro::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b0908 0,#0b090800 26%),radial-gradient(70% 90% at 50% 56%,#0b090800 30%,#0b0908b8 100%);z-index:1}
+#intro .l,#intro .r{position:absolute;z-index:3;bottom:0;pointer-events:none;-webkit-mask:linear-gradient(#000 82%,#0000 99%);mask:linear-gradient(#000 82%,#0000 99%);width:auto;max-width:none}
+#intro .l{height:96%;right:calc(50% + 11vw);bottom:-14%;filter:brightness(.6) saturate(.8)}
+#intro .r{height:112%;left:calc(50% + 6vw);bottom:-16%;filter:drop-shadow(-14px 0 30px #000b)}
+#orb{position:relative;z-index:2;align-self:center;justify-self:center;width:min(60vh,34vw,560px);aspect-ratio:1;border-radius:50%;margin:1vh 0 5vh;box-shadow:0 0 0 2px #fff6df,0 0 26px 5px #ffe9bf,0 0 110px 18px #d99a4a99;overflow:hidden;background:#1c130c}
+#orb video,#orb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#orb::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 20%,#fff8,#fff0 34%),radial-gradient(circle,#fff0 60%,#ffe2a8a0 100%);box-shadow:inset 0 0 60px #000a}
+#orb svg{position:absolute;inset:0;margin:auto;width:92px;height:92px;z-index:1;stroke-width:3;color:#fff;filter:drop-shadow(0 2px 8px #000);transition:transform .25s}#orb:hover svg{transform:scale(1.14)}
+@media(max-width:899px){#orb{width:min(74vw,46vh);align-self:start;margin-top:4vh}#intro .l{display:none}#intro .r{height:58%;left:34%;bottom:-6%}}
+
+/* ---- 走進教堂：捲動就是往前走 ---- */
+#walk{height:calc(100vh + 161*3.2vh);height:calc(100svh + 161*3.2vh);position:relative;background:#0c0a09}
+#stage{position:sticky;top:var(--bar);height:calc(100vh - var(--bar));height:calc(100svh - var(--bar));overflow:hidden;background:#0c0a09}
+#key{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.064)}
+#cv{position:absolute;inset:0;width:100%;height:100%}#cv,#key,#stills img{filter:saturate(.76) contrast(1.07) brightness(.88) sepia(.08)}
+#stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#0d0a08e0,#0d0a0880 30%,#0d0a0800 58%),linear-gradient(0deg,#0d0a088c,#0d0a0800 34%);opacity:var(--k,1);transition:opacity .45s}
+#stage.r::after{transform:scaleX(-1)}
+.cap{position:absolute;z-index:2;left:max(20px,50% - 560px);bottom:clamp(60px,15vh,150px);width:min(520px,100% - 40px);opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.cap.on{opacity:1;visibility:visible}.cap.r{left:auto;right:max(20px,50% - 560px)}
+.cap p{margin-top:14px;padding:16px 0 18px;border-block:1px solid #ffffff5c;background:linear-gradient(90deg,#0009,#0000);font-size:18px;text-shadow:0 1px 6px #000}
+.cap .bt{margin-top:20px}
+#walk.still{height:auto}#walk.still #stage,#stage.gone{display:none}
+#stills figure{position:relative}#stills img{width:100%;height:min(88svh,66vw);object-fit:cover}#stills figcaption{position:absolute;inset:auto 0 0;padding:90px max(20px,50% - 660px) 26px;background:linear-gradient(#0000,#000d);font-size:18px}#stills b{font-size:28px;display:block}
+
+/* ---- 世界地圖 ---- */
+#map{height:calc(100vh - var(--bar));height:calc(100svh - var(--bar));min-height:560px;background:#0c1722}
+#mw{position:absolute;inset:0;overflow:clip}
+#mi{position:absolute;left:50%;top:50%;width:max(100%,calc((100vh - var(--bar))*1.7778));aspect-ratio:16/9;transform:translate(-50%,-50%);overflow:hidden}
+#mi>img[data-k]{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.1s}#mi>img.on{opacity:1}
+#map::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(75% 80% at 50% 52%,#0000 55%,#04070cc7 100%),linear-gradient(#05080dd9,#05080d00 26%),linear-gradient(0deg,#05080dbf,#05080d00 24%)}
+.cl{position:absolute;pointer-events:none;width:70%;max-width:none;opacity:.8;animation:dr 90s ease-in-out infinite alternate;transition:filter 1.1s}.cl.a{left:-27%;top:-20%}.cl.b{right:-33%;top:16%;animation-duration:120s;animation-direction:alternate-reverse}.cl.c{left:-30%;bottom:-20%;animation-duration:140s}#map[data-t=dusk] .cl{filter:sepia(.5) hue-rotate(-18deg) brightness(.82)}#map[data-t=night] .cl{filter:brightness(.34) saturate(1.4)}
+@keyframes dr{to{transform:translateX(9%)}}
+.fg{position:absolute;z-index:2;width:78px;height:130px;margin:-116px 0 0 -39px;transition:transform .2s,filter .2s}
+.fg svg{width:78px;height:130px;filter:drop-shadow(0 4px 5px #000a);--f:#8e2320}.fg.n svg{--f:#1c6796}
+.fg span{position:absolute;top:128px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:18px;font-weight:500;text-shadow:0 0 4px #000,0 1px 3px #000,0 0 10px #000}
+.mln{position:absolute;inset:0;width:100%;height:100%;color:#f3dca8;stroke-width:1.6;opacity:.85;filter:drop-shadow(0 1px 2px #000)}
+.fg.r span{transform:translateX(-9px)}
+.fg:hover{transform:translateY(-6px);filter:brightness(1.18);z-index:12!important}
+.fg:hover span{color:#ffe7b4}
+@media(max-height:860px) and (min-width:1200px){.fg{transform:scale(.86);transform-origin:50% 90%}.fg:hover{transform:scale(.9) translateY(-5px)}}
+#dial{position:absolute;z-index:5;left:50%;bottom:-92px;width:256px;height:256px;margin-left:-128px;border-radius:50%;background:radial-gradient(circle,#26211c 0 30%,#0f0e0ee8 31% 66%,#1d1a17 67%);box-shadow:inset 0 0 0 2px #b8a27a,inset 0 0 0 9px #14110f,inset 0 0 0 10.5px #8b7750,0 0 40px #000c}
+#dial .rg{position:absolute;inset:0;transition:transform .8s cubic-bezier(.4,.1,.2,1);transform:rotate(var(--r,0deg))}
+#dial .rg::before{content:"";position:absolute;inset:16px;border-radius:50%;background:repeating-conic-gradient(#d9c79d 0 .7deg,#0000 .7deg 7.5deg);-webkit-mask:radial-gradient(circle closest-side,#0000 92%,#000 93%);mask:radial-gradient(circle closest-side,#0000 92%,#000 93%)}
+#dial button{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px;border-radius:50%;display:grid;place-items:center;color:#a79a86;transform:rotate(var(--a)) translateY(-78px);transition:color .3s}
+#dial button svg{width:40px;height:40px;stroke-width:2.4;transition:transform .8s cubic-bezier(.4,.1,.2,1);transform:rotate(calc(-1*(var(--a) + var(--r,0deg))))}
+#dial [aria-pressed=true]{color:#ffe9b8;filter:drop-shadow(0 0 7px #ffca6a)}#dial button:hover{color:#fff}
+#dial::after{content:"";position:absolute;left:50%;top:-7px;width:20px;height:13px;margin-left:-10px;background:linear-gradient(#fff3d2,#c29a53);clip-path:polygon(0 0,100% 0,50% 100%)}
+#dl{position:absolute;z-index:6;left:0;right:0;bottom:21px;text-align:center;font-weight:700;font-size:19px;color:#f6e6c2;pointer-events:none}
+@media(max-height:760px){#dial{transform:scale(.8);transform-origin:50% 64%}#dl{bottom:14px;font-size:17px}}
+#map .tt{text-align:left;padding-inline:0;margin-left:max(20px,50% - 780px);width:max-content;max-width:calc(100% - 40px)}
+@media(max-width:1199px){#mw{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}#mi{left:0;top:0;transform:none;height:100%;width:auto}.fg{transform:scale(.78);transform-origin:50% 90%}.fg:hover{transform:scale(.82)}.cl{display:none}}
+
+/* ---- 人物 ---- */
+#people{background:radial-gradient(52% 88% at 4% 62%,color-mix(in srgb,var(--g,#6e2414),#0000 22%),#0000 76%),radial-gradient(40% 60% at 74% 40%,#ffffff0f,#0000),url(s/u/dark.webp) 50% 0/900px #171514;transition:--g .5s;height:calc(100vh - var(--bar));height:calc(100svh - var(--bar));min-height:690px;max-height:1100px}
+#people .tt{position:absolute;left:max(20px,50% - 780px);text-align:left;padding-inline:0;max-width:min(640px,38vw)}
+#people .tt::after{content:"";position:absolute;left:-140px;top:clamp(62px,9vh,96px);width:520px;height:2px;background:linear-gradient(90deg,#0000,#e2a24a 62%,#fff2cf 70%,#0000);opacity:.7;z-index:-1}
+#arc{position:absolute;left:46%;top:50%;width:min(88vh,860px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px solid #fff3;border-color:#0000 #ffdfa370 #0000 #ff9d5499;box-shadow:-26px 0 80px -34px var(--g,#ff8a3c)}
+#ps{position:absolute;inset:0;pointer-events:none;-webkit-mask:linear-gradient(#000 82%,#0000 100%);mask:linear-gradient(#000 82%,#0000 100%)}
+#ps img{position:absolute;left:46%;height:134%;width:auto;max-width:none;top:calc(6.5vh - var(--h)*134%);opacity:0;transform:translateX(calc(-50% + var(--dx,0%) + 26px));transition:opacity .45s,transform .6s}
+#ps img.on{opacity:1;transform:translateX(calc(-50% + var(--dx,0%)))}
+#pi{position:absolute;z-index:3;left:max(20px,50% - 646px);bottom:clamp(26px,5vh,62px);width:min(500px,100% - 40px)}
+#pi h3{font-size:clamp(40px,3.1vw,60px);line-height:1.2;font-weight:500;letter-spacing:.06em;color:#e6e1da;text-shadow:0 2px 10px #000}
+#pi .bx{margin:22px 0 24px;padding:18px 0 20px 18px;border-block:1px solid #ffffff66;background:linear-gradient(90deg,#000b,#0009 74%,#0000);text-shadow:0 1px 5px #000}
+#pi .bx b{font-size:21px;line-height:1.5;display:block}#pi .bx p{font-size:17px;line-height:1.75;color:#e4dfd7;margin-top:4px;max-width:25.5em}
+#pi ol{display:flex;gap:0}
+#pi li{flex:1 1 0;position:relative;text-align:center;font-size:14px;line-height:1.45}
+#pi li button{display:grid;justify-items:center;gap:7px;width:100%;color:#d9d2c8}
+#pi li i{font:900 21px/50px var(--serif);width:52px;height:52px;border-radius:50%;color:#f0d598;background:radial-gradient(circle at 35% 28%,#5c4a34,#1f1812 72%);border:1px solid #c0a068;box-shadow:inset 0 0 0 3px #15100c,inset 0 0 0 4px #7d6640;transition:filter .2s}
+#pi li button:hover i{filter:brightness(1.45)}#pi li button:hover{color:#fff}
+#pi li+li::before{content:"";position:absolute;left:-5px;top:20px;width:10px;height:12px;background:#a39c92;clip-path:polygon(0 0,100% 50%,0 100%,42% 50%)}
+.vw{position:absolute;z-index:3;left:calc(46% + min(30vh,300px));top:56%;display:grid;justify-items:center;gap:16px;font-weight:700;font-size:18px;color:#efe9e0;text-shadow:0 1px 6px #000}
+.vw i{width:84px;height:84px;display:grid;place-items:center;transform:rotate(45deg);border:1px solid #ffffff70;outline:1px solid #ffffff2e;outline-offset:6px;transition:background .2s}.vw:hover i{background:#ffffff26}.vw svg{transform:rotate(-45deg);width:46px;height:46px;stroke-width:2.4}
+#pb{position:absolute;z-index:3;right:max(16px,50% - 772px);top:50%;transform:translateY(-50%);display:grid;grid-template-columns:repeat(2,84px);gap:0}
+.dm{width:84px;height:84px;position:relative;display:grid;place-items:center;color:#a88f63;margin:3px 0}
+.dm:nth-child(even){transform:translateY(50%)}
+.dm::before{content:"";position:absolute;inset:11px;transform:rotate(45deg);background:linear-gradient(135deg,#35211b,#1b1210);border:1.5px solid #7f6c4c;box-shadow:inset 0 0 0 3px #150e0b,inset 0 0 0 4px #5f4f38;transition:.2s}
+.dm svg{position:relative;width:35px;height:35px;stroke-width:2.6}
+.dm:hover::before{border-color:#e4c98f}.dm[aria-pressed=true]{color:#ffecc0}.dm[aria-pressed=true]::before{border-color:#fff1cc;background:linear-gradient(135deg,#8a3a2b,#4a1b14);box-shadow:inset 0 0 0 3px #2c100b,inset 0 0 0 4.5px #e0c48a,0 0 22px #e2a85880}
+@media(max-width:1560px){#ps img,#arc{left:51%}#pi{width:min(450px,100% - 40px)}.vw{left:calc(51% + min(29vh,280px))}}
+@media(max-width:1199px){.vw{display:none}#pb{right:12px}#ps img,#arc{left:56%}}
+@media(max-width:899px){#people{height:auto;max-height:none;padding-bottom:34px}#people .tt{position:relative;left:auto;margin:0 20px;max-width:none}#pb{position:relative;right:auto;top:auto;transform:none;display:flex;overflow-x:auto;scrollbar-width:none;padding:16px 12px 4px}.dm{flex:none;width:74px;height:74px}.dm:nth-child(even){transform:none}#ps{position:relative;height:min(108vw,64vh);-webkit-mask:linear-gradient(#000 64%,#0000 94%);mask:linear-gradient(#000 64%,#0000 94%)}#ps img{left:50%;height:120%;top:calc(16px - var(--h)*120%)}#arc{top:36%;left:50%}#pi{position:relative;left:auto;bottom:auto;margin:-70px 20px 0;width:auto}#pi h3{font-size:38px}#pi li{font-size:13px}}
+
+/* ---- 主要特點：石龕 ---- */
+#feat{padding-bottom:110px}
+#fgd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr) minmax(0,1fr);gap:34px 52px;width:min(1240px,100% - 40px);margin:clamp(28px,5vh,56px) auto 0;align-items:start}
+#fgd>div{display:grid;gap:38px}#fgd>div:nth-child(2){padding-top:84px}
+.nc{position:relative;display:block;width:100%;text-align:center;background:50%/100% 100% no-repeat;filter:drop-shadow(0 16px 18px #000b);text-decoration:none;color:inherit}
+.nc.p{background-image:url(s/u/fr1.webp);aspect-ratio:900/1440;width:74%}.nc.w{background-image:url(s/u/fr2.webp);aspect-ratio:1100/820}
+#fgd>div:nth-child(1) .p{justify-self:end}#fgd>div:nth-child(2) .p{width:100%}
+.nc img{position:absolute;left:50%;top:var(--t,16%);width:var(--s,70%);max-width:none;transform:translateX(-50%);transition:transform .35s,filter .35s;filter:drop-shadow(0 14px 12px #000c)}
+.nc:hover img{transform:translateX(-50%) translateY(-8px) scale(1.04);filter:drop-shadow(0 20px 16px #000c) brightness(1.16)}
+.nc span{position:absolute;left:14%;right:14%;bottom:var(--b,9%);display:grid;gap:4px;text-shadow:0 1px 6px #000}
+.nc b{font-size:25px;line-height:1.4}.nc small{font-size:15.5px;line-height:1.6;color:#d5cfc6;text-wrap:balance}
+@media(max-width:999px){#fgd{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;gap:22px}#fgd>div{display:contents}.nc.p,#fgd>div:nth-child(2) .p{width:100%}.nc.w,.nc.bk{grid-column:1/-1}.nc.bk{background-image:url(s/u/fr2.webp);aspect-ratio:1100/820;--s:27%!important;--t:9%!important;--b:9%}.nc b{font-size:21px}}
+@media(max-width:519px){.nc.p small{font-size:13.5px}.nc b{font-size:19px}}
+
+/* ---- 怎麼走 ---- */
+#how{padding-bottom:100px;background:linear-gradient(#000a,#0000 160px),url(s/u/dark.webp) 50% 0/900px #1b1918}
+#how .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(26px,5vw,90px);align-items:start;margin-top:clamp(30px,5vh,56px)}
+#kb{display:grid;gap:9px}
+#kb div{display:flex;gap:9px}#kb div:nth-child(2){padding-left:5%}#kb div:nth-child(3){padding-left:8%}#kb div:nth-child(4){padding-left:0}
+#kb button{flex:1 1 0;max-width:86px;aspect-ratio:1;font:700 clamp(14px,1.4vw,21px)/1 var(--sans);color:#6d665d;background:#232120;border:1px solid #0009;cursor:default}
+#kb .k{color:#f3dcab;background:linear-gradient(#574a3b,#30281f);border:1px solid #a58b60;box-shadow:inset 0 1px 0 #ffffff3d,0 4px 0 #0f0c0a,0 9px 16px #000a;cursor:pointer}
+#kb .w{max-width:none;flex:2.1 1 0;aspect-ratio:auto}#kb div:first-child .w{flex:0 0 13%;aspect-ratio:1}
+#kb .on{background:linear-gradient(#e7c27c,#b68a43);color:#21150a;box-shadow:0 1px 0 #0f0c0a;transform:translateY(3px)}
+#kd{margin-top:26px;min-height:5.4em}#kd b{font-size:28px;line-height:1.5;display:block}
+#how dl{display:grid;gap:22px}#how dt{font-weight:700;font-size:21px;color:#ecd3a2}
+@media(max-width:999px){#how .in{grid-template-columns:minmax(0,1fr)}}
+@media(hover:none) and (pointer:coarse){#how .in>div:first-child,#how .tt p{display:none}}
+
+/* ---- 門開著 ---- */
+#door{display:grid;align-items:center;background:#0c0a09}
+#door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.72) contrast(1.06) brightness(.86)}
+#door::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d0a08e6,#0d0a0880 36%,#0d0a0800 64%),linear-gradient(0deg,#0d0a08,#0d0a0800 24%)}
+#door .in{z-index:1;padding:60px 0}
+#door p{font:700 clamp(21px,1.7vw,32px)/1.75 var(--serif);max-width:15em;margin-top:22px;text-shadow:0 2px 14px #000}#door cite{display:block;font:400 17px/2 var(--sans);color:#ecd3a2;margin-bottom:26px}
+#door .bt{font-size:21px;min-height:60px;padding:10px 40px;font-family:var(--serif);font-weight:900}
+</style>
+<nav id="dots" aria-label="島嶼介紹各段"><a href="#intro">AI教會</a><a href="#walk">走進教堂</a><a href="#map">世界地圖</a><a href="#people">人物</a><a href="#feat">主要特點</a><a href="#how">怎麼走</a></nav>
+
+<section class="sec" id="intro">
+  <img class="bg" data-src="s/b/nave.webp" alt="">
+  <div class="tt"><h1 class="mt">AI教會</h1><p>園子、方舟、十戒山和分開的紅海，都在同一座島上</p></div>
+  <img class="l" data-src="s/h/john.webp" alt="" width="1300" height="1700"><button id="orb" data-film="walk" aria-label="播放影片：從空中走進大教堂"><img data-src="s/f/walk.webp" alt=""><svg aria-hidden="true"><use href="#i-play"/></svg></button><img class="r" data-src="s/h/moses.webp" alt="摩西的石像，手持石版與杖" width="1300" height="1700">
+</section>
+
+<section id="walk" aria-label="從空中一路走進大教堂">
+  <div id="stage">
+    <img id="key" alt="從空中看島：大教堂立在園子中央，後方是十戒山"><canvas id="cv" aria-hidden="true"></canvas>
+    <div class="cap" data-n="往前走" data-a="0" data-b="14"><h2 class="mt">走進教堂</h2><p>往下捲，就會從空中落到園子裡，沿著路走進大教堂。</p></div>
+    <div class="cap" data-n="園子" data-a="34" data-b="44"><h2 class="mt">園子</h2><p>路從這裡開始。兩旁開著花，羊在吃草；走近路上的人，他們會開口說一句話。</p></div>
+    <div class="cap r" data-n="代禱牆" data-a="46" data-b="55"><h2 class="mt">代禱牆</h2><p>左手邊那面石牆爬著藤，掛著大家的代禱。在這個網站上寫的，也會掛到那裡。</p></div>
+    <div class="cap r" data-n="銅海" data-a="66" data-b="80"><h2 class="mt">銅海</h2><p>十二隻銅牛馱著銅海，出自列王紀上第七章。水從百合花形的邊上落下來，可以伸手去捧。</p></div>
+    <div class="cap" data-n="銅門" data-a="91" data-b="102"><h2 class="mt">銅門</h2><p>門上刻著十幅聖經故事。走近了，門會自己打開。</p></div>
+    <div class="cap" data-n="大教堂" data-a="111" data-b="127"><h2 class="mt">大教堂</h2><p>兩側是十二扇彩繪玻璃。白天太陽照進來，玻璃的顏色會落在地上。</p></div>
+    <div class="cap" data-n="穹頂" data-a="146" data-b="999"><h2 class="mt">穹頂</h2><p>大教堂高 155 公尺，這是抬頭看見的樣子。想待多久都可以，也可以點一支蠟燭。</p><button class="bt" data-go>走進教會</button></div>
+  </div>
+  <div id="stills" hidden></div>
+</section>
+
+<section class="sec" id="map">
+  <div id="mw" tabindex="0" role="region" aria-label="世界地圖"><div id="mi"></div></div>
+  <div class="tt"><h2 class="mt">世界地圖</h2><p>點旗子看一個地方，轉下面的盤換時辰</p></div>
+  <div id="dl" aria-live="polite"></div>
+  <div id="dial" role="group" aria-label="時辰"><div class="rg"></div></div>
+</section>
+
+<section class="sec" id="people">
+  <div id="arc" aria-hidden="true"></div>
+  <div class="tt"><h2 class="mt">人物</h2><p>大教堂裡立著八尊石像，走近可以讀基座上的字</p></div>
+  <div id="pb" role="group" aria-label="選一個人物"></div>
+  <div id="ps"></div>
+  <div id="pi" aria-live="polite"><h3></h3><div class="bx"><b></b><p></p></div><ol></ol></div>
+  <button class="vw" data-go="chapel"><i><svg aria-hidden="true"><use href="#i-chapel"/></svg></i>到大教堂看石像</button>
+</section>
+
+<section class="sec" id="feat">
+  <div class="tt"><h2 class="mt">主要特點</h2><p>經文寫了尺寸的，照尺寸做；沒有寫的，是想像的</p></div>
+  <div id="fgd">
+    <div><button class="nc p" data-pl="law" style="--s:77%;--t:25%"><img data-src="s/h/tab.webp" alt=""><span><b>十戒石版</b><small>沿石階登上 180 公尺高的山頂</small></span></button>
+      <button class="nc w" data-pl="tent" style="--s:60%;--t:9%;--b:11%"><img data-src="s/h/cov.webp" alt=""><span><b>約櫃</b><small>長二肘半、寬一肘半、高一肘半</small></span></button></div>
+    <div><button class="nc p" data-pl="tent" style="--s:78%;--t:12%;--b:8.5%"><img data-src="s/h/men.webp" alt=""><span><b>金燈臺</b><small>走進會幕的聖所，親手點亮七盞燈，再到幔子前</small></span></button></div>
+    <div><a class="nc p bk" href="#rd" style="--s:55%;--t:18%"><img data-src="s/h/book.webp" alt=""><span><b>整本聖經</b><small>66 卷都在圖書館，可以翻，也可以搜尋</small></span></a>
+      <a class="nc w" href="#wall" style="--s:57%;--t:7%;--b:12%"><img data-src="s/h/lamp.webp" alt=""><span><b>代禱的燈</b><small>每掛上一則代禱，湖上就多一盞</small></span></a></div>
+  </div>
+</section>
+
+<section class="sec" id="how">
+  <div class="tt"><h2 class="mt">怎麼走</h2><p>按按看你鍵盤上的鍵</p></div>
+  <div class="in">
+    <div><div id="kb"></div><p id="kd" aria-live="polite"></p></div>
+    <dl>
+      <div><dt>用電腦走</dt><dd>島要用電腦配鍵盤和滑鼠走。目前在桌機版 Chrome 上測試過，其他瀏覽器還沒有逐一測試。</dd></div>
+      <div><dt>第一次進去</dt><dd>要先下載約 55 MB 的場景，會顯示進度。建議戴上耳機。</dd></div>
+      <div><dt>用手機</dt><dd>手機版的島還沒有做好。這個網站上的彩繪玻璃、代禱牆和聖經，手機都可以用。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="door"><img data-src="s/door.webp" alt="大教堂的銅門開著，紅毯通往祭壇"><div class="in"><h2 class="mt">門開著</h2><p>看哪，我在你面前給你一個敞開的門，是無人能關的。</p><cite>啟示錄 3:8</cite><button class="bt au" data-go>走進教會</button></div></section>
+</div>

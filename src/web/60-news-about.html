@@ -1,0 +1,30 @@
+<style>
+.pg{background:url(s/u/light.webp) 50% 0/cover #efedea;padding:64px 0 120px}
+.pg .in{max-width:980px}
+#nf{border-top:2px solid #2b2825}
+#nf details{border-bottom:1px solid #b9b3aa}
+#nf summary{display:grid;grid-template-columns:36px minmax(0,1fr) auto;align-items:center;min-height:66px;font-size:20px;font-weight:500;cursor:pointer;list-style:none}#nf summary::-webkit-details-marker{display:none}
+#nf summary:hover span:nth-child(2){text-decoration:underline;text-underline-offset:5px}
+#nf time{font-size:16px;font-weight:400;color:var(--mut);font-variant-numeric:tabular-nums;padding-left:14px}
+#nf .bo{padding:2px 0 28px 36px;font-size:18px;line-height:1.9}#nf .bo p{max-width:40em}#nf .bo img{margin-top:18px;border:2px solid #a29a8e;width:min(100%,560px)}
+#nf .bo .bt{margin-top:18px}
+.pg section{padding:30px 0;border-top:1px solid #b9b3aa}.pg section:first-child{border-top:2px solid #2b2825}
+.pg section h2{font-size:25px;margin-bottom:10px}.pg section p{font-size:18px;line-height:1.95;max-width:42em}.pg section p+p{margin-top:12px}
+#bcr li{font-size:17px;line-height:1.75;padding:5px 0;border-bottom:1px solid #cfc9bf}#bcr b{font-weight:700}
+</style>
+<div class="view" id="news" hidden>
+<div class="ph" style="--p:50% 40%"><img data-src="s/b/main_dusk.webp" alt=""><div><h1 class="mt">最新消息</h1><p>島上和網站的更新紀錄</p></div></div>
+<div class="pg paper"><div class="in"><div id="nf"></div></div></div>
+</div>
+<div class="view" id="about" hidden>
+<div class="ph" style="--p:50% 60%"><img data-src="s/b/nave.webp" alt=""><div><h1 class="mt">關於</h1><p>這是一座什麼樣的教會</p></div></div>
+<div class="pg paper"><div class="in">
+  <section id="about-ai"><h2>AI 在這裡做了什麼</h2><p>場景、配樂、網站、短文和各種語言的翻譯由 AI 協助製作。經文照錄各語言通行的譯本，沒有改寫。代禱牆沒有自動回覆。</p></section>
+  <section id="about-join"><h2>聚會與加入</h2><p>這裡沒有固定的聚會時間，也沒有會員。隨時可以走進來，坐多久都可以。</p></section>
+  <section id="about-scene"><h2>場景是怎麼來的</h2><p>會幕、約櫃和方舟，經文寫了尺寸的就照尺寸做；一肘以 45.7 公分計。經文沒有細說的部分是想像的。</p><p>石像的樣子也是想像的。彼得的鑰匙、保羅的劍、安得烈的斜十字，出自教會歷代的畫像傳統。</p></section>
+  <section id="about-src"><h2>素材</h2><p>實拍掃描的樹、岩石與石材來自 Poly Haven（CC0），人物身體來自 MakeHuman（CC0），3D 引擎是 three.js（MIT）。完整清單在島上選單的「關於」。</p></section>
+  <section id="about-bible"><h2>各語言用的聖經譯本</h2><ul id="bcr"></ul></section>
+  <section id="about-help"><h2>需要有人幫忙的時候</h2><p data-sos></p></section>
+</div></div>
+</div>
+</main>

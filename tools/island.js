@@ -1,0 +1,46 @@
+// 檢查島：走遍每一個地方、換視角、寫一則代禱（假的資料），再量鏡頭穩不穩
+//   node tools/island.js [語言]　　例：node tools/island.js ja-JP
+const { start, island, untranslated } = require('./lib.js');
+(async () => {
+  const S = await start(); let bad = 0; const ok = (n, c, x = '') => { if (!c) bad++; console.log((c ? '✓ ' : '✗ ') + n + (x === '' ? '' : '　' + x)); };
+  try {
+    const { p, errors } = await island(S, { width: 640, height: 300, lang: process.argv[2] || 'zh-TW' });
+    const ev = f => p.evaluate(f), state = () => ev(() => { const c = __ev('cam'), q = c.quaternion, o = __ev('pos'); return [c.position.x, c.position.y, c.position.z, q.x, q.y, q.z, q.w, o.x, o.y, o.z]; });
+    const fine = async (n, x) => { const s = await state(); ok(n, s.every(Number.isFinite), x ?? '人在 ' + s.slice(7).map(v => v.toFixed(1)).join('、')); };
+
+    /* 每一個地方：傳送過去，往前走兩秒 */
+    for (const k of await ev(() => Object.keys(__ev('spots')))) {
+      const d = await p.evaluate(k => { __ev(`go(spots['${k}'].at)`); __ev('snap=true'); adv(1.2); const a = __ev('[pos.x,pos.z]'); __ev('keys.KeyW=1'); adv(2); __ev('delete keys.KeyW'); const b = __ev('[pos.x,pos.z]'); return Math.hypot(a[0] - b[0], a[1] - b[1]); }, k);
+      await fine('到 ' + k, '往前走了 ' + d.toFixed(1) + ' 公尺');
+    }
+    await ev(() => { __ev("go(spots['chapel'].at)"); __ev('setView(false)'); __ev('keys.KeyW=1'); adv(2); }); await fine('第三人稱');
+    await ev(() => { __ev('setView(true)'); __ev('delete keys.KeyW'); __ev('keys.KeyC=1'); adv(1); __ev('delete keys.KeyC'); adv(.5); }); await fine('第一人稱、跪下');
+    await ev(() => { __ev('photo(1)'); adv(1); __ev('photo(0)'); adv(1); }); await fine('拍照模式');
+    await ev(() => { __ev('opening()'); adv(50); }); ok('開場飛行會結束', !await ev(() => __ev('CN.on')));
+
+    /* 代禱：寫一則、擋下電話號碼 */
+    const wall = await p.evaluate(async () => {
+      const W = t => new Promise(r => setTimeout(r, t)), n = () => document.querySelectorAll('#plist .card').length, q = i => document.getElementById(i), send = async t => { q('ptext').value = t; q('pform').requestSubmit(); await W(400); };
+      __ev("show('pray')"); await W(300); const a = n(); await send('檢查用的代禱'); const b = n(); await send('打給我 0912345678'); const c = n(); __ev("typeof hide=='function'&&hide()"); return [a, b, c]; });
+    ok('代禱掛得上去，電話號碼會被擋下', wall[1] == wall[0] + 1 && wall[2] == wall[1], wall.join(' → ') + ' 則');
+
+    /* 鏡頭：真正拿去畫的方向，跟應該看的方向比。站著不動、滑鼠輕輕動、走走停停，都不能突然跳一下 */
+    const R = await p.evaluate(() => {
+      __ev("go(spots['chapel'].at)"); __ev('snap=true'); adv(2);
+      const rd = __ev('rd'), sc = __ev('sc'), cam = __ev('cam'), r0 = rd.render, deg = 180 / Math.PI, turn = d => Math.atan2(Math.sin(d / deg), Math.cos(d / deg)) * deg; let D = null;
+      rd.render = function (a, b) { const r = r0.apply(this, arguments); if (a === sc && b === cam) { const e = cam.matrixWorld.elements; D = [Math.asin(-e[9]) * deg, Math.atan2(e[8], e[10]) * deg]; } return r; };
+      let s = 5; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647, out = [];
+      const run = (n, f, N = 300) => { let off = 0, jump = 0, last = null; for (let i = 0; i < N; i++) { f(i); adv(1 / 60);
+        off = Math.max(off, Math.hypot(D[0] + __ev('pS') * deg, turn(D[1] - __ev('yS') * deg))); if (last) jump = Math.max(jump, Math.hypot(D[0] - last[0], turn(D[1] - last[1]))); last = D; } out.push([n, off, jump]); };
+      run('完全不動', () => {});
+      run('站著，滑鼠輕輕動', () => { if (rnd() < .08) __ev('yaw+=' + (rnd() - .5) * .004 + ';pitch+=' + (rnd() - .5) * .003); });
+      run('走走停停', i => { if (i % 70 == 0) __ev('keys.KeyW=1'); if (i % 70 == 35) __ev('delete keys.KeyW'); }); __ev('delete keys.KeyW');
+      run('慢慢轉頭又停下', i => { if (i % 90 < 30) __ev('yaw+=.004'); });
+      rd.render = r0; return out; });
+    for (const [n, off, jump] of R) ok('鏡頭：' + n, off < 1 && jump < 1, `偏差最多 ${off.toFixed(2)}°，一格之間最多轉 ${jump.toFixed(2)}°`);
+
+    const miss = await untranslated(p); ok('沒有漏翻的字', !miss.length, miss.slice(0, 8).join('｜'));
+    ok('沒有程式錯誤或壞掉的檔案', !errors.length, errors.slice(0, 6).join('\n   '));
+  } catch (e) { bad++; console.log('✗ ' + e.message); }
+  await S.close(); console.log(bad ? `\n有 ${bad} 個問題` : '\n全部通過'); process.exitCode = bad ? 1 : 0;
+})();

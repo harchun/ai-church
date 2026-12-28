@@ -1,0 +1,761 @@
+0|Ouverture…
+1|L’île d’Église AI
+2|Ouvrir autrement
+3|L’île ne s’est pas encore ouverte.
+4|Toujours rien. Vérifiez votre connexion, puis rechargez la page.
+5|La cathédrale au-dessus du jardin à l’aube, entre de hautes montagnes
+6|La cathédrale au-dessus du jardin en plein jour, entre de hautes montagnes
+7|La cathédrale au-dessus du jardin au crépuscule, entre de hautes montagnes
+8|La cathédrale au-dessus du jardin la nuit, entre de hautes montagnes
+9|Cathédrale
+10|Haute de 155 mètres, avec douze vitraux de part et d’autre. Vous pouvez vous asseoir un moment ou allumer un cierge.
+11|S’asseoir en silence, allumer un cierge
+12|Lac de prière
+13|Au bord du lac, un mur de pierre porte les prières de chacun. Chaque prière allume une lampe sur l’eau.
+14|Écrire une prière, prier pour quelqu’un
+15|Bibliothèque biblique
+16|Les 66 livres de la Bible sont sur les rayons, à lire ou à parcourir par recherche.
+17|Ouvrir la Bible complète
+18|Feu des témoignages
+19|Asseyez-vous près des braises, lisez les témoignages des autres ou écrivez le vôtre.
+20|Lire des témoignages, écrire le sien
+21|Jardin du silence
+22|Trois courtes méditations vous attendent dans la roseraie.
+23|Lire une courte méditation
+24|Arbre de vie
+25|L’arbre au milieu du jardin. Quatre fleuves partent d’ici.
+26|Voir la source des quatre fleuves
+27|Arche de Noé
+28|Elle repose dans la baie du sud-est. Montez par la passerelle, entrez dans la cale et gagnez le pont.
+29|Visiter l’arche, monter sur le pont
+30|Mont des Dix Commandements
+31|Derrière la cathédrale, sur la droite. Un escalier de pierre mène jusqu’aux tables, au sommet.
+32|Monter jusqu’aux tables
+33|Traversée de la mer Rouge
+34|Levez le bâton de Moïse sur la rive sud et la mer s’ouvre : on peut marcher sur le fond jusqu’à l’autre rive.
+35|Lever le bâton, marcher au fond de la mer
+36|Tabernacle et arche
+37|Un tabernacle aux mesures de l’Exode. Allumez le chandelier et avancez jusqu’à l’arche de l’alliance.
+38|Allumer le chandelier, aller devant l’arche
+39|Tour de Babel
+40|Suivez la rampe jusqu’au sommet, à 66 mètres de haut, et posez des briques de vos propres mains.
+41|Monter au sommet, poser une brique
+42|Jardins suspendus
+43|Montez les cinq terrasses, ouvrez la vanne et les jardins fleurissent.
+44|Ouvrir la vanne, voir les jardins fleurir
+45|{0} s
+46|{0} min {1} s
+47|{0} min
+48|Nord
+49|Nord-est
+50|Est
+51|Sud-est
+52|Sud
+53|Sud-ouest
+54|Ouest
+55|Nord-ouest
+56|{0} de l’île
+57|Partir d’ici
+61|{0} m
+62|La cathédrale
+63|Personnages bibliques
+64|Mur de prière
+65|Douze vitraux
+66|Arrêter le défilement
+67|Reprendre le défilement
+68|Verset du jour
+69|À pied, {0}
+70|À {0} m de l’entrée
+71|Le site fait peau neuve
+72|La page d’accueil présente désormais le carrousel, les nouvelles, les prières, les lieux et les vitraux. La visite de l’île s’ouvre sur une carte du monde à fanions qui tourne de l’aube à la nuit, et l’on peut voir une à une les statues de la cathédrale. Le mur de prière, la Bible et les douze vitraux ont chacun leur page.
+73|Découvrir l’île
+74|« Église en ligne » devient « Église AI »
+75|Le nom a changé. L’île, le mur de prière et les prières que vous avez écrites sont toujours à leur place. Désormais, on entre sur l’île par ce site.
+76|Entrer dans l’église
+77|Une mer de bronze sur la place, une colonne de nuée et de feu sur le tabernacle
+78|Douze bœufs de bronze portent la mer de bronze décrite en 1 Rois 7. Le jour, une colonne de nuée se tient au-dessus du tabernacle ; la nuit, c’est une colonne de feu, comme en Exode 13.
+79|Partir de la cathédrale
+80|Les douze vitraux entièrement repeints
+81|De la création à la Pentecôte, les personnages, les drapés et les plombs des douze vitraux ont été repris. Quand le soleil entre, les couleurs du verre se posent sur le sol.
+82|Voir les douze vitraux
+83|Huit statues de marbre dans la nef de la cathédrale
+84|Pierre, Paul, Moïse, David, Ésaïe, Élie, Jean et André. Approchez-vous pour lire les mots gravés sur le socle.
+85|Découvrir les huit personnages
+86|Dix scènes bibliques sur les portes de bronze
+87|La grande porte de la cathédrale est désormais en bronze, avec dix reliefs. Elle s’ouvre toute seule à votre approche.
+88|Tous les animaux de l’île refaits
+89|Lions, éléphants, girafes, chameaux, moutons et colombes ont un nouveau pelage et une nouvelle démarche. Dans un coin du jardin, le loup est couché avec l’agneau, comme en Ésaïe 11.
+90|Partir de l’arbre de vie
+91|De la musique, un parcours et un appareil photo
+92|Chaque lieu a sa musique. Appuyez sur J pour suivre douze étapes dans l’ordre de la Bible, et sur F pour prendre des photos.
+93|Voir les commandes
+94|Ciel, végétation et lumière refaits
+95|Les nuages, l’herbe, les arbres, l’eau et les montagnes lointaines ont été refaits, et la journée passe par l’aube, le jour, le crépuscule et la nuit.
+96|Voir la carte du monde
+97|Mer Rouge, tabernacle, tour de Babel et jardins suspendus sont ouverts
+98|Levez le bâton de Moïse et la mer s’ouvre. Le tabernacle suit les mesures de l’Exode. On peut monter jusqu’au sommet de la tour de Babel, et les jardins suspendus fleurissent quand on ouvre la vanne.
+99|Voir les lieux
+100|La bibliothèque biblique est ouverte
+101|Les 66 livres sont sur les rayons, à lire ou à parcourir par recherche.
+102|Bible
+103|L’Éden et l’arche de Noé apparaissent sur l’île
+104|Autour de l’église s’étend maintenant un grand jardin d’où partent quatre fleuves, et l’arche repose dans la baie du sud-est.
+105|L’Église en ligne ouvre ses portes
+106|Une église, un mur de prière, un feu et un jardin. Ce jour-là, elle s’appelait encore « Église en ligne ».
+107|Aller au mur de prière
+108|Ceux qui ont appris la nouvelle de nuit
+109|La nouvelle de la naissance de Jésus est d’abord parvenue à des bergers qui veillaient dans les champs. Ils ne s’étaient pas préparés, ils n’avaient pas quitté leur travail. La lumière les a trouvés pendant leur garde.
+110|Peut-être veillez-vous aujourd’hui, vous aussi : un malade, un travail, une attente sans réponse. La bonne nouvelle ne vous demande pas d’en finir d’abord avec la nuit.
+111|À méditer : sur quoi veillez-vous en ce moment ?
+112|D’abord venir, ensuite déposer
+113|Les premiers mots de Jésus à ceux qui sont fatigués et chargés sont « Venez à moi ». Il ne leur demande pas de se remettre en ordre d’abord, ni d’expliquer d’où vient leur fardeau.
+114|Souvent, nous voulons déposer le fardeau avant d’oser venir. C’est l’inverse : on vient d’abord, et peu à peu on arrive à déposer.
+115|À méditer : à propos de quoi dites-vous toujours « je prierai quand j’irai mieux » ?
+116|Porter un moment à la place de l’autre
+117|Porter les fardeaux les uns des autres, ce n’est pas résoudre le problème de l’autre. C’est parfois seulement retenir son nom et le porter un moment dans la prière.
+118|Derrière chaque lampe du lac, il y a quelqu’un. Les belles phrases ne sont pas nécessaires. « Je prie pour vous », c’est déjà être là.
+119|À méditer : pour qui pourriez-vous vous arrêter une minute aujourd’hui ?
+120|Méditation
+121|Du ciel jusque dans la cathédrale
+122|La caméra descend sur l’île, traverse le jardin, longe la mer de bronze de la place, franchit les portes de bronze et lève enfin les yeux vers la coupole.
+123|La mer Rouge s’ouvre
+124|L’eau se dresse comme un mur de chaque côté et le peuple passe à pied sec.
+125|Partir de la rive de la mer Rouge
+126|L’arche de Noé au rivage
+127|La baie au crépuscule, un arc-en-ciel au-dessus de l’arche.
+128|Partir de l’arche de Noé
+129|Le lac de prière la nuit
+130|Des lampes flottent sur le lac. Écrivez une prière sur le mur et il y en aura une de plus.
+131|Partir du lac de prière
+132|Vidéos
+133|Une colombe, le soleil et la lune, la mer et les animaux
+134|La création
+135|L’arbre de vie chargé de fruits
+136|L’arche, l’arc-en-ciel et Noé devant l’autel
+137|L’arche et l’arc-en-ciel
+138|Abraham sous les étoiles
+139|Abraham compte les étoiles
+140|Moïse et les deux tables
+141|Les Dix Commandements
+142|David joue de la harpe parmi ses brebis
+143|David
+144|La crèche de Bethléem
+145|Bethléem
+146|Cinq pains et deux poissons
+147|Un berger, une brebis sur les épaules
+148|Le bon berger
+149|La croix
+150|Jésus ressuscité et le tombeau vide
+151|La résurrection
+152|La Pentecôte, des flammes au-dessus des disciples
+153|La Pentecôte
+154|Ancien Testament
+155|Nouveau Testament
+156|Aube
+157|Jour
+158|Crépuscule
+159|Nuit
+160|L’île entière vue du ciel
+161|{0} (maintenant)
+162|Pierre
+163|Le pêcheur qui a reçu les clés
+164|Il s’appelait Simon et pêchait sur la mer de Galilée. Jésus l’a nommé Céphas, ce qui signifie Pierre.
+166|Un pêcheur jette son filet
+168|Il marche sur l’eau
+170|« Tu es le Christ »
+172|Avant que le coq chante
+174|Pais mes brebis
+175|Paul
+176|De persécuteur de l’Église à messager de l’Évangile
+177|Il s’appelait d’abord Saul. Il a rencontré Jésus sur le chemin de Damas, puis a parcouru de nombreux pays. Beaucoup de lettres du Nouveau Testament sont de lui.
+179|Il persécute l’Église
+181|Le chemin de Damas
+183|Envoyé au loin
+185|Lettres de prison
+187|La course achevée
+188|Moïse
+189|Il a fait sortir Israël d’Égypte
+190|Il a grandi à la cour d’Égypte. À quatre-vingts ans, il s’est tenu devant Pharaon, puis il a conduit le peuple à travers la mer Rouge.
+192|L’enfant dans la corbeille de jonc
+194|Le buisson ardent
+197|Il reçoit les tables
+199|Il voit de loin la terre promise
+200|Le jeune berger devenu roi
+201|Le plus jeune fils d’Isaï. Il jouait de la harpe et a écrit de nombreux psaumes. Devenu roi, il a gravement péché, puis s’est repenti avec douleur.
+203|Le garçon qui gardait les brebis
+205|Oint
+206|Face à Goliath
+208|Roi d’Israël
+210|Le roi qui écrivait des chants
+211|Ésaïe
+212|Le prophète qui a vu le trône
+213|Prophète en Juda sous quatre rois. Il a dénoncé le péché du peuple et annoncé quelqu’un qui serait appelé Emmanuel.
+215|Il voit un trône très élevé
+217|La braise sur les lèvres
+219|« Envoie-moi »
+221|Le signe d’Emmanuel
+223|« Consolez mon peuple »
+224|Élie
+225|Il a rencontré Dieu dans un murmure doux et léger
+226|Prophète au temps du roi Achab. Il a demandé le feu du ciel sur le mont Carmel, et il s’est aussi assis sous un genêt, à bout de forces.
+228|Les corbeaux lui apportent du pain et de la viande
+229|Le feu du ciel
+231|Un murmure doux et léger
+233|Son manteau sur Élisée
+235|Il monte dans un tourbillon
+236|Jean
+237|Il a écrit « Dieu est amour »
+238|Fils de Zébédée. Selon la tradition de l’Église, il est « le disciple que Jésus aimait » de l’Évangile de Jean.
+240|Il répare ses filets dans la barque
+242|Penché vers Jésus
+244|Une mère lui est confiée
+246|Le premier au tombeau
+248|L’île de Patmos
+249|André
+250|Il amenait toujours quelqu’un à Jésus
+251|Frère de Pierre. Il a amené son frère, trouvé le garçon aux pains et aux poissons, et transmis à Jésus la demande de Grecs qui voulaient le voir.
+253|Il suit Jésus
+255|Il trouve son frère Simon
+256|Il laisse aussitôt ses filets
+258|Le garçon aux cinq pains
+260|Il le dit à Jésus
+261|Statue de marbre : {0}
+262|En marche vers le lac…
+263|La prière n’a pas été accrochée. Ce lien ne permet pas encore d’écrire. Votre texte est toujours là, vous pouvez le copier.
+264|Ce lien ne permet pas encore d’écrire.
+265|Le mur est plein, on ne peut rien y ajouter pour le moment.
+266|L’envoi a échoué. Réessayez dans un instant.
+267|Connectez-vous à Claude pour écrire sur le mur.
+268|un lien
+269|une adresse e-mail
+270|un numéro de téléphone
+271|un numéro d’identité
+272|Votre texte semble contenir {0}. Retirez-le, puis envoyez à nouveau.
+273|Appuyez encore une fois pour supprimer
+274|Répondre
+275|Laissez un mot d’encouragement
+276|Répondre à cette prière
+277|Supprimer
+278|Un frère ou une sœur
+279|Autres
+280|Exaucée
+281|{0} personne prie pour cela|{0} personnes prient pour cela
+282|Vous priez pour cela
+283|Je prie aussi
+284|Remettre en attente
+285|Marquer comme exaucée
+286|{0} lampe sur le lac|{0} lampes sur le lac
+287|Il n’y a encore rien ici.
+288|Sans nom
+289|Écrire une prière
+290|Une lampe sur l’eau pour chaque prière
+291|{0} lampe|{0} lampes
+292|En attente de la première lampe
+293|Connectez-vous pour les voir
+294|Dernière : {0}
+295|Écrivez une prière et elle s’allume
+296|Avec votre compte Claude
+297|C’est accroché au mur, et le lac compte une lampe de plus
+298|Le mur n’est pas encore accessible. Patientez un instant ou vérifiez que vous êtes connecté à Claude.
+299|Connectez-vous à Claude pour lire ici les prières de chacun.
+300|Il faut être connecté à Claude pour voir ce mur. Connectez-vous, puis rechargez la page pour lire les prières de chacun.
+301|Vous pouvez lire les prières du mur et prier pour elles en silence. Ce lien ne permet pas encore d’écrire.
+302|Personne n’a encore écrit sur le mur.
+303|Personne n’a encore écrit sur le mur. Vous pouvez y accrocher la première prière.
+304|La connexion est interrompue. Rechargez la page.
+307|{0}, verset du jour
+308|Verset copié
+309|Copie impossible. Sélectionnez le texte
+310|Ouverture de la Bible…
+311|Le texte de la Bible ne s’est pas chargé. Vérifiez votre connexion et réessayez.
+312|Psaume {0}
+313|Chapitre {0}
+314|« {1} » figure dans {0} versets. Voici les 200 premiers
+315|« {1} » figure dans {0} verset|« {1} » figure dans {0} versets
+316|Aucun résultat pour « {0} »
+318|Texte biblique : {0}.
+320|{0}, les 66 livres au complet.
+321|Avancer
+322|Aller à gauche
+323|Reculer
+324|Aller à droite
+325|Courir, avec une touche de direction
+326|Agir : ouvrir une porte, allumer une lampe, prendre un objet, parler
+327|S’agenouiller
+328|Ouvrir la carte et choisir un lieu
+329|Parcours : douze étapes dans l’ordre de la Bible
+330|Changer l’heure : aube, jour, crépuscule, nuit
+331|Prendre une photo
+332|Libérer la souris et ouvrir le menu
+333|Souris pour regarder, W A S D pour marcher
+334|Appuyez sur une touche de votre clavier ou touchez l’une de celles-ci.
+335|Église AI
+336|La Bible descend de l’étagère…
+337|Jardins suspendus de Babylone
+338|Où allons-nous ?
+339|Préparation de l’île
+340|Préparation de la lumière
+341|Allumage des lampes
+342|Il n’y a plus de place. Prévenez la personne qui gère cette page.
+343|Pour l’instant, vous pouvez seulement regarder. Pour écrire, demandez l’accès à la personne qui gère cette page.
+344|Pour écrire, il faut être connecté à Claude et en ligne.
+345|Envoyer
+346|Supprimer la réponse
+347|{0} lampe au bord du lac|{0} lampes au bord du lac
+348|Connexion…
+349|Une lampe au bord du lac et un cierge dans la cathédrale brûlent pour vous
+350|Le feu brûle déjà et personne n’a encore parlé. Le premier témoignage apparaîtra ici.
+351|Témoignage partagé
+352|Couper le son
+353|Remettre le son
+354|Une coupole de 155 mètres, des vitraux et un cierge à allumer
+355|Allumer une lampe, prier, répondre aux autres
+356|Les 66 livres de la Bible, avec recherche
+357|Écouter l’histoire des autres
+358|Trois courtes méditations
+359|Le cœur de l’Éden, où naissent quatre fleuves
+360|Dans la baie du sud-est. Par la passerelle jusqu’à la cale, puis sur le pont
+361|Derrière la cathédrale, à droite. Montez l’escalier jusqu’aux tables
+362|Levez le bâton de Moïse sur la rive sud et traversez par le fond de la mer
+363|Un tabernacle aux mesures de l’Exode. Allumez les lampes et avancez jusqu’à l’arche
+364|Montez la rampe jusqu’à 66 mètres de haut et posez des briques
+365|Montez les cinq terrasses et ouvrez la vanne pour faire fleurir les jardins
+366|Y aller
+367|Ouvrir
+368|La Loi
+369|Livres historiques
+370|Poésie et sagesse
+371|Grands prophètes
+372|Petits prophètes
+373|Évangiles et Actes
+374|Lettres de Paul
+375|Autres lettres et Apocalypse
+380|Tu n’auras pas d’autres dieux devant ma face.
+381|Tu ne te feras point d’image taillée.
+382|Tu ne prendras point le nom de l’Éternel, ton Dieu, en vain.
+383|Souviens-toi du jour du repos, pour le sanctifier.
+384|Honore ton père et ta mère.
+385|Tu ne tueras point.
+386|Tu ne commettras point d’adultère.
+387|Tu ne déroberas point.
+388|Tu ne porteras point de faux témoignage.
+389|Tu ne convoiteras point.
+416|Lion
+417|Lionne
+418|Léopard
+419|Loup
+420|Chèvre
+421|Cerf
+422|Bœuf
+423|Âne
+424|Chameau
+425|Girafe
+426|Éléphant
+427|Lapin
+428|Caresser : {0}
+429|Animal
+430|Paon
+431|Petit agneau
+432|Bélier
+433|Chevreau
+434|Faon
+435|Grand cerf
+436|Veau
+437|Ânon
+438|Girafon
+439|Éléphanteau
+441|Prière
+442|Abaisser le bâton et laisser revenir la mer
+443|Lever le bâton de Moïse
+444|Prendre le tambourin de Marie
+445|Allumer le chandelier d’or
+446|Aller jusqu’au voile
+447|Allumer d’abord le chandelier d’or, puis aller jusqu’au voile
+448|Se tenir en silence devant l’arche
+449|Brique
+450|Poser encore un rang de briques
+451|Prendre une brique et la poser
+452|Ouvrir la vanne
+453|Lire le socle
+454|Regarder ce vitrail
+455|Regarder les dix scènes des portes de bronze
+456|Lever les yeux vers la mosaïque de la voûte
+457|Lire la Bible sur l’autel
+458|Lire le signe sur la porte
+459|Prendre de l’eau dans ses mains
+460|Regarder la mer de bronze
+461|Écouter Noé
+462|Recevoir la bénédiction du sacrificateur
+463|Écouter le scribe
+464|S’agenouiller près d’elle
+465|Écouter l’ancien
+466|L’écouter
+467|Écouter le vieil homme
+468|Écouter cette mère
+469|L’écouter
+470|Écouter le berger
+471|Écouter le contremaître
+472|Veau gras
+473|Agneau
+474|Chevreau
+475|Laisser le petit enfant les conduire
+476|Troisième personne
+477|Première personne
+478|Le plein écran n’est pas possible ici. Ouvrez la page dans son propre onglet.
+479|Regarder cette lampe de prière
+480|Ouvrir « {0} »
+481|Lire la Bible
+482|Allumer un cierge et écrire une prière
+483|S’asseoir près du feu
+484|Se recueillir dans le jardin
+485|Se reposer sous l’arbre
+486|Regarder la mer depuis le pont
+487|S’asseoir un moment dans la cale
+488|Lire les Dix Commandements
+489|S’asseoir pour prier
+490|Tour de Babel, encore {0} m jusqu’au sommet
+491|Escalier du mont, encore {0} m jusqu’au sommet
+492|, encore {0} personne sur l’île|, encore {0} personnes sur l’île
+503|Au commencement
+504|Aller jusqu’à l’arbre de vie, au milieu du jardin
+505|Le déluge et l’arc-en-ciel
+506|Monter sur le pont de l’arche
+507|Babel
+508|Suivre la rampe jusqu’au sommet de la tour
+509|À travers la mer
+510|Lever le bâton et traverser par le fond de la mer
+511|L’alliance
+512|Monter l’escalier jusqu’au sommet du mont
+513|Dieu avec nous
+514|Entrer dans le tabernacle et aller devant l’arche
+515|La Parole
+516|Ouvrir la Bible à la bibliothèque
+517|L’exil
+518|Monter en haut des jardins suspendus
+519|Le repos
+520|S’asseoir pour méditer dans la roseraie
+521|Des braises à l’aube
+522|Intercéder
+523|Prier pour quelqu’un devant le mur de prière
+524|L’adoration
+525|Entrer dans la cathédrale, sous la coupole
+529|{0}. Étapes parcourues : {1}
+530|Les douze étapes sont parcourues
+531|Prochaine étape : {0}
+532|N|E|S|O
+533|{0}, {1} m
+534|Ouvrir le contenu
+535|{0}. Vous y êtes déjà allé
+536|{0} étapes parcourues sur {1}
+537|Douze étapes dans l’ordre de la Bible. Suivez-les comme vous voulez ; chacune est notée à votre arrivée.
+538|Revenir sur l’île
+539|Retour
+540|env. {0}×{1}
+541|Automatique
+542|En mode automatique, le ciel suit le soleil de l’endroit où vous êtes. Là-bas, maintenant : {0}.
+544|Les portes de l’île restent ouvertes. Revenez marcher quand vous voulez.
+545|Partir de l’entrée du jardin
+546|Point de départ : {0}
+547|Faites glisser pour cadrer, WASD pour bouger, Q descend, E monte
+548|{0} fichier ne s’est pas chargé, la vue peut être incomplète|{0} fichiers ne se sont pas chargés, la vue peut être incomplète
+549|Cet appareil ne peut pas afficher la 3D
+550|Cet appareil ne peut pas afficher l’île en 3D. Vous pouvez ouvrir tous les contenus d’ici.
+551|Ouvrir la liste des lieux
+552|La cloche sonne : il est {0} h
+553|Les prières ne sont pas encore accessibles. Patientez un instant ou vérifiez que vous êtes connecté.
+554|Connectez-vous à Claude pour voir les prières au bord du lac.
+555|La connexion est interrompue. Rechargez la page.
+556|Il n’y a pas encore de lampe au bord du lac. Vous pouvez allumer la première.
+557|Automatique ({0})
+558|Si vous êtes en danger ou si vous pensez à vous faire du mal, ne vous contentez pas d’écrire ici. Vous pouvez appeler le {0}. En cas d’urgence, appelez le {1}.
+559|Si vous êtes en danger ou si vous pensez à vous faire du mal, ne vous contentez pas d’écrire ici. Appelez le numéro d’urgence de votre pays ou cherchez une ligne d’écoute près de vous sur findahelpline.com.
+560|Urgences
+561|Ces numéros sont valables pour : {0}. Si vous êtes ailleurs, findahelpline.com indique les lignes d’écoute proches de vous.
+562|Appelez le numéro d’urgence de votre pays ou cherchez une ligne d’écoute près de vous sur findahelpline.com.
+563|domaine public
+564|droits d’auteur expirés
+565|L’autre rive de la mer Rouge
+566|À sec au milieu de la mer
+567|Rive de la mer Rouge
+568|Le lieu très saint
+569|Le lieu saint
+570|Le parvis du tabernacle
+571|Sommet de la tour de Babel
+572|Le haut des jardins
+573|Sommet du mont
+574|Dans la cathédrale
+575|Le pont de l’arche
+576|Dans l’arche
+577|La passerelle
+578|Sous l’arbre de vie
+579|L’arbre de la connaissance
+580|La place aux colonnes
+581|Entrée du jardin
+582|L’allée
+583|Devant la bibliothèque
+584|Au pied du mont
+585|Hors du tabernacle
+586|Chantier de la tour de Babel
+587|La voie processionnelle de Babylone
+588|La baie de l’arche
+589|Éden
+590|Escalier du mont
+599|Naturel
+600|Éclatant
+601|Doux
+602|Photo ancienne
+603|Noir et blanc
+604|Menu principal
+605|L’île
+606|Vers la cathédrale
+607|Carte du monde
+608|Personnages
+609|Temps forts
+610|Se déplacer
+611|Lieux
+612|Lire les prières
+613|Écrire une prière
+614|Mes prières
+615|La Bible complète
+616|Courtes méditations
+617|Nouvelles
+618|À propos
+619|Langue
+620|Mes prières
+621|J’ai besoin d’aide
+622|Menu
+623|Haut de page
+624|Carrousel
+625|Carrousel, défile vers les côtés
+626|Église AI, une église où l’on entre à pied
+627|En savoir plus
+628|Quatre statues de marbre : Paul, Pierre, David et Élie
+629|Huit statues dans la nef de la cathédrale
+630|L’arche de l’alliance dans le tabernacle, deux chérubins face à face, les ailes déployées
+631|L’arche, aux mesures de l’Exode, dans le tabernacle
+632|La mer dressée comme un mur de chaque côté, le peuple marche à sec
+633|Levez le bâton de Moïse et traversez la mer par le fond
+634|L’arche de Noé au rivage, au crépuscule
+635|Montez dans l’arche de Noé, parcourez la cale et sortez sur le pont
+636|Statue de Moïse tenant les tables, le mont derrière lui
+637|Montez l’escalier de pierre jusqu’aux deux tables du sommet
+638|Le mur de prière au bord du lac la nuit, des lampes sur l’eau
+639|Écrivez une prière et le lac compte une lampe de plus
+640|La lumière du soleil à travers les vitraux de la cathédrale
+641|Douze vitraux, de la Genèse aux Actes
+642|Image précédente
+643|Image suivante
+644|Toutes les nouvelles
+645|Aller au mur de prière
+646|Filtrer les prières
+647|Récentes
+648|En attente
+649|Ouvrir la carte du monde
+650|Lieu
+651|Verset
+652|À faire
+653|Depuis l’entrée
+654|À pied
+655|Direction
+656|Distance en ligne droite depuis l’entrée du jardin. Le temps à pied est calculé à la vitesse de marche de l’île.
+657|Vitraux
+658|Voir les douze vitraux
+659|Aller à la Bible
+660|Parties de la visite de l’île
+661|Un jardin, une arche, un mont et une mer ouverte, réunis sur une seule île
+662|Lire la vidéo : du ciel jusque dans la cathédrale
+663|Statue de Moïse avec les tables et le bâton
+664|Du ciel jusqu’à l’intérieur de la cathédrale
+665|L’île vue du ciel : la cathédrale au milieu du jardin, le mont derrière
+666|Faites défiler pour descendre du ciel au jardin, puis suivre le chemin jusque dans la cathédrale.
+667|Le jardin
+668|Le chemin commence ici. Des fleurs le bordent, des moutons broutent. Approchez-vous des gens que vous croisez, ils vous diront un mot.
+669|À gauche, sur le mur de pierre couvert de lierre, sont accrochées les prières de chacun. Ce que vous écrivez sur ce site y est accroché aussi.
+670|La mer de bronze
+671|Douze bœufs de bronze portent la mer de bronze décrite en 1 Rois 7. L’eau tombe du bord en forme de fleur de lis, et l’on peut en prendre dans ses mains.
+672|Les portes de bronze
+673|Dix scènes bibliques sont sculptées sur les portes. Elles s’ouvrent toutes seules à votre approche.
+674|Douze vitraux de part et d’autre. Le jour, le soleil dépose leurs couleurs sur le sol.
+675|La coupole
+676|La cathédrale mesure 155 mètres de haut, et voici ce que l’on voit en levant les yeux. Restez aussi longtemps que vous voulez, ou allumez un cierge.
+677|Choisissez un fanion pour voir un lieu et tournez le cadran pour changer l’heure
+678|Moment de la journée
+679|Huit statues se dressent dans la cathédrale. Approchez-vous pour lire les mots gravés sur le socle
+680|Choisir un personnage
+681|Voir les statues dans la cathédrale
+682|Quand l’Écriture donne des mesures, nous les suivons. Le reste est imaginé
+683|Les tables de la Loi
+684|Montez l’escalier jusqu’à un sommet de 180 mètres
+685|L’arche de l’alliance
+686|Deux coudées et demie de long, une coudée et demie de large et une et demie de haut
+687|Le chandelier d’or
+688|Entrez dans le lieu saint, allumez vous-même les sept lampes et avancez jusqu’au voile
+689|Les 66 livres sont à la bibliothèque, avec recherche
+690|Les lampes de prière
+691|Chaque prière sur le mur ajoute une lampe au lac
+692|Essayez les touches de votre clavier
+693|Sur ordinateur
+694|Pour parcourir l’île, il faut un ordinateur avec clavier et souris. Elle a été testée avec Chrome sur ordinateur ; les autres navigateurs n’ont pas encore été testés un par un.
+695|Première visite
+696|Environ 55 Mo de décor sont téléchargés d’abord, avec un indicateur de progression. Un casque est conseillé.
+697|Sur téléphone
+698|L’île n’est pas encore prête pour les téléphones. Les vitraux, le mur de prière et la Bible de ce site fonctionnent sur téléphone.
+699|Les portes de bronze de la cathédrale ouvertes, un tapis rouge mène à l’autel
+700|La porte est ouverte
+701|Ils bordent la cathédrale de part et d’autre, de la Genèse aux Actes. Choisissez-en un pour le voir en grand
+702|Vitrail précédent
+703|Vitrail suivant
+704|Douze vitraux, défilent vers les côtés
+705|Le mur de prière la nuit, la lueur des cierges sur le lac
+706|Ce mur se trouve au bord du lac de l’île. Ce que vous écrivez ici y est accroché aussi, et le lac compte une lampe de plus
+707|Pour quoi aimeriez-vous que l’on prie ?
+708|Écrivez un besoin, un merci ou une phrase que vous n’arrivez pas à dire
+709|Nom (facultatif)
+710|Sujet
+711|Santé
+712|Famille
+713|Travail et études
+714|Foi
+715|Gratitude
+716|Accrocher au mur
+717|C’est comme un mur à vœux : personne ne le modère. Ce que vous écrivez y est accroché aussitôt et peut être lu par toute personne qui ouvre cette page. Vous seul pouvez le supprimer. N’écrivez ni le nom complet ni l’état de santé d’autres personnes. Même sans nom, l’heure peut trahir quelqu’un.
+718|Toutes les prières
+719|La même Bible qu’à la bibliothèque de l’île
+720|Lire le chapitre
+721|Un autre verset
+722|Copier le verset
+723|Chercher un verset ou un chapitre
+724|Livre
+725|Chapitre
+726|Chapitre précédent
+727|Chapitre suivant
+728|Ce qui a changé sur l’île et sur ce site
+729|Quelle sorte d’église est-ce ?
+730|Ce que l’IA a fait ici
+731|L’IA a aidé à créer les décors, la musique, le site, les méditations et les traductions. L’Écriture est citée d’après une traduction publiée dans chaque langue, sans réécriture. Il n’y a pas de réponse automatique sur le mur de prière.
+732|Rencontres et participation
+733|Il n’y a ni culte à heure fixe ni adhésion. Entrez quand vous voulez et restez aussi longtemps que vous voulez.
+734|D’où viennent les décors
+735|Quand l’Écriture donne des mesures pour le tabernacle, l’arche de l’alliance et l’arche de Noé, nous les suivons, en comptant 45,7 cm pour une coudée. Ce que l’Écriture ne précise pas est imaginé.
+736|Les statues sont imaginées elles aussi. Les clés de Pierre, l’épée de Paul et la croix en X d’André viennent d’une longue tradition de l’art chrétien.
+737|Matériaux
+738|Les arbres, les rochers et les pierres numérisés viennent de Poly Haven (CC0), les corps des personnages de MakeHuman (CC0), le moteur 3D est three.js (MIT). La liste complète se trouve dans « À propos », dans le menu de l’île.
+739|Quand vous avez besoin d’aide
+740|Lire la Bible
+741|Décors, musique et site créés avec l’aide de l’IA.
+742|Fermer
+743|Voir sur la carte
+744|Cette méditation a été rédigée par l’IA.
+745|Lire ce passage
+746|Vitrail agrandi
+747|Voir ce vitrail dans la cathédrale
+748|L’île se visite sur ordinateur
+749|L’île en 3D demande un clavier et une souris, et la version pour téléphone n’est pas encore prête. Ici, vous pouvez regarder les vitraux, lire la Bible et écrire une prière, puis ouvrir le même lien sur un ordinateur.
+750|Rester sur le site
+751|Entrer quand même
+752|Si vous êtes en danger ou si vous pensez à vous faire du mal, appelez maintenant. Si personne ne répond, essayez le numéro suivant.
+753|Une église où l’on entre à pied. Un jardin, une arche, un mont et une mer ouverte, réunis sur une seule île.
+754|L’île en 3D d’Église AI. Marchez avec les flèches du clavier ou ouvrez les contenus depuis la liste des lieux.
+755|Entrer
+756|Revenir où j’étais
+757|Carte
+758|Parcours
+759|Réglages
+760|Retour au site
+761|Un casque est conseillé. Souris pour regarder, WASD pour marcher, Maj pour courir, E pour agir, Échap pour le menu.
+762|Marcher
+763|Courir
+764|Agir
+765|Changer l’heure
+766|Appuyez sur une touche pour passer
+767|Plein écran
+768|Du commencement à l’éternité
+769|Langue de l’île et du site
+770|Affichage
+771|Qualité
+772|Haute
+773|Moyenne
+774|Basse
+775|Résolution
+776|Champ de vision
+777|Balancement de la caméra à la marche
+778|Commandes
+779|Sensibilité de la souris
+780|Inverser haut et bas
+781|Vue
+782|Une manette fonctionne aussi : stick gauche pour marcher, stick droit pour regarder, A pour agir, B pour revenir, Start pour le menu.
+783|Son
+784|Volume général
+785|Musique
+786|Ambiance et pas
+787|Muet
+788|Une église sur une île, ouverte à toute heure. Le mur de prière est comme un mur à vœux : personne ne le modère, et ce que vous écrivez y est accroché aussitôt. Il n’y a pas de culte à heure fixe et aucune donnée personnelle n’est recueillie.
+789|Les lieux ont été construits d’après les descriptions de la Bible. Ce que l’Écriture ne décrit pas est imaginé.
+790|Arbres, rochers, pierres et sols numérisés : Poly Haven, CC0
+791|Corps et peau des personnages : MakeHuman, CC0. Les vêtements ont été coupés et drapés par simulation de tissu pour cette île
+792|Échantillons d’orchestre et d’orgue : Versilian Studios Chamber Orchestra 2 Community Edition, CC0
+793|Enregistrements d’eau, de vagues, d’oiseaux et d’insectes, de feu et de pas : Kenney et OpenGameArt, CC0
+794|Moteur 3D : three.js, licence MIT
+795|Polices de Google Fonts, licence SIL OFL
+796|Fabrication
+797|L’IA a aidé à créer les décors, la musique, les méditations et les traductions. La pièce d’orgue de la cathédrale est le cantique « Old Hundredth », de 1551, dans le domaine public
+798|Luminosité
+799|Photographier
+800|Quitter
+801|La photo de l’île que vous venez de prendre
+802|Faites un clic droit sur l’image pour l’enregistrer.
+803|Continuer à photographier
+804|Fermer
+805|Allumer cette lampe
+806|Texte biblique : Louis Segond 1910, domaine public, les 66 livres au complet.
+807|Il n’y a pas de culte à heure fixe ici. Asseyez-vous quand vous voulez et suivez ces étapes pour dix minutes de recueillement.
+808|Se poser
+809|Laissez ce que vous faites et respirez lentement. Dites en vous-même : « Seigneur, me voici. »
+810|Méditer
+811|Relisez encore une fois. Quel mot reste en vous ? Quel moment de votre journée touche-t-il ?
+812|Répondez avec vos propres mots ; ils n’ont pas besoin d’être beaux. Priez aussi pour l’une des lampes du lac.
+813|Sonner la cloche
+814|Voir les lampes de prière
+815|Titre du témoignage
+816|Votre histoire
+817|Partager près du feu
+818|Tout le monde peut partager. Ensuite, vous seul pouvez supprimer votre texte.
+819|Ces trois méditations ont été rédigées par l’IA.
+820|Deux arbres au milieu du jardin
+821|Celui qui porte des fruits d’or est l’arbre de vie ; la source jaillit à son pied. Celui du nord-est, aux fruits rouges, est l’arbre de la connaissance du bien et du mal.
+822|Le loup et l’agneau
+823|Dans l’herbe, à l’ouest de l’arbre de vie, le lion, le veau, le loup et l’agneau sont couchés ensemble. Approchez-vous et un petit enfant leur fera faire un tour.
+824|Quatre fleuves
+825|Pischon, Guihon, Hiddékel et Euphrate. Suivez l’un d’eux et vous arriverez à la mer. L’eau est peu profonde, on peut traverser à pied.
+826|Une pause
+827|L’histoire de la Bible commence dans un jardin où l’on pouvait marcher avec Dieu sans crainte. Quel chemin aimeriez-vous faire avec Dieu aujourd’hui ?
+828|Texte biblique : Louis Segond 1910.
+829|Un bateau sans gouvernail
+830|La Bible donne la longueur, la largeur et la hauteur de l’arche, la porte et la fenêtre, mais ne parle ni de gouvernail ni de voiles. À bord, on pouvait prendre soin de la vie derrière la porte. Le cap, lui, revenait à Dieu.
+831|Attendre que l’eau baisse
+832|La pluie avait cessé, et Noé a encore attendu longtemps avant de poser le pied sur la terre ferme. Attendez-vous, vous aussi, que quelque chose se retire peu à peu ?
+833|Texte biblique : Louis Segond 1910. La méditation a été rédigée par l’IA.
+834|Le texte des tables est abrégé. Les Églises ne découpent pas toutes les Dix Commandements de la même façon ; la numérotation suivie ici est celle de la plupart des Églises protestantes.
+835|Rejoignez le rocher de la rive sud et levez le bâton de Moïse. Quand la mer est tout à fait ouverte, descendez sur le fond et marchez jusqu’à l’îlot d’en face. Des poissons nagent dans les murs d’eau ; cherchez le grand, à droite.
+836|Le peuple n’a pas attendu que l’eau se retire pour se mettre en marche. C’est en entrant qu’il a su que la mer tiendrait debout des deux côtés. Y a-t-il devant vous une mer qui ne s’est pas encore ouverte ?
+837|Les mesures
+838|Une coudée est comptée pour 45,7 cm. Le parvis mesure cent coudées de long et cinquante de large, le tabernacle dix de haut, l’arche deux et demie de long, une et demie de large et une et demie de haut. La forme des couvertures et des bases de bronze et d’argent est supposée là où l’Écriture ne donne pas de détail.
+839|Comment l’arche a été reconstituée
+840|D’après Exode 25 et 37 : un coffre de 114 cm de long, 69 de large et 69 de haut, couvert d’or au-dedans et au-dehors, bordé d’or tout autour, avec quatre anneaux d’or à ses quatre coins et deux barres couvertes d’or passées dans les anneaux. Le propitiatoire a la même longueur et la même largeur que le coffre. Deux chérubins, face à face à ses extrémités, le couvrent de leurs ailes déployées. Les ornements de palmes, de fleurs et de grenades, le visage, le vêtement et la posture agenouillée des chérubins, l’épaisseur du propitiatoire et la longueur des barres ne sont pas dans l’Écriture : ils sont supposés.
+841|Entrez par le rideau du côté est, passez l’autel et la cuve, puis avancez dans le lieu saint. Allumez le chandelier d’or, puis approchez-vous du voile.
+842|Texte biblique : Louis Segond 1910. L’explication a été rédigée par l’IA.
+843|La rampe commence à l’est et atteint le sommet après six tours. Prenez une brique près de la brèche et posez un rang après l’autre. Voyez ce qui se passe au cinquième.
+844|Ils avaient peur d’être dispersés, alors ils ont voulu bâtir une tour qui les tiendrait ensemble. Que craignez-vous le plus de perdre ? Avec quoi essayez-vous de le retenir ?
+845|L’Écriture ne dit ni la hauteur ni l’aspect de la tour ; sa forme est imaginée. Texte biblique : Louis Segond 1910. La méditation a été rédigée par l’IA.
+846|Les jardins suspendus sont-ils dans la Bible ?
+847|Non. Nous les connaissons par des auteurs grecs et romains de l’Antiquité, et aucun vestige certain n’a encore été trouvé. Ce que la Bible raconte, c’est Nebucadnetsar, sur la terrasse de son palais, se vantant de la grande Babylone qu’il avait bâtie.
+848|Passez la porte bleue, montez l’escalier central jusqu’à la terrasse la plus haute et tournez la vanne près du bassin. L’eau descend de niveau en niveau et les fleurs s’ouvrent avec elle.
+849|L’aspect des jardins est imaginé. Texte biblique : Louis Segond 1910. La méditation a été rédigée par l’IA.
+851|Le site et l’île parlent désormais 14 langues
+852|La langue suit celle de votre navigateur, et vous pouvez aussi la choisir avec le globe, en haut à droite. Les inscriptions de l’île, les légendes des vitraux et la Bible entière passent dans une traduction publiée dans cette langue.
+853|Voir les traductions de la Bible
+854|Le ciel de l’île suit votre soleil
+855|L’aube, le jour, le crépuscule et la nuit suivent votre fuseau horaire, et le carrousel, la carte du monde et l’île sont à la même heure. Pour rester à un moment de la journée, choisissez-le dans « Réglages », dans le menu de l’île.
+856|Traductions de la Bible utilisées ici
+857|Chercher un verset ou un chapitre, par exemple : berger, Jean 3:16
+858|Par exemple : berger, Jean 3:16
