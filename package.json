@@ -11,12 +11,11 @@
     "check:island": "node tools/island.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "devDependencies": {
     "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5",
-    "magic-string": "^1.5.3",
     "opencc-js": "^1.4.2",
     "playwright-core": "^1.66.1"
   }

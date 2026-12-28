@@ -17,7 +17,7 @@
 
 ## 在自己的電腦上打開
 
-需要 [Node.js](https://nodejs.org/) 18 以上。不用先安裝別的東西：
+需要 [Node.js](https://nodejs.org/) 20 以上。不用先安裝別的東西：
 
 ```
 npm start
