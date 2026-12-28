@@ -3,10 +3,6 @@
 2|Buksan sa ibang paraan
 3|Hindi pa nagbukas ang isla.
 4|Hindi pa rin mabuksan. Tingnan ang koneksiyon mo, saka i-reload ang page.
-5|Ang katedral sa itaas ng halamanan sa bukang-liwayway, may matataas na bundok sa magkabilang panig
-6|Ang katedral sa itaas ng halamanan sa araw, may matataas na bundok sa magkabilang panig
-7|Ang katedral sa itaas ng halamanan sa takipsilim, may matataas na bundok sa magkabilang panig
-8|Ang katedral sa itaas ng halamanan sa gabi, may matataas na bundok sa magkabilang panig
 9|Katedral
 10|Taas na 155 metro, may labindalawang stained glass sa magkabilang gilid. Puwedeng umupo muna o magsindi ng kandila.
 11|Umupo nang tahimik, magsindi ng kandila
@@ -117,7 +113,6 @@
 119|Pag-isipan: para kanino ka makakahinto nang isang minuto ngayon?
 120|Pagninilay
 121|Mula sa langit hanggang sa loob ng katedral
-122|Bumababa ang kamera mula sa itaas ng isla, dumaraan sa halamanan, sa dagat na tanso sa plasa, pumapasok sa mga pintong tanso, at sa huli ay tumitingala sa simboryo.
 123|Nahahati ang Dagat na Pula
 124|Nakatayo ang tubig na parang pader sa magkabilang panig, at dumaraan ang bayan sa tuyong lupa.
 125|Magsimula sa pampang ng Dagat na Pula
@@ -303,7 +298,6 @@
 346|Burahin ang sagot
 347|{0} ilaw sa tabi ng lawa
 348|Kumokonekta…
-349|May ilaw sa tabi ng lawa at kandila sa katedral na nagniningas para sa iyo
 350|May apoy na pero wala pang nagsasalita. Dito lalabas ang unang patotoo.
 351|Naibahagi na ang patotoo
 352|Patayin ang tunog
@@ -454,7 +448,6 @@
 541|Awtomatiko
 542|Sinusundan ng awtomatiko ang araw sa kinaroroonan mo. Diyan, ngayon ay: {0}.
 544|Laging bukas ang mga pinto ng isla. Bumalik at maglakad kahit kailan.
-545|Magsimula sa pasukan ng halamanan
 546|Magsimula sa: {0}
 547|I-drag para sa kuha, WASD para gumalaw, Q pababa, E pataas
 548|May {0} file na hindi na-load, baka kulang ang tanawin
@@ -557,7 +550,6 @@
 653|Mula pasukan
 654|Lakad
 655|Direksiyon
-656|Tuwid na layo mula sa pasukan ng halamanan. Ang oras ng lakad ay ayon sa bilis ng paglakad sa isla.
 657|Stained glass
 658|Tingnan ang lahat ng labindalawang bintana
 659|Magbasa ng Biblia
@@ -566,10 +558,7 @@
 662|I-play ang video: mula sa langit hanggang sa loob ng katedral
 663|Estatwa ni Moises na may mga tapyas at tungkod
 664|Mula sa langit hanggang sa loob ng katedral
-665|Ang isla mula sa himpapawid: katedral sa gitna ng halamanan, nasa likod ang bundok
-666|Mag-scroll pababa para bumaba mula sa langit patungo sa halamanan, at sundan ang daan papasok ng katedral.
 667|Ang halamanan
-668|Dito nagsisimula ang daan. May mga bulaklak sa magkabilang gilid at mga tupang nanginginain. Lumapit sa mga tao sa daan at may sasabihin sila sa iyo.
 669|Sa kaliwa, sa pader na batong may baging, nakasabit ang panalangin ng lahat. Nakasabit din doon ang isinusulat mo sa website na ito.
 670|Ang dagat na tanso
 671|Labindalawang bakang tanso ang pumapasan sa dagat na binubo na nasa 1 Mga Hari 7. Umaagos ang tubig mula sa labing hugis-lirio, at masasalok mo ito sa iyong mga kamay.
@@ -592,7 +581,6 @@
 688|Pumasok sa dakong banal, sindihan ang pitong ilaw gamit ang sarili mong kamay, at lumapit sa tabing
 689|Nasa aklatan ang lahat ng 66 na aklat, puwedeng basahin at hanapan
 690|Mga ilaw ng panalangin
-691|Bawat panalanging isabit ay dagdag na ilaw sa lawa
 692|Subukan ang mga key sa keyboard mo
 693|Sa computer
 694|Kailangan ng computer na may keyboard at mouse para malakad ang isla. Nasubukan na ito sa Chrome sa computer; hindi pa isa-isang nasusubukan ang ibang browser.
@@ -654,7 +642,6 @@
 750|Manatili sa website
 751|Pumasok pa rin
 752|Kung nasa panganib ka o naiisip mong saktan ang sarili mo, tumawag na sana ngayon. Kung walang sumagot, subukan ang susunod na numero.
-753|Simbahang mapapasok mo. Halamanan, arka, bundok at nahating dagat, lahat ay nasa iisang isla.
 754|Ang 3D na isla ng AI Church. Lumakad gamit ang arrow keys, o buksan ang nilalaman mula sa listahan ng mga lugar.
 755|Pumasok
 756|Bumalik sa dating puwesto
@@ -759,3 +746,136 @@
 856|Mga salin ng Biblia na ginamit dito
 857|Maghanap ng talata o kapitulo, halimbawa: pastor, Juan 3:16
 858|Halimbawa: pastor, Juan 3:16
+859|Ang Banal na Lungsod sa bukang-liwayway: mga pader sa paligid ng katedral, matataas na bundok sa likod
+860|Ang Banal na Lungsod sa araw: mga pader sa paligid ng katedral, matataas na bundok sa likod
+861|Ang Banal na Lungsod sa takipsilim: mga pader sa paligid ng katedral, matataas na bundok sa likod
+862|Ang Banal na Lungsod sa gabi: mga pader sa paligid ng katedral, matataas na bundok sa likod
+863|Timog na Pintuan ng Banal na Lungsod
+864|Pagkatawid ng Tulay ng mga Banal, naroon na. Isang buong perlas ang pintuan, at nakasulat sa itaas ang pangalan ni Issachar.
+865|Pumasok sa lungsod sa pintuang perlas
+866|Daan ng Ilog ng Buhay
+867|Dumadaloy ang ilog ng buhay sa gitna ng lansangang dalisay na ginto. May labindalawang punongkahoy ng buhay sa mga pampang, iba-iba ang bunga.
+868|Sundan ang ilog hanggang katedral
+869|Pamilihan
+870|Mahigit limampung puwesto, at walong tindahan at bahay na mapapasok mo. Walang binabayaran dito.
+871|Mag-ikot sa mga puwesto at pumasok sa mga tindahan
+872|Silid sa Itaas na Handa Na
+873|Pagpasok, umakyat sa hagdan sa kanan. Handa na ang mahabang hapag, labintatlong upuan, tinapay at kopa.
+874|Maupo sa hapag
+875|Tore ng Kampana
+876|Sampung ikot ang rampa paakyat sa taas na 66 metro, at tanaw ang buong lungsod.
+877|Umakyat sa tore at patunugin ang mga kampana
+878|Lakaran sa Ibabaw ng Pader
+879|May mga baitang na bato sa loob ng pintuan paakyat sa ibabaw ng pader, 21 metro ang taas. Maiikot mo ang buong lungsod.
+880|Umikot sa lungsod sa ibabaw ng pader
+881|Tangke ng Betesda
+882|Dalawang tangke at limang portiko sa Halamanan ng Pagpapagaling.
+883|Maupo sandali sa tabi ng tangke
+884|Tanghalan sa Labas
+885|Maupo sa mga baitang na bato at makinig sa pagbasa ng Biblia, o tumayo sa entablado at ikaw mismo ang magbasa nang malakas.
+886|Tumayo sa entablado at magbasa nang malakas
+887|Ubasan
+888|Ubasan sa labas ng mga pintuan sa silangan, may moog na bantayan at pisaan ng ubas, katabi ng bukid ng trigo.
+889|Tingnan ang moog sa ubasan
+890|Banal na Lungsod
+891|Isang banal na lungsod ang itinayo sa paligid ng katedral
+892|Napapalibutan ng mga pader ang katedral, may labindalawang pintuang perlas, labindalawang distrito at mahigit limandaang bahay, at nasa gitna ang gintong lansangan at ang ilog ng buhay. Lumaki rin ang isla: nasa labas ng lungsod ang halamanan, ang arka at ang Bundok ng Sampung Utos.
+893|Pumasok sa Timog na Pintuan
+894|Bukas na ang pamilihan, at walang binabayaran
+895|Mahigit limampung puwesto, at walong tindahan at bahay na mapapasok mo. May hagdan ang nasa dulong hilaga paakyat sa malaking silid na handa na.
+896|Pumunta sa pamilihan
+897|Maaakyat na ang tore ng kampana at ang mga pader
+898|66 metro ang taas ng tore, at ikaw mismo ang makapagpapatunog ng mga kampana sa tuktok. 21 metro ang taas ng mga pader, at malalakad mo ang ibabaw nito paikot.
+899|Umakyat sa tore ng kampana
+900|Bawat panalangin ay nagsisindi ng isang bintana sa lungsod
+901|Sumulat ng panalangin: madaragdagan ng ilaw ang lawa, at may bintanang magliliwanag sa lungsod. Kapag may nagsabi ng “Amen” para sa iyo, lalong liliwanag ang bintanang iyon.
+902|Bumababa ang kamera mula sa itaas ng isla, tumatawid sa tulay papasok ng lungsod, sinusundan ang ilog ng buhay sa halamanan, dumaraan sa dagat na tanso sa plasa, pumapasok sa mga pintong tanso, at sa huli ay tumitingala sa simboryo.
+903|May ilaw sa tabi ng lawa, kandila sa katedral at bintana sa lungsod na nagniningas para sa iyo
+904|Ruben
+905|Juda
+906|Jose
+907|Benjamin
+908|Simeon
+909|Issachar
+910|Gad
+911|Aser
+912|Levi
+913|Dan
+914|Zabulon
+915|Nephtali
+916|Basahin ang mga salita sa tabi ng tubig
+917|Magpahinga sa lilim ng punongkahoy ng buhay
+918|Uminom ng tubig sa balon
+919|Pakinggan ang tubig
+920|Tingnan ang mga bigkis sa gilid ng bukid
+921|Kumuha ng isang tinapay
+922|Tingnan ang pamatok
+923|Panoorin ang magpapalayok
+924|Hipuin ang tela ng tolda
+925|Langhapin ang bango
+926|Kalabitin ang mga kuwerdas
+927|Tapikin ang tambol
+928|Maupo at magpahinga
+929|Tingnan ang palanggana
+930|Kumuha ng isang granada
+931|Tingnan ang mga gulay ngayong araw
+932|Tingnan ang limang tinapay at dalawang isda
+933|Hipuin ang pinong lino
+934|Tingnan ang mga sisidlang lupa
+935|Amuyin ang mga pampalasa
+936|Amuyin ang mga bulaklak
+937|Tumikim ng kaunting pulot
+938|Walang binabayaran dito
+939|Makinig sa bantay-pinto
+940|Makinig sa kanila
+941|Makinig sa guro
+942|Makinig sa awit nila
+943|Makinig sa bantay
+944|Makinig sa tagapagpatunog ng kampana
+945|Makinig kay Ruth
+946|Makinig sa tagapag-alaga ng ubasan
+947|Pintuan ng {0}
+948|Distrito ng {0}
+949|Tumingala sa panalangin sa bintanang ito
+950|Buong isla
+951|Tingnan ang mapa ng lungsod
+952|Lungsod na nasa gitna ang katedral, may labindalawang pintuan, labindalawang distrito, mga gintong lansangan at ilog ng buhay
+953|Magsimula sa daan papuntang lungsod
+954|Tuktok ng Tore
+955|Sa Ibabaw ng Pader
+956|Tulay ng mga Banal
+957|Daan Papuntang Lungsod
+958|Bukid ng Trigo
+959|Taniman ng Prutas
+960|Olibohan
+961|Panaderya
+962|Tindahan ng Karpintero
+963|Tindahan ng Magpapalayok
+964|Tindahan ng Tolda
+965|Tindahan ng Pabango at Pampalasa
+966|Mga Alpa at Trumpeta
+967|Tahanan
+968|Bahay na May Silid sa Itaas
+969|Bulwagan ng Pamilihan
+970|Akademya
+971|Bulwagan ng mga Bansa
+972|Bahay-tuluyan
+973|Gintong Lansangan
+974|Distrito ng Karunungan
+975|Halamanan ng Pagpapagaling
+976|Halamanan ng mga Bansa
+977|Simbahang mapapasok mo. Banal na lungsod, halamanan, arka, bundok at nahating dagat, lahat ay nasa iisang isla.
+978|Mga puwesto sa pamilihan sa lilim ng guhitang tolda, sa tabi ng bulwagang may mga arko
+979|Dumaan sa pintuang perlas papasok sa pamilihang walang binabayaran
+980|Sa loob ng Banal na Lungsod
+981|Sa labas ng mga pader
+982|Tuwid na layo mula sa panimulang punto sa isla. Ang oras ng lakad ay ayon sa bilis ng paglakad sa isla.
+983|Banal na lungsod, halamanan, arka, bundok at nahating dagat, lahat ay nasa iisang isla
+984|Ang isla mula sa himpapawid: katedral sa gitna ng Banal na Lungsod, nasa likod ang bundok
+985|Mag-scroll pababa para bumaba mula sa langit patungo sa daan sa labas ng mga pader, tumawid ng tulay, pumasok sa lungsod at tumuloy sa loob ng katedral.
+986|Walong estatwa ang nasa magkabilang gilid ng tulay. Sabi sa Sulat sa mga Hebreo, napaliligiran tayo ng makapal na bilang ng mga saksi.
+987|Mga Pintuang Perlas
+988|May labindalawang pintuan ang lungsod. Isang perlas ang bawat isa, at nakasulat sa itaas ang pangalan ng isang lipi ng Israel.
+989|Dumadaloy ang ilog ng buhay sa gitna ng lansangang dalisay na ginto, at may labindalawang punongkahoy ng buhay sa mga pampang. Kumaliwa at nasa pamilihan ka na.
+990|May halamanan sa harap ng katedral. May mga bulaklak sa magkabilang gilid at mga tupang nanginginain. Lumapit sa mga tao sa daan at may sasabihin sila sa iyo.
+991|Bawat panalanging isabit ay dagdag na ilaw sa lawa, at nagsisindi ng isang bintana sa lungsod

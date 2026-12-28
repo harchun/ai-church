@@ -50,8 +50,14 @@ vec3 amb(vec3 p,vec3 n,float rm){if(rm>3.5)return vec3(1.25,.95,.62)*(.05+.02*n.
  float dg=rm<1.5?16.:6.;a+=.55*exp(-max(c.z,0.)/dg)*exp(-c.x*c.x/(dg*dg*.35))*exp(-c.y/dg)*(.35+.65*max(n.z,0.));
  vec3 t=mix(vec3(1.10,1.,.90),vec3(1.26,1.,.78),max(-n.y,0.));return a*t*(1.+.35*max(-n.y,0.));}
 vec3 cLp(vec3 p,vec3 n,vec3 l,float I,float s){l-=p;float d=dot(l,l);return vec3(1.,.615,.315)*(max(dot(n,l)/sqrt(d)*.84+.16,0.)*I/(d+s));}
+/* 夜裡的投光燈：大教堂正面、兩側、穹頂與廣場柱廊由下往上照亮 */
+vec3 flo(vec3 p,vec3 n){float ax=abs(p.x),f=0.;
+if(p.z<-112.&&p.z>-300.&&ax<56.){float fz=smoothstep(-146.,-119.,p.z);f+=fz*(.34+.86*max(n.z,0.))*mix(1.45,.70,smoothstep(3.,60.,p.y));f+=(1.-fz)*(.25+.75*max(abs(n.x),-n.z))*mix(.62,.20,smoothstep(2.,46.,p.y));
+float r=length(vec2(p.x,p.z+224.));f+=smoothstep(54.,62.,p.y)*smoothstep(34.,27.,r)*mix(1.10,.55,smoothstep(64.,150.,p.y))*(.80-.35*n.y);}
+else if(p.z>-112.&&p.z<4.&&ax<72.){float r=length(p.xz-vec2(0.,-55.));f+=smoothstep(33.,37.,r)*(.62*exp(-max(p.y,0.)*.11)+.10)*(.75-.45*n.y);}
+return vec3(1.,.72,.42)*f;}
 vec3 cndl(vec3 p,vec3 n,float rm){vec3 a=vec3(0.),q=vec3(abs(p.x),p.yz),m=vec3(p.x<0.?-n.x:n.x,n.yz);
-if(rm<.5){if(p.z<-104.&&p.z>-121.&&q.x<33.&&p.y<38.)for(int i=0;i<4;i++)a+=cLp(q,m,vec3(i==0?3.3:i==1?10.7:i==2?18.1:25.4,1.3,-112.9),34.,3.);return a;}
+if(rm<.5){if(p.z<-104.&&p.z>-121.&&q.x<33.&&p.y<38.)for(int i=0;i<4;i++)a+=cLp(q,m,vec3(i==0?3.3:i==1?10.7:i==2?18.1:25.4,1.3,-112.9),34.,3.);return a+flo(p,n);}
 if(rm<1.5){for(int i=0;i<5;i++){float z=-138.-14.*float(i);a+=cLp(q,m,vec3(8.,20.2,z),34.,14.)+cLp(q,m,vec3(-8.,20.2,z),34.,14.);}a*=mix(1.,.40,smoothstep(20.5,25.,q.x));a+=cLp(q,m,vec3(0.,31.,-224.),110.,22.)+cLp(q,m,vec3(14.5,2.1,-206.4),4.2,.8)+cLp(q,m,vec3(5.4,3.1,-256.),3.2,.6)+cLp(q,m,vec3(1.4,4.1,-262.9),3.4,.7);return a+vec3(1.,.70,.46)*(.070-.02*n.y);}
 for(int i=0;i<3;i++)a+=cLp(p,n,vec3(100.,11.5,-48.+14.*float(i)),19.,5.);return a+vec3(1.,.70,.46)*(.11-.03*n.y);}
 #endif

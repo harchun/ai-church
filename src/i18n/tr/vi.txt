@@ -3,10 +3,6 @@
 2|Mở bằng cách khác
 3|Hòn đảo chưa mở được.
 4|Vẫn chưa mở được. Hãy kiểm tra kết nối mạng rồi tải lại trang.
-5|Thánh đường trên khu vườn lúc bình minh, hai bên là núi cao
-6|Thánh đường trên khu vườn vào ban ngày, hai bên là núi cao
-7|Thánh đường trên khu vườn lúc hoàng hôn, hai bên là núi cao
-8|Thánh đường trên khu vườn vào ban đêm, hai bên là núi cao
 9|Thánh đường
 10|Cao 155 mét, hai bên có mười hai ô cửa kính màu. Bạn có thể ngồi một lát hoặc thắp một ngọn nến.
 11|Ngồi tĩnh lặng, thắp một ngọn nến
@@ -117,7 +113,6 @@
 119|Suy nghĩ: hôm nay bạn có thể dừng lại một phút vì ai?
 120|Suy ngẫm
 121|Từ bầu trời vào tận thánh đường
-122|Máy quay hạ xuống từ trên đảo, băng qua khu vườn, đi ngang biển đồng trên quảng trường, vào cửa đồng, rồi cuối cùng ngước nhìn mái vòm.
 123|Biển Đỏ rẽ ra
 124|Nước dựng như bức tường ở hai bên, dân sự đi qua trên đất khô.
 125|Bắt đầu từ bờ Biển Đỏ
@@ -303,7 +298,6 @@
 346|Xóa câu trả lời
 347|Bên hồ có {0} ngọn đèn
 348|Đang kết nối…
-349|Một ngọn đèn bên hồ và một ngọn nến trong thánh đường đang cháy vì bạn
 350|Lửa đã cháy mà chưa ai lên tiếng. Lời làm chứng đầu tiên sẽ hiện ở đây.
 351|Đã chia sẻ lời làm chứng
 352|Tắt tiếng
@@ -454,7 +448,6 @@
 541|Tự động
 542|Chế độ tự động theo mặt trời nơi bạn đang ở. Ở đó bây giờ là: {0}.
 544|Cửa của hòn đảo luôn mở. Hãy trở lại bất cứ lúc nào.
-545|Bắt đầu từ lối vào vườn
 546|Bắt đầu từ: {0}
 547|Kéo để chọn góc, WASD để di chuyển, Q đi xuống, E đi lên
 548|{0} tệp chưa tải được, khung cảnh có thể thiếu
@@ -557,7 +550,6 @@
 653|Từ lối vào
 654|Đi bộ
 655|Hướng
-656|Khoảng cách tính theo đường thẳng từ lối vào vườn. Thời gian đi bộ tính theo tốc độ đi trên đảo.
 657|Cửa kính màu
 658|Xem trọn mười hai ô kính
 659|Đọc Kinh Thánh
@@ -566,10 +558,7 @@
 662|Phát video: từ bầu trời vào tận thánh đường
 663|Tượng Môi-se cầm bảng đá và cây gậy
 664|Từ bầu trời vào tận trong thánh đường
-665|Hòn đảo nhìn từ trên cao: thánh đường giữa vườn, phía sau là ngọn núi
-666|Cuộn xuống để từ trên trời đáp xuống khu vườn, rồi theo con đường vào tận thánh đường.
 667|Khu vườn
-668|Con đường bắt đầu từ đây. Hai bên hoa nở, bầy chiên gặm cỏ. Hãy đến gần những người trên đường, họ sẽ nói với bạn vài lời.
 669|Bên trái, trên bức tường đá phủ dây leo, treo lời cầu nguyện của mọi người. Lời bạn viết trên trang web này cũng được treo ở đó.
 670|Biển bằng đồng
 671|Mười hai con bò đồng đỡ biển đồng được chép ở 1 Các Vua đoạn 7. Nước chảy từ vành hình hoa huệ, bạn có thể vốc bằng hai tay.
@@ -592,7 +581,6 @@
 688|Vào nơi thánh, tự tay thắp bảy ngọn đèn rồi đến trước bức màn
 689|Trọn 66 sách ở trong thư viện, đọc được và tìm được
 690|Đèn cầu nguyện
-691|Mỗi lời cầu nguyện treo lên, hồ thêm một ngọn đèn
 692|Thử nhấn các phím trên bàn phím của bạn
 693|Trên máy tính
 694|Để đi trên đảo bạn cần máy tính có bàn phím và chuột. Đã thử với Chrome trên máy tính; các trình duyệt khác chưa được thử từng cái.
@@ -654,7 +642,6 @@
 750|Ở lại trang web
 751|Vẫn vào
 752|Nếu bạn đang gặp nguy hiểm hoặc nghĩ đến việc làm hại bản thân, xin hãy gọi ngay. Nếu không có ai nghe máy, hãy thử số tiếp theo.
-753|Nhà thờ mà bạn có thể bước vào. Khu vườn, con tàu, ngọn núi và biển rẽ ra, tất cả trên một hòn đảo.
 754|Hòn đảo 3D của Hội Thánh AI. Đi bằng các phím mũi tên, hoặc mở nội dung từ danh sách địa điểm.
 755|Bước vào
 756|Trở lại chỗ lần trước
@@ -759,3 +746,136 @@
 856|Các bản Kinh Thánh được dùng
 857|Tìm câu hoặc đoạn Kinh Thánh, ví dụ: người chăn chiên, Giăng 3:16
 858|Ví dụ: người chăn chiên, Giăng 3:16
+859|Thành Thánh lúc bình minh: tường thành bao quanh thánh đường, phía sau là núi cao
+860|Thành Thánh ban ngày: tường thành bao quanh thánh đường, phía sau là núi cao
+861|Thành Thánh lúc hoàng hôn: tường thành bao quanh thánh đường, phía sau là núi cao
+862|Thành Thánh về đêm: tường thành bao quanh thánh đường, phía sau là núi cao
+863|Cổng Nam Thành Thánh
+864|Qua cầu Các Thánh là tới. Cổng là một viên ngọc trai nguyên khối, phía trên ghi tên Y-sa-ca.
+865|Vào thành qua cổng ngọc trai
+866|Đại lộ Sông Sự sống
+867|Sông sự sống chảy giữa con đường bằng vàng ròng. Hai bờ có mười hai cây sự sống, mỗi cây ra một loại trái khác nhau.
+868|Đi dọc sông đến thánh đường
+869|Chợ
+870|Hơn năm mươi quầy hàng, tám cửa tiệm và ngôi nhà có thể bước vào. Không thứ gì tốn tiền.
+871|Dạo các quầy và vào cửa tiệm
+872|Phòng cao đã dọn sẵn
+873|Vào cửa, lên cầu thang bên phải. Bàn dài, mười ba chỗ ngồi, bánh và chén đều đã sẵn sàng.
+874|Ngồi vào bàn
+875|Tháp chuông
+876|Đường dốc vòng mười lượt lên cao 66 mét, nhìn thấy cả thành.
+877|Lên tháp và tự tay rung chuông
+878|Lối đi trên tường thành
+879|Bậc đá phía trong cổng dẫn lên mặt tường cao 21 mét. Có thể đi trọn một vòng quanh thành.
+880|Đi một vòng trên tường thành
+881|Ao Bê-tết-đa
+882|Hai ao nước và năm vòm cửa trong Vườn Chữa lành.
+883|Ngồi bên ao một lát
+884|Giảng đường ngoài trời
+885|Ngồi trên bậc đá nghe đọc Kinh Thánh, hoặc bước lên bục và tự mình đọc lớn tiếng.
+886|Đứng trên bục và đọc lớn tiếng
+887|Vườn nho
+888|Vườn nho ngoài cổng đông, có tháp canh và nơi ép rượu, ngay cạnh ruộng lúa mì.
+889|Nhìn tháp canh trong vườn nho
+890|Thành Thánh
+891|Một thành thánh đã dựng quanh thánh đường
+892|Tường thành bao quanh thánh đường, có mười hai cổng ngọc trai, mười hai khu và hơn năm trăm ngôi nhà, ở giữa là con đường vàng và sông sự sống. Đảo cũng rộng hơn: khu vườn, con tàu và Núi Mười Điều Răn đều ở ngoài thành.
+893|Vào từ Cổng Nam
+894|Chợ đã mở, không thứ gì tốn tiền
+895|Hơn năm mươi quầy hàng, tám cửa tiệm và ngôi nhà có thể bước vào. Căn xa nhất về phía bắc có cầu thang lên một phòng cao rộng đã dọn sẵn.
+896|Đến chợ
+897|Có thể leo lên tháp chuông và tường thành
+898|Tháp chuông cao 66 mét, bạn có thể tự tay rung chuông trên đỉnh. Tường thành cao 21 mét, có thể đi trọn một vòng trên đó.
+899|Leo lên tháp chuông
+900|Mỗi lời cầu nguyện thắp sáng một ô cửa sổ trong thành
+901|Viết một lời cầu nguyện, hồ thêm một ngọn đèn và trong thành một ô cửa sổ sáng lên. Khi người khác nói “A-men” cho bạn, ô cửa ấy sáng hơn.
+902|Máy quay hạ xuống từ trên đảo, qua cầu vào thành, theo sông sự sống qua khu vườn, đi ngang biển đồng trên quảng trường, vào cửa đồng, rồi cuối cùng ngước nhìn mái vòm.
+903|Một ngọn đèn bên hồ, một ngọn nến trong thánh đường và một ô cửa sổ trong thành đang sáng vì bạn
+904|Ru-bên
+905|Giu-đa
+906|Giô-sép
+907|Bên-gia-min
+908|Si-mê-ôn
+909|Y-sa-ca
+910|Gát
+911|A-se
+912|Lê-vi
+913|Đan
+914|Sa-bu-lôn
+915|Nép-ta-li
+916|Đọc lời bên hồ nước
+917|Nghỉ dưới cây sự sống
+918|Uống nước giếng
+919|Lắng nghe tiếng nước
+920|Nhìn những bó lúa ở góc ruộng
+921|Lấy một ổ bánh
+922|Nhìn cái ách
+923|Xem thợ gốm làm việc
+924|Chạm vào vải trại
+925|Hít hương thơm
+926|Gảy dây đàn
+927|Gõ trống
+928|Ngồi xuống nghỉ
+929|Nhìn cái chậu
+930|Lấy một trái lựu
+931|Xem rau hôm nay
+932|Nhìn năm cái bánh và hai con cá
+933|Chạm vào vải gai mịn
+934|Nhìn các bình đất
+935|Ngửi hương liệu
+936|Ngửi hương hoa
+937|Nếm một chút mật ong
+938|Mọi thứ ở đây đều không tốn tiền
+939|Nghe người giữ cổng nói
+940|Nghe họ nói
+941|Nghe thầy dạy nói
+942|Nghe họ hát
+943|Nghe người canh nói
+944|Nghe người rung chuông nói
+945|Nghe Ru-tơ nói
+946|Nghe người trồng nho nói
+947|Cổng {0}
+948|Khu {0}
+949|Ngước nhìn lời cầu nguyện trong ô cửa này
+950|Toàn đảo
+951|Xem bản đồ thành
+952|Thành lấy thánh đường làm trung tâm, có mười hai cổng, mười hai khu, những con đường vàng và sông sự sống
+953|Bắt đầu từ đường vào thành
+954|Đỉnh tháp chuông
+955|Trên tường thành
+956|Cầu Các Thánh
+957|Đường vào thành
+958|Ruộng lúa mì
+959|Vườn cây ăn trái
+960|Vườn ô-li-ve
+961|Tiệm bánh
+962|Tiệm thợ mộc
+963|Tiệm thợ gốm
+964|Tiệm may trại
+965|Tiệm hương liệu
+966|Đàn hạc và kèn
+967|Nhà ở
+968|Nhà có phòng cao
+969|Nhà chợ lớn
+970|Học viện
+971|Nhà các dân tộc
+972|Quán trọ
+973|Đường vàng
+974|Khu học tập
+975|Vườn Chữa lành
+976|Vườn các dân tộc
+977|Nhà thờ mà bạn có thể bước vào. Thành thánh, khu vườn, con tàu, ngọn núi và biển rẽ ra, tất cả trên một hòn đảo.
+978|Quầy chợ dưới mái che kẻ sọc, bên cạnh nhà chợ có hàng vòm
+979|Bước qua cổng ngọc trai vào khu chợ không thứ gì tốn tiền
+980|Trong Thành Thánh
+981|Ngoài thành
+982|Khoảng cách tính theo đường thẳng từ điểm xuất phát trên đảo. Thời gian đi bộ tính theo tốc độ đi trên đảo.
+983|Thành thánh, khu vườn, con tàu, ngọn núi và biển rẽ ra, tất cả trên một hòn đảo
+984|Hòn đảo nhìn từ trên cao: thánh đường giữa Thành Thánh, phía sau là ngọn núi
+985|Cuộn xuống để từ trên trời đáp xuống con đường ngoài thành, qua cầu, vào thành rồi đi thẳng vào thánh đường.
+986|Tám pho tượng đứng hai bên cầu. Thư Hê-bơ-rơ nói rằng nhiều người chứng kiến vây lấy chúng ta như đám mây rất lớn.
+987|Cổng ngọc trai
+988|Thành có mười hai cổng. Mỗi cổng là một viên ngọc trai, phía trên ghi tên một chi phái Y-sơ-ra-ên.
+989|Sông sự sống chảy giữa con đường bằng vàng ròng, hai bờ có mười hai cây sự sống. Rẽ trái là đến chợ.
+990|Trước thánh đường là một khu vườn. Hai bên hoa nở, bầy chiên gặm cỏ. Hãy đến gần những người trên đường, họ sẽ nói với bạn vài lời.
+991|Mỗi lời cầu nguyện treo lên, hồ thêm một ngọn đèn, trong thành cũng sáng lên một ô cửa sổ
