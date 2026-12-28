@@ -6,10 +6,11 @@
 
 ![從園子望向大教堂](site/s/b/main_noon.webp)
 
-| | | |
-|---|---|---|
-| ![大教堂](site/s/p/chapel.webp) 大教堂 | ![紅海分開](site/s/p/sea.webp) 紅海分開 | ![諾亞方舟](site/s/p/ark.webp) 諾亞方舟 |
-| ![約櫃](site/s/p/tent.webp) 會幕與約櫃 | ![圖書館](site/s/p/verse.webp) 聖經圖書館 | ![巴別塔](site/s/p/babel.webp) 巴別塔 |
+| 大教堂 | 紅海分開 | 諾亞方舟 |
+|:---:|:---:|:---:|
+| ![大教堂](site/s/p/chapel.webp) | ![紅海分開](site/s/p/sea.webp) | ![諾亞方舟](site/s/p/ark.webp) |
+| **會幕與約櫃** | **聖經圖書館** | **巴別塔** |
+| ![會幕與約櫃](site/s/p/tent.webp) | ![聖經圖書館](site/s/p/verse.webp) | ![巴別塔](site/s/p/babel.webp) |
 
 - **14 種語言**，跟著瀏覽器自動切換，也能手動選。每種語言都有自己的整本聖經。
 - **清晨、白天、黃昏、夜晚**，跟著客人當地的日出日落走。

@@ -32,7 +32,7 @@
 
 ## 接自己的資料庫
 
-程式只透過 `window.claude.use(名稱)` 拿東西，拿不到就當作沒有連線，其他部分照常運作。所以只要在載入 `site.js` 之前，自己放一個 `window.claude` 就行。介面跟 Firebase 的 Firestore 很像：
+程式只透過 `window.claude.use(名稱)` 拿東西，拿不到就當作沒有連線：牆上會顯示「要登入 Claude 才看得到」，其他部分照常運作。所以只要在載入 `site.js` 之前，自己放一個 `window.claude` 就行。介面跟 Firebase 的 Firestore 很像：
 
 ```js
 window.claude = {
