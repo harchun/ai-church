@@ -21,14 +21,14 @@ const tk=()=>{const n=L.filter(p=>g0.call(gl,p.program,K.COMPLETION_STATUS_KHR))
 const CULL={x:0,y:0,z:0,k:0,n:0,s:0,off:0};{const F=T.Frustum.prototype,IO=F.intersectsObject,B=new T.Box3(),M=new T.Matrix4(),S=new T.Sphere();
 const same=(a,b)=>{for(let i=0;i<16;i++)if(a[i]!==b[i])return false;return true},
 box=o=>{const g=o.geometry,a=o.instanceMatrix.array,W=o.matrixWorld;if(!g.boundingBox)g.computeBoundingBox();const R=new T.Box3();for(let i=0,j=0;i<o.count;i++,j+=16){if(Math.abs(a[j])+Math.abs(a[j+1])+Math.abs(a[j+2])+Math.abs(a[j+4])+Math.abs(a[j+5])+Math.abs(a[j+6])<1e-5)continue;M.fromArray(a,j).premultiply(W);B.copy(g.boundingBox).applyMatrix4(M);R.union(B)}return R.expandByScalar(o.userData.mg??1)};
-F.intersectsObject=function(o){if(CULL.off)return o.isInstancedMesh?true:IO.call(this,o);const u=o.userData;
+F.intersectsObject=function(o){if(o.userData.so)return this.sh===o.userData.so;/* 只用來畫影子的替身 */if(CULL.off)return o.isInstancedMesh?true:IO.call(this,o);const u=o.userData;
 if(o.isInstancedMesh){let c=u.cl;if(c===0)return true;const v=o.instanceMatrix.version;if(!c||c.v!==v||c.n!==o.count||c.g!==o.geometry||!same(c.w,o.matrixWorld.elements)){/* 每一格都在動的，就不算 */const t=c?c.t+1:0;if(t>400){u.cl=0;return true}c=u.cl={b:box(o),v,n:o.count,g:o.geometry,w:o.matrixWorld.elements.slice(),t}}
 if(!this.intersectsBox(c.b))return false;if(!CULL.k||this.sh)return true;const b=c.b,dx=Math.max(b.min.x-CULL.x,0,CULL.x-b.max.x),dy=Math.max(b.min.y-CULL.y,0,CULL.y-b.max.y),dz=Math.max(b.min.z-CULL.z,0,CULL.z-b.max.z),d=dx*dx+dy*dy+dz*dz;if(c.r===undefined){const g=o.geometry;if(!g.boundingSphere)g.computeBoundingSphere();let m=0;const a=o.instanceMatrix.array;for(let i=0,j=0;i<o.count;i++,j+=16)m=Math.max(m,a[j]*a[j]+a[j+1]*a[j+1]+a[j+2]*a[j+2],a[j+4]*a[j+4]+a[j+5]*a[j+5]+a[j+6]*a[j+6],a[j+8]*a[j+8]+a[j+9]*a[j+9]+a[j+10]*a[j+10]);c.r=g.boundingSphere.radius**2*m}return c.r>CULL.k*d}
 const g=o.geometry;if(g.boundingSphere===null)g.computeBoundingSphere();S.copy(g.boundingSphere).applyMatrix4(o.matrixWorld);
 if(CULL.k&&!this.sh&&!o.isSkinnedMesh){const x=S.center.x-CULL.x,y=S.center.y-CULL.y,z=S.center.z-CULL.z;if(S.radius*S.radius<CULL.k*(x*x+y*y+z*z))return false}
 return this.intersectsSphere(S)}}
 const midX=e=>{const v=new T.Vector3();if(e.isInstancedMesh){const m=new T.Matrix4();e.getMatrixAt(0,m);return v.setFromMatrixPosition(m).applyMatrix4(e.matrixWorld).x}if(!e.geometry)return e.position.x;if(!e.geometry.boundingSphere)e.geometry.computeBoundingSphere();return v.copy(e.geometry.boundingSphere.center).applyMatrix4(e.matrixWorld).x},
-cullOn=()=>{sun.shadow.getFrustum().sh=1;sun2.shadow.getFrustum().sh=1;sc.traverse(e=>{if(e.isInstancedMesh&&!e.userData.ck){e.userData.ck=1;e.frustumCulled=true}})},
+cullOn=()=>{sun.shadow.getFrustum().sh=1;sun2.shadow.getFrustum().sh=2;sc.traverse(e=>{if(e.isInstancedMesh&&!e.userData.ck){e.userData.ck=1;e.frustumCulled=true}})},
 /* 這一格的鏡頭位置；看起來連一個像素都不到的就不畫 */
 cullAt=()=>{CULL.x=cam.position.x;CULL.y=cam.position.y;CULL.z=cam.position.z;CULL.k=(.5*2*Math.tan(cam.fov*Math.PI/360)/Math.max(600,hdr.height))**2},
 /* 著色器要讀、模型卻沒有的頂點資料，會讀到前一個模型留下的值，畫的順序一變顏色就跟著變。補上固定的值 */

@@ -1,8 +1,7 @@
 /* ---------- 3D 世界 ---------- */
 const LAKE={x:-25,z:0,r:12},FIRE={x:22,z:4},GARDEN={x:38,z:-14},WALLP={x:-9,z:3},EDEN={x:-210,z:360},KNOW={x:-272,z:424},BR={z:284},R=720,ZC=-150,MX=465,MC=-565,MR=150,MH=180,CK=2.5,kz=z=>-14+(z+14)*CK;
 /* 聖城：以教堂為中心的正方形（啟示錄 21:16）。z 中心、h 半邊長、g 門與門相隔、w 牆厚、H 牆高 */
-const CTY={z:-110,h:320,g:210,w:8,H:24},ctyD=(x,z)=>Math.max(Math.abs(x),Math.abs(z-CTY.z))-CTY.h,
-/* 城裡留著草地的園子：教堂四周、廣場前面、圖書館旁邊 */inYard=(x,z,p=0)=>Math.abs(x)<76+p&&z>-300-p&&z<52+p||x>0&&x<132+p&&z>-64-p&&z<42+p;
+const CTY={z:-110,h:320,g:210,w:8,H:24},ctyD=(x,z)=>Math.max(Math.abs(x),Math.abs(z-CTY.z))-CTY.h;
 /* 地形：1 公尺一格，LX、LZ 是把座標換成格子的位移 */
 const STZ=360,LX=R+20,LZ=R+20-ZC,LN=LX*2,MUV=`(w+vec2(${LX+.5},${LZ+.5}))/${LN}.`;
 /* 登山石階：[x, z, 高度] */
