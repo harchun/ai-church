@@ -1,5 +1,5 @@
 /* ======== 聖城的造型工具：一棟房子的所有零件寫進同一份頂點，用同一個材質畫 ========
-   aM = [材質, 窗號, 遮蔽, 收平]　材質：0 牆 1 飾石 2 金 3 窗 4 木 5 瓦 6 布 7 葉 8 暗處 9 水　10–17 是遠看用的整層立面　20 碧玉牆 21 根基的寶石 22 珍珠 23 門額的名字 24 內牆 25 珍珠燈 26 廳堂的石板地 27 彩繪木天花 28 麥稈
+   aM = [材質, 窗號, 遮蔽, 收平]　材質：0 牆 1 飾石 2 金 3 窗 4 木 5 瓦 6 布 7 葉 8 暗處 9 水　10–17 是遠看用的整層立面　20 碧玉牆 21 根基的寶石 22 珍珠 23 門額的名字 24 內牆 25 珍珠燈 26 廳堂的石板地 27 彩繪木天花 28 麥稈 31 顏色寫在頂點裡的雜物
    收平：1 表示這個點屬於正面的凹凸，走遠時慢慢收回牆面，換成簡單的模型時看不出來；100＋x 是轉角房子在 x 那一側的牆 */
 const mbN=()=>({p:[],n:[],m:[],u:[],b:[],i:[]}),
 mbV=(B,P,N,m,w=0,o=1,z=0,u=0,v=0,b=null)=>{const k=B.p.length/3;B.p.push(P[0],P[1],P[2]);B.n.push(N[0],N[1],N[2]);B.m.push(m,w,o,z);B.u.push(u,v);b?B.b.push(b[0],b[1],b[2],b[3]):B.b.push(0,0,0,0);return k},
@@ -50,11 +50,11 @@ if(tm==t.y)wc=d.y>0.?wc*.8:vec3(.23,.13,.07);else if(tm==t.z){float sh=step(abs(
 vec3 c=wc*ao*(.070+.55*lt.r);
 /* 桌上的燈 */vec3 lp=vec3((w-.5)*.8,-.55,1.5);vec3 u=lp-p;float a=dot(u,d);float e=length(u-d*a);c+=lt.r*vec3(1.,.62,.27)*(exp(-e*e*120.)*3.2+exp(-e*3.4)*.42);
 return c;}
-void glassy(vec3 n,vec2 q,vec2 sz,float id,float far,inout vec3 col){ivec2 I=ivec2(int(mod(id,256.)),int(id/256.));vec4 lt=texelFetch(uWn,I,0);lt.r*=1.+.05*sin(uT*2.3+id);
+void glassy(vec3 n,vec2 q,vec2 sz,float id,float far,inout vec3 col){ivec2 I=ivec2(int(mod(id,256.)),int(id/256.));vec4 lt=texelFetch(uWn,I,0);float pw=lt.g*(.85+.15*sin(uT*1.3+id*1.7));lt.r=max(lt.r*uNt,pw)*(1.+.05*sin(uT*2.3+id));
 /* 玻璃：上半是彩色的小格子 */float jw=hs2(vec2(floor(vI.x),1.3));vec3 jc=jw<.25?vec3(.05,.16,.55):jw<.5?vec3(.05,.40,.24):jw<.72?vec3(.62,.12,.10):vec3(.72,.42,.08);
 vec2 g=q/vec2(.30,.42);float ld=1.-min(smoothstep(.0,.07+far*.4,abs(fract(g.x)-.5)*-1.+.5),smoothstep(.0,.06+far*.3,.5-abs(fract(g.y)-.5)));ld*=1.-smoothstep(.0,.5,far);
 float up=smoothstep(sz.y*.5-sz.x*.62,sz.y*.5-sz.x*.52,q.y);vec3 r=pane(n,q,sz,id,lt,far);/* 有的窗掛著布簾 */if(hs2(vec2(id,9.1))<.42){float cu=smoothstep(0.,.03+far*.2,abs(q.x)-sz.x*(.31-.15*hs2(vec2(id,5.))));r=mix(r,vec3(.60,.55,.46)*(.13+.5*lt.r)*(.78+.22*sin(q.x*44.)*(1.-far)),cu*.92);}vec3 gl=r*mix(vec3(.92,.98,.94),jc*2.6,up*.85);
-gEm+=gl*(1.+.9*uNt)*(1.-ld)*mix(1.,1.9,lt.r)+jc*up*lt.r*.35*(1.-ld);col=mix(vec3(.018,.022,.026)+jc*.05*up,vec3(.05,.045,.04),ld);gRg=mix(.07,.5,ld);gMt=0.;{float nv=max(dot(n,normalize(cameraPosition-vW)),0.),F=.05+.95*pow(1.-nv,5.);gEm+=uHor*(F*.55+.012)*(1.-ld)*(.75+.5*hs2(vec2(id,2.2)));}}
+gEm+=gl*(1.+.9*uNt)*(1.-ld)*mix(1.,1.9,lt.r)+jc*up*lt.r*.35*(1.-ld)+vec3(1.,.62,.22)*pw*(.34+.55*uNt)*(1.-ld)*(1.-.45*smoothstep(0.,1.4,length(q/sz)));col=mix(vec3(.018,.022,.026)+jc*.05*up,vec3(.05,.045,.04),ld);gRg=mix(.07,.5,ld);gMt=0.;{float nv=max(dot(n,normalize(cameraPosition-vW)),0.),F=.05+.95*pow(1.-nv,5.);gEm+=uHor*(F*.55+.012)*(1.-ld)*(.75+.5*hs2(vec2(id,2.2)));}}
 `+S.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
 {vec3 n=normalize(vN);int mt=int(vM.x+.5);float dV=length(vViewPosition),o=vO;gRg=.8;gMt=0.;gEm=vec3(0.);gNr=vec3(0.);vec3 an=abs(n);vec2 w=an.y>.62?vW.xz:an.x>an.z?vec2(vW.z,vW.y):vec2(vW.x,vW.y);vec2 dw=fwidth(w);float fw=max(dw.x,dw.y);
 vec3 t0=L3(texture2D(tA,w/3.1).rgb),t1=L3(texture2D(tA,w*.071+.31).rgb);float tl=dot(t0,vec3(.3,.5,.2))/.485,tb=dot(t1,vec3(.3,.5,.2))/.485;vec3 tn=texture2D(tN,w/3.1).rgb;vec3 ti=TI[int(vI.y+.5)],c=vec3(.7);float nb=smoothstep(60.,8.,dV);
@@ -72,7 +72,7 @@ else if(mt==2){c=vec3(.95,.62,.24)*(.92+.20*(tb-.5)+.10*(tl-1.)*nb);gRg=.30+.12*
 else if(mt==3){glassy(n,vU,vB.xy,vI.x+vM.y,min(fw*3.,1.),c);}
 else if(mt==4){float g=texture2D(tA,vec2(w.x*1.7,w.y*.10)).g;float pl=floor(w.x/.24),e=abs(fract(w.x/.24)-.5);c=mix(vec3(.115,.052,.022),vec3(.205,.100,.046),g)*(.8+.4*hs2(vec2(pl,2.)))*(1.-.55*smoothstep(.44,.5,e)*smoothstep(.05,.01,fw));gRg=.52;}
 else if(mt==5){/* 釉瓦：一片壓一片 */vec2 q=vU/vec2(.42,.36);q.x+=.5*mod(floor(q.y),2.);vec2 f=fract(q)-vec2(.5,0.);float e=length(vec2(f.x*1.05,max(0.,.52-f.y)))-.52,s=smoothstep(.10,.02,fw);float s2=smoothstep(.42,.12,fw),rw=smoothstep(1.5,.35,fw);c=RI[int(vI.z+.5)]*mix(1.,.72+.55*hs2(floor(q)),s2)*(1.+rw*(1.-s2)*.10*sin(q.y*6.2832))*(.90+.22*tb)*mix(1.,.62+.48*smoothstep(0.,.35,f.y)*smoothstep(.06,-.06,e),s);gRg=vI.z>1.5&&vI.z<2.5?.32:.26;gMt=vI.z>1.5&&vI.z<2.5?.9:.05;gNr=vec3(f.x*.55*s,(f.y-.5)*.35*s,0.);}
-else if(mt==6){float st=step(.5,fract(vU.x/.62));c=mix(vec3(.72,.66,.54),RI[int(mod(vI.w*17.,2.))*3]*1.5+.02,st)*(.86+.28*fract(vU.y*9.));c*=.8+.2*tl;gRg=.92;}
+else if(mt==6){float st=step(.5,fract(vU.x/.62));c=mix(vec3(.72,.66,.54),vB.w>.01?vB.rgb:RI[int(mod(vI.w*17.,2.))*3]*1.5+.02,st)*(.86+.28*fract(vU.y*9.));c*=.8+.2*tl;gRg=.92;}
 else if(mt==7){vec3 q=vW*2.2;float g=hs2(floor(q.xz+q.y*.7)),g2=texture2D(tA,q.xy*.33+q.z*.21).g,g3=texture2D(tA,q.zx*.9+q.y*.4).g;c=mix(vec3(.018,.048,.010),vec3(.120,.190,.045),clamp(g*.35+g2*.5+(g3-.45)*1.3,0.,1.))*(.55+.45*smoothstep(.2,.55,g3+g2*.4));if(vU.x>.5&&g>.72)c=mix(vec3(.72,.18,.22),vec3(.85,.75,.70),hs2(floor(vW.xz*3.)));gRg=.8;}
 else if(mt==8)c=ti*.10;
 else if(mt==20){/* 碧玉：深淺的綠，帶鐵紅的紋，石縫嵌金 */vec2 bk=w/vec2(2.6,1.3);bk.x+=.5*mod(floor(bk.y),2.);float id=hs2(floor(bk));vec2 fb=abs(fract(bk)-.5);float jt=1.-smoothstep(.006,.022,min(.5-fb.x,(.5-fb.y)*.5)-fw*.2);vec2 q=w+id*vec2(31.,17.);float a=texture2D(tA,q/5.3).g,b=texture2D(tA,q.yx/1.7+a*.35).g,v=texture2D(tA,q/vec2(9.,2.6)+b*.12).r;c=mix(vec3(.012,.055,.028),vec3(.085,.205,.115),smoothstep(.30,.80,a*.55+b*.5+(id-.5)*.30));c=mix(c,vec3(.26,.36,.22),smoothstep(.66,.92,v)*.45);c=mix(c,vec3(.17,.040,.020),smoothstep(.40,.22,v)*smoothstep(.45,.65,b)*.7);gRg=.20+.12*b;gEm+=c*.035;jt*=smoothstep(.30,.05,fw);c=mix(c,vec3(.80,.50,.17),jt);gMt=.85*jt;gNr=vec3((tn.xy-.5)*.10*nb,0.);}
@@ -84,6 +84,7 @@ else if(mt==23){vec4 t=texture2D(tNm,(vec2(mod(vI.x,4.),2.-floor(vI.x/4.))+clamp
 else if(mt==24){vec2 bk=w/vec2(1.9,.80);bk.x+=.5*mod(floor(bk.y),2.);float id=hs2(floor(bk)),e=min(.5-abs(fract(bk.x)-.5),(.5-abs(fract(bk.y)-.5))*.45),jt=1.-smoothstep(.004,.020,e-fw*.25);c=vec3(.640,.565,.440)*(.70+.34*mix(1.,tl,.4+.6*nb)+.20*(tb-.9))*(1.+(id-.5)*.12)*(1.-jt*.34*smoothstep(.16,.03,fw));gNr=vec3((tn.xy-.5)*1.1*nb,0.);gRg=.75;}
 else if(mt==26){vec2 q=w/1.16,ic=floor(q),e=.5-abs(fract(q)-.5);float id=hs2(ic),ck=mod(ic.x+ic.y,2.),em=min(e.x,e.y),nf=smoothstep(.5,.06,fw/1.16);c=mix(vec3(.715,.670,.585),vec3(.565,.490,.385),ck*.62*nf)*(.80+.24*mix(1.,tl,.35+.4*nb)+.10*(tb-.8))*(1.+(id-.5)*.10*nf);c*=1.-.45*smoothstep(.014+fw*.5,.003,em)*smoothstep(.14,.02,fw);float dm=smoothstep(.135+fw,.135-fw,e.x+e.y);c=mix(c,vec3(.030,.075,.235),dm*nf);gRg=mix(.33,.18,dm);gNr=vec3((tn.xy-.5)*.18*nb,0.);}
 else if(mt==27){vec2 q=w/2.18,e=.5-abs(fract(q)-.5);float em=min(e.x,e.y),bm=smoothstep(.095+fw*.5,.095-fw*.5,em),gl=smoothstep(.022+fw*.5,.0,abs(em-.125)),g=texture2D(tA,e.x<e.y?vec2(w.x*1.7,w.y*.12):vec2(w.y*1.7,w.x*.12)).g;c=mix(vec3(.030,.066,.170)*(.8+.4*tb),vec3(.235,.125,.058)*(.7+.6*g),bm);c=mix(c,vec3(.78,.50,.18),gl*(1.-bm));vec2 st=(fract(q)-.5);float ro=length(st),an2=atan(st.y,st.x),sr=smoothstep(.02+fw,.0,ro-.10-.045*cos(an2*8.));c=mix(c,vec3(.80,.52,.19),sr);c*=mix(1.,.72,smoothstep(.15,.10,em)*(1.-bm));gEm+=c*.10;gRg=.55;}
+else if(mt==31){/* 陶、布、果子、餅：顏色寫在頂點裡 */c=vB.rgb*(.80+.26*mix(1.,tl,.25+.35*nb)+.10*(tb-.8));gRg=vB.w;gNr=vec3((tn.xy-.5)*.35*nb,0.);}
 else if(mt==28){/* 麥稈 */float a=atan(vN.x,vN.z)*9.+vW.y*2.;c=vec3(.56,.40,.145)*(.62+.55*hs2(vec2(floor(a*3.),floor(vW.y*7.+a))))*(.8+.4*tl);gRg=.9;}
 else{c=vec3(.05,.16,.17);gRg=.08;}
 c*=mix(.30,1.,clamp(o,0.,1.));diffuseColor.rgb=c;
