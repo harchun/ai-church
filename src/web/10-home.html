@@ -50,6 +50,7 @@
 .bd{width:22px;height:25px;clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%);display:grid;place-items:center;padding-bottom:4px;color:#fff;background:#7b5526}.bd svg{width:14px;height:14px;stroke-width:5}
 .bd.r{background:#86201d}.bd.g{background:#3c5a37}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#c9c5bf;margin-bottom:14px}
+.tabs.two{grid-template-columns:repeat(2,1fr);max-width:420px;background:#3a332c;margin:0 0 18px}.tabs.two button:not([aria-pressed=true]){color:#d8d2c9}.tabs.two button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}
 .tabs button{min-height:44px;font-size:16px;color:#4a453f;display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap}
 .tabs button::before,.tabs button::after{content:"";width:13px;height:7px;background:linear-gradient(currentColor,currentColor) 50%/100% 1px no-repeat,linear-gradient(currentColor,currentColor) 72% 50%/1px 100% no-repeat;opacity:.75}
 .tabs button::after{transform:scaleX(-1)}
@@ -106,6 +107,7 @@
 <section id="hero" aria-label="橫幅">
   <ul id="hs" tabindex="0" aria-label="橫幅，可以左右捲動">
     <li class="sl on" style="--p:70% 42%"><img id="hb" alt="" fetchpriority="high"><script>document.getElementById('hb').src='s/b/main_'+I18N.tod()+'.webp'</script><div class="tx"><h1>AI教堂，一座走得進去的教堂</h1><a class="bt" href="#island">查看詳情</a></div></li>
+    <li class="sl" style="--p:74% 44%"><img data-src="s/b/city.webp" alt="市集的攤子撐著條紋布，一旁是拱廊大廳"><div class="tx"><h2>走進珍珠門，市集裡的東西都不用錢</h2><button class="bt" data-pl="mkt">查看詳情</button></div></li>
     <li class="sl" style="--p:80% 24%"><img data-src="s/b/people.webp" alt="四尊大理石像：保羅、彼得、大衛、以利亞"><div class="tx"><h2>八尊石像立在大教堂中殿</h2><a class="bt" href="#people">查看詳情</a></div></li>
     <li class="sl" style="--p:74% 40%"><img data-src="s/b/tent.webp" alt="會幕裡的約櫃，施恩座上兩個基路伯相對展開翅膀"><div class="tx"><h2>約櫃照出埃及記的尺寸做，就在會幕裡</h2><button class="bt" data-pl="tent">查看詳情</button></div></li>
     <li class="sl" style="--p:78% 40%"><img data-src="s/b/sea.webp" alt="海水在兩旁立起成牆，百姓走在中間的乾地"><div class="tx"><h2>舉起摩西的杖，從海底走到對岸</h2><button class="bt" data-pl="sea">查看詳情</button></div></li>
@@ -132,8 +134,9 @@
 
 <section id="places" class="dark"><div class="in">
   <div class="h"><h2>島上的地方</h2><a class="mr" href="#map" aria-label="打開世界地圖"></a></div>
+  <div class="tabs two" id="plt" role="group" aria-label="地方"><button data-o="0">聖城裡</button><button data-o="1">城外</button></div>
   <table id="tb"><thead><tr><th scope="col">地方</th><th scope="col" class="c2">經文</th><th scope="col" class="c3">可以做的事</th><th scope="col" class="c4">離入口</th><th scope="col" class="c5">走過去</th><th scope="col">往哪裡走</th></tr></thead><tbody></tbody></table>
-  <p class="nt">從園子入口量的直線距離。走路以島上的步行速度計算。</p>
+  <p class="nt">從島上的起點量的直線距離。走路以島上的步行速度計算。</p>
   <div id="cards"><div class="h"><h2>彩繪玻璃</h2><a class="mr" href="#windows" aria-label="看全部十二扇窗"></a></div><div id="cg"></div></div>
 </div><div class="t2"></div></section>
 

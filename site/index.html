@@ -5,7 +5,7 @@
 <title>AI教堂</title>
 <meta name="claude:search" content="AI教堂 (AI Church) is the website of an online church built as a walkable first-person 3D island. It opens in one of 14 languages chosen from the browser, and dawn, day, dusk and night follow the visitor's local time. It has a banner carousel, a bronze medallion that opens the world in the same page, update notes, a shared prayer wall, a table of twelve biblical places, twelve stained-glass windows, devotionals and films, an island tour with a day-to-night map and eight marble statues, and a complete, searchable 66-book Bible in every language.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="一座走得進去的教堂。園子、方舟、十戒山和分開的紅海，都在同一座島上。">
+<meta name="description" content="一座走得進去的教堂。聖城、園子、方舟、十戒山和分開的紅海，都在同一座島上。">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script src="i18n.js"></script>
@@ -110,7 +110,7 @@ html.alph .nc b{font-size:clamp(18px,1.45vw,23px);line-height:1.22;text-wrap:bal
 html.alph #map .tt p{max-width:21em}
 @media(max-width:699px){html.alph #tb td{font-size:15px}html.alph #tb th{font-size:14px;line-height:1.25}html.alph #tb .n{gap:10px}html.alph #tb .n b{font-size:16.5px;line-height:1.25}html.alph #tb .co{width:32px;height:32px}html.alph #tb .c4{white-space:nowrap}html.alph #tb .c6{white-space:normal}html.alph #tb .gr{display:none}html.alph #tb .wd{font-size:14px;line-height:1.3}
 html.alph #map .tt{padding-top:14px}html.alph #map .tt p{font-size:15px;line-height:1.35;max-width:none;margin-top:2px}html.alph .nc.p small{display:none}html.alph .nc b{font-size:18px}
-html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font-size:14px;line-height:1.2;white-space:normal}}
+html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs button{font-size:14px;line-height:1.2;white-space:normal}}
 #pi li button{text-shadow:0 0 3px #000,0 0 6px #000,0 0 14px #000,0 1px 2px #000}html.alph #pi li button{padding-inline:3px}
 @media(min-width:1200px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px 124px auto}}
 @media(min-width:600px) and (max-width:1199px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px auto}html.alph .pr .c+.c{display:none}}
@@ -125,6 +125,15 @@ html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font
 <symbol id="i-globe" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M6 24h36M9 14.500h30M9 33.500h30M24 6c5.500 5 8 11 8 18s-2.500 13-8 18c-5.500-5-8-11-8-18s2.500-13 8-18z"/></symbol>
 <symbol id="i-chapel" viewBox="0 0 48 48"><path d="M24 4v8M21 7h6M14 22a10 10 0 0 1 20 0M11 22h26v4H11zM14 26v13M20.7 26v13M27.3 26v13M34 26v13M9 39h30v4H9z"/></symbol>
 <symbol id="i-pray" viewBox="0 0 48 48"><path d="M34 6c3 4 4 6.3 4 8.300a4 4 0 0 1-8 0c0-2 1-4.3 4-8.300zM8 25h23l9-4c0 8-6 14-14 14h-6C13 35 8 31 8 25zM8 26c-4-1-5-7 0-8M22 35v6M14 43h17"/></symbol>
+<symbol id="i-gate" viewBox="0 0 48 48"><path d="M8 42V8h8v6h16V8h8v34h-9V30a7 7 0 0 0-14 0v12z"/></symbol>
+<symbol id="i-ave" viewBox="0 0 48 48"><path d="M19 43c4-5-4-9 0-14s-4-9 0-14M29 43c4-5-4-9 0-14s-4-9 0-14M8 18a5 5 0 1 0 .1 0M8 28v12M40 18a5 5 0 1 0 .1 0M40 28v12"/></symbol>
+<symbol id="i-mkt" viewBox="0 0 48 48"><path d="M7 19l5-10h24l5 10zM7 19c0 6 8.500 6 8.500 0 0 6 8.500 6 8.500 0 0 6 8.500 6 8.500 0 0 6 8.500 6 8.500 0M11 26v15h26V26M11 33h26"/></symbol>
+<symbol id="i-upper" viewBox="0 0 48 48"><path d="M7 42V16L24 6l17 10v26zM13 23h22M16 23v8M32 23v8M13 42v-5h6v-5h6"/></symbol>
+<symbol id="i-bell" viewBox="0 0 48 48"><path d="M24 5v4M11 36c4-3 5-7 5-13a8 8 0 0 1 16 0c0 6 1 10 5 13zM20 40a4 4 0 0 0 8 0"/></symbol>
+<symbol id="i-wall" viewBox="0 0 48 48"><path d="M5 42V13h7v6h6v-6h12v6h6v-6h7v29zM5 27h38M17 27v15M31 27v15"/></symbol>
+<symbol id="i-pool" viewBox="0 0 48 48"><path d="M9 20V9h30v11M5 20h38v20H5zM10 28c3-2 5-2 8 0s5 2 8 0 5-2 8 0M12 34c3-2 5-2 8 0s5 2 8 0 5-2 8 0"/></symbol>
+<symbol id="i-odeon" viewBox="0 0 48 48"><path d="M5 12a19 19 0 0 0 38 0M12 12a12 12 0 0 0 24 0M19 12a5 5 0 0 0 10 0M14 40h20"/></symbol>
+<symbol id="i-vine" viewBox="0 0 48 48"><path d="M24 5v9M24 12c-4-5-10-6-14-3 3 5 9 7 14 3zM18 17a4 4 0 1 0 .1 0M30 17a4 4 0 1 0 .1 0M24 25a4 4 0 1 0 .1 0M15 25a4 4 0 1 0 .1 0M33 25a4 4 0 1 0 .1 0M24 34a4 4 0 1 0 .1 0"/></symbol>
 <symbol id="i-verse" viewBox="0 0 48 48"><path d="M24 13c-4-3-9-4-17-4v27c8 0 13 1 17 4 4-3 9-4 17-4V9c-8 0-13 1-17 4zM24 13v27M12.5 17c2.5 0 4.5.4 6.5 1.300M12.5 23.500c2.5 0 4.5.4 6.5 1.300M35.5 17c-2.5 0-4.5.4-6.5 1.300M35.5 23.500c-2.5 0-4.5.4-6.5 1.3"/></symbol>
 <symbol id="i-fire" viewBox="0 0 48 48"><path d="M25 5c1 7 9 10 9 19a10 10 0 0 1-20 0c0-4 2-7 4-9 .4 3 1.6 5 3 5.5 2-4 1-10 4-15.500zM9 43l30-7M39 43L9 36"/></symbol>
 <symbol id="i-garden" viewBox="0 0 48 48"><path d="M10 43V22a14 14 0 0 1 28 0v21M17 43V23a7 7 0 0 1 14 0v20"/><circle cx="24" cy="8" r="3"/><circle cx="13" cy="15" r="2.6"/><circle cx="35" cy="15" r="2.6"/><circle cx="10" cy="29" r="2.6"/><circle cx="38" cy="29" r="2.6"/></symbol>
@@ -229,6 +238,7 @@ html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font
 .bd{width:22px;height:25px;clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%);display:grid;place-items:center;padding-bottom:4px;color:#fff;background:#7b5526}.bd svg{width:14px;height:14px;stroke-width:5}
 .bd.r{background:#86201d}.bd.g{background:#3c5a37}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#c9c5bf;margin-bottom:14px}
+.tabs.two{grid-template-columns:repeat(2,1fr);max-width:420px;background:#3a332c;margin:0 0 18px}.tabs.two button:not([aria-pressed=true]){color:#d8d2c9}.tabs.two button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}
 .tabs button{min-height:44px;font-size:16px;color:#4a453f;display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap}
 .tabs button::before,.tabs button::after{content:"";width:13px;height:7px;background:linear-gradient(currentColor,currentColor) 50%/100% 1px no-repeat,linear-gradient(currentColor,currentColor) 72% 50%/1px 100% no-repeat;opacity:.75}
 .tabs button::after{transform:scaleX(-1)}
@@ -285,6 +295,7 @@ html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font
 <section id="hero" aria-label="橫幅">
   <ul id="hs" tabindex="0" aria-label="橫幅，可以左右捲動">
     <li class="sl on" style="--p:70% 42%"><img id="hb" alt="" fetchpriority="high"><script>document.getElementById('hb').src='s/b/main_'+I18N.tod()+'.webp'</script><div class="tx"><h1>AI教堂，一座走得進去的教堂</h1><a class="bt" href="#island">查看詳情</a></div></li>
+    <li class="sl" style="--p:74% 44%"><img data-src="s/b/city.webp" alt="市集的攤子撐著條紋布，一旁是拱廊大廳"><div class="tx"><h2>走進珍珠門，市集裡的東西都不用錢</h2><button class="bt" data-pl="mkt">查看詳情</button></div></li>
     <li class="sl" style="--p:80% 24%"><img data-src="s/b/people.webp" alt="四尊大理石像：保羅、彼得、大衛、以利亞"><div class="tx"><h2>八尊石像立在大教堂中殿</h2><a class="bt" href="#people">查看詳情</a></div></li>
     <li class="sl" style="--p:74% 40%"><img data-src="s/b/tent.webp" alt="會幕裡的約櫃，施恩座上兩個基路伯相對展開翅膀"><div class="tx"><h2>約櫃照出埃及記的尺寸做，就在會幕裡</h2><button class="bt" data-pl="tent">查看詳情</button></div></li>
     <li class="sl" style="--p:78% 40%"><img data-src="s/b/sea.webp" alt="海水在兩旁立起成牆，百姓走在中間的乾地"><div class="tx"><h2>舉起摩西的杖，從海底走到對岸</h2><button class="bt" data-pl="sea">查看詳情</button></div></li>
@@ -311,8 +322,9 @@ html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font
 
 <section id="places" class="dark"><div class="in">
   <div class="h"><h2>島上的地方</h2><a class="mr" href="#map" aria-label="打開世界地圖"></a></div>
+  <div class="tabs two" id="plt" role="group" aria-label="地方"><button data-o="0">聖城裡</button><button data-o="1">城外</button></div>
   <table id="tb"><thead><tr><th scope="col">地方</th><th scope="col" class="c2">經文</th><th scope="col" class="c3">可以做的事</th><th scope="col" class="c4">離入口</th><th scope="col" class="c5">走過去</th><th scope="col">往哪裡走</th></tr></thead><tbody></tbody></table>
-  <p class="nt">從園子入口量的直線距離。走路以島上的步行速度計算。</p>
+  <p class="nt">從島上的起點量的直線距離。走路以島上的步行速度計算。</p>
   <div id="cards"><div class="h"><h2>彩繪玻璃</h2><a class="mr" href="#windows" aria-label="看全部十二扇窗"></a></div><div id="cg"></div></div>
 </div><div class="t2"></div></section>
 
@@ -463,20 +475,23 @@ html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font
 
 <section class="sec" id="intro">
   <img class="bg" data-src="s/b/nave.webp" alt="">
-  <div class="tt"><h1 class="mt">AI教堂</h1><p>園子、方舟、十戒山和分開的紅海，都在同一座島上</p></div>
+  <div class="tt"><h1 class="mt">AI教堂</h1><p>聖城、園子、方舟、十戒山和分開的紅海，都在同一座島上</p></div>
   <img class="l" data-src="s/h/john.webp" alt="" width="1300" height="1700"><button id="orb" data-film="walk" aria-label="播放影片：從空中走進大教堂"><img data-src="s/f/walk.webp" alt=""><svg aria-hidden="true"><use href="#i-play"/></svg></button><img class="r" data-src="s/h/moses.webp" alt="摩西的石像，手持石版與杖" width="1300" height="1700">
 </section>
 
 <section id="walk" aria-label="從空中一路走進大教堂">
   <div id="stage">
-    <img id="key" alt="從空中看島：大教堂立在園子中央，後方是十戒山"><canvas id="cv" aria-hidden="true"></canvas>
-    <div class="cap" data-n="往前走" data-a="0" data-b="14"><h2 class="mt">走進教堂</h2><p>往下捲，就會從空中落到園子裡，沿著路走進大教堂。</p></div>
-    <div class="cap" data-n="園子" data-a="34" data-b="44"><h2 class="mt">園子</h2><p>路從這裡開始。兩旁開著花，羊在吃草；走近路上的人，他們會開口說一句話。</p></div>
-    <div class="cap r" data-n="代禱牆" data-a="46" data-b="55"><h2 class="mt">代禱牆</h2><p>左手邊那面石牆爬著藤，掛著大家的代禱。在這個網站上寫的，也會掛到那裡。</p></div>
-    <div class="cap r" data-n="銅海" data-a="66" data-b="80"><h2 class="mt">銅海</h2><p>十二隻銅牛馱著銅海，出自列王紀上第七章。水從百合花形的邊上落下來，可以伸手去捧。</p></div>
-    <div class="cap" data-n="銅門" data-a="91" data-b="102"><h2 class="mt">銅門</h2><p>門上刻著十幅聖經故事。走近了，門會自己打開。</p></div>
-    <div class="cap" data-n="大教堂" data-a="111" data-b="127"><h2 class="mt">大教堂</h2><p>兩側是十二扇彩繪玻璃。白天太陽照進來，玻璃的顏色會落在地上。</p></div>
-    <div class="cap" data-n="穹頂" data-a="146" data-b="999"><h2 class="mt">穹頂</h2><p>大教堂高 155 公尺，這是抬頭看見的樣子。想待多久都可以，也可以點一支蠟燭。</p><button class="bt" data-go>走進教堂</button></div>
+    <img id="key" alt="從空中看島：聖城中央立著大教堂，後方是十戒山"><canvas id="cv" aria-hidden="true"></canvas>
+    <div class="cap" data-n="往前走" data-a="0" data-b="16"><h2 class="mt">走進教堂</h2><p>往下捲，就會從空中落到城外的大路，過橋、進城，一路走進大教堂。</p></div>
+    <div class="cap r" data-n="聖徒橋" data-a="55" data-b="67"><h2 class="mt">聖徒橋</h2><p>橋的兩旁立著八尊石像。希伯來書說，這許多的見證人，如同雲彩圍著我們。</p></div>
+    <div class="cap" data-n="珍珠門" data-a="73" data-b="84"><h2 class="mt">珍珠門</h2><p>城有十二座門，每一座是一顆珍珠，門樓上寫著以色列一個支派的名字。</p></div>
+    <div class="cap" data-n="生命河大道" data-a="90" data-b="110"><h2 class="mt">生命河大道</h2><p>精金的街中間流著生命河，兩岸是十二棵生命樹。往左轉進去，就是市集。</p></div>
+    <div class="cap" data-n="園子" data-a="116" data-b="125"><h2 class="mt">園子</h2><p>大教堂前面留著一座園子。兩旁開著花，羊在吃草；走近路上的人，他們會開口說一句話。</p></div>
+    <div class="cap r" data-n="代禱牆" data-a="127" data-b="137"><h2 class="mt">代禱牆</h2><p>左手邊那面石牆爬著藤，掛著大家的代禱。在這個網站上寫的，也會掛到那裡。</p></div>
+    <div class="cap r" data-n="銅海" data-a="146" data-b="160"><h2 class="mt">銅海</h2><p>十二隻銅牛馱著銅海，出自列王紀上第七章。水從百合花形的邊上落下來，可以伸手去捧。</p></div>
+    <div class="cap" data-n="銅門" data-a="171" data-b="182"><h2 class="mt">銅門</h2><p>門上刻著十幅聖經故事。走近了，門會自己打開。</p></div>
+    <div class="cap" data-n="大教堂" data-a="191" data-b="207"><h2 class="mt">大教堂</h2><p>兩側是十二扇彩繪玻璃。白天太陽照進來，玻璃的顏色會落在地上。</p></div>
+    <div class="cap" data-n="穹頂" data-a="226" data-b="999"><h2 class="mt">穹頂</h2><p>大教堂高 155 公尺，這是抬頭看見的樣子。想待多久都可以，也可以點一支蠟燭。</p><button class="bt" data-go>走進教堂</button></div>
   </div>
   <div id="stills" hidden></div>
 </section>
@@ -504,7 +519,7 @@ html.alph .tabs{grid-template-columns:repeat(4,auto)}html.alph .tabs button{font
       <button class="nc w" data-pl="tent" style="--s:60%;--t:9%;--b:11%"><img data-src="s/h/cov.webp" alt=""><span><b>約櫃</b><small>長二肘半、寬一肘半、高一肘半</small></span></button></div>
     <div><button class="nc p" data-pl="tent" style="--s:78%;--t:12%;--b:8.5%"><img data-src="s/h/men.webp" alt=""><span><b>金燈臺</b><small>走進會幕的聖所，親手點亮七盞燈，再到幔子前</small></span></button></div>
     <div><a class="nc p bk" href="#rd" style="--s:55%;--t:18%"><img data-src="s/h/book.webp" alt=""><span><b>整本聖經</b><small>66 卷都在圖書館，可以翻，也可以搜尋</small></span></a>
-      <a class="nc w" href="#wall" style="--s:57%;--t:7%;--b:12%"><img data-src="s/h/lamp.webp" alt=""><span><b>代禱的燈</b><small>每掛上一則代禱，湖上就多一盞</small></span></a></div>
+      <a class="nc w" href="#wall" style="--s:57%;--t:7%;--b:12%"><img data-src="s/h/lamp.webp" alt=""><span><b>代禱的燈</b><small>每掛上一則代禱，湖上多一盞燈，城裡也亮起一扇窗</small></span></a></div>
   </div>
 </section>
 

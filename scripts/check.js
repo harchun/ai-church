@@ -29,6 +29,7 @@ code(read('site.js'), '網站'); code(app, '島', from, from + rows('90-tools.js
 /* 島上當識別字用、顯示時才翻的地名 */
 for (const l of app.split('\n')) {
   if (/^scName=|scName=\(\)=>/.test(l) || /const w=scName\(\)\|\|/.test(l)) for (const [, s] of l.matchAll(/'([^']*[\u3400-\u9fff][^']*)'/g)) if (!/公尺|還有|^，|^登山$|^巴別塔，$|^巴$|\{/.test(s)) add(s, '地名');
+  if (/^CTYL\.(hiName|name)=/.test(l)) for (const [, s] of l.matchAll(/'([^']*[\u3400-\u9fff][^']*)'/g)) if (!/^[門坊]$/.test(s)) add(s, '城裡的地名');
   if (/^const ZS=\{/.test(l)) for (const [, m] of l.matchAll(/'([^']*)'/g)) for (const q of m.split('　')) add(q, '地名');
 }
 for (const s of ['自然', '濃郁', '柔和', '舊照片', '黑白', '登山石階', '巴別塔', '公有領域', '著作財產權已屆滿']) add(s, '島');

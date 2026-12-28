@@ -43,7 +43,7 @@ const draw=()=>{
 let state='正在連線……';
 $('pfilter').onchange=draw;
 $('pform').onsubmit=async e=>{e.preventDefault();const text=$('ptext').value.trim();if(!text||!safe(text+' '+$('pname').value))return;let id;
-  if(await guard($('psend'),async()=>{const d=db.collection('prayers').doc();id=d.id;await d.set({text,name:$('pname').value.trim(),cat:$('pcat').value,at:Date.now(),done:false});await note(id,{own:true})})){$('ptext').value='';$('pfilter').value='';lit=id;draw();toast('湖邊的燈和教堂的蠟燭，都為你點亮了')}};
+  if(await guard($('psend'),async()=>{const d=db.collection('prayers').doc();id=d.id;await d.set({text,name:$('pname').value.trim(),cat:$('pcat').value,at:Date.now(),done:false});await note(id,{own:true})})){$('ptext').value='';$('pfilter').value='';lit=id;draw();toast('湖邊的燈、教堂的蠟燭和城裡的一扇窗，都為你點亮了')}};
 const drawPosts=()=>{const L=$('slist');if(!posts.length){L.replaceChildren(el('p','','營火已經生好了，還沒有人開口。第一篇見證會出現在這裡。'));return}
   L.replaceChildren(...posts.map(p=>{const a=el('article');a.append(el('h3','',p.title||''),el('p','ref',when(p.at)));const t=el('p','txt',p.text||'');t.style.whiteSpace='pre-wrap';a.append(t);if(mine.get(p.id)?.own){const b=el('button','plain');b.style.marginTop='10px';twice(b,'刪除',()=>guard(b,()=>db.doc('posts/'+p.id).delete()));a.append(b)}return a}))};
 $('sform').onsubmit=async e=>{e.preventDefault();const ti=$('stitle').value.trim(),tx=$('stext').value.trim();if(!ti||!tx||!safe(ti+' '+tx))return;if(await guard($('ssend'),async()=>{const d=db.collection('posts').doc();await d.set({title:ti,text:tx,at:Date.now()});await note(d.id,{own:true});drawPosts()})){$('sform').reset();toast('見證已分享')}};

@@ -10,17 +10,21 @@ A.addEventListener('click',e=>{if(A.dataset.k){e.preventDefault();e.stopPropagat
 
 /* ===== 最新消息 ===== */
 const NW=[
+['2026.12.28','b','大教堂四周建起一座聖城','城牆圍著大教堂，十二座珍珠門、十二個坊、五百多棟房子，中間是精金的街和生命河。島也擴大了，園子、方舟和十戒山都在城外。','s/b/main_noon.webp',['go:gate','從南門進城']],
+['2026.12.28','r','市集開張，東西都不用錢','五十多個攤子，八間店與房子可以走進去。最北邊那一間有樓梯，上去是擺設整齊的大樓。','s/p/mkt.webp',['go:mkt','到市集走走']],
+['2026.12.28','b','鐘樓和城牆都可以爬上去','鐘樓 66 公尺高，頂上的鐘可以親手敲。城牆 21 公尺高，沿著牆頂能走一圈。','s/p/bell.webp',['go:bell','去爬鐘樓']],
+['2026.12.28','g','每一則代禱，點亮城裡一扇窗','寫下代禱，湖上多一盞燈，城裡也有一扇窗亮起來。別人為你說「阿們」，那扇窗會更亮。','s/p/ave.webp',['#wall','寫一則代禱']],
 ['2026.12.27','r','網站和島上現在有 14 種語言','語言跟著你的瀏覽器自動切換，右上角的地球也可以自己選。島上刻的字、彩繪玻璃的題字和整本聖經，都換成那個語言通行的譯本。','s/p/verse.webp',['#about-bible','看各語言的聖經譯本']],
 ['2026.12.27','g','島上的天色跟著你當地的太陽','清晨、白晝、黃昏、夜晚照你所在的時區換，橫幅、世界地圖和島上都是同一個時辰。想停在某個時辰，可以在島上的選單「設定」裡選。','s/b/main_night.webp',['#map','看世界地圖']],
 ['2026.12.27','r','網站換成新的樣子','首頁改成橫幅、消息、代禱、地方、彩繪玻璃一區一區排下來。島嶼介紹多了插旗的世界地圖，可以從清晨轉到夜晚，也能一尊一尊看大教堂裡的石像。代禱牆、讀經和十二扇窗各有自己的一頁。','s/b/main_dusk.webp',['#island','看島嶼介紹']],
 ['2026.12.27','r','線上教會改名為 AI教堂','名字換了，島、代禱牆和你寫過的代禱都還在原來的地方。從現在起，由這個網站走進島上。','s/door.webp',['go:','走進教堂']],
-['2026.12.27','b','廣場立起銅海，雲柱火柱停在會幕上方','十二隻銅牛馱著銅海，出自列王紀上第七章。白天會幕上方有雲柱，到了夜裡是火柱，出自出埃及記第十三章。','s/st/072.webp',['go:chapel','從大教堂開始走']],
+['2026.12.27','b','廣場立起銅海，雲柱火柱停在會幕上方','十二隻銅牛馱著銅海，出自列王紀上第七章。白天會幕上方有雲柱，到了夜裡是火柱，出自出埃及記第十三章。','s/st/153.webp',['go:chapel','從大教堂開始走']],
 ['2026.12.27','b','大教堂的十二扇彩繪玻璃全部重畫','從創造天地到五旬節，十二扇窗的人物、衣褶和鉛線都重新畫過。白天太陽照進來，玻璃的顏色會落在地上。','s/b/glass.webp',['#windows','看十二扇窗']],
 ['2026.12.27','b','八尊大理石像立在大教堂中殿','彼得、保羅、摩西、大衛、以賽亞、以利亞、約翰、安得烈。走近可以讀基座上的字。','s/h/n_people.webp',['#people','看八個人物']],
-['2026.12.27','b','銅門刻上十幅聖經故事','大教堂的正門換成銅門，左右一共十幅浮雕。走近了，門會自己打開。','s/st/096.webp',['go:chapel','從大教堂開始走']],
+['2026.12.27','b','銅門刻上十幅聖經故事','大教堂的正門換成銅門，左右一共十幅浮雕。走近了，門會自己打開。','s/st/177.webp',['go:chapel','從大教堂開始走']],
 ['2026.12.27','g','島上的動物全部重做','獅子、大象、長頸鹿、駱駝、綿羊和鴿子，走路的步子和身上的毛都重新做過。園子裡有一處，豺狼與綿羊羔同居，出自以賽亞書第十一章。','s/b/ark.webp',['go:eden','從生命樹開始走']],
 ['2026.12.26','g','加入配樂、旅程與拍照','每個地方有自己的音樂。按 J 可以照著聖經的次序走十二站，按 F 可以拍照。','s/p/hang.webp',['#how','看怎麼走']],
-['2026.12.26','g','天空、草木與光影重做','雲、草地、樹、水面和遠山都換了新的做法，一天分成清晨、白晝、黃昏、夜晚。','s/st/010.webp',['#map','看世界地圖']],
+['2026.12.26','g','天空、草木與光影重做','雲、草地、樹、水面和遠山都換了新的做法，一天分成清晨、白晝、黃昏、夜晚。','s/st/016.webp',['#map','看世界地圖']],
 ['2026.12.26','b','紅海、會幕、巴別塔與空中花園開放','舉起摩西的杖，海水會分開；會幕照出埃及記的尺寸搭；巴別塔可以走到塔頂；空中花園要打開水閘才會開花。','s/p/sea.webp',['#places','看島上的地方']],
 ['2026.12.25','b','聖經圖書館開放','整本《和合本》66 卷都放上書架，可以翻閱，也可以搜尋。','s/p/verse.webp',['#bible','讀經']],
 ['2026.12.25','b','伊甸園與諾亞方舟出現在島上','教堂外面變成一大片園子，四道河從中間流出去；方舟停在東南岸的海灣。','s/p/eden.webp',['#map','看世界地圖']],
@@ -59,7 +63,7 @@ const MP=/*PINS*/{}/*END*/,TM=[['morning','清晨','M24 30a10 10 0 0 1 20 0M4 38
 onView.island=()=>{const I=$('mi');TM.forEach(([k],i)=>{const m=el('img');m.alt=i?'':'從空中看整座島';m.dataset.k=k;m.src='s/m4/'+k+'.webp';I.append(m)});
   for(const c of 'abc'){const m=el('img','cl '+c);m.alt='';m.src='s/u/cloud.webp';m.style.opacity='';I.append(m)}
   const LN=document.createElementNS(NS,'svg');LN.setAttribute('viewBox','0 0 100 100');LN.setAttribute('preserveAspectRatio','none');LN.setAttribute('class','mln');LN.setAttribute('aria-hidden','true');I.append(LN);
-  for(const k in MP){const [x,y,dx,dy]=MP[k],b=el('button','fg'+(['chapel','pray','verse','fire','garden'].includes(k)?' n':'')+(k=='verse'?' r':''));b.style.left=x+dx+'%';b.style.top=y+dy+'%';b.style.zIndex=Math.round(2+(y+dy)/10);if(k!='law'&&Math.hypot(dx,dy)>1.5){const p=document.createElementNS(NS,'path');p.setAttribute('d',`M${x} ${y}L${x+dx} ${y+dy}`);p.setAttribute('vector-effect','non-scaling-stroke');LN.append(p)}b.innerHTML='<svg viewBox="0 0 78 130" aria-hidden="true"><ellipse cx="39" cy="116" rx="23" ry="9.500" fill="#211a13" stroke="#b8975a" stroke-width="1.500"/><ellipse cx="39" cy="112" rx="16" ry="6.500" fill="#735a37" stroke="#ecd096" stroke-width="1.500"/><path d="M39 9v103" stroke="#e3c88f" stroke-width="3.200"/><path d="M17 15h44" stroke="#ecd39c" stroke-width="4"/><path d="M20 17h38v64l-9.500-8-9.500 10-9.500-10-9.500 8z" fill="var(--f)" stroke="#e8cf9a" stroke-width="1.400"/><path d="M20 17h38v9H20z" fill="#0003" stroke="none"/><path d="M25 20v50M53 20v50" stroke="#ffffff40" stroke-width="1"/><use href="#i-'+k+'" x="24" y="30" width="30" height="30" color="#fff4d6" stroke-width="3.400"/></svg>';b.append(el('span','',PL[k][0]));b.onclick=()=>place(k);I.append(b)}
+  for(const k in MP){const [x,y,dx,dy]=MP[k],b=el('button','fg'+(OUT.test(k)?'':' n')+(k=='verse'?' r':''));b.style.left=x+dx+'%';b.style.top=y+dy+'%';b.style.zIndex=Math.round(2+(y+dy)/10);if(k!='law'&&Math.hypot(dx,dy)>1.5){const p=document.createElementNS(NS,'path');p.setAttribute('d',`M${x} ${y}L${x+dx} ${y+dy}`);p.setAttribute('vector-effect','non-scaling-stroke');LN.append(p)}b.innerHTML='<svg viewBox="0 0 78 130" aria-hidden="true"><ellipse cx="39" cy="116" rx="23" ry="9.500" fill="#211a13" stroke="#b8975a" stroke-width="1.500"/><ellipse cx="39" cy="112" rx="16" ry="6.500" fill="#735a37" stroke="#ecd096" stroke-width="1.500"/><path d="M39 9v103" stroke="#e3c88f" stroke-width="3.200"/><path d="M17 15h44" stroke="#ecd39c" stroke-width="4"/><path d="M20 17h38v64l-9.500-8-9.500 10-9.500-10-9.500 8z" fill="var(--f)" stroke="#e8cf9a" stroke-width="1.400"/><path d="M20 17h38v9H20z" fill="#0003" stroke="none"/><path d="M25 20v50M53 20v50" stroke="#ffffff40" stroke-width="1"/><use href="#i-'+k+'" x="24" y="30" width="30" height="30" color="#fff4d6" stroke-width="3.400"/></svg>';b.append(el('span','',PL[k][0]));b.onclick=()=>place(k);I.append(b)}
   const rg=Q('#dial .rg'),B=TM.map(([k,n,d],i)=>{const b=el('button'),s=document.createElementNS(NS,'svg'),p=document.createElementNS(NS,'path');s.setAttribute('viewBox','0 0 48 48');s.setAttribute('aria-hidden','true');p.setAttribute('d',d);s.append(p);b.append(s);b.style.setProperty('--a',i*90+'deg');b.setAttribute('aria-label',n);b.title=n;b.onclick=()=>{own=1;set(i)};b.onfocus=()=>{if(b.matches(':focus-visible')&&cu!=i){own=1;set(i)}};rg.append(b);return b});let ro=0,cu=0;
   const set=i=>{const d=mod(i-cu+1,4)-1;ro-=d*90;cu=i;rg.style.setProperty('--r',ro+'deg');B.forEach((b,k)=>b.setAttribute('aria-pressed',k==i));for(const m of QA('#mi>img[data-k]'))m.classList.toggle('on',m.dataset.k==TM[i][0]);$('dl').textContent=I18N.TODS[i]==I18N.hour()?tf('{0}（此刻）',TM[i][1]):TM[i][1];$('map').dataset.t=TM[i][0]};let own=0;set(I18N.TODS.indexOf(I18N.tod()));onSky.push(t=>{if(!own)set(I18N.TODS.indexOf(t))});
   const mw=$('mw');requestAnimationFrame(()=>{if(innerWidth<1200)mw.scrollLeft=(mw.scrollWidth-mw.clientWidth)*.5});

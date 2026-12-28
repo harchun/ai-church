@@ -3,13 +3,13 @@
    K 是拍攝時的鏡頭：[格, 位置 xyz, 看向 xyz, 視角]。有了它就能算出相鄰兩格怎麼對齊，
    兩格之間照走路的方向放大、疊化，不會一格一格跳。 */
 const TALL=matchMedia('(max-aspect-ratio:3/4)').matches;
-const K=[[0,-64,44,172,-26,50,-190,55],[10,-44,33,141,-15,40,-165,56],[20,-16,18,108,-3,26,-130,59],[28,-2.5,6.4,83,0,14,-112,61.5],[34,0,2.5,66,0,12.5,-110,62],[40,0,1.9,50,0,12,-110,62],[50,0,1.8,22,0,12,-110,62],[62,0,1.8,-14,0,13,-112,62],[70,3,1.8,-32,.6,12,-112,62],[78,14.5,1.9,-52,3,9,-104,62],[84,17.5,1.9,-67.5,6,9.5,-114,63],[90,10.5,1.95,-86.5,1.2,9,-124,64],[96,1.6,2,-101,0,7.5,-140,64],[102,0,2,-112.5,0,9,-170,64],[108,0,2,-124,0,14,-224,64],[118,0,2.2,-151,0,17,-224,64],[126,0,2.4,-173,0,22,-225,64],[136,0,2.8,-193,0,42,-226,65],[148,0,3,-205,0,84,-226,67],[160,0,3.2,-215,0,114,-225.4,60]];
-if(TALL){K[0].splice(4,4,-12,42,-190,64);K[1].splice(4,4,-8,36,-165,65);for(const k of K.slice(2))k[7]+=8}
+const K=[[0,-190,150,560,18,22,-150,50],[14,-128,104,486,8,24,-140,52],[28,-58,52,424,2,22,-124,55],[40,-14,17,382,0,16,-112,58],[50,0,4.4,348,0,13,-110,61],[60,0,3.4,310,0,13,-110,62],[66,0,4.2,288,0,12.6,-110,62],[74,0,2.6,252,0,13,-110,62],[84,0,2.3,212,0,14,-110,62],[92,0,2.9,184,0,14,-110,62],[104,0,3.0,130,0,14,-110,62],[114,0,2.8,84,0,13,-110,62],[122,0,2.0,56,0,12,-110,62],[130,0,1.8,22,0,12,-110,62],[142,0,1.8,-14,0,13,-112,62],[150,3,1.8,-32,.6,12,-112,62],[158,14.5,1.9,-52,3,9,-104,62],[164,17.5,1.9,-67.5,6,9.5,-114,63],[170,10.5,1.95,-86.5,1.2,9,-124,64],[176,1.6,2,-101,0,7.5,-140,64],[182,0,2,-112.5,0,9,-170,64],[188,0,2,-124,0,14,-224,64],[198,0,2.2,-151,0,17,-224,64],[206,0,2.4,-173,0,22,-225,64],[216,0,2.8,-193,0,42,-226,65],[228,0,3,-205,0,84,-226,67],[240,0,3.2,-215,0,114,-225.4,60]];
+if(TALL){K[0].splice(4,4,-14,22,-150,62);K[1].splice(4,4,-10,24,-140,63);for(const k of K.slice(2))k[7]+=8}
 const mono=(xs,ys)=>{const n=xs.length,d=[],m=[];for(let i=0;i<n-1;i++)d.push((ys[i+1]-ys[i])/(xs[i+1]-xs[i]));m[0]=d[0]*.6;for(let i=1;i<n-1;i++)m[i]=d[i-1]*d[i]<=0?0:3*(xs[i+1]-xs[i-1])/((2*xs[i+1]-xs[i]-xs[i-1])/d[i-1]+(xs[i+1]+xs[i]-2*xs[i-1])/d[i]);m[n-1]=d[n-2];return x=>{let i=0;while(i<n-2&&x>xs[i+1])i++;const h=xs[i+1]-xs[i],t=(x-xs[i])/h,a=t*t,b=a*t;return (2*b-3*a+1)*ys[i]+(b-2*a+t)*h*m[i]+(3*a-2*b)*ys[i+1]+(b-a)*h*m[i+1]}};
-const F1=K[K.length-1][0],ST=TALL?2:1,M=F1/ST,FW=TALL?540:1600,FH=TALL?960:900,SH=2,sh=i=>i/SH|0,CAM=(C=>Array.from({length:M+1},(_,i)=>C.map(f=>f(i*ST))))([1,2,3,4,5,6,7].map(j=>mono(K.map(k=>k[0]),K.map(k=>k[j]))));
+const F1=K[K.length-1][0],ST=TALL?2:1,M=F1/ST,FW=TALL?540:1600,FH=TALL?960:900,SH=4,sh=i=>i/SH|0,CAM=(C=>Array.from({length:M+1},(_,i)=>C.map(f=>f(i*ST))))([1,2,3,4,5,6,7].map(j=>mono(K.map(k=>k[0]),K.map(k=>k[j]))));
 /* 把島上的一點投影到第 i 格的畫面：[橫, 直, 每公尺多大] */
 const proj=(i,X)=>{const [a,b,c,d,e,f,v]=CAM[i],n=(p)=>{const l=Math.hypot(...p);return p.map(q=>q/l)},x=(p,q)=>[p[1]*q[2]-p[2]*q[1],p[2]*q[0]-p[0]*q[2],p[0]*q[1]-p[1]*q[0]],o=(p,q)=>p[0]*q[0]+p[1]*q[1]+p[2]*q[2],w=n([d-a,e-b,f-c]),r=n(x(w,[0,1,0])),u=x(r,w),g=[X[0]-a,X[1]-b,X[2]-c],z=Math.max(2,o(g,w)),t=Math.tan(v*Math.PI/360)*z;return [.5+.5*o(g,r)/(t*FW/FH),.5-.5*o(g,u)/t,1/t]};
-const aim=i=>{const f=i*ST;return f<98?[0,13,-117]:f<134?[0,14,-262]:[0,98,-224]};
+const aim=i=>{const f=i*ST;return f<178?[0,13,-117]:f<214?[0,14,-262]:[0,98,-224]};
 const walk=$('walk'),stage=$('stage'),cv=$('cv'),cx=cv.getContext('2d'),caps=QA('.cap').map(e=>({e,a:+e.dataset.a,b:+e.dataset.b,n:e.dataset.n,r:e.classList.contains('r')}));
 const blob=new Map(),bmp=new Map(),busy=new Set(),dec=new Set();let cur=0,tgt=0,raf=0,last=0,deep=1,seen=0;
 const lev=i=>i<5||i%16==0?0:i%8==0?1:i%4==0?2:i%2==0?3:4,at=()=>cl(Math.round(tgt),0,M);
@@ -39,7 +39,7 @@ const scroll=()=>{Q('#fab .up').classList.toggle('no',scrollY<500);if(now.id!='i
 const rest=()=>{for(const b of bmp.values())b.close();bmp.clear();cv.width=cv.height=1};
 /* 走到「島嶼介紹」才開始載入沿路的畫面 */
 const load0=()=>{if(calm)return;$('key').src='s/'+(TALL?'m':'st')+'/000.webp';new ResizeObserver(size).observe(stage);setTimeout(pull,300);man('peter')};
-if(calm){walk.classList.add('still');const B=$('stills');B.hidden=false;B.append(...caps.slice(1).map(q=>{const f=el('figure'),i=el('img'),c=el('figcaption'),n=Math.round((q.a+Math.min(q.b,160))/2);i.loading='lazy';i.alt=q.n;i.src='s/st/'+String(n).padStart(3,'0')+'.webp';c.append(el('b','',q.n),Q('p',q.e).textContent);f.append(i,c);return f}))}
+if(calm){walk.classList.add('still');const B=$('stills');B.hidden=false;B.append(...caps.slice(1).map(q=>{const f=el('figure'),i=el('img'),c=el('figcaption'),n=Math.round((q.a+Math.min(q.b,240))/2);i.loading='lazy';i.alt=q.n;i.src='s/st/'+String(n).padStart(3,'0')+'.webp';c.append(el('b','',q.n),Q('p',q.e).textContent);f.append(i,c);return f}))}
 addEventListener('scroll',scroll,{passive:true});addEventListener('resize',size);
 
 /* ===== 代禱牆：和島上湖邊同一份 ===== */

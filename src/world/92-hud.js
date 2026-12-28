@@ -50,7 +50,7 @@ let hintT;const hint=()=>{$('keys').classList.remove('off');clearTimeout(hintT);
 $('enter').onclick=()=>{sound();intro(false);cv.focus();if(!SV('seen')&&!calm)opening();else{lock();hint()}};
 /* 從網站進來：可以回去；在網站地圖上選了地方，就從那裡開始 */
 if(SITE)for(const x of [$('toSite'),$('toSite2')]){x.hidden=false;x.onclick=()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});SITE.exit()}}
-{const p=SITE?SITE.place:location.hash.slice(1),e=$('enter'),f=e.onclick;if(p&&spots[p]){const n=el('button','','從園子入口開始');n.onclick=f;e.after(n);e.textContent=_F('從{0}開始',names[p]);e.onclick=()=>{sound();intro(false);cv.focus();go(spots[p].at);lock();hint()}}}
+{const p=SITE?SITE.place:location.hash.slice(1),e=$('enter'),f=e.onclick;if(p&&spots[p]){const n=el('button','','從進城的路開始');n.onclick=f;e.after(n);e.textContent=_F('從{0}開始',names[p]);e.onclick=()=>{sound();intro(false);cv.focus();go(spots[p].at);lock();hint()}}}
 {const q=(()=>{try{return JSON.parse(SV('at2')||'null')}catch{return null}})(),b=$('cont');if(q&&q.every(Number.isFinite)&&Math.hypot(q[0],q[1]-STZ)>25&&Math.hypot(q[0],q[1]-ZC)<R-2){b.hidden=false;b.onclick=()=>{sound();go([q[0],q[1],q[2]+Math.PI,0]);yaw=q[2];lock();hint()}}}
 setInterval(()=>{if($('intro').hidden&&!UI.cine&&!ark&&!climb&&pos.y<3&&Math.hypot(pos.x,pos.z-ZC)<R-2)SV('at2',JSON.stringify([+pos.x.toFixed(1),+pos.z.toFixed(1),+yaw.toFixed(2)]))},5000);
 /* ---- 拍照 ---- */
