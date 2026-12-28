@@ -36,9 +36,8 @@ if 'key' in WANT:
 if 'map' in WANT:
     def fix(a):   # 海的盡頭以外是黑的：用海面在天邊的顏色補滿，越往上越亮一點，再讓天邊那一帶蒙上薄霧
         H,W=a.shape[:2];y0=next(y for y in range(H) if np.median(a[y].max(1))>.045);c=np.median(a[y0+3:y0+26].reshape(-1,3),0)*1.12
-        m=(a.max(2)<.045).astype(np.uint8);m[y0+30:]=0;m=cv2.dilate(m,np.ones((3,3),np.uint8));m[y0+4:]=0;w=cv2.GaussianBlur(m.astype(np.float32),(0,0),1.1)[...,None]
-        y=np.arange(H,dtype=np.float32)[:,None,None];sky=c*(1+.16*np.clip((y0-y)/max(y0,1),0,1));hz=(.80*np.exp(-np.maximum(y-y0,0)/46.))*(y>=y0-2)
-        hz2=.42*np.exp(-np.abs(y-y0)/60.);keep=1-w;b=a*(1-hz*.9)+c*hz*.9;isl=(np.abs(a-c).sum(2,keepdims=True)>.42).astype(np.float32);isl=cv2.GaussianBlur(isl,(0,0),1.5)[...,None];b=b*(1-isl)+(a*(1-hz2)+c*hz2)*isl
+        m=(a.max(2)<.045).astype(np.uint8);m[y0+90:]=0;m=cv2.dilate(m,np.ones((5,5),np.uint8));n=cv2.connectedComponents(m)[1];top=set(np.unique(n[0]))-{0};m=np.isin(n,list(top)).astype(np.uint8);w=cv2.GaussianBlur(m.astype(np.float32),(0,0),1.1)[...,None]
+        y=np.arange(H,dtype=np.float32)[:,None,None];sky=c*(1+.16*np.clip((y0-y)/max(y0,1),0,1));hz=.62*np.exp(-np.abs(y-y0)/52.);keep=1-w;b=a*(1-hz)+c*hz
         return (b*keep+sky*w).astype(np.float32)
     for k,o,q in (('dawn','morning',dict(sat=.80,ex=.84,con=1.22,hi=(1.03,.99,.92))),('noon','noon',dict(sat=.80,ex=.84,con=1.20,hi=(1.02,1.,.95))),('dusk','dusk',dict(sat=.78,ex=.90,con=1.24,hi=(1.08,.97,.82))),('night','night',dict(sat=.86,ex=1.25,con=1.10,sh=(.62,.62,.70),mid=(.96,.98,1.04),hi=(1.06,.98,.84),bloom=.6))):
         a=fix(load(T+'m4/map_'+k+'.jpg'))
@@ -60,3 +59,14 @@ if 'walk' in WANT:
             for k in range(len(L),4): m.paste(m.crop(((len(L)-1)*w,0,len(L)*w,h)),(k*w,0))
             m.save(O+'/%03d.webp'%(n//4),quality=72,method=4)
         print(o,len(os.listdir(O)),'張',sum(os.path.getsize(O+'/'+x) for x in os.listdir(O))//1048576,'MB',flush=True)
+if 'still' in WANT:
+    # 不要動畫的訪客看的定格、消息用的圖、捲動一開始的那一格
+    O=S+'st/';[os.remove(O+x) for x in os.listdir(O)]
+    for n in (0,16,61,79,100,121,132,153,177,199,233): Image.open(T+'w/%03d.jpg'%n).save(O+'%03d.webp'%n,quality=80,method=6)
+    Image.open(T+'t/000.jpg').save(S+'m/000.webp',quality=80,method=6);print('st',sorted(os.listdir(O)))
+if 'film' in WANT:
+    # 影片「從空中走進大教堂」：241 格，每秒 30 格，配大教堂的音樂
+    import subprocess as sp
+    VF="scale=1280:720:flags=lanczos,setsar=1,eq=saturation=.92:contrast=1.05:brightness=-0.01,colorbalance=rm=0.012:bm=-0.012,vignette=PI/5.6,fade=t=in:d=0.35,fade=t=out:st=7.4:d=0.6,format=yuv420p"
+    o=S+'f/walk.mp4';sp.run(['ffmpeg','-y','-v','error','-framerate','30','-i',T+'w/%03d.jpg','-ss','6','-t','8.03','-i',A+'m_church.mp3','-filter_complex','[0:v]'+VF+'[v];[1:a]afade=t=in:d=0.5,afade=t=out:st=6.9:d=1.1[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','slow','-b:v','4200k','-maxrate','6000k','-bufsize','8400k','-movflags','+faststart','-r','30','-c:a','aac','-b:a','96k','-t','8.03',o],check=True)
+    sp.run(['ffmpeg','-y','-v','error','-ss','.6','-i',o,'-frames:v','1','-vf','scale=960:-2','/tmp/walk.png'],check=True);Image.open('/tmp/walk.png').save(S+'f/walk.webp',quality=82,method=6);print('walk.mp4',os.path.getsize(o)//1024,'KB')

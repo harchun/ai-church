@@ -12,7 +12,7 @@ const { start, island, paint } = require('./lib.js');
     const spots = await p.evaluate(() => Object.keys(__ev('spots')));
     if (!at || !air && !/^-?[\d.]+,/.test(at) && !spots.includes(at)) { console.log('可以去的地方：' + spots.join('、')); return; }
     await p.evaluate(([at, tod, xy, air]) => {
-      __ev(`UI.todM=1;setTod('${tod}',1)`);
+      window.NODRAW = 0; __ev(`UI.todM=1;setTod('${tod}',1)`); window.NODRAW = 1;   // 反光用的天空要真的畫出來
       if (air) { window.__cam = [air[0], air[1], air[2]]; __ev(`pos.x=${air[1][0]};pos.z=${air[1][2]}`); document.body.classList.add('cine'); }
       else if (xy) { const [x, z, a = 0] = at.split(',').map(Number); __ev(`pos.x=${x};pos.z=${z};yaw=${a};pitch=0`); } else __ev(`go(spots['${at}'].at)`);
       __ev('snap=true'); adv(1.5);
