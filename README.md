@@ -64,7 +64,6 @@ npm test           檢查有沒有忘記建置、有沒有漏翻
 | | 網址 | 怎麼更新 | 代禱牆 |
 |---|---|---|---|
 | GitHub Pages | <https://harchun.github.io/ai-church/> | 推上 `main` 就自動更新 | 存在 Cloudflare，不用帳號就能寫 |
-| claude.ai | <https://claude.ai/artifact/VgdHEgbWgWaqFedXL78VoL> | 要請 Claude 用 `site/` 更新 | 存在 claude.ai，要登入 Claude，外人只能讀 |
 
 兩邊的代禱是分開的，都沒有放進這裡。資料怎麼存、伺服器怎麼改，寫在[代禱牆的資料](docs/prayer-wall.md)。
 
