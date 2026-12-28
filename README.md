@@ -2,7 +2,7 @@
 
 走得進去的線上教會。一個網站，加上一座第一人稱的 3D 島：大教堂、聖經圖書館、十戒山、諾亞方舟、分開的紅海、會幕與約櫃、巴別塔、空中花園，還有一面大家一起寫的代禱牆。
 
-**線上版：<https://claude.ai/artifact/VgdHEgbWgWaqFedXL78VoL>**
+**打開網站：<https://harchun.github.io/ai-church/>**
 
 ![從園子望向大教堂](site/s/b/main_noon.webp)
 
@@ -43,6 +43,7 @@ npm test           檢查有沒有忘記建置、有沒有漏翻
 | `src/i18n/` | 介面文字、12 種語言的譯文、經文、語言與時區的判斷 |
 | `site/` | 成品，就是線上版的全部檔案。`a/` 是島的模型、貼圖、聲音和聖經，`s/` 是網站的圖和影片 |
 | `scripts/` | 建置、檢查、本機伺服器 |
+| `server/` | GitHub Pages 版代禱牆的伺服器（Cloudflare Workers ＋ D1） |
 | `tools/` | 開瀏覽器檢查整個網站和島、拍照 |
 | `art/` | 當初做模型、貼圖、彩繪玻璃、動物、配樂的程式，留著參考 |
 | `docs/` | [怎麼改文字、語言和島](docs/editing.md)、[代禱牆的資料](docs/prayer-wall.md) |
@@ -55,15 +56,17 @@ npm test           檢查有沒有忘記建置、有沒有漏翻
 |---|---|
 | `npm run check:site` | 照客人的走法走一遍網站，再把 14 種語言的每一頁打開，看有沒有漏翻、破版、壞掉的檔案 |
 | `npm run check:island` | 走遍島上每個地方、換視角、寫代禱，並量鏡頭會不會抖 |
+| `npm run check:prayers` | 在本機測代禱牆的伺服器和兩個訪客互動（需要 Node 22 以上） |
 | `node tools/shot.js chapel dusk` | 拍島上的一個地方。後面依序是地方、時辰、語言、檔名 |
 
-## 放到網路上
+## 線上的兩個版本
 
-**改了這裡，線上版不會自己跟著變。** 線上版放在 claude.ai，要請 Claude 用 `site/` 更新。
+| | 網址 | 怎麼更新 | 代禱牆 |
+|---|---|---|---|
+| GitHub Pages | <https://harchun.github.io/ai-church/> | 推上 `main` 就自動更新 | 存在 Cloudflare，不用帳號就能寫 |
+| claude.ai | <https://claude.ai/artifact/VgdHEgbWgWaqFedXL78VoL> | 要請 Claude 用 `site/` 更新 | 存在 claude.ai，要登入 Claude，外人只能讀 |
 
-`site/` 也可以整個放到任何能放靜態網頁的地方。網站、島、聖經、14 種語言都照常能用，但**代禱牆和「看見島上其他人」會是空的**，因為那兩樣用的是 claude.ai 的資料庫。要在別的地方用，得自己接一個，做法寫在[代禱牆的資料](docs/prayer-wall.md)。
-
-真的代禱都留在 claude.ai，沒有放進這裡。
+兩邊的代禱是分開的，都沒有放進這裡。資料怎麼存、伺服器怎麼改，寫在[代禱牆的資料](docs/prayer-wall.md)。
 
 ## 素材與授權
 

@@ -1,4 +1,4 @@
-# 每次推上 main，就把 site/ 放到 https://harchun.github.io/ai-church/
+# 每次推上 main，就把 site/ 加上代禱牆的連線，放到 https://harchun.github.io/ai-church/
 name: 發布網站
 on:
   push:
@@ -19,9 +19,10 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: node scripts/pages.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: dist
       - id: deploy
         uses: actions/deploy-pages@v4
