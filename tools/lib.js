@@ -63,7 +63,7 @@ const island = async (S, o = {}) => {
   }, o.ratio || 1);
   await p.goto(S.url + 'test.html');
   for (let k = 0; await p.evaluate(() => document.getElementById('enter').disabled); k++) { if (k > 1200) throw Error('等了十分鐘，島還沒準備好\n' + q.errors.join('\n')); await p.waitForTimeout(500); }
-  await p.evaluate(() => { adv(1); document.getElementById('enter').click(); adv(6); }); await p.waitForTimeout(1500);
+  await p.evaluate(() => { adv(1); document.getElementById('enter').click(); adv(6); }).catch(e => { throw Error('島沒有動起來\n' + (q.errors.join('\n') || e.message)); }); await p.waitForTimeout(1500);
   return q;
 };
 /* 真的畫一格 */

@@ -44,6 +44,8 @@ vec3 pc=L3(texture2D(tP,w/3.).rgb)/vec3(.5415,.2668,.0978),pq=L3(texture2D(tP,w*
 vec3 zc=L3(texture2D(tS,w/3.4).rgb)/vec3(.4353,.3303,.1406);zc=vec3(.475,.385,.250)*mix(vec3(1.),clamp(zc,0.,2.2),.8)*(.86+.28*mA2.g);zc*=mix(1.,.46,wt);
 /* 草與土交界：先露出枯草與泥土 */
 gc=mix(gc,mix(gc,pc,.55),smoothstep(1.5,.1,pd)*.55);
+/* 農地 */{vec4 F0=vec4(${FLD.slice(0,2).map(f=>f.slice(1).join(',')).map((s,i)=>i?'':s).join('')});vec2 e=min(w-F0.xz,F0.yw-w);float a=smoothstep(-.6,1.2,min(e.x,e.y)+nz*.6),r=.5+.5*sin(w.y*2.094);gc=mix(gc,vec3(.52,.36,.115)*(.72+.36*r)*(.85+.3*mA3.g),a);
+${FLD.slice(1).map(f=>`{vec4 F1=vec4(${f.slice(1).join(',')});vec2 e1=min(w-F1.xz,F1.yw-w);float a1=smoothstep(-.6,1.4,min(e1.x,e1.y)+nz*.7),fw1=.5+.5*sin(${f[0]=='vine'?'w.y*2.094':'(w.x+w.y)*.7'});gc=mix(gc,mix(pc*vec3(.80,.72,.62),gc,${f[0]=='vine'?'.20+.45*fw1':'.45+.3*fw1'}),a1*.9);}`).join('\n')}}
 diffuseColor.rgb=mix(mix(gc,zc,fs),pc,fp*(1.-fs));
 vec3 gn=texture2D(tGn,w/3.2).rgb,pn=texture2D(tPn,w/3.).rgb,zn=texture2D(tSn,w/3.4).rgb,tn=mix(mix(gn,zn,fs),pn,fp*(1.-fs));`)
 .replace('#include <roughnessmap_fragment>','float roughnessFactor=clamp(mix(.62+tn.b*.5,.34,wt*fs),.05,1.);')

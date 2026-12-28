@@ -40,4 +40,5 @@ c*=1.-.35*smoothstep(.12,.02,0.);diffuseColor.rgb=c;}`)
 .replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\ntotalEmissiveRadiance+=gEm;')
 .replace('#include <tonemapping_fragment>',`if(gRf>.01&&uSR>.5){vec3 V=normalize(cameraPosition-vW);vec3 wN=normalize(vec3(gTn.x,1.,gTn.y));float F=mix(.05,.40,gMt)+(1.-mix(.05,.40,gMt))*pow(1.-max(dot(wN,V),0.),5.);F*=gRf;float n0=fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))));vec3 rr=reflect(-V,wN);rr.y=max(rr.y,.015);rr=normalize(rr+vec3(n0-.5,0.,fract(n0*7.31)-.5)*.006);vec4 h=length(vViewPosition)<170.?ssr(vW+vec3(0.,.03,0.),rr,n0*.5):vec4(0.);vec3 sk=skyc(rr,0.);h.rgb=mix(sk*mix(.55,1.,smoothstep(.02,.35,rr.y)),h.rgb,h.a);vec3 tn=mix(vec3(1.),vec3(1.,.74,.38),gMt);gl_FragColor.rgb=mix(gl_FragColor.rgb,h.rgb*tn,min(F*1.05,.80));}
 #include <tonemapping_fragment>`)};m.customProgramCacheKey=()=>'s-cfl';
-const e=new T.Mesh(g,m);e.receiveShadow=true;sc.add(e);CTYL.fl=e}
+const e=new T.Mesh(g,m);e.receiveShadow=true;sc.add(e);CTYL.fl=e;
+/* 這一點鋪的是什麼、多高；0 是園子的草地 */CTYL.fk=(x,z)=>{if(x<=-316||x>=316||z<=CTY.z-316||z>=CTY.z+316)return -1;return G[(iz(z+1e-6)-1)*nx+ix(x+1e-6)-1]};CTYL.fy=k=>HY[k]}
