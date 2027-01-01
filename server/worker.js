@@ -1,4 +1,4 @@
-// 代禱牆的伺服器（Cloudflare Workers ＋ D1）。網頁端是 src/pages/backend.js
+// 禱告牆的伺服器（Cloudflare Workers ＋ D1）。網頁端是 src/pages/backend.js
 //   GET    /state?v=版本     全部資料；版本沒變就只回版本號，省讀取量
 //   POST   /<集合>/<編號>    新增　　PATCH /prayers/<編號> 改「已蒙應允」　　DELETE /<集合>/<編號> 刪除
 // 禱告牆上有三種：kind 是 ask 代禱、pray 禱告、thank 感謝；空白是分開之前寫的

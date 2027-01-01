@@ -41,7 +41,7 @@ const walk = async S => {
   await p.click('#sosb'); await W(300); ok('求助電話', await E(() => document.getElementById('sos').open)); await p.click('#sos .xx');
   await p.setViewportSize({ width: 390, height: 844 }); await W(400); await p.click('#more'); await W(300); await p.click('#nav a[href="#how"]'); await W(900); ok('手機選單', await vis() == 'island');
   ok('沒有程式錯誤或壞掉的檔案', !errors.length, errors.length ? errors.slice(0, 5) : null); await close();
-  /* 沒有接上資料庫（放在 claude.ai 以外）：網站照常能看，代禱牆說明原因 */
+  /* 沒有接上資料庫（放在 claude.ai 以外）：網站照常能看，禱告牆說明原因 */
   const q = await page(S, { db: 'none' }); await q.p.goto(S.url + '#wall'); await q.p.waitForTimeout(11500);
   ok('沒有資料庫時不會壞', !q.errors.length, await q.p.evaluate(() => document.getElementById('wst').innerText.split('\n').filter(s => /登入|連/.test(s)).slice(0, 2))); await q.close();
 };

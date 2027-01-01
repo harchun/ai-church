@@ -1,4 +1,4 @@
-// GitHub Pages 用的成品：site/ 加上代禱牆的連線 → dist/
+// GitHub Pages 用的成品：site/ 加上禱告牆的連線 → dist/
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..'), OUT = path.join(R, 'dist');
 fs.rmSync(OUT, { recursive: true, force: true }); fs.cpSync(path.join(R, 'site'), OUT, { recursive: true });
 fs.copyFileSync(path.join(R, 'src/pages/backend.js'), path.join(OUT, 'backend.js'));
