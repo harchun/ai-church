@@ -879,3 +879,4 @@
 989|Le fleuve de vie coule au milieu d’une rue d’or pur, entre douze arbres de vie. Tournez à gauche et vous voilà au marché.
 990|Un jardin s’étend devant la cathédrale. Des fleurs le bordent, des moutons broutent. Approchez-vous des gens que vous croisez, ils vous diront un mot.
 991|Chaque prière sur le mur ajoute une lampe au lac et allume une fenêtre dans la ville
+992|Le jardin de la cathédrale

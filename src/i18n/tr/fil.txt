@@ -879,3 +879,4 @@
 989|Dumadaloy ang ilog ng buhay sa gitna ng lansangang dalisay na ginto, at may labindalawang punongkahoy ng buhay sa mga pampang. Kumaliwa at nasa pamilihan ka na.
 990|May halamanan sa harap ng katedral. May mga bulaklak sa magkabilang gilid at mga tupang nanginginain. Lumapit sa mga tao sa daan at may sasabihin sila sa iyo.
 991|Bawat panalanging isabit ay dagdag na ilaw sa lawa, at nagsisindi ng isang bintana sa lungsod
+992|Halamanan sa harap ng katedral

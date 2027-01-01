@@ -879,3 +879,4 @@
 989|Mitten in einer Gasse aus lauterem Gold fließt der Strom des Lebens, an den Ufern stehen zwölf Bäume des Lebens. Biegst du links ab, bist du auf dem Markt.
 990|Vor der Kathedrale liegt ein Garten. An den Seiten blühen Blumen, Schafe grasen. Geh auf die Menschen am Weg zu, sie sagen dir ein paar Worte.
 991|Jedes Gebet an der Wand bringt dem See ein Licht mehr und erhellt ein Fenster in der Stadt
+992|Garten vor der Kathedrale

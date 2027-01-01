@@ -879,3 +879,4 @@
 989|Il fiume della vita scorre in mezzo a una strada d’oro puro, con dodici alberi della vita sulle rive. Girando a sinistra si arriva al mercato.
 990|Davanti alla cattedrale c’è un giardino. Ai lati ci sono fiori e pecore al pascolo. Avvicinati alle persone lungo la strada: ti diranno qualche parola.
 991|Ogni preghiera sul muro aggiunge una lampada al lago e accende una finestra in città
+992|Il giardino della cattedrale
