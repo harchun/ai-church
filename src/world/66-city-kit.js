@@ -33,7 +33,7 @@ const CTINT=['.660,.585,.465','.640,.520,.355','.620,.455,.275','.590,.420,.320'
 const ctyM=(inst,key,o={})=>{const m=new T.MeshStandardMaterial({color:'#fff',roughness:.8,...o});m.onBeforeCompile=S=>{Object.assign(S.uniforms,{uT,uHor,uWn:wnU,uNt,uSg:uCy,tA:{value:tx('trav')},tN:{value:tx('trav_n')},tR:{value:tx('slate_n')},tNm:{value:CNMT}});
 S.vertexShader=`attribute vec4 aM,aB;attribute vec2 aU;${inst?'attribute vec4 iB;':''}${inst==2?'attribute vec3 iO;':''}varying vec3 vW,vN;varying vec2 vU;flat varying vec4 vM,vB,vI;varying float vO;
 `+S.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
-${inst==2?'/* 走到五十公尺內換成雕花版，這一份就收成一點 */if(distance(iO,cameraPosition)<50.)transformed=iO;':inst?`{float k=1.-smoothstep(38.,50.,distance(instanceMatrix[3].xyz,cameraPosition));k=mix(.06,1.,k);if(aM.x<9.5){if(aM.w>.5&&aM.w<1.5)transformed.z*=k;else if(aM.w>1.5)transformed.x=mix(aM.w-100.,transformed.x,k);}}`:''}
+${inst==2?/* 走到五十公尺內換成雕花版，這一份就收成一點 */'if(distance(iO,cameraPosition)<50.)transformed=iO;':inst?`{float k=1.-smoothstep(38.,50.,distance(instanceMatrix[3].xyz,cameraPosition));k=mix(.06,1.,k);if(aM.x<9.5){if(aM.w>.5&&aM.w<1.5)transformed.z*=k;else if(aM.w>1.5)transformed.x=mix(aM.w-100.,transformed.x,k);}}`:''}
 {vec4 q=vec4(transformed,1.);vec3 n=objectNormal;
 #ifdef USE_INSTANCING
 q=instanceMatrix*q;n=mat3(instanceMatrix)*n;
