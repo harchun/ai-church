@@ -13,6 +13,11 @@ const { start, island, untranslated } = require('./lib.js');
       const d = await p.evaluate(k => { __ev(`go(spots['${k}'].at)`); __ev('snap=true'); adv(1.2); const a = __ev('[pos.x,pos.z]'); __ev('keys.KeyW=1'); adv(2); __ev('delete keys.KeyW'); const b = __ev('[pos.x,pos.z]'); return Math.hypot(a[0] - b[0], a[1] - b[1]); }, k);
       await fine('到 ' + k, '往前走了 ' + d.toFixed(1) + ' 公尺');
     }
+    /* 每一條河、每一座池：地面不能高過水面，不然水就被草地蓋住 */
+    const wet = await ev(() => { const T = __ev('T'), L = [], G = [], r = new T.Raycaster(), d = new T.Vector3(0, -1, 0); __ev('sc').traverse(o => { if (!o.isMesh || o.isInstancedMesh) return; const m = o.material, k = m.customProgramCacheKey ? String(m.customProgramCacheKey()) : ''; if (/s-turf/.test(k)) G.push(o); else if (m.userData?.wk == 5 || m.userData?.wk == 2) L.push(o); });
+      const bad = L.filter(o => { const b = new T.Box3().setFromObject(o), c = b.getCenter(new T.Vector3()); r.set(new T.Vector3(c.x, c.y + 40, c.z), d); return r.intersectObjects(G).some(h => h.point.y > c.y + .01); }); return [L.length, bad.map(o => o.getWorldPosition(new T.Vector3()).toArray().map(Math.round).join(','))]; });
+    ok('水面沒有被地面蓋住', wet[0] > 10 && !wet[1].length, wet[0] + ' 處水面' + (wet[1].length ? '，被蓋住的在 ' + wet[1].join('、') : ''));
+
     /* 只有第一人稱，天色只跟著當地的太陽：V、N 沒有作用，拍照也是從自己的眼睛看出去 */
     const E = await ev(() => {
       const eye = () => { const c = __ev('cam.position'), o = __ev('pos'); return [Math.hypot(c.x - o.x, c.z - o.z), c.y - o.y].map(v => +v.toFixed(2)); }, key = (code, t = 'keydown') => dispatchEvent(new KeyboardEvent(t, { code, key: code.slice(-1).toLowerCase(), bubbles: true })), at = () => __ev('[pos.x,pos.z]');
