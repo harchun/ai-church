@@ -879,3 +879,4 @@
 989|El río de la vida corre por el centro de una calle de oro puro, con doce árboles de la vida en las orillas. Si giras a la izquierda, llegas al mercado.
 990|Delante de la catedral hay un jardín. Hay flores a los lados y ovejas pastando. Acércate a las personas del camino y te dirán unas palabras.
 991|Cada oración en el muro suma una lámpara al lago y enciende una ventana en la ciudad
+992|El jardín de la catedral

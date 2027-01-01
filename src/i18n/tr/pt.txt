@@ -879,3 +879,4 @@
 989|O rio da vida corre pelo meio de uma rua de ouro puro, com doze árvores da vida nas margens. Virando à esquerda, você chega ao mercado.
 990|Em frente à catedral há um jardim. Há flores dos dois lados e ovelhas pastando. Aproxime-se das pessoas no caminho e elas falarão com você.
 991|Cada oração no mural acrescenta uma lâmpada ao lago e acende uma janela na cidade
+992|O jardim da catedral

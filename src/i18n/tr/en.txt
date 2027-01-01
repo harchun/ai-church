@@ -879,3 +879,4 @@
 989|The river of life runs down the middle of a street of pure gold, with twelve trees of life along its banks. Turn left and you are in the market.
 990|A garden lies in front of the cathedral. Flowers grow on both sides and sheep are grazing. Walk up to the people on the way and they will speak to you.
 991|Every prayer on the wall adds a lamp to the lake and lights a window in the city
+992|The garden before the cathedral
