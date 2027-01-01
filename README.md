@@ -61,14 +61,7 @@ npm test           檢查有沒有忘記建置、有沒有漏翻
 | `npm run check:prayers` | 在本機測代禱牆的伺服器和兩個訪客互動（需要 Node 22 以上） |
 | `node tools/shot.js chapel dusk` | 拍島上的一個地方。後面依序是地方、時辰、語言、檔名 |
 
-## 線上的兩個版本
 
-| | 網址 | 怎麼更新 | 代禱牆 |
-|---|---|---|---|
-| GitHub Pages | <https://harchun.github.io/ai-church/> | 推上 `main` 就自動更新 | 存在 Cloudflare，不用帳號就能寫 |
-| claude.ai | <https://claude.ai/artifact/VgdHEgbWgWaqFedXL78VoL> | 要請 Claude 用 `site/` 更新 | 存在 claude.ai，要登入 Claude，外人只能讀 |
-
-兩邊的代禱是分開的，都沒有放進這裡。資料怎麼存、伺服器怎麼改，寫在[代禱牆的資料](docs/prayer-wall.md)。
 
 ## 素材與授權
 
