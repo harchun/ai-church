@@ -44,6 +44,8 @@ const walk = async S => {
   /* 沒有接上資料庫（放在 claude.ai 以外）：網站照常能看，禱告牆說明原因 */
   const q = await page(S, { db: 'none' }); await q.p.goto(S.url + '#wall'); await q.p.waitForTimeout(11500);
   ok('沒有資料庫時不會壞', !q.errors.length, await q.p.evaluate(() => document.getElementById('wst').innerText.split('\n').filter(s => /登入|連/.test(s)).slice(0, 2))); await q.close();
+  /* 牆上還沒有人寫的時候，說明的字不能被旁邊的經文擠成一條 */
+  for (const width of [720, 1040, 1440]) { const q = await page(S, { db: 'empty', width, lang: 'en-US' }); await q.p.goto(S.url + '#wall'); await q.p.waitForTimeout(1800); const w = await q.p.evaluate(() => Math.round(document.getElementById('emp').getBoundingClientRect().width)); ok('空的牆，寬 ' + width, w > 220, w); await q.close(); }
 };
 
 /* 每一種語言、電腦和手機的寬度、每一頁：有沒有漏翻、排版有沒有撐破 */

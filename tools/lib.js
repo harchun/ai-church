@@ -25,17 +25,17 @@ const start = async () => {
 };
 
 /* 假的代禱資料：只在這個分頁的記憶體裡，不會連到真的牆。
-   mode：full 可以寫、view 只能看、none 沒有連上（和放在 claude.ai 以外的地方一樣） */
+   mode：full 可以寫、empty 牆上還沒有人寫、view 只能看、none 沒有連上（和放在 claude.ai 以外的地方一樣） */
 const FAKE = mode => {
   if (mode == 'none') return;
-  const T = Date.now(), D = 864e5, S = window.__db = { prayers: { a: { text: '測試一', name: '小安', cat: '身心健康', at: T - D, done: false }, b: { text: '測試二', name: '', cat: '感謝', at: T - 2 * D, done: true } }, 'data/users/u1': { b: { own: true } } };
+  const T = Date.now(), D = 864e5, S = window.__db = { prayers: mode == 'empty' ? {} : { a: { text: '測試一', name: '小安', cat: '身心健康', at: T - D, done: false }, b: { text: '測試二', name: '', cat: '感謝', at: T - 2 * D, done: true } }, 'data/users/u1': { b: { own: true } } };
   const L = new Set(); let n = 0; const tell = () => L.forEach(f => f());
   const no = () => { if (mode == 'view') throw Object.assign(Error('read only'), { code: 'permission_denied' }); };
   const doc = p => { const i = p.lastIndexOf('/'), c = p.slice(0, i), id = p.slice(i + 1); return { id,
     set: async d => { no(); (S[c] = S[c] || {})[id] = d; tell(); }, update: async d => { no(); Object.assign(S[c][id], d); tell(); }, delete: async () => { no(); delete S[c]?.[id]; tell(); } }; };
   const collection = c => { const q = { orderBy: () => q, limit: () => q, doc: id => doc(c + '/' + (id || 'n' + n++)),
     onSnapshot: f => { const g = () => f({ docs: Object.entries(S[c] || {}).map(([id, d]) => ({ id, data: () => d })).sort((a, b) => (b.data().at || 0) - (a.data().at || 0)), metadata: { fromCache: false } }); L.add(g); setTimeout(g, 20); return () => L.delete(g); } }; return q; };
-  window.claude = { use: async k => k == 'db' ? { collection, doc } : k == 'user' ? { id: async () => 'u1', can: async () => mode == 'full' } : null };
+  window.claude = { use: async k => k == 'db' ? { collection, doc } : k == 'user' ? { id: async () => 'u1', can: async () => mode != 'view' } : null };
 };
 
 /* 開一個分頁。errors 會收集程式錯誤、壞掉的檔案 */
