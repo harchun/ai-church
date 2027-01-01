@@ -2959,7 +2959,7 @@ const m=new T.MeshStandardMaterial({map:tx(t,1,false),normalMap:q?tx(q,0,false):
 #include <map_fragment>
 diffuseColor.rgb*=mix(.72,1.25,pow(vK,.6));crG=vK;`);S.uniforms.uNd=m.userData.nd};m.customProgramCacheKey=()=>'s-bk'+!!q;return m})());
 /* 樹葉一層疊一層，每一層都算完整的光影很浪費。同一批先只畫深度，再畫一次顏色：每個點只算最前面的那一片 */
-const LFD={on:1,m:null,set:I=>{I.onBeforeRender=(r,s,c,g,m)=>{if(LFD.on&&c===cam)LFD.m=m};I.onAfterRender=()=>{LFD.m=null}}};{const gl=rd.getContext(),D=gl.drawElementsInstanced;if(D)gl.drawElementsInstanced=function(a,b,c,d,n){const m=LFD.m,P=m&&rd.properties.get(m).currentProgram;if(!P){D.call(gl,a,b,c,d,n);return}
+const LFD=TREES.lf={on:1,m:null,set:I=>{I.onBeforeRender=(r,s,c,g,m)=>{if(LFD.on&&c===cam)LFD.m=m};I.onAfterRender=()=>{LFD.m=null}}};{const gl=rd.getContext(),D=gl.drawElementsInstanced;if(D)gl.drawElementsInstanced=function(a,b,c,d,n){const m=LFD.m,P=m&&rd.properties.get(m).currentProgram;if(!P){D.call(gl,a,b,c,d,n);return}
 if(P.uPre===undefined)P.uPre=gl.getUniformLocation(P.program,'uPre');if(!P.uPre){D.call(gl,a,b,c,d,n);return}gl.uniform1f(P.uPre,1);gl.colorMask(false,false,false,false);D.call(gl,a,b,c,d,n);gl.uniform1f(P.uPre,0);gl.colorMask(true,true,true,true);D.call(gl,a,b,c,d,n)}}
 /* 葉 */
 const leafM=nd=>{const m=new T.MeshStandardMaterial({map:lA,normalMap:lN,side:T.DoubleSide,roughness:.62});m.defines.CROWN='.75';m.alphaToCoverage=true;m.onBeforeCompile=S=>{Object.assign(S.uniforms,LU,{uT,uMc:GU.uMc,uFd:GU.uFd,uNd:nd});
