@@ -99,7 +99,11 @@ z.et=(z.et??2)-dt;if(z.et<0){z.et=.5+Math.random()*4;z.ek=[Math.random()<.6?1:0,
 z.bt-=dt;if(z.bt<0)z.bt=1.6+Math.random()*4.5;const bk=z.bt<.16?Math.sin(z.bt/.16*3.1416):0,cl=Math.max(bk,z.sl||0,(z.pk||0)*.72);for(const [b,ax] of r.li)b.quaternion.setFromAxisAngle(ax,cl*1.36);if(K.po)K.po(z,B,t,w,g)};
 
 /* ---- 牠們怎麼過日子：吃草、走動、趴著休息；你走近會抬頭看你 ---- */
-const zQ={x:0,y:1.6,z:0},zFree=(x,z,m=.7)=>WDf(x,z)>1.1&&Math.hypot(x,z+69)>59&&!camIn((zQ.x=x,zQ.z=z,zQ))&&!rounds.some(r=>Math.hypot(x-r[0],z-r[1])<r[2]+m)&&!boxes.some(b=>x>b[0]-m&&x<b[1]+m&&z>b[2]-m&&z<b[3]+m);
+/* 障礙物有五千多個。先照位置分格（一格 6 公尺，四周多留 4 公尺），查的時候只看附近那幾個；順序和原本一樣：先方後圓 */
+const OBS=(()=>{const C=6,W=4,no=[];let M=null,nr=-1,nb=-1;const put=(q,i,x0,x1,z0,z1)=>{for(let a=Math.floor((x0-W)/C);a<=Math.floor((x1+W)/C);a++)for(let b=Math.floor((z0-W)/C);b<=Math.floor((z1+W)/C);b++){const k=(a+4096)*8192+b+4096;let L=M.get(k);if(!L)M.set(k,L=[[],[]]);L[i].push(q)}};
+return {at:(x,z)=>{if(nr!=rounds.length||nb!=boxes.length){M=new Map();nr=rounds.length;nb=boxes.length;for(const b of boxes)put(b,0,b[0],b[1],b[2],b[3]);for(const r of rounds)put(r,1,r[0]-r[2],r[0]+r[2],r[1]-r[2],r[1]+r[2])}return M.get((Math.floor(x/C)+4096)*8192+Math.floor(z/C)+4096)||(no[0]?no:(no.push([],[]),no))},
+/* 這個點離所有障礙物都超過 m 公尺（m 最多 4） */free:(x,z,m)=>{const [B,R_]=OBS.at(x,z);for(const b of B)if(x>b[0]-m&&x<b[1]+m&&z>b[2]-m&&z<b[3]+m)return false;for(const r of R_){const a=x-r[0],c=z-r[1],q=r[2]+m;if(a*a+c*c<q*q)return false}return true}}})();
+const zQ={x:0,y:1.6,z:0},zFree=(x,z,m=.7)=>Math.hypot(x,z+69)>59&&(UI.t1&&m<=4?OBS.free(x,z,m):!rounds.some(r=>Math.hypot(x-r[0],z-r[1])<r[2]+m)&&!boxes.some(b=>x>b[0]-m&&x<b[1]+m&&z>b[2]-m&&z<b[3]+m))&&!camIn((zQ.x=x,zQ.z=z,zQ))&&WDf(x,z)>1.1;
 const zHerd=(z,x,zz,r,o={})=>{const K=ZKS[z.k],h={b:z,e:z.e,x,z:zz,r,sp:K.sp*Math.sqrt(z.s)*(z.kid?1.05:1),t:1+zr()*6,go:false,v:0,st:1,k:z.k,...o};z.h=h;herd.push(h);return h};
 const zGoal=(h,far)=>{for(let i=0;i<14;i++){const a=zr()*6.283,q=Math.sqrt(zr())*h.r*(far||1),x=h.x+Math.cos(a)*q,z=h.z+Math.sin(a)*q;if(zFree(x,z,.4+(ZKS[h.k].bw||.3)*1.5)&&!herd.some(o=>o!=h&&Math.hypot(o.e.position.x-x,o.e.position.z-z)<(ZKS[o.k].bd||.8)*o.b.s*1.6+.6)){h.gx=x;h.gz=z;return true}}return false};
 const zMind=(h,dt,d)=>{const z=h.b,K=ZKS[z.k],e=h.e;h.t-=dt;const run=d<(K.fr||0)&&(spd>3.2||d<(K.fr||0)*.28)&&!h.calm&&z.k!='lion';

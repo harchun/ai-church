@@ -11,7 +11,7 @@ const hooked = () => {
   put('let pr=Math.min(2,Math.max(1.5,devicePixelRatio))', 'let pr=window.__pr||1');                          // 解析度
   put("const q=SET.q=='auto'?(UI.aq||'high'):SET.q;", "const q='high';");                                     // 固定用高畫質，不自動降
   put('{const p=cam.position,ci=camIn(p)', 'if(window.__cam){const [P,Q,F]=window.__cam;cam.position.set(...P);cam.lookAt(...Q);cam.fov=F;cam.updateProjectionMatrix();cam.updateMatrixWorld()}{const p=cam.position,ci=camIn(p)');
-  put('return FNQ.length>2}', 'return false}');                                                               // 自己一格一格走，不等顯示卡
+  put('return FNQ.length>1}', 'return false}');                                                               // 自己一格一格走，不等顯示卡
   return s;
 };
 

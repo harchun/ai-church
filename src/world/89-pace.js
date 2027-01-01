@@ -1,9 +1,9 @@
 /* 畫面的節奏
-   FNQ：已經送出、顯示卡還沒畫完的格數。超過兩格就先不送下一格；一直往前塞，最後瀏覽器會整個停住半秒等它追上
+   FNQ：已經送出、顯示卡還沒畫完的格數。已經有兩格在排隊就先不送下一格：排得越長，滑鼠轉頭到畫面跟上就越慢
    PG_：量顯示卡每一格真正花的時間。超出預算就馬上降一點解析度，有餘裕才慢慢升回來 */
 let FS=0;const FQ=[],FNQ=[],PG_={x:null,q:[],L:[],k:0,g:0,sk:0,bad:0,good:0,dn:-1e9,up:-1e9,w:90000,n:0},PGB=13.4,
 qPr=v=>{pr=Math.round(v*100)/100;rd.setPixelRatio(pr);size()},
-fnBusy=now=>{if(FNQ.off)return false;const g=rd.getContext();while(FNQ.length){const d=now-FNQ[0].t>700;if(!d&&g.getSyncParameter(FNQ[0].s,g.SYNC_STATUS)!=g.SIGNALED)break;g.deleteSync(FNQ.shift().s);if(d&&(FNQ.to=(FNQ.to||0)+1)>5)FNQ.off=1/* 這個瀏覽器不回報，就不管它 */}return FNQ.length>2},
+fnBusy=now=>{if(FNQ.off)return false;const g=rd.getContext();while(FNQ.length){const d=now-FNQ[0].t>700;if(!d&&g.getSyncParameter(FNQ[0].s,g.SYNC_STATUS)!=g.SIGNALED)break;g.deleteSync(FNQ.shift().s);if(d&&(FNQ.to=(FNQ.to||0)+1)>5)FNQ.off=1/* 這個瀏覽器不回報，就不管它 */}return FNQ.length>1},
 fnPush=now=>{const g=rd.getContext();if(FNQ.off||!g.fenceSync)return;const s=g.fenceSync(g.SYNC_GPU_COMMANDS_COMPLETE,0);if(s){FNQ.push({s,t:now});g.flush()}},
 qgB=()=>{if(GQ.on||PG_.a||PG_.x===0||PG_.q.length>3||PG_.k++%3)return;const g=rd.getContext();if(!PG_.x&&!(PG_.x=g.getExtension('EXT_disjoint_timer_query_webgl2')||0))return;const q=g.createQuery();g.beginQuery(PG_.x.TIME_ELAPSED_EXT,q);PG_.a=q},
 qgE=()=>{if(!PG_.a)return;rd.getContext().endQuery(PG_.x.TIME_ELAPSED_EXT);PG_.q.push(PG_.a);PG_.a=null},
