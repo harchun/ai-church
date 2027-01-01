@@ -33,7 +33,7 @@ ZN='';
 {const pip=[];for(let i=0;i<61;i++){const a=(i-30)/30,h=9*(1-.55*Math.abs(Math.sin(a*5)))+2;pip.push([a*17,28+h/2,-125.6+Math.cos(a*3)*.5,.24,h])}inst(new T.CylinderGeometry(1,1,1,14),sm('#d9c48a',{metalness:.85,roughness:.28}),pip,1);add(box(37,2.2,3.4),oak,0,27,-125.6);add(box(38,.5,3.8),gilt,0,28.2,-125.6);for(const s of [-1,0,1])add(box(1.6,16,2.6),oak,s*17.8,35,-125.4)}
 /* 玫瑰窗外圍的金色光芒 */
 for(let i=0;i<48;i++){const a=i/48*6.2832,L=i%2?5.5:9;const e=add(new T.ConeGeometry(.42,L,4),gilt,Math.cos(a)*(17.4+L/2),kz(0)*0+20.6*CK+Math.sin(a)*(17.4+L/2),-277.4,{cast:false});e.rotation.z=a-Math.PI/2}
-/* 燭架：每一則代禱、每一次「我為你禱告」都是一支燭光 */
+/* 燭架：每一次「為他代禱」多一支燭光 */
 const RACK=[[-14.5,-206],[14.5,-206]],cd=[];for(const [x,z] of RACK){const s=x<0?-1:1;for(let r=0;r<6;r++){add(box(5.2,.08,.36),bronze,x,.7+r*.2,z-r*.32);for(let i=0;i<24;i++)cd.push([x-2.4+i*.209,.74+r*.2,z-r*.32])}for(const e of [-2.6,2.6])add(box(.08,1.6,2),bronze,x+e,.8,z-.8);boxes.push([x-2.8,x+2.8,z-2,z+.4])}
 {const w=cd.map((q,i)=>[q[0],q[1]+.09,q[2],.035,.13+(i*37%10)*.008]);inst(new T.CylinderGeometry(1,1,1,8),sm('#f3e6c8',{emissive:C('#3a2408')}),w)}
 const FM=new T.InstancedMesh(new T.SphereGeometry(1,8,8),swayer(new T.MeshBasicMaterial({color:'#ffd98a'}),'.45*max(position.y,0.)*(.6+.4*sin(uT*9.+ip.x*40.))','fm'),cd.length+8),fo=new T.Object3D();FM.frustumCulled=false;sc.add(FM);const candL=new T.PointLight('#ffae5a',.5,34,1.5);candL.position.set(0,3,-204);sc.add(candL);

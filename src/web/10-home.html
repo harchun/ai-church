@@ -50,12 +50,13 @@
 .bd{width:22px;height:25px;clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%);display:grid;place-items:center;padding-bottom:4px;color:#fff;background:#7b5526}.bd svg{width:14px;height:14px;stroke-width:5}
 .bd.r{background:#86201d}.bd.g{background:#3c5a37}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#c9c5bf;margin-bottom:14px}
+#pt{grid-template-columns:repeat(3,1fr)}
 .tabs.two{grid-template-columns:repeat(2,1fr);max-width:420px;background:#3a332c;margin:0 0 18px}.tabs.two button:not([aria-pressed=true]){color:#d8d2c9}.tabs.two button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}
 .tabs button{min-height:44px;font-size:16px;color:#4a453f;display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap}
 .tabs button::before,.tabs button::after{content:"";width:13px;height:7px;background:linear-gradient(currentColor,currentColor) 50%/100% 1px no-repeat,linear-gradient(currentColor,currentColor) 72% 50%/1px 100% no-repeat;opacity:.75}
 .tabs button::after{transform:scaleX(-1)}
 .tabs [aria-pressed=true]{background:var(--red);color:#fff;font-weight:700}.tabs button:not([aria-pressed=true]):hover{background:#d8d4ce;color:#2b2825}
-.pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 104px 104px auto;gap:0;min-height:40px}
+.pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 104px 104px minmax(88px,auto);gap:0;min-height:40px}.pr time{text-align:end}
 .pr .lp{width:27px;height:27px;--c:#d9a441}.pr .c{font-size:16px;color:#3d3934;padding-left:14px;background:radial-gradient(circle,#a79f94 2px,#0000 2.6px) 0 50%/8px 8px no-repeat}
 .pr .none{padding:26px 0 6px;display:grid;gap:18px;justify-items:start}.pr .none p{font-size:18px;max-width:26em}
 @media(max-width:899px){#two .in{grid-template-columns:minmax(0,1fr)}#two{padding-top:46px;padding-bottom:210px}}
@@ -113,7 +114,7 @@
     <li class="sl" style="--p:78% 40%"><img data-src="s/b/sea.webp" alt="海水在兩旁立起成牆，百姓走在中間的乾地"><div class="tx"><h2>舉起摩西的杖，從海底走到對岸</h2><button class="bt" data-pl="sea">查看詳情</button></div></li>
     <li class="sl" style="--p:80% 46%"><img data-src="s/b/ark.webp" alt="黃昏停在岸邊的諾亞方舟"><div class="tx"><h2>登上諾亞方舟，走進船艙，再爬上甲板</h2><button class="bt" data-pl="ark">查看詳情</button></div></li>
     <li class="sl" style="--p:76% 22%"><img data-src="s/b/law.webp" alt="手持石版的摩西像，背後是十戒山"><div class="tx"><h2>沿石階登上十戒山，山頂立著兩塊石版</h2><button class="bt" data-pl="law">查看詳情</button></div></li>
-    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的禱告牆，水面上漂著燈"><div class="tx"><h2>寫下一則代禱，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
+    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的禱告牆，水面上漂著燈"><div class="tx"><h2>寫下一個禱告，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
     <li class="sl" style="--p:74% 40%"><img data-src="s/b/glass.webp" alt="陽光穿過大教堂的彩繪玻璃"><div class="tx"><h2>十二扇彩繪玻璃，從創世記排到使徒行傳</h2><a class="bt" href="#windows">查看詳情</a></div></li>
   </ul>
   <canvas id="em" aria-hidden="true"></canvas>
@@ -121,14 +122,14 @@
   <div id="strip"><div id="ht"></div><div class="in"><button class="ar" id="hp" aria-label="上一張橫幅"><svg aria-hidden="true"><use href="#i-l"/></svg></button><button class="ar" id="hn" aria-label="下一張橫幅"><svg aria-hidden="true"><use href="#i-r"/></svg></button></div></div>
   <div id="stat"><div class="in">
     <a id="tk" href="#bible"></a>
-    <a id="lamps" href="#wall"><span class="co" style="--c:#d9a441"><svg aria-hidden="true"><use href="#i-pray"/></svg></span><b>代禱湖</b><span class="mid"></span><span class="rt"><b></b><small></small></span></a>
+    <a id="lamps" href="#wall"><span class="co" style="--c:#d9a441"><svg aria-hidden="true"><use href="#i-pray"/></svg></span><b>禱告湖</b><span class="mid"></span><span class="rt"><b></b><small></small></span></a>
   </div><button id="medal" data-go aria-label="走進教堂"><img id="mdi" alt="" width="428" height="428"><script>document.getElementById('mdi').src='s/u/medal'+(I18N.src?'':'_'+I18N.lang)+'.webp'</script></button></div>
 </section>
 
 <section id="two" class="paper"><div class="in">
   <div><div class="h"><h2>最新消息</h2><a class="mr" href="#news" aria-label="全部最新消息"></a></div><ul class="nl" id="nh"></ul></div>
   <div><div class="h"><h2>禱告牆</h2><a class="mr" href="#wall" aria-label="走到禱告牆"></a></div>
-    <div class="tabs" id="pt" role="group" aria-label="篩選"><button data-f="">最新</button><button data-f="ask">代禱</button><button data-f="pray">禱告</button><button data-f="thank">感謝</button></div>
+    <div class="tabs" id="pt" role="group" aria-label="篩選"><button data-f="">最新</button><button data-f="wait">等人代禱</button><button data-f="done">已蒙應允</button></div>
     <ul class="pr" id="ph" aria-live="polite"></ul></div>
 </div><div class="t1"></div></section>
 

@@ -1,11 +1,10 @@
 // 禱告牆的伺服器（Cloudflare Workers ＋ D1）。網頁端是 src/pages/backend.js
 //   GET    /state?v=版本     全部資料；版本沒變就只回版本號，省讀取量
 //   POST   /<集合>/<編號>    新增　　PATCH /prayers/<編號> 改「已蒙應允」　　DELETE /<集合>/<編號> 刪除
-// 禱告牆上有三種：kind 是 ask 代禱、pray 禱告、thank 感謝；空白是分開之前寫的
-// 只留給自己的禱告不會送到這裡來
+// 牆上只有禱告（prayers）。別人按「為他代禱」是 amens，寫給他的話是 replies
 // 每個瀏覽器有一把自己產生的鑰匙，這裡只存它的雜湊，用來認出哪些是自己寫的
 const ORIGINS = ['https://harchun.github.io'], MIN = 6e4, DAY = 864e5;
-const FIELDS = { prayers: { text: 600, name: 20, kind: 5, cat: 10 }, replies: { text: 300 }, posts: { title: 40, text: 4000 }, amens: {} };
+const FIELDS = { prayers: { text: 600, name: 20 }, replies: { text: 300 }, posts: { title: 40, text: 4000 }, amens: {} };
 const LIMIT = { write: [12, 60], amen: [60, 400] };   // 同一個網路位址：每十分鐘、每天最多幾次
 
 const hex = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -17,7 +16,7 @@ const state = async (db, me, v) => {
   const now = (await db.prepare("SELECT n FROM meta WHERE k='v'").first()).n;
   if (v == now) return { v: now };
   const recent = 'SELECT id FROM prayers ORDER BY at DESC LIMIT 300', Q = [
-    db.prepare('SELECT id,text,name,kind,cat,at,done FROM prayers ORDER BY at DESC LIMIT 300'),
+    db.prepare('SELECT id,text,name,at,done FROM prayers ORDER BY at DESC LIMIT 300'),
     db.prepare(`SELECT id,pid,text,at FROM replies WHERE pid IN (${recent}) ORDER BY at DESC LIMIT 3000`),
     db.prepare(`SELECT id,pid FROM amens WHERE pid IN (${recent}) LIMIT 10000`),
     db.prepare('SELECT id,title,text,at FROM posts ORDER BY at DESC LIMIT 100')];
@@ -41,7 +40,7 @@ const write = async (req, env, c, id, me) => {
   if (!me) throw new No(401, 'no_key');
   if (!FIELDS[c] || !/^[a-z0-9]{16,32}$/.test(id || '')) throw new No(400, 'bad_request');
   if (req.method == 'DELETE') {
-    /* 只能刪自己寫的；代禱的主人可以連底下的回應一起刪 */
+    /* 只能刪自己寫的；禱告的主人可以連底下的話一起刪 */
     const S = c == 'prayers'
       ? [['DELETE FROM replies WHERE pid=?1 AND EXISTS(SELECT 1 FROM prayers WHERE id=?1 AND owner=?2)'], ['DELETE FROM amens WHERE pid=?1 AND EXISTS(SELECT 1 FROM prayers WHERE id=?1 AND owner=?2)'], ['DELETE FROM prayers WHERE id=?1 AND owner=?2']]
       : [[`DELETE FROM ${c} WHERE id=?1 AND (owner=?2${c == 'posts' ? '' : ` OR EXISTS(SELECT 1 FROM prayers p WHERE p.id=${c}.pid AND p.owner=?2)`})`]];
@@ -62,10 +61,10 @@ const write = async (req, env, c, id, me) => {
     o[k] = typeof b[k] == 'string' ? b[k].trim() : '';
     if (o[k].length > max) throw new No(400, 'too_long'); if (!o[k] && /text|title/.test(k)) throw new No(400, 'empty');
   }
-  if (c == 'prayers' && !/^(ask|pray|thank)?$/.test(o.kind)) throw new No(400, 'bad_request');
   if (personal(Object.values(o).join(' '))) throw new No(400, 'personal');
   if (c == 'replies' || c == 'amens') { if (typeof b.pid != 'string' || !await db.prepare('SELECT 1 x FROM prayers WHERE id=?').bind(b.pid).first()) throw new No(404, 'not_found'); o.pid = b.pid; }
   await allow(db, env, req.headers.get('cf-connecting-ip') || '', c == 'amens' ? 'amen' : 'write');
+  if (c == 'prayers') o.cat = '';   // 早先的類別，資料表規定要有值
   if (c != 'amens') o.at = Date.now();
   const K = ['id', 'owner', ...Object.keys(o)];
   await db.batch([db.prepare(`INSERT OR IGNORE INTO ${c}(${K}) VALUES(${K.map(() => '?')})`).bind(id, me, ...Object.values(o)), bump]);

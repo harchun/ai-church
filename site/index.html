@@ -112,8 +112,8 @@ html.alph #map .tt p{max-width:21em}
 html.alph #map .tt{padding-top:14px}html.alph #map .tt p{font-size:15px;line-height:1.35;max-width:none;margin-top:2px}html.alph .nc.p small{display:none}html.alph .nc b{font-size:18px}
 html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs button{font-size:14px;line-height:1.2;white-space:normal}}
 #pi li button{text-shadow:0 0 3px #000,0 0 6px #000,0 0 14px #000,0 1px 2px #000}html.alph #pi li button{padding-inline:3px}
-@media(min-width:1200px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px 124px auto}}
-@media(min-width:600px) and (max-width:1199px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px auto}html.alph .pr .c+.c{display:none}}
+@media(min-width:1400px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 172px 118px minmax(80px,auto)}}
+@media(min-width:600px) and (max-width:1399px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 172px minmax(80px,auto)}html.alph .pr .c+.c{display:none}}
 @media(max-width:1099px){html.alph .logo{font-size:20px}html.alph .start{width:126px;font-size:14px;padding:0 8px}html.alph #nav>div>a{font-size:19px}}
 @media(max-width:429px){html.alph .logo svg{display:none}html.alph .logo{font-size:19px}html.alph #more{width:50px}}
 </style>
@@ -171,7 +171,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
     <div><a href="#island" data-v="island">島嶼介紹</a><p><a href="#island">AI教堂</a><a href="#walk">走進教堂</a><a href="#map">世界地圖</a><a href="#people">人物</a><a href="#feat">主要特點</a><a href="#how">怎麼走</a></p></div>
     <div><a href="#places">島上的地方</a></div>
     <div><a href="#windows" data-v="windows">十二扇窗</a></div>
-    <div><a href="#wall" data-v="wall">禱告牆</a><p><a href="#wall" data-tab="ask">代禱</a><a href="#wall" data-tab="pray">禱告</a><a href="#wall" data-tab="thank">感謝</a><a href="#wall" data-mine>我寫的</a></p></div>
+    <div><a href="#wall" data-v="wall">禱告牆</a><p><a href="#pf" data-pf>寫禱告</a><a href="#wall" data-tab="wait">為別人代禱</a><a href="#wall" data-tab="done">已蒙應允</a><a href="#wall" data-mine>我寫的</a></p></div>
     <div><a href="#bible" data-v="bible">讀經</a><p><a href="#bible">今天的經文</a><a href="#rd">整本聖經</a><a href="#read">靈修短文</a></p></div>
     <div><a href="#films">影片</a></div>
     <div><a href="#news" data-v="news">最新消息</a></div>
@@ -184,7 +184,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
   <button id="more" aria-expanded="false" aria-controls="nav" aria-label="選單"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
 </header>
 <div id="lgp" role="group" aria-label="語言" hidden></div>
-<div id="fab"><a href="#pf" data-pf aria-label="寫一則代禱" title="寫一則代禱"><svg aria-hidden="true"><use href="#i-pray"/></svg></a><a href="#bible" aria-label="讀經" title="讀經"><svg aria-hidden="true"><use href="#i-verse"/></svg></a><button class="up no" aria-label="回到最上面" title="回到最上面"><svg aria-hidden="true"><use href="#i-up"/></svg></button></div>
+<div id="fab"><a href="#pf" data-pf aria-label="寫禱告" title="寫禱告"><svg aria-hidden="true"><use href="#i-pray"/></svg></a><a href="#bible" aria-label="讀經" title="讀經"><svg aria-hidden="true"><use href="#i-verse"/></svg></a><button class="up no" aria-label="回到最上面" title="回到最上面"><svg aria-hidden="true"><use href="#i-up"/></svg></button></div>
 <main>
 <div class="view" id="top">
 <style>
@@ -238,12 +238,13 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 .bd{width:22px;height:25px;clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%);display:grid;place-items:center;padding-bottom:4px;color:#fff;background:#7b5526}.bd svg{width:14px;height:14px;stroke-width:5}
 .bd.r{background:#86201d}.bd.g{background:#3c5a37}
 .tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#c9c5bf;margin-bottom:14px}
+#pt{grid-template-columns:repeat(3,1fr)}
 .tabs.two{grid-template-columns:repeat(2,1fr);max-width:420px;background:#3a332c;margin:0 0 18px}.tabs.two button:not([aria-pressed=true]){color:#d8d2c9}.tabs.two button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}
 .tabs button{min-height:44px;font-size:16px;color:#4a453f;display:flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap}
 .tabs button::before,.tabs button::after{content:"";width:13px;height:7px;background:linear-gradient(currentColor,currentColor) 50%/100% 1px no-repeat,linear-gradient(currentColor,currentColor) 72% 50%/1px 100% no-repeat;opacity:.75}
 .tabs button::after{transform:scaleX(-1)}
 .tabs [aria-pressed=true]{background:var(--red);color:#fff;font-weight:700}.tabs button:not([aria-pressed=true]):hover{background:#d8d4ce;color:#2b2825}
-.pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 104px 104px auto;gap:0;min-height:40px}
+.pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 104px 104px minmax(88px,auto);gap:0;min-height:40px}.pr time{text-align:end}
 .pr .lp{width:27px;height:27px;--c:#d9a441}.pr .c{font-size:16px;color:#3d3934;padding-left:14px;background:radial-gradient(circle,#a79f94 2px,#0000 2.6px) 0 50%/8px 8px no-repeat}
 .pr .none{padding:26px 0 6px;display:grid;gap:18px;justify-items:start}.pr .none p{font-size:18px;max-width:26em}
 @media(max-width:899px){#two .in{grid-template-columns:minmax(0,1fr)}#two{padding-top:46px;padding-bottom:210px}}
@@ -301,7 +302,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
     <li class="sl" style="--p:78% 40%"><img data-src="s/b/sea.webp" alt="海水在兩旁立起成牆，百姓走在中間的乾地"><div class="tx"><h2>舉起摩西的杖，從海底走到對岸</h2><button class="bt" data-pl="sea">查看詳情</button></div></li>
     <li class="sl" style="--p:80% 46%"><img data-src="s/b/ark.webp" alt="黃昏停在岸邊的諾亞方舟"><div class="tx"><h2>登上諾亞方舟，走進船艙，再爬上甲板</h2><button class="bt" data-pl="ark">查看詳情</button></div></li>
     <li class="sl" style="--p:76% 22%"><img data-src="s/b/law.webp" alt="手持石版的摩西像，背後是十戒山"><div class="tx"><h2>沿石階登上十戒山，山頂立著兩塊石版</h2><button class="bt" data-pl="law">查看詳情</button></div></li>
-    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的禱告牆，水面上漂著燈"><div class="tx"><h2>寫下一則代禱，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
+    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的禱告牆，水面上漂著燈"><div class="tx"><h2>寫下一個禱告，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
     <li class="sl" style="--p:74% 40%"><img data-src="s/b/glass.webp" alt="陽光穿過大教堂的彩繪玻璃"><div class="tx"><h2>十二扇彩繪玻璃，從創世記排到使徒行傳</h2><a class="bt" href="#windows">查看詳情</a></div></li>
   </ul>
   <canvas id="em" aria-hidden="true"></canvas>
@@ -309,14 +310,14 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
   <div id="strip"><div id="ht"></div><div class="in"><button class="ar" id="hp" aria-label="上一張橫幅"><svg aria-hidden="true"><use href="#i-l"/></svg></button><button class="ar" id="hn" aria-label="下一張橫幅"><svg aria-hidden="true"><use href="#i-r"/></svg></button></div></div>
   <div id="stat"><div class="in">
     <a id="tk" href="#bible"></a>
-    <a id="lamps" href="#wall"><span class="co" style="--c:#d9a441"><svg aria-hidden="true"><use href="#i-pray"/></svg></span><b>代禱湖</b><span class="mid"></span><span class="rt"><b></b><small></small></span></a>
+    <a id="lamps" href="#wall"><span class="co" style="--c:#d9a441"><svg aria-hidden="true"><use href="#i-pray"/></svg></span><b>禱告湖</b><span class="mid"></span><span class="rt"><b></b><small></small></span></a>
   </div><button id="medal" data-go aria-label="走進教堂"><img id="mdi" alt="" width="428" height="428"><script>document.getElementById('mdi').src='s/u/medal'+(I18N.src?'':'_'+I18N.lang)+'.webp'</script></button></div>
 </section>
 
 <section id="two" class="paper"><div class="in">
   <div><div class="h"><h2>最新消息</h2><a class="mr" href="#news" aria-label="全部最新消息"></a></div><ul class="nl" id="nh"></ul></div>
   <div><div class="h"><h2>禱告牆</h2><a class="mr" href="#wall" aria-label="走到禱告牆"></a></div>
-    <div class="tabs" id="pt" role="group" aria-label="篩選"><button data-f="">最新</button><button data-f="ask">代禱</button><button data-f="pray">禱告</button><button data-f="thank">感謝</button></div>
+    <div class="tabs" id="pt" role="group" aria-label="篩選"><button data-f="">最新</button><button data-f="wait">等人代禱</button><button data-f="done">已蒙應允</button></div>
     <ul class="pr" id="ph" aria-live="polite"></ul></div>
 </div><div class="t1"></div></section>
 
@@ -487,7 +488,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
     <div class="cap" data-n="珍珠門" data-a="73" data-b="84"><h2 class="mt">珍珠門</h2><p>城有十二座門，每一座是一顆珍珠，門樓上寫著以色列一個支派的名字。</p></div>
     <div class="cap" data-n="生命河大道" data-a="90" data-b="110"><h2 class="mt">生命河大道</h2><p>精金的街中間流著生命河，兩岸是十二棵生命樹。往左轉進去，就是市集。</p></div>
     <div class="cap" data-n="園子" data-a="116" data-b="125"><h2 class="mt">園子</h2><p>大教堂前面留著一座園子。兩旁開著花，羊在吃草；走近路上的人，他們會開口說一句話。</p></div>
-    <div class="cap r" data-n="禱告牆" data-a="127" data-b="137"><h2 class="mt">禱告牆</h2><p>左手邊那面石牆爬著藤，掛著大家的代禱。在這個網站上寫的，也會掛到那裡。</p></div>
+    <div class="cap r" data-n="禱告牆" data-a="127" data-b="137"><h2 class="mt">禱告牆</h2><p>左手邊那面石牆爬著藤，掛著大家的禱告。在這個網站上寫的，也會掛到那裡。</p></div>
     <div class="cap r" data-n="銅海" data-a="146" data-b="160"><h2 class="mt">銅海</h2><p>十二隻銅牛馱著銅海，出自列王紀上第七章。水從百合花形的邊上落下來，可以伸手去捧。</p></div>
     <div class="cap" data-n="銅門" data-a="171" data-b="182"><h2 class="mt">銅門</h2><p>門上刻著十幅聖經故事。走近了，門會自己打開。</p></div>
     <div class="cap" data-n="大教堂" data-a="191" data-b="207"><h2 class="mt">大教堂</h2><p>兩側是十二扇彩繪玻璃。白天太陽照進來，玻璃的顏色會落在地上。</p></div>
@@ -519,7 +520,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
       <button class="nc w" data-pl="tent" style="--s:60%;--t:9%;--b:11%"><img data-src="s/h/cov.webp" alt=""><span><b>約櫃</b><small>長二肘半、寬一肘半、高一肘半</small></span></button></div>
     <div><button class="nc p" data-pl="tent" style="--s:78%;--t:12%;--b:8.5%"><img data-src="s/h/men.webp" alt=""><span><b>金燈臺</b><small>走進會幕的聖所，親手點亮七盞燈，再到幔子前</small></span></button></div>
     <div><a class="nc p bk" href="#rd" style="--s:55%;--t:18%"><img data-src="s/h/book.webp" alt=""><span><b>整本聖經</b><small>66 卷都在圖書館，可以翻，也可以搜尋</small></span></a>
-      <a class="nc w" href="#wall" style="--s:57%;--t:7%;--b:12%"><img data-src="s/h/lamp.webp" alt=""><span><b>代禱的燈</b><small>每掛上一則代禱，湖上多一盞燈，城裡也亮起一扇窗</small></span></a></div>
+      <a class="nc w" href="#wall" style="--s:57%;--t:7%;--b:12%"><img data-src="s/h/lamp.webp" alt=""><span><b>禱告的燈</b><small>每掛上一個禱告，湖上多一盞燈，城裡也亮起一扇窗</small></span></a></div>
   </div>
 </section>
 
@@ -578,75 +579,61 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 #wst .gd{display:grid;grid-template-columns:minmax(290px,390px) minmax(0,1fr);gap:clamp(24px,3.2vw,56px);align-items:start}
 .pn{background:url(s/u/dark.webp) 50%/700px #1e1b19;border:1px solid #8f7a55;box-shadow:inset 0 0 0 3px #14110f,inset 0 0 0 4px #57482f,0 20px 50px #000a;padding:28px 26px 24px}
 #wst .lf{display:grid;gap:22px;position:sticky;top:calc(var(--bar) + 22px)}
-#pf{display:grid;gap:16px}
-#pf fieldset{border:0;margin:0;padding:0}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-/* 要寫哪一種：三塊並排的石牌 */
-.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #8b7751!important}
-#pf .seg label{display:grid;cursor:pointer;position:relative}.seg input{position:absolute;opacity:0;inset:0;min-height:0!important}
-.seg span{display:grid;place-items:center;min-height:50px;padding:6px 8px;font:700 20px/1.25 var(--serif);text-align:center;background:#0f0d0cd9;color:#d8cfc0;border-right:1px solid #57482f}.seg label:last-child span{border:0}
-/* 拼音文字的字比較長：欄寬跟著字走，字也小一點 */html.alph .seg{grid-template-columns:repeat(3,auto)}html.alph .seg span{font:700 15.5px/1.25 var(--sans);padding:6px 5px}
-.seg :checked+span{background:linear-gradient(#e0bd78,#b98d3c);color:#241505}.seg label:hover input:not(:checked)+span{background:#2b241d;color:#fff}.seg :focus-visible+span{outline:3px solid var(--gold);outline-offset:3px;z-index:1}
-#pf .kh{font-size:16px;line-height:1.7;color:#e4dfd8;margin-top:-4px}
-#pf .see{display:grid;gap:4px}#pf .see legend{font-weight:500;font-size:16px;padding:0;margin-bottom:4px}#pf .see label{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-weight:400}#pf .see input{width:19px;height:19px;min-height:0;flex:none;accent-color:#d9a441}
+#pf{display:grid;gap:16px}#pf h2{font-size:24px}
 #pf label{display:grid;gap:6px;font-weight:500;font-size:16px}
-#pf input,#pf textarea,#pf select,#fl select{width:100%;min-height:44px;font-size:16px;background:#0f0d0cd9;color:var(--txt);border:1px solid #8b7751;padding:9px 12px}
-#pf textarea{font:400 19px/1.75 var(--kai);resize:vertical;min-height:150px}#pf ::placeholder{color:#a79f94;opacity:1}
-#pf .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#pf input,#pf textarea{width:100%;min-height:44px;font-size:16px;background:#0f0d0cd9;color:var(--txt);border:1px solid #8b7751;padding:9px 12px}
+#pf textarea{font:400 19px/1.75 var(--kai);resize:vertical;min-height:190px}#pf ::placeholder{color:#a79f94;opacity:1}
 #pf .bt{font-size:18px;min-height:50px}
 #pf .sm{font-size:14px;line-height:1.75;color:var(--sub)}#pmsg{font-size:15.5px;color:#ffb9a6;font-weight:500}
 #wst .hv{display:grid;grid-template-columns:minmax(15em,1fr) minmax(0,auto);gap:24px;align-items:end;margin-bottom:20px}
-#fl{margin-bottom:24px}#fl .tabs{grid-template-columns:repeat(5,1fr);background:#2a241ee0;margin:0 0 12px;max-width:760px}#fl .tabs button{color:#d8d2c9;padding-inline:6px}#fl .tabs button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}#fl .tabs button::before,#fl .tabs button::after{display:none}#fl .tabs small{font-size:14px;opacity:.85;font-variant-numeric:tabular-nums}
-#fl .ln{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}#fl select{width:auto}
+#fl{margin-bottom:24px}#fl .tabs{background:#2a241ee0;margin:0 0 12px;max-width:760px}#fl .tabs button{color:#d8d2c9;padding-inline:6px}#fl .tabs button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}#fl .tabs button::before,#fl .tabs button::after{display:none}#fl .tabs small{font-size:14px;opacity:.85;font-variant-numeric:tabular-nums}#fl .tabs small:empty{display:none}
 #ls{columns:300px;column-gap:24px}
-.slip{color-scheme:light;color:#2c2925;background:linear-gradient(178deg,#fbf8f1,#e9e2d3);box-shadow:0 1px 0 #fff inset,0 14px 34px #000b;padding:22px 22px 18px;position:relative;break-inside:avoid;margin:8px 0 28px;transform:rotate(var(--a,0deg));transition:transform .25s}
+.slip{color-scheme:light;color:#2c2925;background:linear-gradient(178deg,#fbf8f1,#e9e2d3);box-shadow:0 1px 0 #fff inset,0 14px 34px #000b;padding:22px 22px 18px;position:relative;break-inside:avoid;display:inline-block;width:100%;vertical-align:top;margin:8px 0 28px;transform:rotate(var(--a,0deg));transition:transform .25s}
 .slip::before{content:"";position:absolute;top:-7px;left:50%;width:13px;height:13px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9a8,#c78a2c 60%,#7a4c12);box-shadow:0 3px 5px #0007}
 .slip:hover,.slip:focus-within{transform:none}
 .slip.lit{box-shadow:0 0 0 3px var(--gold),0 0 60px #f0c56a88}
 .slip .tx{font:400 20px/1.8 var(--kai);white-space:pre-wrap;overflow-wrap:anywhere}
 .slip .me{font-size:14.5px;color:#645b52;margin-top:8px;display:flex;flex-wrap:wrap;gap:2px 10px}
-.slip .ok{background:var(--red);color:#fff;padding:0 8px;font-weight:700}
-/* 紙條上的小印：代禱、禱告、感謝各一個顏色；只留給自己的，紙邊是虛線 */
-.slip .kd{padding:0 9px;font-weight:700;color:#fff;background:#8a4f1d}.slip.pray .kd{background:#3a4a78}.slip.thank .kd{background:#5d6a2c}
+.slip .ok{background:var(--red);color:#fff;padding:0 8px;font-weight:700}.slip .me .n{font-weight:700;color:#7a3d12}
+/* 早先只留給自己的：紙邊是虛線 */
 .slip.pv{background:linear-gradient(178deg,#f3f1ec,#e2ddd2);outline:2px dashed #8d93ad;outline-offset:-9px}.slip .pvt{color:#3a4a78;font-weight:700}
 .slip .rw{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .slip .rw button,.slip .rp button,.slip .sd button{min-height:44px;border:1px solid #b3a688;font-size:15px;padding:6px 12px}
-.slip .rw button:hover,.slip .sd button:hover{background:#fff7dd}.slip .rw .y{background:#dcb469;border-color:#b98d3c;color:#241505;font-weight:700}
+.slip .rw button:hover,.slip .sd button:hover{background:#fff7dd}
+/* 為他代禱：紙條上最重要的一顆鈕，按過之後點亮 */
+.slip .rw .am{display:flex;align-items:center;justify-content:center;gap:9px;flex:1 1 100%;min-height:48px;font-size:17px;font-weight:700;background:#3b2c1c;border-color:#3b2c1c;color:#ffe9bd}.slip .am svg{width:19px;height:19px;flex:none}.slip .rw .am:hover{background:#523d26}
+.slip .rw .am.y{background:linear-gradient(#f0cd83,#d9a94f);border-color:#b98d3c;color:#241505;box-shadow:0 0 22px #ffc66a99}
+.slip .nb{margin-top:12px;font-weight:700;font-size:17px;color:#7a3d12}
 .slip .rp{margin-top:12px;display:grid;gap:10px;font-size:16px;line-height:1.7}.slip .rp:empty{display:none}
-.slip .rp>div{border-top:1px dashed #b3a688;padding-top:9px;overflow-wrap:anywhere}.slip .rp time{font-size:14px;color:#645b52;margin-left:8px}
-.slip .sd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin-top:12px}.slip .sd input{min-height:44px;font-size:16px;background:#fffef9;border:1px solid #b3a688;padding:9px 12px;width:100%}
-#wst.ro .sd{display:none}#wst.ro .rw button{border:0;padding:0;min-height:0;color:#645b52;background:none;cursor:default}
-#rop{font:400 20px/1.9 var(--kai);display:grid;gap:10px}
+.slip .rp>div{border-top:1px dashed #b3a688;padding-top:9px;overflow-wrap:anywhere}.slip .rp time{font-size:14px;color:#645b52;margin-left:8px;white-space:nowrap}
+.slip .sd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin-top:12px}.slip .sd textarea{font:400 16px/1.6 var(--sans);background:#fffef9;border:1px solid #b3a688;padding:8px 12px;width:100%;resize:vertical}.slip .sd ::placeholder{color:#6b6259;opacity:1}
+#rop{font:400 20px/1.9 var(--kai);display:grid;gap:16px}
 #emp{font:400 23px/1.9 var(--kai);max-width:24em;text-shadow:0 1px 8px #000}
 #cut{writing-mode:vertical-rl;font:900 clamp(30px,4.3vh,46px)/1.75 var(--serif);letter-spacing:.08em;color:#f3dba4;text-shadow:-1px -1.5px 1px #0b0a0ae6,1px 1px 0 #ffffff1f,0 0 26px #ffb95a40}
 #cut span{display:block}#cut cite{font:700 16px/2.4 var(--sans);letter-spacing:.04em;display:block;margin-block-start:.6em}
 .sos{margin-top:26px;font-size:16px;color:#e4dfd8;max-width:46em;text-shadow:0 1px 6px #000}
 @media(max-width:899px){#wst .gd{grid-template-columns:minmax(0,1fr)}#wst .lf{position:relative;top:0}}
-@media(max-width:599px){html.alph .seg span{font-size:14px;padding-inline:3px}#fl .tabs button{font-size:14.5px;padding-inline:2px;line-height:1.25}#fl .tabs small{display:block}}
+@media(max-width:599px){html.alph #fl .tabs{grid-template-columns:repeat(2,1fr)}#fl .tabs button{gap:5px;font-size:14.5px;padding-inline:2px;line-height:1.25}}
 @media(max-width:699px){#wst .hv{grid-template-columns:minmax(0,1fr)}#cut{order:-1;justify-self:end}}
 html:not(.han) #cut{writing-mode:horizontal-tb;font-size:clamp(26px,3vw,40px);line-height:1.5;letter-spacing:.01em;max-width:15em;text-align:right;justify-self:end;text-wrap:balance}html:not(.han) #cut cite{font-size:16px;margin-top:.5em}
 #cut rt,#day rt{font-size:.42em;font-weight:500;letter-spacing:0}
 </style>
-<div class="ph" style="--p:60% 52%"><img data-src="s/wall.webp" alt="夜裡的禱告牆，燭光映在湖面上"><div><h1 class="mt">禱告牆</h1><p>禱告，是把自己的話對神說；代禱，是為別人求，也請別人為你求；感謝，是說出神已經做的事。</p></div></div>
+<div class="ph" style="--p:60% 52%"><img data-src="s/wall.webp" alt="夜裡的禱告牆，燭光映在湖面上"><div><h1 class="mt">禱告牆</h1><p>寫下你的禱告，掛到牆上。看見的人會為你代禱。</p></div></div>
 <section id="wst"><div class="in gd">
   <div class="lf">
-  <div id="rop" class="pn" hidden><p></p><p>你還是可以在下面寫一個只留給自己的禱告。</p></div>
+  <div id="rop" class="pn" hidden><p></p><a class="bt" href="https://harchun.github.io/ai-church/#wall" target="_blank" rel="noopener">到可以寫禱告的網站</a></div>
   <form id="pf" class="pn">
-    <fieldset class="seg" id="pk"><legend class="vh">要寫哪一種</legend><label><input type="radio" name="pk" value="ask" checked><span>代禱</span></label><label><input type="radio" name="pk" value="pray"><span>禱告</span></label><label><input type="radio" name="pk" value="thank"><span>感謝</span></label></fieldset>
-    <p class="kh" id="pkh"></p>
-    <label><span id="pq"></span><textarea id="ptext" rows="5" maxlength="600" required></textarea></label>
-    <fieldset class="see" id="pv" hidden><legend>要給誰看？</legend><label><input type="radio" name="pv" value="me" checked><span>只留給自己</span></label><label><input type="radio" name="pv" value="all"><span>掛到牆上，請大家同心說阿們</span></label></fieldset>
-    <div class="two" id="pwho"><label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
-    <label id="pcl">類別<select id="pcat"><option value="身心健康">身心健康</option><option value="家庭關係">家庭關係</option><option value="工作學業">工作學業</option><option value="信仰成長">信仰成長</option><option value="其他">其他</option></select></label></div>
+    <h2>寫禱告</h2>
+    <label>想對神說什麼？<textarea id="ptext" rows="6" maxlength="600" required placeholder="用自己的話就好，說不完整也沒關係"></textarea></label>
+    <label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
     <button class="bt" id="psend">掛到牆上</button>
     <p class="sm" id="pmsg" role="alert" hidden></p>
-    <p class="sm" id="pnt">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
-    <p class="sm" id="pnm" hidden>這個禱告只存在這台裝置的瀏覽器裡，不會送出去，別人都看不到。清掉瀏覽器資料就沒有了。</p>
-    <input type="hidden" id="pkind" value="ask">
+    <p class="sm">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
   </form>
   </div>
   <div>
-    <div id="fl"><div class="tabs" id="pfl" role="group" aria-label="篩選"><button type="button" data-f="">全部</button><button type="button" data-f="ask">代禱</button><button type="button" data-f="pray">禱告</button><button type="button" data-f="thank">感謝</button><button type="button" data-f="mine">我寫的</button></div>
-      <div class="ln"><select id="pst" aria-label="篩選代禱" hidden><option value="">全部代禱</option><option value="open">等候中</option><option value="done">已蒙應允</option></select><span id="pcount" role="status"></span></div></div>
+    <div id="fl"><div class="tabs" id="pfl" role="group" aria-label="篩選"><button type="button" data-f="">全部</button><button type="button" data-f="wait">等人代禱</button><button type="button" data-f="done">已蒙應允</button><button type="button" data-f="mine">我寫的</button></div>
+      <p id="pcount" role="status"></p></div>
     <div id="hi" class="hv"><p id="emp">正在走到湖邊……</p><blockquote id="cut"></blockquote></div>
     <div id="ls"></div>
     <p class="sos" data-sos></p>
@@ -765,7 +752,7 @@ html.in,html.in body{overflow:hidden}html.in main,html.in footer,html.in #bar,ht
 #toast{position:fixed;z-index:60;left:50%;bottom:28px;transform:translate(-50%,20px);background:#f4efe6;color:var(--ink);padding:12px 24px;border:1px solid #b89a63;box-shadow:0 10px 40px #000c;opacity:0;pointer-events:none;transition:.3s;max-width:calc(100vw - 32px);font-size:16px}#toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
 <footer><div class="in">
-  <div class="bs"><button data-go><svg aria-hidden="true"><use href="#i-chapel"/></svg>走進教堂</button><a href="#pf" data-pf><svg aria-hidden="true"><use href="#i-pray"/></svg>寫代禱</a><a href="#bible"><svg aria-hidden="true"><use href="#i-verse"/></svg>讀聖經</a></div>
+  <div class="bs"><button data-go><svg aria-hidden="true"><use href="#i-chapel"/></svg>走進教堂</button><a href="#pf" data-pf><svg aria-hidden="true"><use href="#i-pray"/></svg>寫禱告</a><a href="#bible"><svg aria-hidden="true"><use href="#i-verse"/></svg>讀聖經</a></div>
   <div class="lk"><b>AI教堂</b><a href="#island">島嶼介紹</a><i></i><a href="#windows">十二扇窗</a><i></i><a href="#news">最新消息</a></div>
   <div class="lk"><a href="#about-ai">AI 在這裡做了什麼</a><i></i><a href="#about-join">聚會與加入</a><i></i><a href="#about-src">素材</a><i></i><button id="sosb2">需要有人幫忙</button></div>
 </div><p class="cp">場景、配樂與網站由 AI 協助製作。<span id="bv"></span></p></footer>
@@ -774,7 +761,7 @@ html.in,html.in body{overflow:hidden}html.in main,html.in footer,html.in #bar,ht
 <dialog id="vd" class="bx2" aria-labelledby="vdh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><video controls playsinline preload="metadata"></video><div class="tx"><h2 id="vdh"></h2><button class="bt au go"></button><p></p></div></div></dialog>
 <dialog id="ad" aria-labelledby="adh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><h2 id="adh"></h2><p class="re"></p><div></div><p class="nt">這篇短文由 AI 代擬。</p><button class="bt">讀這段經文</button></div></dialog>
 <dialog id="big" aria-label="放大的彩繪玻璃"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="fr"><span class="wi"><img alt=""></span><div class="tx"><p></p><span></span><button class="bt au" data-go="chapel">到大教堂看這扇窗</button></div></div></dialog>
-<dialog id="ask" class="bx2" aria-labelledby="askh"><div class="g"><h2 id="askh">島要用電腦走</h2><p>3D 的島需要鍵盤和滑鼠，手機版還沒有做好。你可以先在這裡看彩繪玻璃、讀經、寫代禱，再用電腦打開同一個連結。</p><div class="rw"><button class="bt" id="ask0">先留在網站</button><button class="bt pl" id="ask1">還是要進去</button></div></div></dialog>
+<dialog id="ask" class="bx2" aria-labelledby="askh"><div class="g"><h2 id="askh">島要用電腦走</h2><p>3D 的島需要鍵盤和滑鼠，手機版還沒有做好。你可以先在這裡看彩繪玻璃、讀經、寫禱告，再用電腦打開同一個連結。</p><div class="rw"><button class="bt" id="ask0">先留在網站</button><button class="bt pl" id="ask1">還是要進去</button></div></div></dialog>
 <dialog id="sos" class="bx2" aria-labelledby="sosh"><button class="xx" aria-label="關上"><svg aria-hidden="true"><use href="#i-x"/></svg></button><div class="g"><h2 id="sosh">需要有人幫忙</h2><p>如果你正處在危險中，或有傷害自己的念頭，請直接打電話。一支沒有人接，就打下一支。</p><dl id="sosl"></dl><p id="sosn" style="margin-top:14px"></p></div></dialog>
 <div id="play" hidden></div>
 <div id="toast" role="status"></div>

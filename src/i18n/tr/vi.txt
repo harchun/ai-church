@@ -227,16 +227,12 @@
 271|số giấy tờ tùy thân
 272|Nội dung có vẻ chứa {0}. Hãy bỏ đi rồi gửi lại.
 273|Nhấn lần nữa để xóa
-274|Trả lời
-275|Để lại một lời khích lệ
-276|Trả lời lời cầu nguyện này
+275|Viết một lời cầu thay ngắn cho người này
 277|Xóa
 278|Một anh chị em
-279|Khác
 280|Đã được nhậm
-281|{0} người cầu nguyện cho việc này
-282|Bạn đang cầu nguyện
-283|Cùng cầu nguyện
+282|Bạn đã cầu thay cho người này
+283|Cầu thay cho người này
 284|Chuyển về đang chờ
 285|Đánh dấu đã được nhậm
 286|Trên hồ có {0} ngọn đèn
@@ -294,7 +290,6 @@
 343|Hiện bạn chỉ xem được. Muốn viết, hãy nhờ người quản lý trang cho phép bạn tham gia.
 344|Muốn viết, bạn cần đăng nhập Claude và có kết nối mạng.
 345|Gửi
-346|Xóa câu trả lời
 347|Bên hồ có {0} ngọn đèn
 348|Đang kết nối…
 350|Lửa đã cháy mà chưa ai lên tiếng. Lời làm chứng đầu tiên sẽ hiện ở đây.
@@ -302,7 +297,6 @@
 352|Tắt tiếng
 353|Bật tiếng
 354|Mái vòm cao 155 mét, cửa kính màu và một ngọn nến để thắp
-355|Thắp đèn, cầu nguyện, trả lời người khác
 356|Trọn 66 sách Kinh Thánh, đọc và tìm
 357|Lắng nghe câu chuyện của người khác
 358|Ba bài suy ngẫm ngắn
@@ -396,7 +390,7 @@
 479|Xem ngọn đèn cầu nguyện này
 480|Mở “{0}”
 481|Đọc Kinh Thánh
-482|Thắp nến và viết lời cầu nguyện
+482|Cầu thay cho một người và thắp một ngọn nến
 483|Ngồi bên đống lửa
 484|Tĩnh lặng trong vườn
 485|Nghỉ dưới bóng cây
@@ -451,8 +445,6 @@
 550|Thiết bị này không hiển thị được hòn đảo 3D. Từ đây bạn có thể mở mọi nội dung.
 551|Mở danh sách địa điểm
 552|Chuông điểm {0} giờ
-553|Chưa kết nối được với lời cầu nguyện. Hãy chờ một lát hoặc kiểm tra bạn đã đăng nhập chưa.
-554|Đăng nhập Claude để xem lời cầu nguyện bên hồ.
 555|Mất kết nối. Hãy tải lại trang.
 556|Bên hồ chưa có ngọn đèn nào. Bạn có thể thắp ngọn đèn đầu tiên.
 557|Tự động ({0})
@@ -502,7 +494,6 @@
 609|Điểm nổi bật
 610|Cách di chuyển
 611|Địa điểm
-613|Viết lời cầu nguyện
 614|Của tôi
 615|Trọn bộ Kinh Thánh
 616|Suy ngẫm ngắn
@@ -534,9 +525,7 @@
 643|Ảnh sau
 644|Tất cả tin tức
 645|Đến Tường Cầu nguyện
-646|Lọc lời cầu nguyện
 647|Mới nhất
-648|Đang chờ
 649|Mở bản đồ thế giới
 650|Địa điểm
 651|Câu Kinh Thánh
@@ -589,18 +578,9 @@
 703|Ô kính sau
 704|Mười hai ô kính màu, vuốt sang hai bên
 705|Tường Cầu nguyện về đêm, ánh nến in trên mặt hồ
-706|Bức tường này ở bên hồ trên đảo. Lời bạn viết ở đây cũng được treo ở đó, và hồ thêm một ngọn đèn
-707|Bạn muốn chúng tôi cầu nguyện cho điều gì?
 709|Tên (không bắt buộc)
-710|Chủ đề
-711|Sức khỏe
-712|Gia đình
-713|Việc làm và học tập
-714|Đức tin
-715|Tạ ơn
 716|Treo lên tường
 717|Đây giống như một bức tường ước nguyện, không có ai quản lý. Viết xong là treo ngay, và ai mở được trang này đều đọc được. Chỉ chính bạn mới xóa được. Xin đừng viết tên đầy đủ hay bệnh tình của người khác. Dù không để tên, giờ viết cũng có thể khiến người ta nhận ra.
-718|Tất cả lời cầu nguyện
 719|Cũng là bộ Kinh Thánh trong thư viện trên đảo
 720|Đọc cả đoạn
 721|Câu khác
@@ -684,7 +664,6 @@
 802|Nhấp chuột phải vào ảnh để lưu.
 803|Chụp tiếp
 804|Đóng
-805|Thắp ngọn đèn này
 806|Bản Kinh Thánh: Bản Truyền Thống 1934, phạm vi công cộng, trọn 66 sách.
 807|Ở đây không có giờ nhóm cố định. Lúc nào bạn cũng có thể ngồi xuống và theo thứ tự dưới đây thờ phượng tĩnh lặng mười phút.
 808|Lắng lòng
@@ -693,7 +672,6 @@
 811|Đọc lại một lần nữa. Lời nào ở lại với bạn? Lời ấy chạm đến điều gì trong ngày hôm nay của bạn?
 812|Đáp lại bằng lời của chính bạn, không cần phải hay. Cũng hãy cầu nguyện cho một ngọn đèn trên hồ.
 813|Rung chuông
-814|Đi xem đèn cầu nguyện
 815|Tiêu đề lời làm chứng
 816|Câu chuyện của bạn
 817|Chia sẻ bên đống lửa
@@ -779,7 +757,7 @@
 898|Tháp chuông cao 66 mét, bạn có thể tự tay rung chuông trên đỉnh. Tường thành cao 21 mét, có thể đi trọn một vòng trên đó.
 899|Leo lên tháp chuông
 900|Mỗi lời cầu nguyện thắp sáng một ô cửa sổ trong thành
-901|Viết một lời cầu nguyện, hồ thêm một ngọn đèn và trong thành một ô cửa sổ sáng lên. Khi người khác nói “A-men” cho bạn, ô cửa ấy sáng hơn.
+901|Viết một lời cầu nguyện, hồ thêm một ngọn đèn và trong thành một ô cửa sổ sáng lên. Khi người khác cầu thay cho bạn, ô cửa ấy sáng hơn.
 902|Máy quay hạ xuống từ trên đảo, qua cầu vào thành, theo sông sự sống qua khu vườn, đi ngang biển đồng trên quảng trường, vào cửa đồng, rồi cuối cùng ngước nhìn mái vòm.
 904|Ru-bên
 905|Giu-đa
@@ -870,41 +848,23 @@
 990|Trước thánh đường là một khu vườn. Hai bên hoa nở, bầy chiên gặm cỏ. Hãy đến gần những người trên đường, họ sẽ nói với bạn vài lời.
 991|Mỗi lời cầu nguyện treo lên, hồ thêm một ngọn đèn, trong thành cũng sáng lên một ô cửa sổ
 992|Khu vườn trước thánh đường
-993|Cầu thay
-994|Cầu xin cho người khác, hoặc nhờ mọi người cầu nguyện cho bạn.
-995|Ví dụ: Xin cầu nguyện cho ca mổ của mẹ tôi vào thứ Tư
-996|Thưa với Chúa điều trong lòng bạn.
 997|Bạn muốn thưa gì với Chúa?
 998|Cứ dùng lời của bạn, nói chưa trọn cũng không sao
-999|Kể điều Chúa đã làm.
-1000|Bạn muốn tạ ơn Chúa về điều gì?
-1001|Ví dụ: Ca mổ đã tốt đẹp. Tạ ơn Chúa, và cảm ơn những người đã cầu nguyện
-1002|Nói A-men
-1003|Bạn đã nói A-men
-1004|Cùng tạ ơn
-1005|Bạn đã cùng tạ ơn
-1006|Dâng lời cầu nguyện này
 1007|Chỉ mình bạn thấy
-1008|{0} người đã nói A-men
-1009|{0} người cùng tạ ơn
-1010|Đã dâng lên. Lời cầu nguyện này chỉ ở lại với bạn
-1011|Trình duyệt này không cho trang web lưu gì cả, đóng trang này là lời cầu nguyện sẽ mất
-1012|Đã treo lên tường, và thánh đường trên đảo có thêm một ngọn nến
-1013|Thắp nến và treo lời cầu nguyện lên tường
-1014|Trong thánh đường có một ngọn nến đang sáng vì bạn. Lời cầu nguyện này chỉ ở lại với bạn
-1015|Thánh đường thêm một ngọn nến, và trong thành có một ô cửa sổ sáng vì bạn
 1016|Hồ thêm một ngọn đèn, và trong thành có một ô cửa sổ sáng vì bạn
 1017|Lọc
-1018|Cầu nguyện là thưa với Chúa điều trong lòng bạn. Cầu thay là cầu xin cho người khác, và nhờ người khác cầu xin cho bạn. Tạ ơn là kể điều Chúa đã làm.
-1019|Bạn vẫn có thể viết bên dưới một lời cầu nguyện chỉ dành cho mình.
-1020|Bạn muốn viết loại nào
-1021|Ai được xem?
-1022|Chỉ mình tôi
-1023|Treo lên tường để mọi người cùng nói A-men
-1024|Lời cầu nguyện này chỉ nằm trong trình duyệt của thiết bị này. Nó không được gửi đi đâu và không ai khác thấy được. Xóa dữ liệu trình duyệt thì nó cũng mất.
 1025|Tất cả
-1026|Cầu nguyện, cầu thay và tạ ơn nay tách riêng
-1027|Khi viết, hãy chọn trước là loại nào. Cầu thay là nhờ mọi người cầu nguyện cho bạn. Cầu nguyện là thưa với Chúa, có thể giữ cho riêng mình: nằm trong thiết bị của bạn và không gửi đi. Tạ ơn là kể điều Chúa đã làm.
 1028|Núi Mười Điều Răn có thêm các sân nghỉ
 1029|Bốn khúc quanh của bậc đá nay là những sân đá hình bán nguyệt, có ghế đá cạnh lan can, để dừng chân ngắm biển.
 1030|Đến ngọn núi
+1031|Hãy viết lời cầu nguyện của bạn và treo lên tường. Người nhìn thấy sẽ cầu thay cho bạn.
+1032|{0} người đang cầu thay cho bạn
+1033|{0} người cầu thay
+1034|Chờ cầu thay
+1035|Cầu thay cho người khác
+1036|Bạn đã cầu thay cho người này. Thánh đường trên đảo có thêm một ngọn nến
+1037|Nói đôi lời với những người cầu thay cho bạn
+1038|Mỗi lời cầu nguyện trên tường đều đã có người cầu thay.
+1039|Đến trang web nơi bạn có thể viết lời cầu nguyện
+1040|Ai cũng có thể cầu nguyện, và người khác cầu thay cho bạn
+1041|Hãy viết lời cầu nguyện của bạn và treo lên tường. Người nhìn thấy sẽ bấm “Cầu thay cho người này” và có thể để lại một lời cầu thay ngắn. Mỗi lần như thế, thánh đường trên đảo có thêm một ngọn nến.

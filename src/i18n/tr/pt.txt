@@ -227,16 +227,12 @@
 271|um número de documento
 272|Parece que o texto contém {0}. Remova e envie de novo.
 273|Aperte de novo para excluir
-274|Responder
-275|Deixe uma palavra de ânimo
-276|Responder a esta oração
+275|Escreva uma breve oração por esta pessoa
 277|Excluir
 278|Um irmão ou uma irmã
-279|Outros
 280|Respondida
-281|{0} pessoa ora por isto|{0} pessoas oram por isto
-282|Você está orando
-283|Orar também
+282|Você orou por esta pessoa
+283|Orar por esta pessoa
 284|Marcar como em espera
 285|Marcar como respondida
 286|{0} lâmpada no lago|{0} lâmpadas no lago
@@ -294,7 +290,6 @@
 343|Por enquanto você só pode ver. Para escrever, peça a quem administra a página que libere a sua participação.
 344|Para escrever é preciso entrar na conta Claude e estar online.
 345|Enviar
-346|Excluir resposta
 347|{0} lâmpada à beira do lago|{0} lâmpadas à beira do lago
 348|Conectando…
 350|O fogo já está aceso e ninguém falou ainda. O primeiro testemunho aparecerá aqui.
@@ -302,7 +297,6 @@
 352|Desligar o som
 353|Ligar o som
 354|Uma cúpula de 155 metros, vitrais e uma vela para acender
-355|Acender uma lâmpada, orar, responder a outros
 356|Os 66 livros da Bíblia, para ler e pesquisar
 357|Ouvir as histórias de outras pessoas
 358|Três breves reflexões
@@ -396,7 +390,7 @@
 479|Olhar esta lâmpada de oração
 480|Abrir “{0}”
 481|Ler a Bíblia
-482|Acender uma vela e escrever uma oração
+482|Orar por alguém e acender uma vela
 483|Sentar-se junto à fogueira
 484|Passar um tempo em silêncio no jardim
 485|Descansar debaixo da árvore
@@ -451,8 +445,6 @@
 550|Este aparelho não consegue mostrar a ilha em 3D. Daqui você pode abrir todo o conteúdo.
 551|Abrir a lista de lugares
 552|O sino marca {0}:00
-553|Ainda sem conexão com as orações. Espere um momento ou verifique se você entrou na sua conta.
-554|Entre na sua conta Claude para ver as orações à beira do lago.
 555|A conexão caiu. Recarregue a página.
 556|Ainda não há lâmpadas à beira do lago. Você pode acender a primeira.
 557|Automático ({0})
@@ -502,7 +494,6 @@
 609|Destaques
 610|Como andar
 611|Lugares
-613|Escrever uma oração
 614|Minhas orações
 615|A Bíblia completa
 616|Breves reflexões
@@ -534,9 +525,7 @@
 643|Próxima imagem
 644|Todas as notícias
 645|Ir ao Mural de Oração
-646|Filtrar orações
 647|Recentes
-648|Em espera
 649|Abrir o mapa-múndi
 650|Lugar
 651|Versículo
@@ -589,18 +578,9 @@
 703|Próximo vitral
 704|Doze vitrais, deslizam para os lados
 705|O Mural de Oração à noite, com a luz das velas no lago
-706|Este mural fica à beira do lago da ilha. O que você escreve aqui também aparece lá, e o lago ganha mais uma lâmpada
-707|Pelo que você gostaria que orássemos?
 709|Nome (opcional)
-710|Assunto
-711|Saúde
-712|Família
-713|Trabalho e estudo
-714|Fé
-715|Gratidão
 716|Colocar no mural
 717|Isto é como um mural de desejos: ninguém modera. O que você escreve aparece na hora e pode ser lido por qualquer pessoa que abra esta página. Só você pode excluir. Não escreva o nome completo nem dados de saúde de outras pessoas. Mesmo sem nome, o horário pode revelar quem é.
-718|Todas as orações
 719|A mesma Bíblia que está na biblioteca da ilha
 720|Ler o capítulo
 721|Outro versículo
@@ -684,7 +664,6 @@
 802|Clique com o botão direito na imagem para salvá-la.
 803|Continuar fotografando
 804|Fechar
-805|Acender esta lâmpada
 806|Texto bíblico: Bíblia Livre, CC BY 3.0 BR, os 66 livros completos.
 807|Aqui não há horário fixo de culto. Sente-se quando quiser e siga estes passos para dez minutos de adoração em silêncio.
 808|Aquietar-se
@@ -693,7 +672,6 @@
 811|Leia mais uma vez. Que palavra fica com você? Que parte do seu dia ela toca?
 812|Responda com as suas próprias palavras; não precisam ser bonitas. Ore também por uma das lâmpadas do lago.
 813|Tocar o sino
-814|Ver as lâmpadas de oração
 815|Título do testemunho
 816|Sua história
 817|Contar junto à fogueira
@@ -779,7 +757,7 @@
 898|A torre tem 66 metros, e você mesmo pode tocar os sinos lá em cima. As muralhas têm 21 metros, e dá para dar a volta inteira por cima delas.
 899|Subir à torre
 900|Cada oração acende uma janela na cidade
-901|Escreva uma oração: mais uma lâmpada surge no lago e uma janela se acende na cidade. Quando outros dizem “Amém” por você, essa janela brilha mais.
+901|Escreva uma oração: mais uma lâmpada surge no lago e uma janela se acende na cidade. Quando outros oram por você, essa janela brilha mais.
 902|A câmera desce sobre a ilha, cruza a ponte e entra na cidade, segue o rio da vida pelo jardim, passa pelo mar de bronze da praça, entra pelas portas de bronze e, no fim, olha para a cúpula.
 904|Rúben
 905|Judá
@@ -870,41 +848,23 @@
 990|Em frente à catedral há um jardim. Há flores dos dois lados e ovelhas pastando. Aproxime-se das pessoas no caminho e elas falarão com você.
 991|Cada oração no mural acrescenta uma lâmpada ao lago e acende uma janela na cidade
 992|O jardim da catedral
-993|Intercessão
-994|Interceda por outra pessoa ou peça que orem por você.
-995|Por exemplo: orem pela cirurgia da minha mãe na quarta-feira
-996|Diga a Deus o que está no seu coração.
 997|O que você quer dizer a Deus?
 998|Suas próprias palavras bastam, mesmo que não saiam perfeitas
-999|Conte o que Deus já fez.
-1000|Pelo que você quer agradecer a Deus?
-1001|Por exemplo: a cirurgia correu bem. Graças a Deus e a quem orou
-1002|Dizer amém
-1003|Você disse amém
-1004|Agradecer também
-1005|Você também agradeceu
-1006|Oferecer esta oração
 1007|Só você vê
-1008|{0} pessoa disse amém|{0} pessoas disseram amém
-1009|{0} pessoa também agradeceu|{0} pessoas também agradeceram
-1010|Oferecida. Esta oração fica só com você
-1011|Este navegador não permite que páginas salvem nada: ao fechar esta página, a oração se perde
-1012|Já está no mural, e há mais uma vela na catedral da ilha
-1013|Acender uma vela e colocar no mural
-1014|Uma vela está acesa por você na catedral. Esta oração fica só com você
-1015|Há mais uma vela na catedral e uma janela acesa por você na cidade
 1016|Há mais uma lâmpada no lago e uma janela acesa por você na cidade
 1017|Filtrar
-1018|Oração é dizer a Deus o que está no seu coração. Intercessão é pedir pelos outros e que outros peçam por você. Gratidão é contar o que Deus já fez.
-1019|Mesmo assim, você pode escrever abaixo uma oração só para você.
-1020|O que você quer escrever
-1021|Quem pode ver?
-1022|Só eu
-1023|Colocar no mural para que outros digam amém
-1024|Esta oração fica só no navegador deste aparelho. Ela não é enviada a lugar nenhum e ninguém mais pode ver. Se você limpar os dados do navegador, ela some.
 1025|Tudo
-1026|Oração, intercessão e gratidão, agora separadas
-1027|Ao escrever, escolha primeiro qual é. A intercessão pede que outros orem por você. A oração é dita a Deus e pode ficar só com você: fica no seu aparelho e não é enviada. A gratidão conta o que Deus já fez.
 1028|Novos terraços no Monte dos Dez Mandamentos
 1029|As quatro curvas da escadaria agora são terraços de pedra em meia-lua, com bancos junto ao muro, para parar e olhar o mar.
 1030|Ir ao monte
+1031|Escreva sua oração e coloque-a no mural. Quem a vir vai orar por você.
+1032|{0} pessoa ora por você|{0} pessoas oram por você
+1033|{0} ora|{0} oram
+1034|À espera de oração
+1035|Orar por outros
+1036|Você orou por esta pessoa. Há mais uma vela na catedral da ilha
+1037|Diga algo a quem ora por você
+1038|Alguém já orou por cada oração do mural.
+1039|Ir ao site onde você pode escrever uma oração
+1040|Todos podem orar, e outros oram por você
+1041|Escreva sua oração e coloque-a no mural. Quem a vir toca em “Orar por esta pessoa” e pode deixar uma breve oração. A cada vez, mais uma vela se acende na catedral da ilha.

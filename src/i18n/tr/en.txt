@@ -227,16 +227,12 @@
 271|an ID number
 272|This seems to contain {0}. Take it out and send it again.
 273|Press again to delete
-274|Reply
-275|Leave a word of encouragement
-276|Reply to this prayer
+275|Write a short prayer for them
 277|Delete
 278|A brother or sister
-279|Other
 280|Answered
-281|{0} person is praying for this|{0} people are praying for this
-282|You’re praying
-283|I’m praying for you
+282|You prayed for them
+283|Pray for them
 284|Mark as waiting
 285|Mark as answered
 286|{0} lamp on the lake|{0} lamps on the lake
@@ -294,7 +290,6 @@
 343|You can only view this page for now. Ask the person who runs it to let you take part.
 344|You need to be signed in to Claude and online to post.
 345|Send
-346|Delete reply
 347|{0} lamp by the lake|{0} lamps by the lake
 348|Connecting…
 350|The fire is burning and nobody has spoken yet. The first testimony will appear here.
@@ -302,7 +297,6 @@
 352|Turn sound off
 353|Turn sound on
 354|A dome 155 metres high, stained glass, and a candle to light
-355|Light a lamp, pray, answer others
 356|All 66 books, to read and to search
 357|Hear other people’s stories
 358|Three short reflections
@@ -396,7 +390,7 @@
 479|Look at this prayer lamp
 480|Open {0}
 481|Read the Bible
-482|Light a candle and write a prayer
+482|Pray for someone and light a candle
 483|Sit by the fire
 484|Spend a quiet moment in the garden
 485|Rest under the tree
@@ -451,8 +445,6 @@
 550|This device can’t show the 3D island. You can open everything from here instead.
 551|Open the list of places
 552|The bell strikes {0}:00
-553|Prayers haven’t connected yet. Wait a moment, or check that you’re signed in.
-554|Sign in to Claude to see the prayers by the lake.
 555|The connection dropped. Reload the page.
 556|No lamps by the lake yet. You can light the first one.
 557|Automatic ({0})
@@ -502,7 +494,6 @@
 609|Highlights
 610|How to walk
 611|Places
-613|Write a prayer
 614|Mine
 615|The whole Bible
 616|Short reflections
@@ -534,9 +525,7 @@
 643|Next banner
 644|All news
 645|Go to the Prayer Wall
-646|Filter prayers
 647|Latest
-648|Waiting
 649|Open the world map
 650|Place
 651|Verse
@@ -589,18 +578,9 @@
 703|Next window
 704|Twelve stained-glass windows, scrolls sideways
 705|The Prayer Wall at night, candlelight on the lake
-706|This wall stands by the lake on the island. What you write here hangs there too, and one more lamp shines on the water
-707|What would you like people to pray for?
 709|Name (optional)
-710|About
-711|Health
-712|Family
-713|Work and school
-714|Faith
-715|Thanks
 716|Put it on the wall
 717|Think of this as a wall of wishes. Nobody moderates it. What you write goes up at once and everyone who can open this page can read it. Only you can delete it. Please don’t write other people’s full names or medical details. Even without a name, the time of posting may give someone away.
-718|All prayers
 719|The same Bible that’s in the island’s library
 720|Read the chapter
 721|Another verse
@@ -684,7 +664,6 @@
 802|Right-click the picture to save it.
 803|Keep shooting
 804|Close
-805|Light this lamp
 806|Scripture from the Berean Standard Bible, public domain, all 66 books.
 807|There is no fixed service here. Sit down whenever you like and follow the steps below for ten quiet minutes of worship.
 808|Be still
@@ -693,7 +672,6 @@
 811|Read it once more. Which word stays with you? What in your day does it touch?
 812|Answer in your own words; they don’t have to be beautiful. Pray for one of the lamps by the lake too.
 813|Ring the bell
-814|See the prayer lamps
 815|Title
 816|Your story
 817|Share by the fire
@@ -779,7 +757,7 @@
 898|The bell tower is 66 metres high, and you can ring the bells at the top yourself. The walls are 21 metres high, and you can walk all the way round on top of them.
 899|Climb the bell tower
 900|Every prayer lights a window in the city
-901|Write a prayer, and another lamp appears on the lake and a window lights up in the city. When others say Amen for you, that window shines brighter.
+901|Write a prayer, and another lamp appears on the lake and a window lights up in the city. When others pray for you, that window shines brighter.
 902|The camera drops from above the island, crosses the bridge into the city, follows the river of life through the garden, passes the bronze sea in the plaza, goes through the bronze doors and looks up at last into the dome.
 904|Reuben
 905|Judah
@@ -870,41 +848,23 @@
 990|A garden lies in front of the cathedral. Flowers grow on both sides and sheep are grazing. Walk up to the people on the way and they will speak to you.
 991|Every prayer on the wall adds a lamp to the lake and lights a window in the city
 992|The garden before the cathedral
-993|Prayer request
-994|Pray for someone else, or ask others to pray for you.
-995|For example: Please pray for my mother’s surgery on Wednesday
-996|Tell God what is on your own heart.
 997|What would you like to say to God?
 998|Your own words are enough, even if they don’t come out right
-999|Say what God has already done.
-1000|What do you want to thank God for?
-1001|For example: The surgery went well. Thank God, and thank you to everyone who prayed
-1002|Say Amen
-1003|You said Amen
-1004|Give thanks too
-1005|You gave thanks too
-1006|Offer this prayer
 1007|Only you can see this
-1008|{0} person said Amen|{0} people said Amen
-1009|{0} person gave thanks too|{0} people gave thanks too
-1010|Offered. This prayer stays with you alone
-1011|This browser doesn’t let web pages save anything, so the prayer will be gone when you close this page
-1012|It’s on the wall, and there’s one more candle in the island’s cathedral
-1013|Light a candle and hang the prayer
-1014|A candle is burning for you in the cathedral. This prayer stays with you alone
-1015|There’s one more candle in the cathedral, and a window in the city is lit for you
 1016|There’s one more lamp on the lake, and a window in the city is lit for you
 1017|Filter
-1018|Prayer is telling God what is on your own heart. A prayer request is asking for someone else, or asking others to pray for you. Thanks is saying what God has already done.
-1019|You can still write a prayer below that stays with you alone.
-1020|What kind to write
-1021|Who can see it?
-1022|Only me
-1023|Put it on the wall, so others can say Amen
-1024|This prayer is kept only in the browser on this device. It is never sent anywhere and nobody else can see it. Clearing your browser data deletes it.
 1025|All
-1026|Prayers, requests and thanks are now separate
-1027|Choose first which one you are writing. A prayer request asks others to pray for you. A prayer is spoken to God, and you can keep it to yourself: it stays on your device and is never sent. Thanks says what God has already done.
 1028|New landings on Ten Commandments Mountain
 1029|Each of the four turns in the mountain steps is now a half-moon stone terrace with benches along the wall, a good place to stop and look at the sea.
 1030|Walk up the mountain
+1031|Write your prayer and hang it on the wall. Those who see it will pray for you.
+1032|{0} person is praying for you|{0} people are praying for you
+1033|{0} praying
+1034|Needs prayer
+1035|Pray for others
+1036|You prayed for them. There’s one more candle in the island’s cathedral
+1037|Say something to those praying for you
+1038|Someone has prayed for every prayer on the wall.
+1039|Go to the site where you can write a prayer
+1040|Everyone can pray, and others pray for you
+1041|Write your prayer and hang it on the wall. Those who see it press “Pray for them” and can leave a short prayer of their own. Each time, one more candle burns in the island’s cathedral.

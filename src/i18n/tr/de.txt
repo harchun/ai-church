@@ -227,16 +227,12 @@
 271|eine Ausweisnummer
 272|Dein Text enthält offenbar {0}. Entferne das und sende ihn dann noch einmal.
 273|Noch einmal drücken, um zu löschen
-274|Antworten
-275|Schreibe ein ermutigendes Wort
-276|Auf dieses Gebet antworten
+275|Schreibe ein kurzes Gebet für diesen Menschen
 277|Löschen
 278|Ein Bruder oder eine Schwester
-279|Sonstiges
 280|Erhört
-281|{0} Person betet dafür|{0} Personen beten dafür
-282|Du betest dafür
-283|Ich bete mit
+282|Du hast dafür gebetet
+283|Für diesen Menschen beten
 284|Als wartend markieren
 285|Als erhört markieren
 286|{0} Licht auf dem See|{0} Lichter auf dem See
@@ -294,7 +290,6 @@
 343|Im Moment kannst du nur ansehen. Zum Schreiben brauchst du die Erlaubnis der Person, die diese Seite verwaltet.
 344|Zum Schreiben musst du bei Claude angemeldet und online sein.
 345|Senden
-346|Antwort löschen
 347|{0} Licht am See|{0} Lichter am See
 348|Verbindung wird aufgebaut …
 350|Das Feuer brennt schon, und noch hat niemand erzählt. Das erste Zeugnis erscheint hier.
@@ -302,7 +297,6 @@
 352|Ton aus
 353|Ton an
 354|Eine 155 Meter hohe Kuppel, Buntglas und eine Kerze zum Anzünden
-355|Ein Licht anzünden, beten, anderen antworten
 356|Alle 66 Bücher der Bibel, durchsuchbar
 357|Hören, was andere erlebt haben
 358|Drei kurze Andachten
@@ -396,7 +390,7 @@
 479|Dieses Gebetslicht ansehen
 480|„{0}“ aufschlagen
 481|Die Bibel lesen
-482|Eine Kerze anzünden und ein Gebet schreiben
+482|Für jemanden beten und eine Kerze anzünden
 483|Ans Feuer setzen
 484|Im Garten still werden
 485|Unter dem Baum ausruhen
@@ -451,8 +445,6 @@
 550|Dieses Gerät kann die 3D-Insel nicht anzeigen. Von hier aus kannst du alle Inhalte öffnen.
 551|Liste der Orte öffnen
 552|Die Glocke schlägt {0} Uhr
-553|Noch keine Verbindung zu den Gebeten. Warte einen Moment oder prüfe, ob du angemeldet bist.
-554|Melde dich bei Claude an, um die Gebete am See zu sehen.
 555|Die Verbindung ist unterbrochen. Lade die Seite neu.
 556|Am See leuchtet noch kein Licht. Du kannst das erste anzünden.
 557|Automatisch ({0})
@@ -502,7 +494,6 @@
 609|Höhepunkte
 610|Steuerung
 611|Orte
-613|Gebet schreiben
 614|Meine Gebete
 615|Die ganze Bibel
 616|Kurze Andachten
@@ -534,9 +525,7 @@
 643|Nächstes Bild
 644|Alle Neuigkeiten
 645|Zur Gebetswand
-646|Gebete filtern
 647|Neueste
-648|Wartend
 649|Weltkarte öffnen
 650|Ort
 651|Vers
@@ -589,18 +578,9 @@
 703|Nächstes Fenster
 704|Zwölf Buntglasfenster, seitlich verschiebbar
 705|Die Gebetswand bei Nacht, Kerzenlicht spiegelt sich im See
-706|Diese Wand steht am Seeufer der Insel. Was du hier schreibst, hängt auch dort, und auf dem See leuchtet ein Licht mehr
-707|Wofür sollen wir beten?
 709|Name (freiwillig)
-710|Thema
-711|Gesundheit
-712|Familie
-713|Arbeit und Schule
-714|Glaube
-715|Dank
 716|An die Wand hängen
 717|Das hier ist wie eine Wunschwand: Niemand moderiert. Was du schreibst, hängt sofort dort und ist für alle lesbar, die diese Seite öffnen. Nur du selbst kannst es löschen. Schreibe keine vollen Namen und keine Krankheiten anderer Menschen. Auch ohne Namen kann die Uhrzeit verraten, wer es war.
-718|Alle Gebete
 719|Dieselbe Bibel wie in der Bibliothek auf der Insel
 720|Das Kapitel lesen
 721|Anderer Vers
@@ -684,7 +664,6 @@
 802|Zum Speichern mit der rechten Maustaste auf das Bild klicken.
 803|Weiter fotografieren
 804|Schließen
-805|Dieses Licht anzünden
 806|Bibeltext: Lutherbibel 1912, gemeinfrei, alle 66 Bücher vollständig.
 807|Hier gibt es keine festen Gottesdienstzeiten. Setz dich, wann du willst, und folge den Schritten für zehn stille Minuten.
 808|Still werden
@@ -693,7 +672,6 @@
 811|Lies es noch einmal. Welches Wort bleibt bei dir? Was in deinem heutigen Tag berührt es?
 812|Antworte mit eigenen Worten, sie müssen nicht schön sein. Bete auch für eines der Lichter auf dem See.
 813|Die Glocke läuten
-814|Die Gebetslichter ansehen
 815|Titel des Zeugnisses
 816|Deine Geschichte
 817|Am Feuer erzählen
@@ -779,7 +757,7 @@
 898|Der Glockenturm ist 66 Meter hoch, die Glocken oben kannst du selbst läuten. Die Mauer ist 21 Meter hoch, oben kannst du einmal ganz herumgehen.
 899|Auf den Glockenturm steigen
 900|Jedes Gebet erhellt ein Fenster in der Stadt
-901|Schreib ein Gebet: Auf dem See erscheint ein weiteres Licht, und in der Stadt geht ein Fenster an. Wenn andere für dich „Amen“ sagen, leuchtet dieses Fenster heller.
+901|Schreib ein Gebet: Auf dem See erscheint ein weiteres Licht, und in der Stadt geht ein Fenster an. Wenn andere für dich beten, leuchtet dieses Fenster heller.
 902|Die Kamera sinkt über der Insel herab, zieht über die Brücke in die Stadt, folgt dem Strom des Lebens durch den Garten, am ehernen Meer auf dem Platz vorbei, durch die Bronzetüren und blickt am Ende hinauf in die Kuppel.
 904|Ruben
 905|Juda
@@ -870,41 +848,23 @@
 990|Vor der Kathedrale liegt ein Garten. An den Seiten blühen Blumen, Schafe grasen. Geh auf die Menschen am Weg zu, sie sagen dir ein paar Worte.
 991|Jedes Gebet an der Wand bringt dem See ein Licht mehr und erhellt ein Fenster in der Stadt
 992|Garten vor der Kathedrale
-993|Fürbitte
-994|Bitte für jemand anderen oder lass andere für dich beten.
-995|Zum Beispiel: Bitte betet für die Operation meiner Mutter am Mittwoch
-996|Sag Gott, was dir auf dem Herzen liegt.
 997|Was möchtest du Gott sagen?
 998|Deine eigenen Worte genügen, auch wenn sie unfertig sind
-999|Erzähl, was Gott schon getan hat.
-1000|Wofür möchtest du Gott danken?
-1001|Zum Beispiel: Die Operation ist gut verlaufen. Gott sei Dank, und danke allen, die gebetet haben
-1002|Amen sagen
-1003|Du hast Amen gesagt
-1004|Mitdanken
-1005|Du dankst mit
-1006|Dieses Gebet darbringen
 1007|Nur für dich sichtbar
-1008|{0} Person hat Amen gesagt|{0} Personen haben Amen gesagt
-1009|{0} Person dankt mit|{0} Personen danken mit
-1010|Dargebracht. Dieses Gebet bleibt nur bei dir
-1011|Dieser Browser lässt Webseiten nichts speichern. Wenn du diese Seite schließt, ist das Gebet weg
-1012|Es hängt an der Wand, und in der Kathedrale der Insel brennt eine Kerze mehr
-1013|Kerze anzünden und Gebet aufhängen
-1014|In der Kathedrale brennt eine Kerze für dich. Dieses Gebet bleibt nur bei dir
-1015|In der Kathedrale brennt eine Kerze mehr, und in der Stadt leuchtet ein Fenster für dich
 1016|Auf dem See leuchtet ein Licht mehr, und in der Stadt ein Fenster für dich
 1017|Filtern
-1018|Gebet heißt, Gott zu sagen, was dir auf dem Herzen liegt. Fürbitte heißt, für andere zu bitten und andere für dich beten zu lassen. Dank heißt, zu erzählen, was Gott schon getan hat.
-1019|Du kannst unten trotzdem ein Gebet schreiben, das nur bei dir bleibt.
-1020|Was möchtest du schreiben
-1021|Wer darf es sehen?
-1022|Nur ich
-1023|An die Wand hängen, damit andere Amen sagen
-1024|Dieses Gebet bleibt nur im Browser dieses Geräts. Es wird nirgendwohin gesendet, und niemand sonst kann es sehen. Wenn du die Browserdaten löschst, ist es weg.
 1025|Alle
-1026|Gebet, Fürbitte und Dank sind jetzt getrennt
-1027|Beim Schreiben wählst du zuerst aus. Die Fürbitte bittet andere, für dich zu beten. Das Gebet richtet sich an Gott und kann nur bei dir bleiben: Es liegt auf deinem Gerät und wird nicht gesendet. Der Dank erzählt, was Gott schon getan hat.
 1028|Neue Terrassen am Berg der Zehn Gebote
 1029|Die vier Kehren der Treppe sind jetzt halbrunde Steinterrassen mit Bänken an der Brüstung, ein guter Platz, um anzuhalten und aufs Meer zu schauen.
 1030|Zum Berg gehen
+1031|Schreib dein Gebet und häng es an die Wand. Wer es sieht, betet für dich.
+1032|{0} Person betet für dich|{0} Personen beten für dich
+1033|{0} betet|{0} beten
+1034|Wartet auf Gebet
+1035|Für andere beten
+1036|Du hast für diesen Menschen gebetet. In der Kathedrale der Insel brennt eine Kerze mehr
+1037|Sag denen etwas, die für dich beten
+1038|Für jedes Gebet an der Wand hat schon jemand gebetet.
+1039|Zur Website, auf der du ein Gebet schreiben kannst
+1040|Jeder kann beten, und andere beten für dich
+1041|Schreib dein Gebet und häng es an die Wand. Wer es sieht, drückt auf „Für diesen Menschen beten“ und kann ein kurzes Gebet dazuschreiben. Jedes Mal brennt in der Kathedrale der Insel eine Kerze mehr.

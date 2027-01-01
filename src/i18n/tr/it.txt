@@ -227,16 +227,12 @@
 271|un numero di documento
 272|Sembra che il testo contenga {0}. Toglilo e invia di nuovo.
 273|Premi ancora per eliminare
-274|Rispondi
-275|Lascia una parola di incoraggiamento
-276|Rispondi a questa preghiera
+275|Scrivi una breve preghiera per questa persona
 277|Elimina
 278|Un fratello o una sorella
-279|Altro
 280|Esaudita
-281|{0} persona prega per questo|{0} persone pregano per questo
-282|Stai pregando
-283|Prego anch’io
+282|Hai pregato per questa persona
+283|Prega per questa persona
 284|Segna come in attesa
 285|Segna come esaudita
 286|{0} lampada sul lago|{0} lampade sul lago
@@ -294,7 +290,6 @@
 343|Per ora puoi solo guardare. Per scrivere, chiedi a chi gestisce la pagina di farti partecipare.
 344|Per scrivere bisogna accedere a Claude ed essere online.
 345|Invia
-346|Elimina risposta
 347|{0} lampada in riva al lago|{0} lampade in riva al lago
 348|Connessione in corso…
 350|Il fuoco è già acceso e nessuno ha ancora parlato. La prima testimonianza apparirà qui.
@@ -302,7 +297,6 @@
 352|Togli l’audio
 353|Attiva l’audio
 354|Una cupola di 155 metri, vetrate e una candela da accendere
-355|Accendi una lampada, prega, rispondi agli altri
 356|Tutti i 66 libri della Bibbia, con ricerca
 357|Ascolta le storie degli altri
 358|Tre brevi riflessioni
@@ -396,7 +390,7 @@
 479|Guarda questa lampada di preghiera
 480|Apri «{0}»
 481|Leggi la Bibbia
-482|Accendi una candela e scrivi una preghiera
+482|Prega per qualcuno e accendi una candela
 483|Siediti accanto al fuoco
 484|Sosta in silenzio nel giardino
 485|Riposa sotto l’albero
@@ -451,8 +445,6 @@
 550|Questo dispositivo non può mostrare l’isola in 3D. Da qui puoi aprire tutti i contenuti.
 551|Apri l’elenco dei luoghi
 552|La campana suona: sono le {0}
-553|Le preghiere non sono ancora collegate. Attendi un momento o controlla di avere fatto l’accesso.
-554|Accedi a Claude per vedere le preghiere in riva al lago.
 555|La connessione si è interrotta. Ricarica la pagina.
 556|In riva al lago non c’è ancora nessuna lampada. Puoi accendere la prima.
 557|Automatico ({0})
@@ -502,7 +494,6 @@
 609|In evidenza
 610|Come muoversi
 611|Luoghi
-613|Scrivi una preghiera
 614|Le mie preghiere
 615|La Bibbia completa
 616|Brevi riflessioni
@@ -534,9 +525,7 @@
 643|Immagine successiva
 644|Tutte le notizie
 645|Vai al muro di preghiera
-646|Filtra le preghiere
 647|Recenti
-648|In attesa
 649|Apri la mappa del mondo
 650|Luogo
 651|Versetto
@@ -589,18 +578,9 @@
 703|Vetrata successiva
 704|Dodici vetrate, scorrono di lato
 705|Il muro di preghiera di notte, la luce delle candele sul lago
-706|Questo muro è in riva al lago dell’isola. Quello che scrivi qui viene appeso anche lì, e il lago ha una lampada in più
-707|Per che cosa vorresti che pregassimo?
 709|Nome (facoltativo)
-710|Tema
-711|Salute
-712|Famiglia
-713|Lavoro e studio
-714|Fede
-715|Gratitudine
 716|Appendi al muro
 717|È come un muro dei desideri: nessuno lo modera. Quello che scrivi viene appeso subito e può leggerlo chiunque apra questa pagina. Solo tu puoi eliminarlo. Non scrivere nomi completi né malattie di altre persone. Anche senza nome, l’ora può far capire chi è.
-718|Tutte le preghiere
 719|La stessa Bibbia della biblioteca sull’isola
 720|Leggi il capitolo
 721|Un altro versetto
@@ -684,7 +664,6 @@
 802|Fai clic destro sull’immagine per salvarla.
 803|Continua a fotografare
 804|Chiudi
-805|Accendi questa lampada
 806|Testo biblico: Riveduta 1927, pubblico dominio, tutti i 66 libri.
 807|Qui non ci sono culti a orario fisso. Siediti quando vuoi e segui questi passi per dieci minuti di adorazione in silenzio.
 808|Fare silenzio
@@ -693,7 +672,6 @@
 811|Rileggilo ancora una volta. Quale parola resta con te? Quale parte della tua giornata tocca?
 812|Rispondi con parole tue, non devono essere belle. Prega anche per una delle lampade sul lago.
 813|Suona la campana
-814|Vai alle lampade di preghiera
 815|Titolo della testimonianza
 816|La tua storia
 817|Racconta accanto al fuoco
@@ -779,7 +757,7 @@
 898|La torre è alta 66 metri e puoi suonare tu le campane in cima. Le mura sono alte 21 metri e ci si cammina sopra per tutto il giro.
 899|Salire sulla torre
 900|Ogni preghiera accende una finestra in città
-901|Scrivi una preghiera: sul lago appare un’altra lampada e in città si accende una finestra. Quando altri dicono «Amen» per te, quella finestra brilla di più.
+901|Scrivi una preghiera: sul lago appare un’altra lampada e in città si accende una finestra. Quando altri pregano per te, quella finestra brilla di più.
 902|La telecamera scende sull’isola, attraversa il ponte ed entra in città, segue il fiume della vita nel giardino, passa accanto al mare di bronzo della piazza, entra dalle porte di bronzo e alla fine guarda in alto verso la cupola.
 904|Ruben
 905|Giuda
@@ -870,41 +848,23 @@
 990|Davanti alla cattedrale c’è un giardino. Ai lati ci sono fiori e pecore al pascolo. Avvicinati alle persone lungo la strada: ti diranno qualche parola.
 991|Ogni preghiera sul muro aggiunge una lampada al lago e accende una finestra in città
 992|Il giardino della cattedrale
-993|Intercessione
-994|Chiedi per un’altra persona, o chiedi che preghino per te.
-995|Per esempio: pregate per l’intervento di mia madre mercoledì
-996|Di’ a Dio quello che hai nel cuore.
 997|Che cosa vuoi dire a Dio?
 998|Bastano le tue parole, anche se non sono perfette
-999|Racconta quello che Dio ha già fatto.
-1000|Per che cosa vuoi ringraziare Dio?
-1001|Per esempio: l’intervento è andato bene. Grazie a Dio e a chi ha pregato
-1002|Di’ amen
-1003|Hai detto amen
-1004|Ringrazia anche tu
-1005|Hai ringraziato anche tu
-1006|Offri questa preghiera
 1007|La vedi solo tu
-1008|{0} persona ha detto amen|{0} persone hanno detto amen
-1009|{0} persona ha ringraziato|{0} persone hanno ringraziato
-1010|Offerta. Questa preghiera resta solo con te
-1011|Questo browser non permette alle pagine di salvare nulla: chiudendo questa pagina la preghiera andrà persa
-1012|È appesa al muro, e nella cattedrale dell’isola c’è una candela in più
-1013|Accendi una candela e appendi la preghiera
-1014|Nella cattedrale arde una candela per te. Questa preghiera resta solo con te
-1015|C’è una candela in più nella cattedrale e in città una finestra è accesa per te
 1016|C’è una lampada in più sul lago e in città una finestra è accesa per te
 1017|Filtra
-1018|La preghiera è dire a Dio quello che hai nel cuore. L’intercessione è chiedere per gli altri, e che altri chiedano per te. La gratitudine è raccontare quello che Dio ha già fatto.
-1019|Puoi comunque scrivere qui sotto una preghiera che resta solo a te.
-1020|Che cosa vuoi scrivere
-1021|Chi può vederla?
-1022|Solo io
-1023|Appenderla al muro, perché altri dicano amen
-1024|Questa preghiera resta solo nel browser di questo dispositivo. Non viene inviata da nessuna parte e nessun altro può vederla. Se cancelli i dati del browser, sparisce.
 1025|Tutto
-1026|Preghiera, intercessione e gratitudine ora sono distinte
-1027|Quando scrivi, scegli prima quale. L’intercessione chiede agli altri di pregare per te. La preghiera è rivolta a Dio e può restare solo a te: rimane sul tuo dispositivo e non viene inviata. La gratitudine racconta quello che Dio ha già fatto.
 1028|Nuove terrazze sul Monte dei Dieci Comandamenti
 1029|Le quattro curve della scalinata sono ora terrazze di pietra a mezzaluna, con panchine lungo il muretto, per fermarsi a guardare il mare.
 1030|Andare al monte
+1031|Scrivi la tua preghiera e appendila al muro. Chi la vede pregherà per te.
+1032|{0} persona prega per te|{0} persone pregano per te
+1033|{0} prega|{0} pregano
+1034|In attesa di preghiera
+1035|Prega per gli altri
+1036|Hai pregato per questa persona. Nella cattedrale dell’isola c’è una candela in più
+1037|Di’ qualcosa a chi prega per te
+1038|Qualcuno ha già pregato per ogni preghiera sul muro.
+1039|Vai al sito dove puoi scrivere una preghiera
+1040|Tutti possono pregare, e altri pregano per te
+1041|Scrivi la tua preghiera e appendila al muro. Chi la vede preme «Prega per questa persona» e può lasciare una breve preghiera. Ogni volta nella cattedrale dell’isola si accende una candela in più.

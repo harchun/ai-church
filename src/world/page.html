@@ -211,13 +211,11 @@ textarea{resize:vertical;line-height:1.6}
 .card>*+*{margin-top:8px}
 .card.lit{background:var(--coral);border-radius:14px;padding:18px 16px;border-top:0}
 .card .txt,.rep p{white-space:pre-wrap;overflow-wrap:anywhere}
-/* 代禱、禱告、感謝三種；只留給自己的用虛線框 */
-fieldset{border:0;margin:0;padding:0}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-#pk{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden}#pk label{display:block;cursor:pointer;position:relative}#pk input{position:absolute;opacity:0;inset:0}
-#pk span{display:grid;place-items:center;min-height:46px;padding:4px 8px;font-weight:700;text-align:center;border-right:1px solid var(--line)}#pk label:last-child span{border:0}#pk :checked+span{background:var(--sun);color:#1b2350}#pk :focus-visible+span{outline:3px solid var(--blue);outline-offset:-3px}
-.see{display:grid;gap:2px}.see legend{font-weight:700;padding:0}.see label{display:flex;align-items:center;gap:10px;min-height:40px;font-weight:400;cursor:pointer}.see input{width:18px;height:18px;flex:none}
-.pfl{display:flex;flex-wrap:wrap;gap:6px}.pfl button{padding:6px 11px;border:1px solid var(--line);font-size:15px}.pfl [aria-pressed=true]{background:var(--sun);color:#1b2350;border-color:transparent}.pfl small{margin-inline-start:5px;font-size:13px;opacity:.8}
-.meta .kd{border-radius:6px;padding:0 8px;font-weight:700;color:#fff;background:#9a5a22}.card.pray .kd{background:#3f5394}.card.thank .kd{background:#5f7030}.card.pv{border:1px dashed var(--soft);border-radius:14px;padding:16px;margin:10px 0}.card.pv+.card{border-top:0}.meta .pvt{font-weight:700;color:var(--blue)}
+/* 禱告牆的四種看法；為他代禱是紙條上最重要的一顆鈕；早先只留給自己的用虛線框 */
+.pfl{display:flex;flex-wrap:wrap;gap:6px}.pfl button{padding:6px 11px;border:1px solid var(--line);font-size:15px}.pfl [aria-pressed=true]{background:var(--sun);color:#1b2350;border-color:transparent}.pfl small{margin-inline-start:5px;font-size:13px;opacity:.8}.pfl small:empty{display:none}
+#pnew[hidden]+form{margin-top:0}
+.card .am{background:var(--blue);color:#fff;border-color:transparent;font-size:16px;font-weight:700;padding:9px 18px}.card .nb{font-weight:700;color:var(--blue)}
+.card.pv{border:1px dashed var(--soft);border-radius:14px;padding:16px;margin:10px 0}.card.pv+.card{border-top:0}.meta .pvt{font-weight:700;color:var(--blue)}
 .meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;color:var(--soft)}
 .meta b{color:var(--ink)}
 .meta .ok{background:var(--sun);color:#1b2350;border-radius:6px;padding:0 8px;font-weight:700}
@@ -241,20 +239,16 @@ article+article{border-top:1px solid var(--line);padding-top:18px}
   <header><h2 id="ptitle"></h2><button id="close">關閉</button></header>
   <div id="body">
     <section id="p-pray" hidden>
+      <button class="main" id="pnew" hidden>寫禱告</button>
       <form id="pform">
-        <fieldset id="pk"><legend class="vh">要寫哪一種</legend><label><input type="radio" name="pk" value="ask" checked><span>代禱</span></label><label><input type="radio" name="pk" value="pray"><span>禱告</span></label><label><input type="radio" name="pk" value="thank"><span>感謝</span></label></fieldset>
-        <p class="note kh" id="pkh"></p>
-        <label><span id="pq"></span><textarea id="ptext" rows="4" maxlength="600" required></textarea></label>
-        <fieldset class="see" id="pv" hidden><legend>要給誰看？</legend><label><input type="radio" name="pv" value="me" checked><span>只留給自己</span></label><label><input type="radio" name="pv" value="all"><span>掛到牆上，請大家同心說阿們</span></label></fieldset>
-        <div class="two" id="pwho"><label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
-        <label id="pcl">類別<select id="pcat"><option value="身心健康">身心健康</option><option value="家庭關係">家庭關係</option><option value="工作學業">工作學業</option><option value="信仰成長">信仰成長</option><option value="其他">其他</option></select></label></div>
-        <button class="main" id="psend">點亮這盞燈</button>
-        <p class="note" id="pnote">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
-        <p class="note" id="pnm" hidden>這個禱告只存在這台裝置的瀏覽器裡，不會送出去，別人都看不到。清掉瀏覽器資料就沒有了。</p>
-        <input type="hidden" id="pkind" value="ask">
+        <p class="note">寫下你的禱告，掛到牆上。看見的人會為你代禱。</p>
+        <label>想對神說什麼？<textarea id="ptext" rows="5" maxlength="600" required placeholder="用自己的話就好，說不完整也沒關係"></textarea></label>
+        <label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
+        <button class="main" id="psend">掛到牆上</button>
+        <p class="note">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
       </form>
-      <div class="pfl" id="pfl" role="group" aria-label="篩選"><button type="button" data-f="">全部</button><button type="button" data-f="ask">代禱</button><button type="button" data-f="pray">禱告</button><button type="button" data-f="thank">感謝</button><button type="button" data-f="mine">我寫的</button></div>
-      <div class="row"><select id="pst" aria-label="篩選代禱" style="width:auto" hidden><option value="">全部代禱</option><option value="open">等候中</option><option value="done">已蒙應允</option></select><span class="note" id="pcount"></span></div>
+      <div class="pfl" id="pfl" role="group" aria-label="篩選"><button type="button" data-f="">全部</button><button type="button" data-f="wait">等人代禱</button><button type="button" data-f="done">已蒙應允</button><button type="button" data-f="mine">我寫的</button></div>
+      <p class="note" id="pcount"></p>
       <div id="plist"></div>
       <p class="note" data-sos></p>
     </section>
@@ -272,7 +266,7 @@ article+article{border-top:1px solid var(--line);padding-top:18px}
       <article><h3>讀經</h3><p class="verse" id="ctext"></p><p class="ref" id="cref"></p></article>
       <article><h3>默想</h3><p>再讀一遍。哪一個詞停在你心裡？它碰到你今天的哪一件事？</p></article>
       <article><h3>禱告</h3><p>用自己的話回應就好，不必漂亮。也為湖邊的一盞燈禱告。</p></article>
-      <div class="row"><button class="main" id="bell">敲鐘</button><button class="plain" data-open="pray">去看代禱燈</button></div>
+      <div class="row"><button class="main" id="bell">敲鐘</button><button class="plain" data-open="pray">到禱告牆</button></div>
     </section>
     <section id="p-fire" hidden>
       <form id="sform">

@@ -227,16 +227,12 @@
 271|un número de identidad
 272|Parece que el texto contiene {0}. Quítalo y vuelve a enviarlo.
 273|Pulsa otra vez para eliminar
-274|Responder
-275|Deja unas palabras de ánimo
-276|Responder a esta oración
+275|Escribe una breve oración por esta persona
 277|Eliminar
 278|Un hermano o una hermana
-279|Otros
 280|Respondida
-281|{0} persona ora por esto|{0} personas oran por esto
-282|Estás orando
-283|Oro por ti
+282|Has orado por esta persona
+283|Orar por esta persona
 284|Marcar como en espera
 285|Marcar como respondida
 286|{0} lámpara en el lago|{0} lámparas en el lago
@@ -294,7 +290,6 @@
 343|Por ahora solo puedes mirar. Pide a quien administra la página que te permita participar.
 344|Para escribir hay que iniciar sesión en Claude y estar en línea.
 345|Enviar
-346|Eliminar respuesta
 347|{0} lámpara junto al lago|{0} lámparas junto al lago
 348|Conectando…
 350|El fuego ya arde y nadie ha hablado todavía. El primer testimonio aparecerá aquí.
@@ -302,7 +297,6 @@
 352|Quitar el sonido
 353|Poner el sonido
 354|Una cúpula de 155 metros, vidrieras y una vela por encender
-355|Encender una lámpara, orar, responder a otros
 356|Los 66 libros de la Biblia, para leer y buscar
 357|Escuchar las historias de otros
 358|Tres breves reflexiones
@@ -396,7 +390,7 @@
 479|Mirar esta lámpara de oración
 480|Abrir «{0}»
 481|Leer la Biblia
-482|Encender una vela y escribir una oración
+482|Orar por alguien y encender una vela
 483|Sentarse junto al fuego
 484|Pasar un rato en silencio en el jardín
 485|Descansar bajo el árbol
@@ -451,8 +445,6 @@
 550|Este dispositivo no puede mostrar la isla en 3D. Desde aquí puedes abrir todo el contenido.
 551|Abrir la lista de lugares
 552|La campana da las {0}:00
-553|Aún no hay conexión con las oraciones. Espera un momento o comprueba que has iniciado sesión.
-554|Inicia sesión en Claude para ver las oraciones junto al lago.
 555|Se ha perdido la conexión. Vuelve a cargar la página.
 556|Todavía no hay lámparas junto al lago. Puedes encender la primera.
 557|Automático ({0})
@@ -502,7 +494,6 @@
 609|Lo más destacado
 610|Cómo caminar
 611|Lugares
-613|Escribir una oración
 614|Mis oraciones
 615|La Biblia completa
 616|Breves reflexiones
@@ -534,9 +525,7 @@
 643|Imagen siguiente
 644|Todas las noticias
 645|Ir al Muro de Oración
-646|Filtrar oraciones
 647|Recientes
-648|En espera
 649|Abrir el mapa del mundo
 650|Lugar
 651|Versículo
@@ -589,18 +578,9 @@
 703|Vidriera siguiente
 704|Doce vidrieras, se desplazan hacia los lados
 705|El Muro de Oración de noche, con la luz de las velas en el lago
-706|Este muro está junto al lago de la isla. Lo que escribes aquí también se cuelga allí, y el lago tiene una lámpara más
-707|¿Por qué te gustaría que oráramos?
 709|Nombre (opcional)
-710|Tema
-711|Salud
-712|Familia
-713|Trabajo y estudios
-714|Fe
-715|Gratitud
 716|Colgar en el muro
 717|Esto es como un muro de los deseos: nadie lo modera. Lo que escribes se cuelga al momento y puede leerlo cualquiera que abra esta página. Solo tú puedes eliminarlo. No escribas el nombre completo ni los datos médicos de otras personas. Aun sin nombre, la hora puede delatar a alguien.
-718|Todas las oraciones
 719|La misma Biblia que hay en la biblioteca de la isla
 720|Leer el capítulo
 721|Otro versículo
@@ -684,7 +664,6 @@
 802|Haz clic derecho en la imagen para guardarla.
 803|Seguir haciendo fotos
 804|Cerrar
-805|Encender esta lámpara
 806|Texto bíblico: Reina-Valera 1909, dominio público, los 66 libros completos.
 807|Aquí no hay cultos con hora fija. Siéntate cuando quieras y sigue estos pasos para diez minutos de adoración en silencio.
 808|Silencio
@@ -693,7 +672,6 @@
 811|Léelo otra vez. ¿Qué palabra se queda contigo? ¿Qué parte de tu día toca?
 812|Responde con tus propias palabras; no tienen que ser bonitas. Ora también por una de las lámparas del lago.
 813|Tocar la campana
-814|Ver las lámparas de oración
 815|Título del testimonio
 816|Tu historia
 817|Compartir junto al fuego
@@ -779,7 +757,7 @@
 898|La torre mide 66 metros y puedes tocar tú las campanas de arriba. Las murallas miden 21 metros y se puede dar la vuelta entera por encima.
 899|Subir a la torre
 900|Cada oración enciende una ventana en la ciudad
-901|Escribe una oración y aparecerá otra lámpara en el lago y se encenderá una ventana en la ciudad. Cuando otros digan «Amén» por ti, esa ventana brillará más.
+901|Escribe una oración y aparecerá otra lámpara en el lago y se encenderá una ventana en la ciudad. Cuando otros oren por ti, esa ventana brillará más.
 902|La cámara desciende sobre la isla, cruza el puente y entra en la ciudad, sigue el río de la vida por el jardín, pasa junto al mar de bronce de la plaza, entra por las puertas de bronce y al final mira hacia la cúpula.
 904|Rubén
 905|Judá
@@ -870,41 +848,23 @@
 990|Delante de la catedral hay un jardín. Hay flores a los lados y ovejas pastando. Acércate a las personas del camino y te dirán unas palabras.
 991|Cada oración en el muro suma una lámpara al lago y enciende una ventana en la ciudad
 992|El jardín de la catedral
-993|Intercesión
-994|Pide por otra persona, o pide que oren por ti.
-995|Por ejemplo: oren por la operación de mi madre el miércoles
-996|Dile a Dios lo que llevas en el corazón.
 997|¿Qué quieres decirle a Dios?
 998|Basta con tus propias palabras, aunque no te salgan perfectas
-999|Cuenta lo que Dios ya ha hecho.
-1000|¿Por qué quieres dar gracias a Dios?
-1001|Por ejemplo: la operación salió bien. Gracias a Dios y a quienes oraron
-1002|Decir amén
-1003|Has dicho amén
-1004|Dar gracias también
-1005|Has dado gracias también
-1006|Ofrecer esta oración
 1007|Solo la ves tú
-1008|{0} persona dijo amén|{0} personas dijeron amén
-1009|{0} persona da gracias también|{0} personas dan gracias también
-1010|Ofrecida. Esta oración se queda solo contigo
-1011|Este navegador no permite que las páginas guarden nada: al cerrar esta página, la oración se perderá
-1012|Ya está en el muro, y hay una vela más en la catedral de la isla
-1013|Encender una vela y colgar la oración
-1014|En la catedral arde una vela por ti. Esta oración se queda solo contigo
-1015|Hay una vela más en la catedral y una ventana encendida por ti en la ciudad
 1016|Hay una lámpara más en el lago y una ventana encendida por ti en la ciudad
 1017|Filtrar
-1018|La oración es decirle a Dios lo que llevas en el corazón. La intercesión es pedir por otros y que otros pidan por ti. La gratitud es contar lo que Dios ya ha hecho.
-1019|Aun así, abajo puedes escribir una oración solo para ti.
-1020|Qué quieres escribir
-1021|¿Quién puede verla?
-1022|Solo yo
-1023|Colgarla en el muro para que otros digan amén
-1024|Esta oración se guarda solo en el navegador de este dispositivo. No se envía a ningún sitio y nadie más puede verla. Si borras los datos del navegador, desaparece.
 1025|Todo
-1026|Oración, intercesión y gratitud, ahora por separado
-1027|Al escribir, elige primero cuál es. La intercesión pide que otros oren por ti. La oración se dirige a Dios y puedes guardarla solo para ti: queda en tu dispositivo y no se envía. La gratitud cuenta lo que Dios ya ha hecho.
 1028|Nuevas terrazas en el Monte de los Diez Mandamientos
 1029|Las cuatro curvas de la escalera son ahora terrazas de piedra en media luna, con bancos junto al muro, para detenerse a mirar el mar.
 1030|Ir al monte
+1031|Escribe tu oración y cuélgala en el muro. Quienes la vean orarán por ti.
+1032|{0} persona ora por ti|{0} personas oran por ti
+1033|{0} ora|{0} oran
+1034|En espera de oración
+1035|Orar por otros
+1036|Has orado por esta persona. Hay una vela más en la catedral de la isla
+1037|Di algo a quienes oran por ti
+1038|Alguien ha orado ya por cada oración del muro.
+1039|Ir al sitio donde puedes escribir una oración
+1040|Todos pueden orar, y otros oran por ti
+1041|Escribe tu oración y cuélgala en el muro. Quien la vea pulsa «Orar por esta persona» y puede dejar una breve oración. Cada vez se enciende una vela más en la catedral de la isla.

@@ -44,61 +44,59 @@ const load0=()=>{if(calm)return;$('key').src='s/'+(TALL?'m':'st')+'/000.webp';ne
 if(calm){walk.classList.add('still');const B=$('stills');B.hidden=false;B.append(...caps.slice(1).map(q=>{const f=el('figure'),i=el('img'),c=el('figcaption'),n=Math.round((q.a+Math.min(q.b,240))/2);i.loading='lazy';i.alt=q.n;i.src='s/st/'+String(n).padStart(3,'0')+'.webp';c.append(el('b','',q.n),Q('p',q.e).textContent);f.append(i,c);return f}))}
 addEventListener('scroll',scroll,{passive:true});addEventListener('resize',size);
 
-/* ===== 禱告牆：和島上同一份。代禱、禱告、感謝三種分開 ===== */
+/* ===== 禱告牆：和島上同一份 ===== */
 /*PRAYER*/
-let db=null,uid=null,prayers=[],replies=[],amens=[],mine=new Map(),lit=null,state='正在走到湖邊……',home='正在走到湖邊……';
+let db=null,uid=null,prayers=[],replies=[],amens=[],mine=new Map(),lit=null,tab='',state='正在走到湖邊……',home='正在走到湖邊……';
 const cards=new Map(),when=I18N.day;
-/* 不是每個打開連結的人都能寫：一開始就說清楚，被退回時也不丟掉他寫的字 */
-let ro=false;const read=t=>{ro=true;$('wst').classList.add('ro');$('rop').hidden=false;$('rop').firstElementChild.textContent=t;form();draw()};
+/* 不是每個打開連結的人都能寫：一開始就說清楚，告訴他哪裡可以寫；被退回時也不丟掉他寫的字 */
+let ro=false;const read=t=>{ro=true;$('wst').classList.add('ro');$('pf').hidden=true;$('rop').hidden=false;$('rop').firstElementChild.textContent=t;draw()};
 const say=e=>{const c=e?.code||'';if(/denied|invalid_argument|granted|forbidden|unauth/.test(c)){$('pmsg').hidden=false;$('pmsg').textContent='沒有掛上去。這個連結目前還沒有開放你寫；你寫的字還在，可以先複製起來。';toast('這個連結目前還沒有開放你寫。')}else toast(c=='quota_exceeded'?'牆上的空間滿了，暫時掛不上去。':'沒有送出，請稍後再試一次。')};
 const guard=async(b,f)=>{if(!db){toast('要登入 Claude 才能寫在牆上。');return false}b.disabled=true;try{await f();$('pmsg').hidden=true;return true}catch(e){say(e);return false}finally{b.disabled=false}};
 /* 沒有人管理，所以送出前先擋下個資與連結 */
 const safe=t=>{const n=t.normalize('NFKC'),bad=/https?:|www\.|line\.me/i.test(n)?'連結':/[\w.+-]+@[\w-]+\.\w/.test(n)?'電子郵件':I18N.phone(n)?'電話號碼':/(^|[^A-Za-z0-9])[A-Za-z][1289]\d{8}(?!\d)/.test(n)?'身分證字號':'';if(bad)toast(tf('內容裡好像有{0}，請拿掉後再送出。',bad));return !bad};
 const note=async(id,v)=>{const o={...(mine.get(id)||{}),...v};if(uid)await db.collection('data/users/'+uid).doc(id).set(o);mine.set(id,o)};
 const twice=(b,label,f)=>{let t;b.type='button';b.textContent=label;b.onclick=()=>{if(b.dataset.s){clearTimeout(t);delete b.dataset.s;b.textContent=label;f()}else{b.dataset.s=1;b.textContent='再按一次確定刪除';t=setTimeout(()=>{delete b.dataset.s;b.textContent=label},4000)}}};
-/* 表單跟著選的那一種換：問句、提示、要不要選類別、要給誰看。不能掛上牆的人，還是可以寫只留給自己的禱告 */
-let tab='',lamp=p=>kindOf(p)!='pray';const kind=()=>ro?'pray':$('pkind').value,only=()=>kind()=='pray'&&(ro||Q('[name=pv]:checked').value=='me');
-const form=()=>{const k=kind(),me=only();Q('[name=pk][value='+k+']').checked=true;$('pk').hidden=ro;const [h,q,w]=KT[k];$('pkh').textContent=h;$('pq').textContent=q;$('ptext').placeholder=w;$('ptext').maxLength=me?3000:600;$('pv').hidden=ro||k!='pray';$('pwho').hidden=me;$('pcl').hidden=k!='ask';$('pnt').hidden=me;$('pnm').hidden=!me;$('psend').textContent=me?'獻上這個禱告':'掛到牆上'};
-const pick=k=>{$('pkind').value=k;form()};for(const r of QA('[name=pk]'))r.onchange=()=>pick(r.value);for(const r of QA('[name=pv]'))r.onchange=form;
-const show1=f=>{tab=f;draw()};for(const b of QA('#pfl button')){const n=el('span','',b.textContent);b.replaceChildren(n,el('small',''));b.onclick=()=>show1(b.dataset.f)}$('pst').onchange=()=>draw();
+/* 換看法。從「為別人代禱」進來，如果每一個都有人代禱了，就看全部 */
+const show1=f=>{kept1.clear();tab=f;draw()},wait1=()=>show1(tagN('wait',tally())?'wait':'');
+for(const b of QA('#pfl button')){const n=el('span','',b.textContent);b.replaceChildren(n,el('small',''));b.onclick=()=>show1(b.dataset.f)}
 const card=p=>{
-  if(p.me){const c=el('article','slip pv pray'),m=el('p','me'),r=el('div','rw'),del=el('button');m.append(el('span','kd',KN.pray),el('span','pvt','只有你看得到'),el('span','',when(p.at)));twice(del,'刪除',()=>{DIARY.del(p.id);draw()});r.append(del);c.append(el('p','tx',p.text),m,r);return {c,me:1}}
-  const c=el('article','slip'),t=el('p','tx'),m=el('p','me'),r=el('div','rw'),am=el('button'),done=el('button'),del=el('button'),rp=el('div','rp'),f=el('div','sd'),i=el('input'),s=el('button','','回應');
+  if(p.me){const c=el('article','slip pv'),m=el('p','me'),r=el('div','rw'),del=el('button');m.append(el('span','pvt','只有你看得到'),el('span','',when(p.at)));twice(del,'刪除',()=>{DIARY.del(p.id);draw()});r.append(del);c.append(el('p','tx',p.text),m,r);return {c,me:1}}
+  const c=el('article','slip'),t=el('p','tx'),m=el('p','me'),r=el('div','rw'),nb=el('p','nb'),am=el('button','am'),aw=el('span'),done=el('button'),del=el('button'),rp=el('div','rp'),sd=el('div','sd'),i=el('textarea'),s=el('button','','送出');
   let h=0;for(const x of p.id)h=(h*31+x.charCodeAt(0))%997;c.style.setProperty('--a',((h%7)-3)*.32+'deg');
-  i.maxLength=300;i.placeholder='留一句鼓勵';i.setAttribute('aria-label','回應這則代禱');i.autocomplete='off';r.append(am,done,del);f.append(i,s);c.append(t,m,r);/* 禱告是對神說的，別人只同心說阿們，不回話 */if(kindOf(p)!='pray')c.append(rp,f);
-  am.onclick=()=>guard(am,async()=>{const a=mine.get(p.id)?.amen;if(a){await db.doc('amens/'+a).delete();await note(p.id,{amen:null})}else{const d=db.collection('amens').doc();await d.set({pid:p.id});await note(p.id,{amen:d.id})}draw()});
+  i.maxLength=300;i.rows=2;am.append(ic('pray'),aw);r.append(am,done,del);sd.append(i,s);c.append(t,m,nb,r,rp,sd);
+  am.onclick=()=>guard(am,async()=>{const a=mine.get(p.id)?.amen;if(a){await db.doc('amens/'+a).delete();await note(p.id,{amen:null})}else{kept1.add(p.id);const d=db.collection('amens').doc();await d.set({pid:p.id});await note(p.id,{amen:d.id});toast('你為他代禱了，島上的大教堂多了一支蠟燭')}draw()});
   done.onclick=()=>guard(done,()=>db.doc('prayers/'+p.id).update({done:!prayers.find(x=>x.id==p.id)?.done}));
   twice(del,'刪除',()=>guard(del,async()=>{for(const x of replies.filter(x=>x.pid==p.id))await db.doc('replies/'+x.id).delete();for(const x of amens.filter(x=>x.pid==p.id))await db.doc('amens/'+x.id).delete();await db.doc('prayers/'+p.id).delete()}));
   s.onclick=async()=>{const x=i.value.trim();if(x&&safe(x)&&await guard(s,async()=>{const d=db.collection('replies').doc();await d.set({pid:p.id,text:x,at:Date.now()});await note(d.id,{own:true})}))i.value=''};
-  i.onkeydown=e=>{if(e.key=='Enter'&&!e.isComposing){e.preventDefault();s.click()}};
-  return {c,t,m,am,done,del,rp}};
-const my1=p=>!!mine.get(p.id)?.own,late=(a,b)=>b.at-a.at;
-const draw=()=>{const L=$('ls'),st=$('pst').value,me=DIARY.all(),of=f=>f=='mine'?[...me,...prayers.filter(my1)].sort(late):f=='pray'?[...me,...prayers.filter(p=>kindOf(p)=='pray')].sort(late):f?prayers.filter(p=>kindOf(p)==f):prayers,vis=(tab=='ask'&&st?of(tab).filter(p=>!p.done==(st=='open')):of(tab)).slice();if(lit)vis.sort((a,b)=>(b.id==lit)-(a.id==lit));
-  for(const b of QA('#pfl button')){b.setAttribute('aria-pressed',b.dataset.f==tab);b.lastChild.textContent=of(b.dataset.f).length||''}$('pst').hidden=tab!='ask';
+  i.onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();s.click()}};
+  return {c,t,m,nb,am,aw,done,del,rp,sd,i}};
+const draw=()=>{const L=$('ls'),n=tally(),vis=seen1(tab,n).slice();if(lit)vis.sort((a,b)=>(b.id==lit)-(a.id==lit));
+  for(const b of QA('#pfl button')){b.setAttribute('aria-pressed',b.dataset.f==tab);b.lastChild.textContent=tagN(b.dataset.f,n)}
   const ids=new Set(vis.map(p=>p.id));for(const [id,k] of cards)if(!ids.has(id)){k.c.remove();cards.delete(id)}
-  vis.forEach((p,n)=>{let k=cards.get(p.id);if(!k)cards.set(p.id,k=card(p));if(L.children[n]!==k.c&&!k.c.contains(document.activeElement))L.insertBefore(k.c,L.children[n]||null);else if(!k.c.isConnected)L.append(k.c);
-    k.c.classList.toggle('lit',p.id==lit);if(k.me)return;const kd=kindOf(p);k.c.classList.add(kd);k.t.textContent=p.text||'';k.m.replaceChildren(el('span','kd',KN[kd]),el('b','',p.name||'一位弟兄姊妹'),...kd=='ask'&&p.cat?[el('span','',tr(p.cat))]:[],el('span','',when(p.at)));if(kd=='ask'&&p.done)k.m.append(el('span','ok','已蒙應允'));
-    const my=mine.get(p.id)||{},cnt=amens.filter(a=>a.pid==p.id).length;k.am.textContent=!ro?KB[kd][my.amen?1:0]+(cnt?' '+cnt:''):kd=='ask'?tf('{0} 個人為這件事代禱',cnt):kd=='pray'?tf('{0} 個人同心說阿們',cnt):tf('{0} 個人一起感謝',cnt);k.am.disabled=ro;k.am.hidden=ro&&!cnt;k.am.classList.toggle('y',!!my.amen);k.am.setAttribute('aria-pressed',!!my.amen);k.del.hidden=ro||!my.own;k.done.hidden=k.del.hidden||kd!='ask';k.done.textContent=p.done?'改回等候中':'標為已蒙應允';
-    k.rp.replaceChildren(...replies.filter(r=>r.pid==p.id).sort((a,b)=>a.at-b.at).map(r=>{const d=el('div','',r.text||'');d.append(el('time','',when(r.at)));if(mine.get(r.id)?.own){const b=el('button');b.style.marginLeft='8px';twice(b,'刪除',()=>guard(b,()=>db.doc('replies/'+r.id).delete()));d.append(b)}return d}))});
-  const nl=prayers.filter(lamp).length;$('pcount').textContent=nl&&tab!='pray'?tf('湖上有 {0} 盞燈',nl):'';$('fl').hidden=!prayers.length&&!me.length;$('cut').hidden=prayers.length>3;$('emp').hidden=!!vis.length;$('hi').hidden=$('cut').hidden&&$('emp').hidden;$('emp').textContent=prayers.length?'這裡還沒有。':state;drawH()};
-/* 首頁的五則，和狀態列右邊的燈 */
-let hf='';const drawH=()=>{const v=prayers.filter(p=>!hf||kindOf(p)==hf).slice(0,5),n=prayers.length,ls=prayers.filter(lamp),[,,mi,rt]=$('lamps').children;
+  vis.forEach((p,x)=>{let k=cards.get(p.id);if(!k)cards.set(p.id,k=card(p));if(L.children[x]!==k.c&&!k.c.contains(document.activeElement))L.insertBefore(k.c,L.children[x]||null);else if(!k.c.isConnected)L.append(k.c);
+    k.c.classList.toggle('lit',p.id==lit);if(k.me)return;k.t.textContent=p.text||'';
+    /* 別人寫的：為他代禱，按了之後可以再寫一句。自己寫的：看得到有幾個人為你代禱，可以回他們一句 */
+    const my=mine.get(p.id)||{},cnt=n.get(p.id)||0,R=replies.filter(r=>r.pid==p.id).sort((a,b)=>a.at-b.at),hint=my.own?'跟為你代禱的人說一句話':'寫一句為他代禱的話';
+    k.m.replaceChildren(el('b','',p.name||'一位弟兄姊妹'),el('span','',when(p.at)));if(cnt&&!my.own)k.m.append(el('span','n',tf('{0} 人代禱',cnt)));if(p.done)k.m.append(el('span','ok','已蒙應允'));
+    k.nb.hidden=!cnt||!my.own;if(!k.nb.hidden)k.nb.textContent=tf('{0} 個人為你代禱',cnt);
+    k.am.hidden=ro||!!my.own;k.aw.textContent=PRAY[my.amen?1:0];k.am.classList.toggle('y',!!my.amen);k.am.setAttribute('aria-pressed',!!my.amen);
+    k.del.hidden=k.done.hidden=ro||!my.own;k.done.textContent=p.done?'改回等候中':'標為已蒙應允';k.sd.hidden=ro||!(my.own?cnt||R.length:my.amen);k.i.placeholder=hint;k.i.setAttribute('aria-label',hint);
+    k.rp.replaceChildren(...R.map(r=>{const d=el('div','',r.text||'');d.append(el('time','',when(r.at)));if(mine.get(r.id)?.own){const b=el('button');b.style.marginLeft='8px';twice(b,'刪除',()=>guard(b,()=>db.doc('replies/'+r.id).delete()));d.append(b)}return d}))});
+  $('pcount').textContent=prayers.length?tf('湖上有 {0} 盞燈',prayers.length):'';$('fl').hidden=!prayers.length&&!DIARY.all().length;$('cut').hidden=prayers.length>3;$('emp').hidden=!!vis.length;$('hi').hidden=$('cut').hidden&&$('emp').hidden;$('emp').textContent=!prayers.length?state:tab=='wait'?'牆上的禱告都有人代禱了。':'這裡還沒有。';drawH(n)};
+/* 首頁的五個禱告，和狀態列右邊的燈 */
+let hf='';const drawH=(n=tally())=>{const v=seen1(hf,n).filter(p=>!p.me).slice(0,5),N=prayers.length,[,,mi,rt]=$('lamps').children,how=p=>{const c=n.get(p.id);if(p.done)return tr('已蒙應允');return c?tf('{0} 人代禱',c):tr('等人代禱')};
   for(const b of QA('#pt button'))b.setAttribute('aria-pressed',b.dataset.f==hf);
-  $('ph').replaceChildren(...v.length?v.map(p=>{const l=el('li'),a=el('a'),i=el('span','co lp');i.append(ic('pray'));a.href='#wall';a.onclick=()=>{lit=p.id;show1('')};a.append(i,el('span','x',p.text||''),el('span','c',KN[kindOf(p)]),el('span','c',p.name||'未留名'),el('time','',when(p.at)));l.append(a);return l}):[(()=>{const l=el('li','none'),b=el('a','bt',ro?'到禱告牆':'寫一則代禱');b.href=ro?'#wall':'#pf';if(!ro)b.dataset.pf='';l.append(el('p','',n?'這裡還沒有。':home),b);return l})()]);
-  mi.textContent='每一則代禱，水上就有一盞燈';rt.firstChild.textContent=ls.length?tf('{0} 盞燈',ls.length):db?'等第一盞燈':'登入後可以看';rt.lastChild.textContent=ls.length?tf('最近一盞 {0}',when(ls[0].at)):db?'寫一則代禱就點亮':'用 Claude 帳號登入'};
+  $('ph').replaceChildren(...v.length?v.map(p=>{const l=el('li'),a=el('a'),i=el('span','co lp');i.append(ic('pray'));a.href='#wall';a.onclick=()=>{lit=p.id;show1('')};a.append(i,el('span','x',p.text||''),el('span','c',how(p)),el('span','c',p.name||'未留名'),el('time','',when(p.at)));l.append(a);return l}):[(()=>{const l=el('li','none'),b=el('a','bt',ro?'到禱告牆':'寫禱告');b.href=ro?'#wall':'#pf';if(!ro)b.dataset.pf='';l.append(el('p','',!N?home:hf=='wait'?'牆上的禱告都有人代禱了。':'這裡還沒有。'),b);return l})()]);
+  mi.textContent='每一個禱告，水上就有一盞燈';rt.firstChild.textContent=N?tf('{0} 盞燈',N):db?'等第一盞燈':'登入後可以看';rt.lastChild.textContent=N?tf('最近一盞 {0}',when(prayers[0].at)):db?'寫下禱告就點亮':'用 Claude 帳號登入'};
 for(const b of QA('#pt button'))b.onclick=()=>{hf=b.dataset.f;drawH()};
-/* 島在同一頁的框裡開著：那邊寫了只留給自己的禱告，這邊也跟著出現 */addEventListener('storage',e=>{if(e.key=='church-diary'){DIARY.L=null;draw()}});
-const seeIt=()=>$('ls').firstElementChild?.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});
-$('pf').onsubmit=async e=>{e.preventDefault();const text=$('ptext').value.trim(),name=$('pname').value.trim(),k=kind();if(!text)return;
-  if(only()){const q=DIARY.add(text);$('ptext').value='';lit=q.id;show1('pray');toast(DIARY.ok?'獻上了。這個禱告只留在你這裡':'這個瀏覽器不讓網頁存東西，關掉這一頁，禱告就不會留著');seeIt();return}
-  if(!safe(text+' '+name))return;let id;
-  if(await guard($('psend'),async()=>{const d=db.collection('prayers').doc();id=d.id;await d.set({text,name,kind:k,cat:k=='ask'?$('pcat').value:'',at:Date.now(),done:false});await note(id,{own:true})})){$('ptext').value='';lit=id;show1(k);toast(k=='pray'?'掛上去了，島上的大教堂也多了一支蠟燭':'掛上去了，島上的湖也多了一盞燈');seeIt()}};
+$('pf').onsubmit=async e=>{e.preventDefault();const text=$('ptext').value.trim(),name=$('pname').value.trim();if(!text||!safe(text+' '+name))return;let id;
+  if(await guard($('psend'),async()=>{const d=db.collection('prayers').doc();id=d.id;await d.set({text,name,at:Date.now(),done:false});await note(id,{own:true})})){$('ptext').value='';lit=id;show1('');toast('掛上去了，島上的湖也多了一盞燈');$('ls').firstElementChild?.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})}};
 const rows=s=>s.docs.map(d=>({...d.data(),id:d.id}));
-(async()=>{const use=async n=>{try{return await window.claude?.use(n)??null}catch{return null}},slow=setTimeout(()=>{state='還沒連上牆上的代禱，請稍候，或確認已登入 Claude。';draw()},10000);
-  const [d,u]=await Promise.all([use('db'),use('user')]);if(!d){clearTimeout(slow);state='';home='登入 Claude 之後，就能在這裡讀到大家寫的代禱。';read('這面牆要登入 Claude 才看得到。登入之後重新整理這一頁，就能讀到大家寫的代禱。');return}
-  db=d;try{uid=await u?.id()??null;if(await u?.can?.('data.write')===false)read('你可以讀牆上的代禱，在心裡為他們禱告。這個連結目前還沒有開放你寫。')}catch{}
+(async()=>{const use=async n=>{try{return await window.claude?.use(n)??null}catch{return null}},slow=setTimeout(()=>{state='還沒連上禱告牆，請稍候，或確認已登入 Claude。';draw()},10000);
+  const [d,u]=await Promise.all([use('db'),use('user')]);if(!d){clearTimeout(slow);state='';home='登入 Claude 之後，就能在這裡讀到大家寫的禱告。';read('這面牆要登入 Claude 才看得到。登入之後重新整理這一頁，就能讀到大家寫的禱告。');return}
+  db=d;try{uid=await u?.id()??null;if(await u?.can?.('data.write')===false)read('你可以讀牆上的禱告，在心裡為他們代禱。這個連結目前還沒有開放你寫。')}catch{}
   if(uid)db.collection('data/users/'+uid).onSnapshot(s=>{mine=new Map(s.docs.map(x=>[x.id,x.data()]));draw()},()=>{});
-  db.collection('prayers').orderBy('at','desc').limit(300).onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(slow);home=state=ro?'牆上還沒有人寫。':'牆上還沒有人寫。你可以掛上第一張。'}prayers=rows(s);draw()},()=>{clearTimeout(slow);home=state='連線中斷了，請重新整理頁面。';draw()});
+  db.collection('prayers').orderBy('at','desc').limit(300).onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(slow);home=state=ro?'牆上還沒有人寫。':'牆上還沒有人寫。你可以掛上第一個禱告。'}prayers=rows(s);draw()},()=>{clearTimeout(slow);home=state='連線中斷了，請重新整理頁面。';draw()});
   db.collection('replies').onSnapshot(s=>{replies=rows(s);draw()},()=>{});db.collection('amens').onSnapshot(s=>{amens=rows(s);draw()},()=>{})})();
 
 
@@ -139,8 +137,8 @@ addEventListener('keydown',e=>{if(hw&&!W.f&&!typing()&&!e.ctrlKey&&!e.metaKey&&!
 
 
 /* ===== 換新版時，把寫到一半的字和走到一半的世界放回來 ===== */
-const FS=['ptext','pname','pcat','pkind'];/* 換語言時頁面會重開：寫到一半的字先存著 */I18N.hold.push(()=>{let g=W.draft;try{g=W.snap?.()||g}catch{}sessionStorage.setItem('church-draft',JSON.stringify({...Object.fromEntries(FS.map(i=>[i,$(i).value])),game:g,...(W.f?{world:AISITE.place||''}:{})}))});
-const boot=d=>{try{const q=JSON.parse(sessionStorage.getItem('church-draft')||'null');if(q){sessionStorage.removeItem('church-draft');d={...q,...d}}}catch{}for(const i of FS)if(typeof d?.[i]=='string'&&d[i])$(i).value=d[i];form();W.draft=d?.game||null;const m=/^#world(?:-([a-z]+))?$/.exec(location.hash);if(typeof d?.world=='string')enter(d.world,1);else if(m)enter(m[1]||'')};
+const FS=['ptext','pname'];/* 換語言時頁面會重開：寫到一半的字先存著 */I18N.hold.push(()=>{let g=W.draft;try{g=W.snap?.()||g}catch{}sessionStorage.setItem('church-draft',JSON.stringify({...Object.fromEntries(FS.map(i=>[i,$(i).value])),game:g,...(W.f?{world:AISITE.place||''}:{})}))});
+const boot=d=>{try{const q=JSON.parse(sessionStorage.getItem('church-draft')||'null');if(q){sessionStorage.removeItem('church-draft');d={...q,...d}}}catch{}for(const i of FS)if(typeof d?.[i]=='string'&&d[i])$(i).value=d[i];W.draft=d?.game||null;const m=/^#world(?:-([a-z]+))?$/.exec(location.hash);if(typeof d?.world=='string')enter(d.world,1);else if(m)enter(m[1]||'')};
 draw();shown.add($('top'));if(location.hash&&!/^#world/.test(location.hash))goTo(location.hash,1);scroll();
 try{const h=window.claude?.hot;h?.snapshot?.(()=>{let g=W.draft;try{g=W.snap?.()||g}catch{}return {...Object.fromEntries(FS.map(i=>[i,$(i).value])),game:g,...(W.f?{world:AISITE.place}:{})}});h?.ready?h.ready(boot):boot(h?.data)}catch{boot()}
 }

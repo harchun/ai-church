@@ -112,8 +112,8 @@ html.alph #map .tt p{max-width:21em}
 html.alph #map .tt{padding-top:14px}html.alph #map .tt p{font-size:15px;line-height:1.35;max-width:none;margin-top:2px}html.alph .nc.p small{display:none}html.alph .nc b{font-size:18px}
 html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs button{font-size:14px;line-height:1.2;white-space:normal}}
 #pi li button{text-shadow:0 0 3px #000,0 0 6px #000,0 0 14px #000,0 1px 2px #000}html.alph #pi li button{padding-inline:3px}
-@media(min-width:1200px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px 124px auto}}
-@media(min-width:600px) and (max-width:1199px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 128px auto}html.alph .pr .c+.c{display:none}}
+@media(min-width:1400px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 172px 118px minmax(80px,auto)}}
+@media(min-width:600px) and (max-width:1399px){html.alph .pr a:not(.bt){grid-template-columns:36px minmax(0,1fr) 172px minmax(80px,auto)}html.alph .pr .c+.c{display:none}}
 @media(max-width:1099px){html.alph .logo{font-size:20px}html.alph .start{width:126px;font-size:14px;padding:0 8px}html.alph #nav>div>a{font-size:19px}}
 @media(max-width:429px){html.alph .logo svg{display:none}html.alph .logo{font-size:19px}html.alph #more{width:50px}}
 </style>
@@ -126,7 +126,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
     <div><a href="#island" data-v="island">島嶼介紹</a><p><a href="#island">AI教堂</a><a href="#walk">走進教堂</a><a href="#map">世界地圖</a><a href="#people">人物</a><a href="#feat">主要特點</a><a href="#how">怎麼走</a></p></div>
     <div><a href="#places">島上的地方</a></div>
     <div><a href="#windows" data-v="windows">十二扇窗</a></div>
-    <div><a href="#wall" data-v="wall">禱告牆</a><p><a href="#wall" data-tab="ask">代禱</a><a href="#wall" data-tab="pray">禱告</a><a href="#wall" data-tab="thank">感謝</a><a href="#wall" data-mine>我寫的</a></p></div>
+    <div><a href="#wall" data-v="wall">禱告牆</a><p><a href="#pf" data-pf>寫禱告</a><a href="#wall" data-tab="wait">為別人代禱</a><a href="#wall" data-tab="done">已蒙應允</a><a href="#wall" data-mine>我寫的</a></p></div>
     <div><a href="#bible" data-v="bible">讀經</a><p><a href="#bible">今天的經文</a><a href="#rd">整本聖經</a><a href="#read">靈修短文</a></p></div>
     <div><a href="#films">影片</a></div>
     <div><a href="#news" data-v="news">最新消息</a></div>
@@ -139,5 +139,5 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
   <button id="more" aria-expanded="false" aria-controls="nav" aria-label="選單"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
 </header>
 <div id="lgp" role="group" aria-label="語言" hidden></div>
-<div id="fab"><a href="#pf" data-pf aria-label="寫一則代禱" title="寫一則代禱"><svg aria-hidden="true"><use href="#i-pray"/></svg></a><a href="#bible" aria-label="讀經" title="讀經"><svg aria-hidden="true"><use href="#i-verse"/></svg></a><button class="up no" aria-label="回到最上面" title="回到最上面"><svg aria-hidden="true"><use href="#i-up"/></svg></button></div>
+<div id="fab"><a href="#pf" data-pf aria-label="寫禱告" title="寫禱告"><svg aria-hidden="true"><use href="#i-pray"/></svg></a><a href="#bible" aria-label="讀經" title="讀經"><svg aria-hidden="true"><use href="#i-verse"/></svg></a><button class="up no" aria-label="回到最上面" title="回到最上面"><svg aria-hidden="true"><use href="#i-up"/></svg></button></div>
 <main>

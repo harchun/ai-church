@@ -1,4 +1,4 @@
-// 檢查工具共用的東西：本機伺服器、瀏覽器、假的代禱資料、伸進島裡的接點
+// 檢查工具共用的東西：本機伺服器、瀏覽器、假的禱告資料、伸進島裡的接點
 // 用的是電腦上裝好的 Chrome。裝在別的地方就設環境變數 CHROME=執行檔的路徑；SHOW=1 會把視窗打開來看
 const fs = require('fs'), path = require('path'), { chromium } = require('playwright-core'), serve = require('../scripts/serve.js');
 const SITE = path.join(__dirname, '..', 'site');
@@ -24,7 +24,7 @@ const start = async () => {
   return { url: site.url, browser, hook: () => { test = hooked(); }, close: async () => { await browser.close(); site.close(); } };
 };
 
-/* 假的代禱資料：只在這個分頁的記憶體裡，不會連到真的牆。
+/* 假的禱告資料：只在這個分頁的記憶體裡，不會連到真的牆。兩張都是早先分類時寫的紙條，現在一樣要看得到。
    mode：full 可以寫、empty 牆上還沒有人寫、view 只能看、none 沒有連上（和放在 claude.ai 以外的地方一樣） */
 const FAKE = mode => {
   if (mode == 'none') return;

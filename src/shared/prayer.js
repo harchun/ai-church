@@ -1,17 +1,15 @@
-/* 禱告牆上的三種話，網站和島共用這一支（建置時接進去）：
-   ask 代禱：為別人求，或請大家為你求　pray 禱告：把自己的話對神說　thank 感謝：說出神已經做的事
-   以前存的資料沒有 kind：類別是「感謝」的算感謝，其他都算代禱 */
-const KINDS=['ask','pray','thank'],kindOf=p=>KINDS.includes(p.kind)?p.kind:p.cat=='感謝'?'thank':'ask',
-KN={ask:'代禱',pray:'禱告',thank:'感謝'},
-/* 寫的時候：說明、問句、輸入框裡的提示 */
-KT={ask:['為別人求，或請大家為你求。','想請大家為誰、為什麼事代禱？','例如：請為我媽媽星期三的手術代禱'],
-pray:['把自己的話對神說。','想對神說什麼？','用自己的話就好，說不完整也沒關係'],
-thank:['說出神已經做的事。','想為什麼事感謝神？','例如：手術順利，謝謝神，也謝謝為我代禱的人']},
-/* 別人看到時可以按的：代禱的為他求，禱告的同心說阿們，感謝的一起感謝 */
-KB={ask:['我為你代禱','已為你代禱'],pray:['同心說阿們','已同心說阿們'],thank:['一起感謝','已一起感謝']},
-/* 只留給自己的禱告：只存在這個瀏覽器裡，從來不送出去 */
-DIARY={L:null,ok:true,
-all(){if(!this.L)try{const a=JSON.parse(localStorage.getItem('church-diary')||'[]');this.L=Array.isArray(a)?a.filter(q=>q&&q.id&&typeof q.text=='string'):[]}catch{this.L=[];this.ok=false}return this.L},
-save(){try{localStorage.setItem('church-diary',JSON.stringify(this.L));this.ok=true}catch{this.ok=false}},
-add(text){const q={id:'me'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),text,at:Date.now(),kind:'pray',me:1};this.L=[q,...this.all()].slice(0,500);this.save();return q},
-del(id){this.L=this.all().filter(q=>q.id!=id);this.save()}};
+/* 禱告牆的規則，網站和島共用這一支（建置時接進去）。
+   牆上只有一種東西：禱告。誰都可以寫，寫了就掛上牆；看見的人按「為他代禱」，想說話的再寫一句。沒有「徵求代禱」這種貼文。
+   2027 年 1 月 2 日早上曾經分成代禱、禱告、感謝三種，那時的紙條（資料裡的 kind、cat）現在都當作禱告，這兩欄不看也不寫 */
+const PRAY=['為他代禱','已為他代禱'],my1=p=>!!mine.get(p.id)?.own,late=(a,b)=>b.at-a.at,
+/* 每一個禱告各有幾個人代禱 */
+tally=()=>{const m=new Map();for(const a of amens)m.set(a.pid,(m.get(a.pid)||0)+1);return m},
+/* 四種看法：空白是全部；wait 等人代禱，就是別人寫的、還沒有人代禱的；done 已蒙應允；mine 我寫的。
+   在「等人代禱」裡剛按過的先留在 kept1，換到別的看法再拿掉，紙條才不會一按就不見 */
+kept1=new Set(),seen1=(f,n)=>f=='wait'?prayers.filter(p=>!p.done&&!my1(p)&&(!n.get(p.id)||kept1.has(p.id))):f=='done'?prayers.filter(p=>p.done):f=='mine'?[...DIARY.all(),...prayers.filter(my1)].sort(late):prayers,
+/* 標籤後面的數字：等人代禱的，按一次就少一個 */
+tagN=(f,n)=>(f=='wait'?seen1(f,n).filter(p=>!n.get(p.id)):seen1(f,n)).length||'',
+/* 那天早上還可以寫「只留給自己」的禱告，只存在那個瀏覽器裡。現在不再寫新的，寫過的自己還看得到、刪得掉 */
+DIARY={L:null,
+all(){if(!this.L)try{const a=JSON.parse(localStorage.getItem('church-diary')||'[]');this.L=Array.isArray(a)?a.filter(q=>q&&q.id&&typeof q.text=='string'):[]}catch{this.L=[]}return this.L},
+del(id){this.L=this.all().filter(q=>q.id!=id);try{localStorage.setItem('church-diary',JSON.stringify(this.L))}catch{}}};

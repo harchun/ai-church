@@ -1,4 +1,4 @@
-// 檢查島：走遍每一個地方、拍照、寫一則代禱（假的資料），再量鏡頭穩不穩
+// 檢查島：走遍每一個地方、拍照、在禱告牆上寫禱告和代禱（假的資料），再量鏡頭穩不穩
 //   node tools/island.js [語言]　　例：node tools/island.js ja-JP
 const { start, island, untranslated } = require('./lib.js');
 (async () => {
@@ -32,14 +32,17 @@ const { start, island, untranslated } = require('./lib.js');
     ok('拍照：從眼睛取景，可以慢慢走、拉近', up(E.photo, 1.68) && E.walk > 2 && E.walk < 7 && E.fov[0] == 30 && Math.abs(E.fov[1] - E.fov[2]) < 2, `走了 ${E.walk} 公尺，視野 ${E.fov.join(' → ')}`);
     await ev(() => { __ev('opening()'); adv(50); }); ok('開場飛行會結束', !await ev(() => __ev('CN.on')));
 
-    /* 禱告牆：寫一則代禱、擋下電話號碼；只留給自己的禱告不送出去，只在大教堂多一支蠟燭 */
+    /* 禱告牆：寫下禱告，湖上多一盞燈；擋下電話號碼；為別人代禱，大教堂多一支蠟燭。站在燈前、燭臺前，先看到別人的禱告，不是表單 */
     const wall = await p.evaluate(async () => {
-      const W = t => new Promise(r => setTimeout(r, t)), n = () => __ev('prayers.length'), q = i => document.getElementById(i), send = async t => { q('ptext').value = t; q('pform').requestSubmit(); await W(400); };
-      __ev("show('pray')"); await W(300); const a = n(); await send('檢查用的代禱'); const b = n(); await send('打給我 0912345678'); const c = n();
-      __ev('window.__lc=lightCandles;lightCandles=n=>{window.__cd=n;__lc(n)}'); __ev("pick('pray')"); await send('主啊，我的電話是 0912345678'); const d = [n(), window.__cd, document.querySelectorAll('#plist .card.pv').length];
-      document.querySelector('[name=pv][value=all]').click(); await send('天父，謝謝你陪我'); const e = [n(), window.__cd, document.querySelectorAll('#plist .card.pray:not(.pv) .send').length, document.querySelectorAll('#plist .card').length]; __ev("pick('ask');hide()"); return [a, b, c, d, e]; });
-    ok('代禱掛得上去，電話號碼會被擋下', wall[1] == wall[0] + 1 && wall[2] == wall[1], wall.slice(0, 3).join(' → ') + ' 則');
-    ok('只留給自己的禱告不送出去，大教堂多一支蠟燭', wall[3][0] == wall[2] && wall[3][1] == 1 && wall[3][2] == 1); ok('掛上牆的禱告也點蠟燭，別人只能說阿們', wall[4][0] == wall[2] + 1 && wall[4][1] == 2 && wall[4][2] == 0 && wall[4][3] == 2);
+      const W = t => new Promise(r => setTimeout(r, t)), q = i => document.getElementById(i), send = async t => { q('ptext').value = t; q('pform').requestSubmit(); await W(400); }, card = t => [...document.querySelectorAll('#plist .card')].find(c => c.querySelector('.txt').textContent == t);
+      const num = () => [__ev('prayers.length'), __ev('lans.size'), window.__cd], open = async t => { __ev('hide()'); __ev('target=' + JSON.stringify(t)); q('act').onclick(); await W(200); return [!q('pform').hidden, !q('pnew').hidden, [...document.querySelectorAll('#plist .txt')].map(e => e.textContent)]; }, R = {};
+      __ev('window.__lc=lightCandles;lightCandles=n=>{window.__cd=n;__lc(n)}'); R.wall = await open({ k: 'pray' }); R.a = num(); await send('檢查用的禱告'); R.b = num(); await send('打給我 0912345678'); R.c = num(); q('ptext').value = '';
+      R.rack = await open({ k: 'pray', tab: 'wait' }); const am = card('測試一').querySelector('.am'); am.click(); await W(400); R.d = num(); R.say = [am.classList.contains('on'), !card('測試一').querySelector('.send').hidden];
+      R.lamp = await open({ k: 'pray', lamp: 'b' }); R.own = card('檢查用的禱告').querySelector('.am').hidden; R.none = await open({ k: 'pray', tab: 'wait' }); q('pnew').click(); R.write = !q('pform').hidden; __ev("hide();pos.x=-14.5;pos.z=-202;near()"); R.near = __ev('[target.k,target.tab]'); return R; });
+    const same = (a, b) => JSON.stringify(a) == JSON.stringify(b);
+    ok('寫下禱告，湖上多一盞燈；電話號碼會被擋下', wall.wall[0] && wall.b[0] == wall.a[0] + 1 && wall.b[1] == wall.a[1] + 1 && same(wall.b, wall.c), [wall.a, wall.b, wall.c].map(v => v[0]).join(' → ') + ' 個');
+    ok('在燭臺前先看到等人代禱的', !wall.rack[0] && wall.rack[1] && same(wall.rack[2], ['測試一']) && same(wall.near, ['pray', 'wait'])); ok('為他代禱，大教堂多一支蠟燭，可以再寫一句', wall.d[2] == wall.c[2] + 1 && same(wall.say, [true, true]));
+    ok('在燈前先看到那個禱告；自己的禱告不能按代禱', !wall.lamp[0] && wall.lamp[2][0] == '測試二' && wall.lamp[2].length == 3 && wall.own); ok('都有人代禱了就看全部，也能改寫自己的', wall.none[2].length == 3 && wall.write);
 
     /* 鏡頭：真正拿去畫的方向，跟應該看的方向比。站著不動、滑鼠輕輕動、走走停停，都不能突然跳一下 */
     const R = await p.evaluate(() => {

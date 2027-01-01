@@ -6,75 +6,61 @@
 #wst .gd{display:grid;grid-template-columns:minmax(290px,390px) minmax(0,1fr);gap:clamp(24px,3.2vw,56px);align-items:start}
 .pn{background:url(s/u/dark.webp) 50%/700px #1e1b19;border:1px solid #8f7a55;box-shadow:inset 0 0 0 3px #14110f,inset 0 0 0 4px #57482f,0 20px 50px #000a;padding:28px 26px 24px}
 #wst .lf{display:grid;gap:22px;position:sticky;top:calc(var(--bar) + 22px)}
-#pf{display:grid;gap:16px}
-#pf fieldset{border:0;margin:0;padding:0}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-/* 要寫哪一種：三塊並排的石牌 */
-.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #8b7751!important}
-#pf .seg label{display:grid;cursor:pointer;position:relative}.seg input{position:absolute;opacity:0;inset:0;min-height:0!important}
-.seg span{display:grid;place-items:center;min-height:50px;padding:6px 8px;font:700 20px/1.25 var(--serif);text-align:center;background:#0f0d0cd9;color:#d8cfc0;border-right:1px solid #57482f}.seg label:last-child span{border:0}
-/* 拼音文字的字比較長：欄寬跟著字走，字也小一點 */html.alph .seg{grid-template-columns:repeat(3,auto)}html.alph .seg span{font:700 15.5px/1.25 var(--sans);padding:6px 5px}
-.seg :checked+span{background:linear-gradient(#e0bd78,#b98d3c);color:#241505}.seg label:hover input:not(:checked)+span{background:#2b241d;color:#fff}.seg :focus-visible+span{outline:3px solid var(--gold);outline-offset:3px;z-index:1}
-#pf .kh{font-size:16px;line-height:1.7;color:#e4dfd8;margin-top:-4px}
-#pf .see{display:grid;gap:4px}#pf .see legend{font-weight:500;font-size:16px;padding:0;margin-bottom:4px}#pf .see label{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-weight:400}#pf .see input{width:19px;height:19px;min-height:0;flex:none;accent-color:#d9a441}
+#pf{display:grid;gap:16px}#pf h2{font-size:24px}
 #pf label{display:grid;gap:6px;font-weight:500;font-size:16px}
-#pf input,#pf textarea,#pf select,#fl select{width:100%;min-height:44px;font-size:16px;background:#0f0d0cd9;color:var(--txt);border:1px solid #8b7751;padding:9px 12px}
-#pf textarea{font:400 19px/1.75 var(--kai);resize:vertical;min-height:150px}#pf ::placeholder{color:#a79f94;opacity:1}
-#pf .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#pf input,#pf textarea{width:100%;min-height:44px;font-size:16px;background:#0f0d0cd9;color:var(--txt);border:1px solid #8b7751;padding:9px 12px}
+#pf textarea{font:400 19px/1.75 var(--kai);resize:vertical;min-height:190px}#pf ::placeholder{color:#a79f94;opacity:1}
 #pf .bt{font-size:18px;min-height:50px}
 #pf .sm{font-size:14px;line-height:1.75;color:var(--sub)}#pmsg{font-size:15.5px;color:#ffb9a6;font-weight:500}
 #wst .hv{display:grid;grid-template-columns:minmax(15em,1fr) minmax(0,auto);gap:24px;align-items:end;margin-bottom:20px}
-#fl{margin-bottom:24px}#fl .tabs{grid-template-columns:repeat(5,1fr);background:#2a241ee0;margin:0 0 12px;max-width:760px}#fl .tabs button{color:#d8d2c9;padding-inline:6px}#fl .tabs button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}#fl .tabs button::before,#fl .tabs button::after{display:none}#fl .tabs small{font-size:14px;opacity:.85;font-variant-numeric:tabular-nums}
-#fl .ln{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}#fl select{width:auto}
+#fl{margin-bottom:24px}#fl .tabs{background:#2a241ee0;margin:0 0 12px;max-width:760px}#fl .tabs button{color:#d8d2c9;padding-inline:6px}#fl .tabs button:not([aria-pressed=true]):hover{background:#4a4138;color:#fff}#fl .tabs button::before,#fl .tabs button::after{display:none}#fl .tabs small{font-size:14px;opacity:.85;font-variant-numeric:tabular-nums}#fl .tabs small:empty{display:none}
 #ls{columns:300px;column-gap:24px}
-.slip{color-scheme:light;color:#2c2925;background:linear-gradient(178deg,#fbf8f1,#e9e2d3);box-shadow:0 1px 0 #fff inset,0 14px 34px #000b;padding:22px 22px 18px;position:relative;break-inside:avoid;margin:8px 0 28px;transform:rotate(var(--a,0deg));transition:transform .25s}
+.slip{color-scheme:light;color:#2c2925;background:linear-gradient(178deg,#fbf8f1,#e9e2d3);box-shadow:0 1px 0 #fff inset,0 14px 34px #000b;padding:22px 22px 18px;position:relative;break-inside:avoid;display:inline-block;width:100%;vertical-align:top;margin:8px 0 28px;transform:rotate(var(--a,0deg));transition:transform .25s}
 .slip::before{content:"";position:absolute;top:-7px;left:50%;width:13px;height:13px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9a8,#c78a2c 60%,#7a4c12);box-shadow:0 3px 5px #0007}
 .slip:hover,.slip:focus-within{transform:none}
 .slip.lit{box-shadow:0 0 0 3px var(--gold),0 0 60px #f0c56a88}
 .slip .tx{font:400 20px/1.8 var(--kai);white-space:pre-wrap;overflow-wrap:anywhere}
 .slip .me{font-size:14.5px;color:#645b52;margin-top:8px;display:flex;flex-wrap:wrap;gap:2px 10px}
-.slip .ok{background:var(--red);color:#fff;padding:0 8px;font-weight:700}
-/* 紙條上的小印：代禱、禱告、感謝各一個顏色；只留給自己的，紙邊是虛線 */
-.slip .kd{padding:0 9px;font-weight:700;color:#fff;background:#8a4f1d}.slip.pray .kd{background:#3a4a78}.slip.thank .kd{background:#5d6a2c}
+.slip .ok{background:var(--red);color:#fff;padding:0 8px;font-weight:700}.slip .me .n{font-weight:700;color:#7a3d12}
+/* 早先只留給自己的：紙邊是虛線 */
 .slip.pv{background:linear-gradient(178deg,#f3f1ec,#e2ddd2);outline:2px dashed #8d93ad;outline-offset:-9px}.slip .pvt{color:#3a4a78;font-weight:700}
 .slip .rw{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .slip .rw button,.slip .rp button,.slip .sd button{min-height:44px;border:1px solid #b3a688;font-size:15px;padding:6px 12px}
-.slip .rw button:hover,.slip .sd button:hover{background:#fff7dd}.slip .rw .y{background:#dcb469;border-color:#b98d3c;color:#241505;font-weight:700}
+.slip .rw button:hover,.slip .sd button:hover{background:#fff7dd}
+/* 為他代禱：紙條上最重要的一顆鈕，按過之後點亮 */
+.slip .rw .am{display:flex;align-items:center;justify-content:center;gap:9px;flex:1 1 100%;min-height:48px;font-size:17px;font-weight:700;background:#3b2c1c;border-color:#3b2c1c;color:#ffe9bd}.slip .am svg{width:19px;height:19px;flex:none}.slip .rw .am:hover{background:#523d26}
+.slip .rw .am.y{background:linear-gradient(#f0cd83,#d9a94f);border-color:#b98d3c;color:#241505;box-shadow:0 0 22px #ffc66a99}
+.slip .nb{margin-top:12px;font-weight:700;font-size:17px;color:#7a3d12}
 .slip .rp{margin-top:12px;display:grid;gap:10px;font-size:16px;line-height:1.7}.slip .rp:empty{display:none}
-.slip .rp>div{border-top:1px dashed #b3a688;padding-top:9px;overflow-wrap:anywhere}.slip .rp time{font-size:14px;color:#645b52;margin-left:8px}
-.slip .sd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin-top:12px}.slip .sd input{min-height:44px;font-size:16px;background:#fffef9;border:1px solid #b3a688;padding:9px 12px;width:100%}
-#wst.ro .sd{display:none}#wst.ro .rw button{border:0;padding:0;min-height:0;color:#645b52;background:none;cursor:default}
-#rop{font:400 20px/1.9 var(--kai);display:grid;gap:10px}
+.slip .rp>div{border-top:1px dashed #b3a688;padding-top:9px;overflow-wrap:anywhere}.slip .rp time{font-size:14px;color:#645b52;margin-left:8px;white-space:nowrap}
+.slip .sd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin-top:12px}.slip .sd textarea{font:400 16px/1.6 var(--sans);background:#fffef9;border:1px solid #b3a688;padding:8px 12px;width:100%;resize:vertical}.slip .sd ::placeholder{color:#6b6259;opacity:1}
+#rop{font:400 20px/1.9 var(--kai);display:grid;gap:16px}
 #emp{font:400 23px/1.9 var(--kai);max-width:24em;text-shadow:0 1px 8px #000}
 #cut{writing-mode:vertical-rl;font:900 clamp(30px,4.3vh,46px)/1.75 var(--serif);letter-spacing:.08em;color:#f3dba4;text-shadow:-1px -1.5px 1px #0b0a0ae6,1px 1px 0 #ffffff1f,0 0 26px #ffb95a40}
 #cut span{display:block}#cut cite{font:700 16px/2.4 var(--sans);letter-spacing:.04em;display:block;margin-block-start:.6em}
 .sos{margin-top:26px;font-size:16px;color:#e4dfd8;max-width:46em;text-shadow:0 1px 6px #000}
 @media(max-width:899px){#wst .gd{grid-template-columns:minmax(0,1fr)}#wst .lf{position:relative;top:0}}
-@media(max-width:599px){html.alph .seg span{font-size:14px;padding-inline:3px}#fl .tabs button{font-size:14.5px;padding-inline:2px;line-height:1.25}#fl .tabs small{display:block}}
+@media(max-width:599px){html.alph #fl .tabs{grid-template-columns:repeat(2,1fr)}#fl .tabs button{gap:5px;font-size:14.5px;padding-inline:2px;line-height:1.25}}
 @media(max-width:699px){#wst .hv{grid-template-columns:minmax(0,1fr)}#cut{order:-1;justify-self:end}}
 html:not(.han) #cut{writing-mode:horizontal-tb;font-size:clamp(26px,3vw,40px);line-height:1.5;letter-spacing:.01em;max-width:15em;text-align:right;justify-self:end;text-wrap:balance}html:not(.han) #cut cite{font-size:16px;margin-top:.5em}
 #cut rt,#day rt{font-size:.42em;font-weight:500;letter-spacing:0}
 </style>
-<div class="ph" style="--p:60% 52%"><img data-src="s/wall.webp" alt="夜裡的禱告牆，燭光映在湖面上"><div><h1 class="mt">禱告牆</h1><p>禱告，是把自己的話對神說；代禱，是為別人求，也請別人為你求；感謝，是說出神已經做的事。</p></div></div>
+<div class="ph" style="--p:60% 52%"><img data-src="s/wall.webp" alt="夜裡的禱告牆，燭光映在湖面上"><div><h1 class="mt">禱告牆</h1><p>寫下你的禱告，掛到牆上。看見的人會為你代禱。</p></div></div>
 <section id="wst"><div class="in gd">
   <div class="lf">
-  <div id="rop" class="pn" hidden><p></p><p>你還是可以在下面寫一個只留給自己的禱告。</p></div>
+  <div id="rop" class="pn" hidden><p></p><a class="bt" href="https://harchun.github.io/ai-church/#wall" target="_blank" rel="noopener">到可以寫禱告的網站</a></div>
   <form id="pf" class="pn">
-    <fieldset class="seg" id="pk"><legend class="vh">要寫哪一種</legend><label><input type="radio" name="pk" value="ask" checked><span>代禱</span></label><label><input type="radio" name="pk" value="pray"><span>禱告</span></label><label><input type="radio" name="pk" value="thank"><span>感謝</span></label></fieldset>
-    <p class="kh" id="pkh"></p>
-    <label><span id="pq"></span><textarea id="ptext" rows="5" maxlength="600" required></textarea></label>
-    <fieldset class="see" id="pv" hidden><legend>要給誰看？</legend><label><input type="radio" name="pv" value="me" checked><span>只留給自己</span></label><label><input type="radio" name="pv" value="all"><span>掛到牆上，請大家同心說阿們</span></label></fieldset>
-    <div class="two" id="pwho"><label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
-    <label id="pcl">類別<select id="pcat"><option value="身心健康">身心健康</option><option value="家庭關係">家庭關係</option><option value="工作學業">工作學業</option><option value="信仰成長">信仰成長</option><option value="其他">其他</option></select></label></div>
+    <h2>寫禱告</h2>
+    <label>想對神說什麼？<textarea id="ptext" rows="6" maxlength="600" required placeholder="用自己的話就好，說不完整也沒關係"></textarea></label>
+    <label>稱呼（可不填）<input id="pname" maxlength="20" autocomplete="off"></label>
     <button class="bt" id="psend">掛到牆上</button>
     <p class="sm" id="pmsg" role="alert" hidden></p>
-    <p class="sm" id="pnt">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
-    <p class="sm" id="pnm" hidden>這個禱告只存在這台裝置的瀏覽器裡，不會送出去，別人都看不到。清掉瀏覽器資料就沒有了。</p>
-    <input type="hidden" id="pkind" value="ask">
+    <p class="sm">這裡像一面許願牆，沒有人管理，寫下就會掛上去，進得來的人都看得到。只有你自己能刪除，請不要寫出別人的全名或病歷；不填稱呼也可能從時間被認出來。</p>
   </form>
   </div>
   <div>
-    <div id="fl"><div class="tabs" id="pfl" role="group" aria-label="篩選"><button type="button" data-f="">全部</button><button type="button" data-f="ask">代禱</button><button type="button" data-f="pray">禱告</button><button type="button" data-f="thank">感謝</button><button type="button" data-f="mine">我寫的</button></div>
-      <div class="ln"><select id="pst" aria-label="篩選代禱" hidden><option value="">全部代禱</option><option value="open">等候中</option><option value="done">已蒙應允</option></select><span id="pcount" role="status"></span></div></div>
+    <div id="fl"><div class="tabs" id="pfl" role="group" aria-label="篩選"><button type="button" data-f="">全部</button><button type="button" data-f="wait">等人代禱</button><button type="button" data-f="done">已蒙應允</button><button type="button" data-f="mine">我寫的</button></div>
+      <p id="pcount" role="status"></p></div>
     <div id="hi" class="hv"><p id="emp">正在走到湖邊……</p><blockquote id="cut"></blockquote></div>
     <div id="ls"></div>
     <p class="sos" data-sos></p>

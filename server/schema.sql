@@ -1,4 +1,4 @@
--- 2027-01-02 之前建的資料庫沒有 kind 這一欄，先跑一次：ALTER TABLE prayers ADD COLUMN kind TEXT NOT NULL DEFAULT '';
+-- prayers 的 kind 和 cat 是早先分類用的，現在不看也不寫，欄位留著是因為已經建好的資料庫裡有
 CREATE TABLE IF NOT EXISTS prayers(id TEXT PRIMARY KEY, owner TEXT NOT NULL, text TEXT NOT NULL, name TEXT NOT NULL, kind TEXT NOT NULL DEFAULT '', cat TEXT NOT NULL, at INTEGER NOT NULL, done INTEGER NOT NULL DEFAULT 0);
 CREATE INDEX IF NOT EXISTS prayers_at ON prayers(at);
 CREATE INDEX IF NOT EXISTS prayers_owner ON prayers(owner);

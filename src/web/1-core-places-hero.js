@@ -46,7 +46,7 @@ const goTo=(h,back)=>{const t=h&&h!='#'?$(decodeURIComponent(h.slice(1))):$('top
   if(t.tagName=='DETAILS')t.open=true;
   const s0=seenAt[h||'#top'],y=back&&s0!=null?s0:t==v?0:t.getBoundingClientRect().top+scrollY-($('walk').contains(t)||t.classList.contains('sec')||t==$('places')?BARH():BARH()+18);
   scrollTo({top:y,behavior:other||back||calm||Math.abs(y-scrollY)>9e3?'auto':'smooth'});if(other&&!back){const f=Q('h1',v);if(f){f.tabIndex=-1;f.style.outline='none';f.focus({preventScroll:true})}}return true};
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.dataset.mine!=null)show1('mine');else if(a.dataset.tab){pick(a.dataset.tab);show1(a.dataset.tab)}else if(a.closest('#nav')&&a.hash=='#wall')show1('');
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.dataset.mine!=null)show1('mine');else if(a.dataset.tab=='wait')wait1();else if(a.dataset.tab)show1(a.dataset.tab);else if(a.closest('#nav')&&a.hash=='#wall')show1('');
   seenAt[location.hash||'#top']=scrollY;click=1;setTimeout(()=>click=0,400);nav.classList.remove('open');$('more').setAttribute('aria-expanded',false);if(a.hash==location.hash||a.hash=='#top'&&!location.hash)goTo(a.hash);if(a.dataset.pf!=null)setTimeout(()=>$('pf').hidden||$('ptext').focus({preventScroll:innerWidth<900}),500);if(document.activeElement?.closest('#nav p'))document.activeElement.blur()});
 addEventListener('hashchange',()=>{const h=location.hash,m=/^#world(?:-([a-z]+))?$/.exec(h);
   if(m){if(!W.f)enter(m[1]||'')}else{const iw=!!W.f;if(iw){W.mine=false;AISITE.exit()}if((hold||iw)&&(h||'#top')==(lastH||'#top')){}else goTo(h,!click);lastH=h;hold=0}});
@@ -70,7 +70,7 @@ Q('#fab .up').onclick=()=>scrollTo({top:0,behavior:calm?'auto':'smooth'});
 /* ===== 島上的地方：座標 xz（公尺，北是 -z）、經文 ===== */
 const PL={
 chapel:['大教堂',0,-200,'高 155 公尺，兩側是十二扇彩繪玻璃。可以坐下來，也可以點一支蠟燭。','當稱謝進入他的門；當讚美進入他的院。','詩篇 100:4','#c9a14e','坐下來安靜、點一支蠟燭'],
-pray:['代禱湖',-9,3,'湖邊的石牆掛著大家寫的代禱，每一則都在水上點一盞燈。','所以你們要彼此認罪，互相代求，使你們可以得醫治。','雅各書 5:16','#d98f3e','寫代禱、為別人禱告'],
+pray:['禱告湖',-9,3,'湖邊的石牆掛著大家寫的禱告，每一個都在水上點一盞燈。','所以你們要彼此認罪，互相代求，使你們可以得醫治。','雅各書 5:16','#d98f3e','寫禱告、為別人代禱'],
 verse:['聖經圖書館',100,-32,'整本《和合本》66 卷都在架上，可以翻閱，也可以搜尋。','你的話是我腳前的燈，是我路上的光。','詩篇 119:105','#5b86b8','翻開整本聖經'],
 fire:['見證營火',22,4,'圍著炭火坐下，讀別人寫的見證，也可以寫自己的。','耶穌說：「你們來吃早飯。」','約翰福音 21:12','#c9563a','讀別人的見證，寫自己的'],
 garden:['靈修花園',38,-14,'玫瑰花園裡放著三篇短短的靈修。','凡勞苦擔重擔的人可以到我這裏來，我就使你們得安息。','馬太福音 11:28','#c77f92','讀一篇短短的靈修'],

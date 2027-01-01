@@ -23,7 +23,7 @@ mbG=B=>{/* 三角形的正反面對齊法線：左右相反的座標會把面翻
 const g=new T.BufferGeometry(),n=new Int8Array(B.n.length/3*4);for(let i=0,j=0;i<B.n.length;i+=3,j+=4){n[j]=Math.round(B.n[i]*127);n[j+1]=Math.round(B.n[i+1]*127);n[j+2]=Math.round(B.n[i+2]*127)}
 g.setAttribute('position',new T.Float32BufferAttribute(B.p,3));{const b=new T.InterleavedBuffer(n,4);g.setAttribute('normal',new T.InterleavedBufferAttribute(b,3,0,true))}g.setAttribute('aM',new T.Float32BufferAttribute(B.m,4));g.setAttribute('aU',new T.Float32BufferAttribute(B.u,2));g.setAttribute('aB',new T.Float32BufferAttribute(B.b,4));g.setIndex(B.p.length/3>65535?new T.Uint32BufferAttribute(B.i,1):new T.Uint16BufferAttribute(B.i,1));g.computeBoundingSphere();return g};
 
-/* ---- 窗的明暗：每一扇窗一個格子，代禱點亮 ---- */
+/* ---- 窗的明暗：每一扇窗一個格子，禱告點亮 ---- */
 const WNW=256,wnA=new Uint8Array(WNW*WNW*4),wnT=new T.DataTexture(wnA,WNW,WNW,T.RGBAFormat);wnT.minFilter=wnT.magFilter=T.NearestFilter;wnT.needsUpdate=true;const wnU={value:wnT},uCy={value:0};
 /* ---- 十二座門的名字：以西結書 48:31-34，由北邊起順時針 ---- */
 const CNM=['流便','猶大','利未','約瑟','便雅憫','但','西緬','以薩迦','西布倫','迦得','亞設','拿弗他利'],CNMT=inkT(2048,384,c=>{c.clearRect(0,0,2048,384);c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';CNM.forEach((s,i)=>{const x=i%4*512+256,y=(i>>2)*128+64;if(!ZH){fitT(c,_T(s),x,y,440,104,84,{n:1,w:700});return}const k=[...s],g=k.length<3?200:k.length<4?150:116;c.font='900 92px '+FSer;k.forEach((h,j)=>c.fillText(h,x+(j-(k.length-1)/2)*g,y+6))})},CNM.join(''));

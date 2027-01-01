@@ -1,4 +1,4 @@
-/* GitHub Pages 版的代禱資料：做一個和 claude.ai 同樣用法的 window.claude，背後連到 server/worker.js。
+/* GitHub Pages 版的禱告牆資料：做一個和 claude.ai 同樣用法的 window.claude，背後連到 server/worker.js。
    npm run pages 會把這支放進 dist/，claude.ai 版不會用到 */
 if (!window.claude) (() => {
   const API = window.CHURCH_API || 'https://ai-church-prayers.z27195322.workers.dev', rand = n => [...crypto.getRandomValues(new Uint8Array(n))].map(b => b.toString(16).padStart(2, '0')).join('');
