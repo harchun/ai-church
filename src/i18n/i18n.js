@@ -69,11 +69,9 @@ const find=q=>{q=q.normalize('NFKC').trim();const m=/^(.*?[^\d\s:.,])\s*第?\s*(
 const TZ='/*TZ*/',tz=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch{return ''}})(),
 place=(()=>{const i=tz.indexOf('/'),r=i<0?'':tz.slice(0,i),n=i<0?tz:tz.slice(i+1),g=TZ.split('|').find(q=>q.startsWith(r+':'))?.slice(r.length+1).split(',').find(q=>q.startsWith(n+' '));if(g){const [,a,o,c]=g.split(' ');return [+a,+o,c]}return [30,-new Date().getTimezoneOffset()/4,'']})(),cc=place[2],
 sun=(t=Date.now(),[la,lo]=place)=>{const D=Math.PI/180,d=t/864e5+2440587.5-2451545,g=D*(357.529+.98560028*d),L=D*(280.459+.98564736*d+1.915*Math.sin(g)+.02*Math.sin(2*g)),e=D*23.437,dc=Math.asin(Math.sin(e)*Math.sin(L)),ra=Math.atan2(Math.cos(e)*Math.sin(L),Math.cos(L)),h0=D*((18.697374558+24.06570982441908*d)*15+lo)-ra,h=Math.atan2(Math.sin(h0),Math.cos(h0)),a=D*la;return {alt:Math.asin(Math.sin(a)*Math.sin(dc)+Math.cos(a)*Math.cos(dc)*Math.cos(h))/D,max:90-Math.abs(la-dc/D),up:h<0}},
-/* 曙光初現到太陽升高一點是清晨；太陽低下來到天全黑是黃昏 */
-hour=t=>{const s=sun(t);return s.alt<-6?'night':s.max<4?s.up?'dawn':'dusk':s.up&&s.alt<Math.min(12,.5*s.max)?'dawn':!s.up&&s.alt<Math.min(9,.45*s.max)?'dusk':'noon'},
+/* 曙光初現到太陽升高一點是清晨；太陽低下來到天全黑是黃昏。網站和島都只看這個，沒有地方可以自己選 */
+tod=t=>{const s=sun(t);return s.alt<-6?'night':s.max<4?s.up?'dawn':'dusk':s.up&&s.alt<Math.min(12,.5*s.max)?'dawn':!s.up&&s.alt<Math.min(9,.45*s.max)?'dusk':'noon'},
 TODS=['dawn','noon','dusk','night'];
-let kept=host?null:LS.get('sky');
-const fixed=()=>{const v=host?host.fixed():kept;return TODS.includes(v)?v:''},tod=()=>fixed()||hour(),setTod=v=>{if(host){host.setTod(v);return}kept=v;LS.set('sky',v)};
 
 /* ===== 求助電話：照這台裝置的時區給當地的號碼 ===== */
 const SOS={TW:[[['1925','安心專線'],['1995','生命線']],'119|110'],HK:[[['2389 2222','香港撒瑪利亞防止自殺會'],['2896 0000','The Samaritans']],'999'],MO:[[['2852 5222','澳門明愛生命熱線']],'999'],CN:[[['12356','全国统一心理援助热线']],'120|110'],SG:[[['1767','Samaritans of Singapore'],['1771','national mindline']],'995|999'],MY:[[['03-7627 2929','Befrienders Kuala Lumpur'],['15999','Talian Kasih']],'999'],
@@ -100,5 +98,5 @@ fitT=(c,s,x,y,W,H,px,o={})=>{const A=seg(s),lh=o.lh||1.2,F=o.f||f.serif,wt=o.w||
 WC=['起初神創造天地','園子當中又有生命樹','我把虹放在雲彩中','向天觀看數算眾星','我是耶和華你的神','耶和華是我的牧者','為你們生了救主','你們給他們吃吧','我是好牧人','神愛世人','他已經復活了','都被聖靈充滿','凡勞苦擔重擔的人可以到我這裏來'],
 plate=async(c,k,x,y,w,h,px)=>{const t=plain(look(WC[k])).replace(/[.。]$/,'');await fontOK(t);c.globalAlpha=.93;c.fillStyle='#1b120a';fitT(c,t,x,y,w,h,px,{n:2,lh:1.08})};
 
-window.I18N={lang,picked,TODS,han,src,f,LANGS,menu,set,hold,tr,tf,look,put,rich,plain,R,at,refOf,find,dom,day,miss,cc,tz,sun,hour,tod,fixed,setTod,sos,credit,phone,land,fontOK,fitT,plate,get ver(){return VER.find(q=>q[0]==lang)},get books(){return src?ZHB:pack().bn||ZHB},get bible(){return src?'a/bible.json':'a/b_'+lang+'.json'}};
+window.I18N={lang,picked,TODS,han,src,f,LANGS,menu,set,hold,tr,tf,look,put,rich,plain,R,at,refOf,find,dom,day,miss,cc,tz,sun,tod,sos,credit,phone,land,fontOK,fitT,plate,get ver(){return VER.find(q=>q[0]==lang)},get books(){return src?ZHB:pack().bn||ZHB},get bible(){return src?'a/bible.json':'a/b_'+lang+'.json'}};
 })();

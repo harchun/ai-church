@@ -279,7 +279,6 @@
 327|S’agenouiller
 328|Ouvrir la carte et choisir un lieu
 329|Parcours : douze étapes dans l’ordre de la Bible
-330|Changer l’heure : aube, jour, crépuscule, nuit
 331|Prendre une photo
 332|Libérer la souris et ouvrir le menu
 333|Souris pour regarder, W A S D pour marcher
@@ -393,8 +392,6 @@
 473|Agneau
 474|Chevreau
 475|Laisser le petit enfant les conduire
-476|Troisième personne
-477|Première personne
 478|Le plein écran n’est pas possible ici. Ouvrez la page dans son propre onglet.
 479|Regarder cette lampe de prière
 480|Ouvrir « {0} »
@@ -446,10 +443,9 @@
 539|Retour
 540|env. {0}×{1}
 541|Automatique
-542|En mode automatique, le ciel suit le soleil de l’endroit où vous êtes. Là-bas, maintenant : {0}.
 544|Les portes de l’île restent ouvertes. Revenez marcher quand vous voulez.
 546|Point de départ : {0}
-547|Faites glisser pour cadrer, WASD pour bouger, Q descend, E monte
+547|Faites glisser pour cadrer, WASD pour marcher, C pour vous agenouiller
 548|{0} fichier ne s’est pas chargé, la vue peut être incomplète|{0} fichiers ne se sont pas chargés, la vue peut être incomplète
 549|Cet appareil ne peut pas afficher la 3D
 550|Cet appareil ne peut pas afficher l’île en 3D. Vous pouvez ouvrir tous les contenus d’ici.
@@ -650,7 +646,6 @@
 762|Marcher
 763|Courir
 764|Agir
-765|Changer l’heure
 766|Appuyez sur une touche pour passer
 767|Plein écran
 768|Du commencement à l’éternité
@@ -666,7 +661,6 @@
 778|Commandes
 779|Sensibilité de la souris
 780|Inverser haut et bas
-781|Vue
 782|Une manette fonctionne aussi : stick gauche pour marcher, stick droit pour regarder, A pour agir, B pour revenir, Start pour le menu.
 783|Son
 784|Volume général
@@ -739,7 +733,7 @@
 852|La langue suit celle de votre navigateur, et vous pouvez aussi la choisir avec le globe, en haut à droite. Les inscriptions de l’île, les légendes des vitraux et la Bible entière passent dans une traduction publiée dans cette langue.
 853|Voir les traductions de la Bible
 854|Le ciel de l’île suit votre soleil
-855|L’aube, le jour, le crépuscule et la nuit suivent votre fuseau horaire, et le carrousel, la carte du monde et l’île sont à la même heure. Pour rester à un moment de la journée, choisissez-le dans « Réglages », dans le menu de l’île.
+855|L’aube, le jour, le crépuscule et la nuit suivent votre fuseau horaire, et le carrousel, la carte du monde et l’île sont à la même heure.
 856|Traductions de la Bible utilisées ici
 857|Chercher un verset ou un chapitre, par exemple : berger, Jean 3:16
 858|Par exemple : berger, Jean 3:16

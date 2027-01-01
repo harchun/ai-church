@@ -279,7 +279,6 @@
 327|Kneel
 328|Open the map and pick a place
 329|Journey: twelve stops in the order of the Bible
-330|Change the time of day: dawn, day, dusk, night
 331|Take a picture
 332|Free the mouse and open the menu
 333|Mouse to look around, W A S D to walk
@@ -393,8 +392,6 @@
 473|Lamb
 474|Young goat
 475|Let the child lead them
-476|Third person
-477|First person
 478|Full screen isn’t available here. Open the page in its own tab.
 479|Look at this prayer lamp
 480|Open {0}
@@ -446,10 +443,9 @@
 539|Back
 540|about {0}×{1}
 541|Automatic
-542|Automatic follows the sun where you are. Your time of day now: {0}.
 544|The island’s doors stay open. Come back and walk whenever you like.
 546|Start here: {0}
-547|Drag to frame the picture, WASD to move, Q down, E up
+547|Drag to frame the picture, WASD to walk, C to kneel
 548|{0} file didn’t load, so the view may be incomplete|{0} files didn’t load, so the view may be incomplete
 549|This device can’t show 3D
 550|This device can’t show the 3D island. You can open everything from here instead.
@@ -650,7 +646,6 @@
 762|Walk
 763|Run
 764|Interact
-765|Time of day
 766|Press any key to skip
 767|Full screen
 768|From the beginning to eternity
@@ -666,7 +661,6 @@
 778|Controls
 779|Mouse sensitivity
 780|Invert up and down
-781|View
 782|A gamepad works too: left stick to walk, right stick to look, A to interact, B to go back, Start for the menu.
 783|Sound
 784|Master volume
@@ -739,7 +733,7 @@
 852|The language follows your browser, and you can choose another with the globe at the top right. The words carved on the island, the captions in the stained glass and the whole Bible all switch to a published translation in that language.
 853|See the Bible translations
 854|The sky on the island follows your sun
-855|Dawn, day, dusk and night follow your own time zone, and the banner, the world map and the island all share the same hour. To stay at one time of day, choose it under Settings in the island’s menu.
+855|Dawn, day, dusk and night follow your own time zone, and the banner, the world map and the island all share the same hour.
 856|Bible translations used here
 857|Find a verse or chapter, such as: shepherd, John 3:16
 858|Such as: shepherd, John 3:16

@@ -279,7 +279,6 @@
 327|Niederknien
 328|Karte öffnen und einen Ort wählen
 329|Rundgang: zwölf Stationen in der Reihenfolge der Bibel
-330|Tageszeit wechseln: Morgendämmerung, Tag, Abenddämmerung, Nacht
 331|Ein Foto machen
 332|Maus freigeben und Menü öffnen
 333|Mit der Maus umsehen, mit W A S D gehen
@@ -393,8 +392,6 @@
 473|Lamm
 474|Böcklein
 475|Sich vom kleinen Knaben führen lassen
-476|Dritte Person
-477|Erste Person
 478|Hier ist kein Vollbild möglich. Öffne die Seite in einem eigenen Tab.
 479|Dieses Gebetslicht ansehen
 480|„{0}“ aufschlagen
@@ -446,10 +443,9 @@
 539|Zurück
 540|ca. {0}×{1}
 541|Automatisch
-542|Die Automatik folgt der Sonne an deinem Ort. Dort ist es gerade: {0}.
 544|Die Türen der Insel bleiben offen. Komm wieder, wann immer du willst.
 546|Start: {0}
-547|Ziehen für den Bildausschnitt, WASD zum Bewegen, Q nach unten, E nach oben
+547|Ziehen für den Bildausschnitt, WASD zum Gehen, C zum Knien
 548|{0} Datei wurde nicht geladen, die Ansicht ist vielleicht unvollständig|{0} Dateien wurden nicht geladen, die Ansicht ist vielleicht unvollständig
 549|Dieses Gerät kann kein 3D anzeigen
 550|Dieses Gerät kann die 3D-Insel nicht anzeigen. Von hier aus kannst du alle Inhalte öffnen.
@@ -650,7 +646,6 @@
 762|Gehen
 763|Laufen
 764|Handeln
-765|Tageszeit
 766|Beliebige Taste zum Überspringen
 767|Vollbild
 768|Vom Anfang bis in Ewigkeit
@@ -666,7 +661,6 @@
 778|Bedienung
 779|Mausempfindlichkeit
 780|Oben und unten vertauschen
-781|Ansicht
 782|Ein Gamepad geht auch: linker Stick zum Gehen, rechter zum Umsehen, A zum Handeln, B für zurück, Start für das Menü.
 783|Ton
 784|Gesamtlautstärke
@@ -739,7 +733,7 @@
 852|Die Sprache richtet sich nach deinem Browser, und du kannst sie oben rechts am Globus auch selbst wählen. Inschriften auf der Insel, die Zeilen in den Fenstern und die ganze Bibel erscheinen dann in einer veröffentlichten Übersetzung dieser Sprache.
 853|Die Bibelübersetzungen ansehen
 854|Der Himmel der Insel folgt deiner Sonne
-855|Morgendämmerung, Tag, Abenddämmerung und Nacht richten sich nach deiner Zeitzone, und Banner, Weltkarte und Insel zeigen dieselbe Stunde. Wenn du bei einer Tageszeit bleiben möchtest, wähle sie im Menü der Insel unter „Einstellungen“.
+855|Morgendämmerung, Tag, Abenddämmerung und Nacht richten sich nach deiner Zeitzone, und Banner, Weltkarte und Insel zeigen dieselbe Stunde.
 856|Verwendete Bibelübersetzungen
 857|Vers oder Kapitel suchen, zum Beispiel: Hirte, Johannes 3:16
 858|Zum Beispiel: Hirte, Johannes 3:16

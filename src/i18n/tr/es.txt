@@ -279,7 +279,6 @@
 327|Arrodillarse
 328|Abrir el mapa y elegir un lugar
 329|Recorrido: doce paradas en el orden de la Biblia
-330|Cambiar la hora: amanecer, día, atardecer, noche
 331|Hacer una foto
 332|Soltar el ratón y abrir el menú
 333|Ratón para mirar, W A S D para caminar
@@ -393,8 +392,6 @@
 473|Cordero
 474|Cabrito
 475|Dejar que el niño los guíe
-476|Tercera persona
-477|Primera persona
 478|Aquí no se puede usar la pantalla completa. Abre la página en su propia pestaña.
 479|Mirar esta lámpara de oración
 480|Abrir «{0}»
@@ -446,10 +443,9 @@
 539|Volver
 540|unos {0}×{1}
 541|Automático
-542|El modo automático sigue el sol del lugar donde estás. Allí ahora es: {0}.
 544|Las puertas de la isla siguen abiertas. Vuelve a caminar cuando quieras.
 546|Empezar en: {0}
-547|Arrastra para encuadrar, WASD para moverte, Q baja, E sube
+547|Arrastra para encuadrar, WASD para caminar, C para arrodillarte
 548|{0} archivo no se ha cargado y la vista puede estar incompleta|{0} archivos no se han cargado y la vista puede estar incompleta
 549|Este dispositivo no puede mostrar 3D
 550|Este dispositivo no puede mostrar la isla en 3D. Desde aquí puedes abrir todo el contenido.
@@ -650,7 +646,6 @@
 762|Caminar
 763|Correr
 764|Interactuar
-765|Cambiar la hora
 766|Pulsa cualquier tecla para saltar
 767|Pantalla completa
 768|Del principio a la eternidad
@@ -666,7 +661,6 @@
 778|Controles
 779|Sensibilidad del ratón
 780|Invertir arriba y abajo
-781|Vista
 782|También funciona un mando: palanca izquierda para caminar, derecha para mirar, A para interactuar, B para volver, Start para el menú.
 783|Sonido
 784|Volumen general
@@ -739,7 +733,7 @@
 852|El idioma sigue el de tu navegador y también puedes elegirlo con el globo de arriba a la derecha. Las palabras grabadas en la isla, los rótulos de las vidrieras y la Biblia completa cambian a una versión publicada en ese idioma.
 853|Ver las versiones de la Biblia
 854|El cielo de la isla sigue tu sol
-855|El amanecer, el día, el atardecer y la noche siguen tu zona horaria, y el carrusel, el mapa del mundo y la isla comparten la misma hora. Si quieres quedarte en un momento del día, elígelo en «Ajustes», en el menú de la isla.
+855|El amanecer, el día, el atardecer y la noche siguen tu zona horaria, y el carrusel, el mapa del mundo y la isla comparten la misma hora.
 856|Versiones de la Biblia que se usan aquí
 857|Buscar un versículo o capítulo, por ejemplo: pastor, Juan 3:16
 858|Por ejemplo: pastor, Juan 3:16

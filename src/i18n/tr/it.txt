@@ -279,7 +279,6 @@
 327|Inginocchiati
 328|Apri la mappa e scegli un luogo
 329|Percorso: dodici tappe nell’ordine della Bibbia
-330|Cambia l’ora: alba, giorno, tramonto, notte
 331|Scatta una foto
 332|Rilascia il mouse e apri il menu
 333|Mouse per guardare, W A S D per camminare
@@ -393,8 +392,6 @@
 473|Agnello
 474|Capretto
 475|Lascia che un bambino li guidi
-476|Terza persona
-477|Prima persona
 478|Qui non si può usare lo schermo intero. Apri la pagina in una scheda a parte.
 479|Guarda questa lampada di preghiera
 480|Apri «{0}»
@@ -446,10 +443,9 @@
 539|Indietro
 540|circa {0}×{1}
 541|Automatico
-542|Il modo automatico segue il sole del luogo in cui ti trovi. Lì adesso è: {0}.
 544|Le porte dell’isola restano aperte. Torna a camminare quando vuoi.
 546|Punto di partenza: {0}
-547|Trascina per inquadrare, WASD per muoverti, Q scende, E sale
+547|Trascina per inquadrare, WASD per camminare, C per inginocchiarti
 548|{0} file non si è caricato e la vista può essere incompleta|{0} file non si sono caricati e la vista può essere incompleta
 549|Questo dispositivo non può mostrare il 3D
 550|Questo dispositivo non può mostrare l’isola in 3D. Da qui puoi aprire tutti i contenuti.
@@ -650,7 +646,6 @@
 762|Cammina
 763|Corri
 764|Interagisci
-765|Cambia l’ora
 766|Premi un tasto per saltare
 767|Schermo intero
 768|Dal principio all’eternità
@@ -666,7 +661,6 @@
 778|Comandi
 779|Sensibilità del mouse
 780|Inverti su e giù
-781|Vista
 782|Funziona anche un gamepad: levetta sinistra per camminare, destra per guardare, A per interagire, B per tornare indietro, Start per il menu.
 783|Audio
 784|Volume generale
@@ -739,7 +733,7 @@
 852|La lingua segue quella del tuo browser, e puoi anche sceglierla dal globo in alto a destra. Le parole incise sull’isola, le scritte delle vetrate e tutta la Bibbia passano a una traduzione pubblicata in quella lingua.
 853|Vedi le traduzioni della Bibbia
 854|Il cielo dell’isola segue il tuo sole
-855|Alba, giorno, tramonto e notte seguono il tuo fuso orario, e il carosello, la mappa del mondo e l’isola hanno la stessa ora. Per restare in un momento della giornata, sceglilo in «Impostazioni», nel menu dell’isola.
+855|Alba, giorno, tramonto e notte seguono il tuo fuso orario, e il carosello, la mappa del mondo e l’isola hanno la stessa ora.
 856|Traduzioni della Bibbia usate qui
 857|Cerca un versetto o un capitolo, per esempio: pastore, Giovanni 3:16
 858|Per esempio: pastore, Giovanni 3:16

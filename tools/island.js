@@ -1,4 +1,4 @@
-// 檢查島：走遍每一個地方、換視角、寫一則代禱（假的資料），再量鏡頭穩不穩
+// 檢查島：走遍每一個地方、拍照、寫一則代禱（假的資料），再量鏡頭穩不穩
 //   node tools/island.js [語言]　　例：node tools/island.js ja-JP
 const { start, island, untranslated } = require('./lib.js');
 (async () => {
@@ -13,9 +13,18 @@ const { start, island, untranslated } = require('./lib.js');
       const d = await p.evaluate(k => { __ev(`go(spots['${k}'].at)`); __ev('snap=true'); adv(1.2); const a = __ev('[pos.x,pos.z]'); __ev('keys.KeyW=1'); adv(2); __ev('delete keys.KeyW'); const b = __ev('[pos.x,pos.z]'); return Math.hypot(a[0] - b[0], a[1] - b[1]); }, k);
       await fine('到 ' + k, '往前走了 ' + d.toFixed(1) + ' 公尺');
     }
-    await ev(() => { __ev("go(spots['chapel'].at)"); __ev('setView(false)'); __ev('keys.KeyW=1'); adv(2); }); await fine('第三人稱');
-    await ev(() => { __ev('setView(true)'); __ev('delete keys.KeyW'); __ev('keys.KeyC=1'); adv(1); __ev('delete keys.KeyC'); adv(.5); }); await fine('第一人稱、跪下');
-    await ev(() => { __ev('photo(1)'); adv(1); __ev('photo(0)'); adv(1); }); await fine('拍照模式');
+    /* 只有第一人稱，天色只跟著當地的太陽：V、N 沒有作用，拍照也是從自己的眼睛看出去 */
+    const E = await ev(() => {
+      const eye = () => { const c = __ev('cam.position'), o = __ev('pos'); return [Math.hypot(c.x - o.x, c.z - o.z), c.y - o.y].map(v => +v.toFixed(2)); }, key = (code, t = 'keydown') => dispatchEvent(new KeyboardEvent(t, { code, key: code.slice(-1).toLowerCase(), bubbles: true })), at = () => __ev('[pos.x,pos.z]');
+      __ev("go(spots['chapel'].at)"); adv(5); const R = { stand: eye(), sky: [__ev('tod')] };
+      key('KeyV'); key('KeyN'); adv(2); R.after = eye(); R.sky.push(__ev('tod'), I18N.tod());
+      key('KeyC'); adv(2); R.kneel = eye(); key('KeyC', 'keyup'); adv(2);
+      __ev('photo(1)'); const q = at(), f = document.getElementById('p-fov'); key('KeyW'); adv(2); key('KeyW', 'keyup'); adv(1); const w = at(); R.walk = +Math.hypot(w[0] - q[0], w[1] - q[1]).toFixed(1); R.photo = eye(); f.value = 30; f.oninput({ target: f }); adv(2); R.fov = [Math.round(__ev('cam.fov'))]; __ev('photo(0)'); adv(3); R.fov.push(Math.round(__ev('cam.fov')), __ev('SET.fov'));
+      R.ui = ['viewBtn', 'nightBtn', 'todseg', 'p-tod'].filter(k => document.getElementById(k)); return R; });
+    const up = (e, h) => e[0] < .1 && Math.abs(e[1] - h) < .12;
+    ok('只有第一人稱：鏡頭一直在自己的眼睛', up(E.stand, 1.68) && up(E.after, 1.68) && up(E.kneel, .93), [E.stand, E.after, E.kneel].map(e => e[1]).join('、') + ' 公尺高');
+    ok('天色不能自己選，只跟著當地的時辰', !E.ui.length && new Set(E.sky).size == 1, E.sky.join('、') + E.ui.join());
+    ok('拍照：從眼睛取景，可以慢慢走、拉近', up(E.photo, 1.68) && E.walk > 2 && E.walk < 7 && E.fov[0] == 30 && Math.abs(E.fov[1] - E.fov[2]) < 2, `走了 ${E.walk} 公尺，視野 ${E.fov.join(' → ')}`);
     await ev(() => { __ev('opening()'); adv(50); }); ok('開場飛行會結束', !await ev(() => __ev('CN.on')));
 
     /* 禱告牆：寫一則代禱、擋下電話號碼；只留給自己的禱告不送出去，只在大教堂多一支蠟燭 */

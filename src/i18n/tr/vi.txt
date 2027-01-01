@@ -279,7 +279,6 @@
 327|Quỳ xuống
 328|Mở bản đồ và chọn địa điểm
 329|Hành trình: mười hai chặng theo thứ tự Kinh Thánh
-330|Đổi giờ: bình minh, ban ngày, hoàng hôn, đêm
 331|Chụp ảnh
 332|Thả chuột và mở trình đơn
 333|Chuột để nhìn quanh, W A S D để đi
@@ -393,8 +392,6 @@
 473|Chiên con
 474|Dê con
 475|Để một đứa trẻ dắt chúng đi
-476|Góc nhìn thứ ba
-477|Góc nhìn thứ nhất
 478|Ở đây không dùng được toàn màn hình. Hãy mở trang trong thẻ riêng.
 479|Xem ngọn đèn cầu nguyện này
 480|Mở “{0}”
@@ -446,10 +443,9 @@
 539|Quay lại
 540|khoảng {0}×{1}
 541|Tự động
-542|Chế độ tự động theo mặt trời nơi bạn đang ở. Ở đó bây giờ là: {0}.
 544|Cửa của hòn đảo luôn mở. Hãy trở lại bất cứ lúc nào.
 546|Bắt đầu từ: {0}
-547|Kéo để chọn góc, WASD để di chuyển, Q đi xuống, E đi lên
+547|Kéo để chọn góc, WASD để đi, C để quỳ xuống
 548|{0} tệp chưa tải được, khung cảnh có thể thiếu
 549|Thiết bị này không hiển thị được 3D
 550|Thiết bị này không hiển thị được hòn đảo 3D. Từ đây bạn có thể mở mọi nội dung.
@@ -650,7 +646,6 @@
 762|Đi
 763|Chạy
 764|Tương tác
-765|Đổi giờ
 766|Nhấn phím bất kỳ để bỏ qua
 767|Toàn màn hình
 768|Từ ban đầu đến đời đời
@@ -666,7 +661,6 @@
 778|Điều khiển
 779|Độ nhạy chuột
 780|Đảo chiều lên xuống
-781|Góc nhìn nhân vật
 782|Tay cầm chơi game cũng dùng được: cần trái để đi, cần phải để nhìn, A tương tác, B quay lại, Start mở trình đơn.
 783|Âm thanh
 784|Âm lượng chung
@@ -739,7 +733,7 @@
 852|Ngôn ngữ tự theo trình duyệt của bạn, và bạn cũng có thể tự chọn ở biểu tượng quả địa cầu phía trên bên phải. Chữ khắc trên đảo, dòng chữ trên cửa kính và trọn bộ Kinh Thánh đều đổi sang bản dịch đã xuất bản của ngôn ngữ đó.
 853|Xem các bản dịch Kinh Thánh
 854|Bầu trời trên đảo theo mặt trời nơi bạn ở
-855|Bình minh, ban ngày, hoàng hôn và đêm theo múi giờ của bạn; ảnh lớn, bản đồ thế giới và hòn đảo cùng một giờ. Nếu muốn ở lại một thời điểm, hãy chọn trong “Cài đặt” ở trình đơn của đảo.
+855|Bình minh, ban ngày, hoàng hôn và đêm theo múi giờ của bạn; ảnh lớn, bản đồ thế giới và hòn đảo cùng một giờ.
 856|Các bản Kinh Thánh được dùng
 857|Tìm câu hoặc đoạn Kinh Thánh, ví dụ: người chăn chiên, Giăng 3:16
 858|Ví dụ: người chăn chiên, Giăng 3:16

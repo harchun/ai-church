@@ -279,7 +279,6 @@
 327|Ajoelhar-se
 328|Abrir o mapa e escolher um lugar
 329|Percurso: doze paradas na ordem da Bíblia
-330|Mudar o horário: amanhecer, dia, entardecer, noite
 331|Tirar uma foto
 332|Soltar o mouse e abrir o menu
 333|Mouse para olhar, W A S D para andar
@@ -393,8 +392,6 @@
 473|Cordeiro
 474|Cabrito
 475|Deixar que o menino os guie
-476|Terceira pessoa
-477|Primeira pessoa
 478|A tela cheia não funciona aqui. Abra a página em uma aba própria.
 479|Olhar esta lâmpada de oração
 480|Abrir “{0}”
@@ -446,10 +443,9 @@
 539|Voltar
 540|cerca de {0}×{1}
 541|Automático
-542|O modo automático segue o sol do lugar onde você está. Aí agora é: {0}.
 544|As portas da ilha continuam abertas. Volte para caminhar quando quiser.
 546|Começar em: {0}
-547|Arraste para enquadrar, WASD para se mover, Q desce, E sobe
+547|Arraste para enquadrar, WASD para andar, C para se ajoelhar
 548|{0} arquivo não carregou, e a vista pode estar incompleta|{0} arquivos não carregaram, e a vista pode estar incompleta
 549|Este aparelho não consegue mostrar 3D
 550|Este aparelho não consegue mostrar a ilha em 3D. Daqui você pode abrir todo o conteúdo.
@@ -650,7 +646,6 @@
 762|Andar
 763|Correr
 764|Interagir
-765|Mudar o horário
 766|Aperte qualquer tecla para pular
 767|Tela cheia
 768|Do princípio à eternidade
@@ -666,7 +661,6 @@
 778|Controles
 779|Sensibilidade do mouse
 780|Inverter para cima e para baixo
-781|Visão
 782|Também dá para usar um controle: alavanca esquerda para andar, direita para olhar, A para interagir, B para voltar, Start para o menu.
 783|Som
 784|Volume geral
@@ -739,7 +733,7 @@
 852|O idioma segue o do seu navegador, e você também pode escolher no globo, no alto à direita. As palavras gravadas na ilha, as legendas dos vitrais e a Bíblia inteira passam para uma tradução publicada naquele idioma.
 853|Ver as traduções da Bíblia
 854|O céu da ilha acompanha o seu sol
-855|Amanhecer, dia, entardecer e noite seguem o seu fuso horário, e o carrossel, o mapa-múndi e a ilha mostram a mesma hora. Para ficar em um momento do dia, escolha-o em “Configurações”, no menu da ilha.
+855|Amanhecer, dia, entardecer e noite seguem o seu fuso horário, e o carrossel, o mapa-múndi e a ilha mostram a mesma hora.
 856|Traduções da Bíblia usadas aqui
 857|Buscar um versículo ou capítulo, por exemplo: pastor, João 3:16
 858|Por exemplo: pastor, João 3:16

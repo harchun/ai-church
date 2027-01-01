@@ -279,7 +279,6 @@
 327|Lumuhod
 328|Buksan ang mapa at pumili ng lugar
 329|Paglalakbay: labindalawang hinto ayon sa ayos ng Biblia
-330|Palitan ang oras: bukang-liwayway, araw, takipsilim, gabi
 331|Kumuha ng litrato
 332|Bitawan ang mouse at buksan ang menu
 333|Mouse para tumingin, W A S D para lumakad
@@ -393,8 +392,6 @@
 473|Kordero
 474|Batang kambing
 475|Ipaakay sila sa isang munting bata
-476|Ikatlong panauhan
-477|Unang panauhan
 478|Hindi puwede ang full screen dito. Buksan sa sariling tab.
 479|Tingnan ang ilaw ng panalanging ito
 480|Buksan ang “{0}”
@@ -446,10 +443,9 @@
 539|Bumalik
 540|mga {0}×{1}
 541|Awtomatiko
-542|Sinusundan ng awtomatiko ang araw sa kinaroroonan mo. Diyan, ngayon ay: {0}.
 544|Laging bukas ang mga pinto ng isla. Bumalik at maglakad kahit kailan.
 546|Magsimula sa: {0}
-547|I-drag para sa kuha, WASD para gumalaw, Q pababa, E pataas
+547|I-drag para sa kuha, WASD para maglakad, C para lumuhod
 548|May {0} file na hindi na-load, baka kulang ang tanawin
 549|Hindi maipakita ng device na ito ang 3D
 550|Hindi maipakita ng device na ito ang 3D na isla. Mabubuksan mo rito ang lahat ng nilalaman.
@@ -650,7 +646,6 @@
 762|Lumakad
 763|Tumakbo
 764|Kumilos
-765|Oras
 766|Pumindot ng kahit anong key para laktawan
 767|Full screen
 768|Mula sa pasimula hanggang sa walang hanggan
@@ -666,7 +661,6 @@
 778|Kontrol
 779|Bilis ng mouse
 780|Baligtarin ang taas at baba
-781|Tanaw
 782|Puwede rin ang gamepad: kaliwang stick para lumakad, kanan para tumingin, A para kumilos, B para bumalik, Start para sa menu.
 783|Tunog
 784|Kabuuang lakas
@@ -739,7 +733,7 @@
 852|Sinusundan ng wika ang browser mo, at puwede mo rin itong piliin sa globo sa kanang itaas. Lilipat sa nailathalang salin ng wikang iyon ang mga nakaukit sa isla, ang mga nakasulat sa stained glass at ang buong Biblia.
 853|Tingnan ang mga salin ng Biblia
 854|Sinusundan ng langit ng isla ang araw sa inyo
-855|Ang bukang-liwayway, araw, takipsilim at gabi ay ayon sa time zone mo, at iisa ang oras ng malaking larawan, mapa ng mundo at isla. Kung gusto mong manatili sa isang oras, piliin ito sa “Mga setting” sa menu ng isla.
+855|Ang bukang-liwayway, araw, takipsilim at gabi ay ayon sa time zone mo, at iisa ang oras ng malaking larawan, mapa ng mundo at isla.
 856|Mga salin ng Biblia na ginamit dito
 857|Maghanap ng talata o kapitulo, halimbawa: pastor, Juan 3:16
 858|Halimbawa: pastor, Juan 3:16
