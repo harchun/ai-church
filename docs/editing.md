@@ -76,7 +76,7 @@
 
 `site/a/` 裡的 `.json` 是壓縮過的模型與聖經，外面包著 `{"z": "…"}`。壓縮和解開的程式是 `art/pack/binpack.py`、`art/pack/unz.py`。
 
-放在 claude.ai 上時，整個 `site/` 最多 512 個檔案，現在是 @@ 個。
+放在 claude.ai 上時，整個 `site/` 最多 512 個檔案，現在是 471 個。
 
 ## 加一種語言
 

@@ -69,4 +69,4 @@ if 'film' in WANT:
     import subprocess as sp
     VF="scale=1280:720:flags=lanczos,setsar=1,eq=saturation=.92:contrast=1.05:brightness=-0.01,colorbalance=rm=0.012:bm=-0.012,vignette=PI/5.6,fade=t=in:d=0.35,fade=t=out:st=7.4:d=0.6,format=yuv420p"
     o=S+'f/walk.mp4';sp.run(['ffmpeg','-y','-v','error','-framerate','30','-i',T+'w/%03d.jpg','-ss','6','-t','8.03','-i',A+'m_church.mp3','-filter_complex','[0:v]'+VF+'[v];[1:a]afade=t=in:d=0.5,afade=t=out:st=6.9:d=1.1[a]','-map','[v]','-map','[a]','-c:v','libx264','-preset','slow','-b:v','4200k','-maxrate','6000k','-bufsize','8400k','-movflags','+faststart','-r','30','-c:a','aac','-b:a','96k','-t','8.03',o],check=True)
-    sp.run(['ffmpeg','-y','-v','error','-ss','.6','-i',o,'-frames:v','1','-vf','scale=960:-2','/tmp/walk.png'],check=True);Image.open('/tmp/walk.png').save(S+'f/walk.webp',quality=82,method=6);print('walk.mp4',os.path.getsize(o)//1024,'KB')
+    sp.run(['ffmpeg','-y','-v','error','-ss','0.6','-i',o,'-frames:v','1','-vf','scale=960:-2','/tmp/walk.png'],check=True);Image.open('/tmp/walk.png').save(S+'f/walk.webp',quality=82,method=6);print('walk.mp4',os.path.getsize(o)//1024,'KB')

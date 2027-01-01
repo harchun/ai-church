@@ -20,7 +20,7 @@ const walk = async S => {
   await p.click('#hn'); await W(900); ok('下一張橫幅', await txt('#cnt span') == '2 / 9');
   await p.click('#hp'); await W(700); await p.click('#hp'); await W(700); ok('往回繞到最後', await txt('#cnt span') == '9 / 9');
   await p.focus('#hs'); await p.keyboard.press('ArrowRight'); await W(700); ok('方向鍵', await txt('#cnt span') == '1 / 9');
-  await p.click('#ht button:nth-child(4)'); await W(800); await p.click('.sl.on .bt'); await W(400); ok('橫幅打開地方', await txt('#pdh') == '會幕與約櫃'); await p.keyboard.press('Escape'); await W(200);
+  await p.click('#hn'); await W(700); await p.click('#ht button:nth-child(4)'); await W(800); await p.click('.sl.on .bt'); await W(400); ok('橫幅打開地方', await txt('#pdh') == '會幕與約櫃'); await p.keyboard.press('Escape'); await W(200);
   await p.click('#medal'); await W(700); ok('按徽章進到島上', await hash() == '#world' && await E(() => !document.getElementById('play').hidden));
   await p.frameLocator('#play iframe').locator('#x').click(); await W(600); ok('離開島回到首頁', await E(() => document.getElementById('play').hidden) && /^(#top)?$/.test(await hash()));
   await E(() => scrollTo(0, document.getElementById('places').offsetTop)); await W(300); const y0 = await E(() => scrollY);

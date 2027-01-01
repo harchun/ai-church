@@ -387,12 +387,12 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 @keyframes dr{to{transform:translateX(9%)}}
 .fg{position:absolute;z-index:2;width:78px;height:130px;margin:-116px 0 0 -39px;transition:transform .2s,filter .2s}
 .fg svg{width:78px;height:130px;filter:drop-shadow(0 4px 5px #000a);--f:#8e2320}.fg.n svg{--f:#1c6796}
-.fg span{position:absolute;top:128px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:18px;font-weight:500;text-shadow:0 0 4px #000,0 1px 3px #000,0 0 10px #000}
+.fgl{position:absolute;z-index:11;margin-top:12px;--k:1;transform:translateX(-50%) scale(var(--k));transform-origin:50% 0;pointer-events:none;white-space:nowrap;font-size:18px;font-weight:500;text-shadow:0 0 4px #000,0 1px 3px #000,0 0 10px #000}
 .mln{position:absolute;inset:0;width:100%;height:100%;color:#f3dca8;stroke-width:1.6;opacity:.85;filter:drop-shadow(0 1px 2px #000)}
-.fg.r span{transform:translateX(-9px)}
+.fgl.r{transform:translateX(-9px) scale(var(--k));transform-origin:0 0}
 .fg:hover{transform:translateY(-6px);filter:brightness(1.18);z-index:12!important}
-.fg:hover span{color:#ffe7b4}
-@media(max-height:860px) and (min-width:1200px){.fg{transform:scale(.86);transform-origin:50% 90%}.fg:hover{transform:scale(.9) translateY(-5px)}}
+.fgl.on{color:#ffe7b4}
+@media(max-height:860px) and (min-width:1200px){.fg{transform:scale(.86);transform-origin:50% 90%}.fgl{--k:.86;margin-top:10px}.fg:hover{transform:scale(.9) translateY(-5px)}}
 #dial{position:absolute;z-index:5;left:50%;bottom:-92px;width:256px;height:256px;margin-left:-128px;border-radius:50%;background:radial-gradient(circle,#26211c 0 30%,#0f0e0ee8 31% 66%,#1d1a17 67%);box-shadow:inset 0 0 0 2px #b8a27a,inset 0 0 0 9px #14110f,inset 0 0 0 10.5px #8b7750,0 0 40px #000c}
 #dial .rg{position:absolute;inset:0;transition:transform .8s cubic-bezier(.4,.1,.2,1);transform:rotate(var(--r,0deg))}
 #dial .rg::before{content:"";position:absolute;inset:16px;border-radius:50%;background:repeating-conic-gradient(#d9c79d 0 .7deg,#0000 .7deg 7.5deg);-webkit-mask:radial-gradient(circle closest-side,#0000 92%,#000 93%);mask:radial-gradient(circle closest-side,#0000 92%,#000 93%)}
@@ -403,7 +403,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 #dl{position:absolute;z-index:6;left:0;right:0;bottom:21px;text-align:center;font-weight:700;font-size:19px;color:#f6e6c2;pointer-events:none}
 @media(max-height:760px){#dial{transform:scale(.8);transform-origin:50% 64%}#dl{bottom:14px;font-size:17px}}
 #map .tt{text-align:left;padding-inline:0;margin-left:max(20px,50% - 780px);width:max-content;max-width:calc(100% - 40px)}
-@media(max-width:1199px){#mw{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}#mi{left:0;top:0;transform:none;height:100%;width:auto}.fg{transform:scale(.78);transform-origin:50% 90%}.fg:hover{transform:scale(.82)}.cl{display:none}}
+@media(max-width:1199px){#mw{overflow-x:auto;overflow-y:hidden;scrollbar-width:none}#mi{left:0;top:0;transform:none;height:100%;width:auto}.fg{transform:scale(.78);transform-origin:50% 90%}.fgl{--k:.78;margin-top:9px}.fg:hover{transform:scale(.82)}.cl{display:none}}
 
 /* ---- 人物 ---- */
 #people{background:radial-gradient(52% 88% at 4% 62%,color-mix(in srgb,var(--g,#6e2414),#0000 22%),#0000 76%),radial-gradient(40% 60% at 74% 40%,#ffffff0f,#0000),url(s/u/dark.webp) 50% 0/900px #171514;transition:--g .5s;height:calc(100vh - var(--bar));height:calc(100svh - var(--bar));min-height:690px;max-height:1100px}

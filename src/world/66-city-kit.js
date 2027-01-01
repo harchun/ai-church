@@ -19,7 +19,8 @@ mbR=(B,F,P,cl,d0,d1,m,o0=1,o1=.5,z=0)=>{const n=P.length;for(let i=0;i<(cl?n:n-1
 /* 牆面座標：x 沿牆、y 向上、z 離牆。ax 0 朝 +z，1 朝 +x（從 x=e 那面牆） */
 mbF=(e=0,ax=0)=>ax?(x,y,z,d)=>d?[z,y,-x]:[e+z,y,-x]:(x,y,z,d)=>d?[x,y,z]:[x,y,e+z],
 /* sweep 用的對應：(u,v,h,d) */mbM=F=>(u,v,h,d)=>F(u,v,h,d),
-mbG=B=>{const g=new T.BufferGeometry(),n=new Int8Array(B.n.length/3*4);for(let i=0,j=0;i<B.n.length;i+=3,j+=4){n[j]=Math.round(B.n[i]*127);n[j+1]=Math.round(B.n[i+1]*127);n[j+2]=Math.round(B.n[i+2]*127)}
+mbG=B=>{/* 三角形的正反面對齊法線：左右相反的座標會把面翻過去，翻了就看不見 */{const p=B.p,N=B.n,I=B.i;for(let t=0;t<I.length;t+=3){const a=I[t]*3,b=I[t+1]*3,c=I[t+2]*3,ux=p[b]-p[a],uy=p[b+1]-p[a+1],uz=p[b+2]-p[a+2],vx=p[c]-p[a],vy=p[c+1]-p[a+1],vz=p[c+2]-p[a+2],x=uy*vz-uz*vy,y=uz*vx-ux*vz,z=ux*vy-uy*vx;if(x*(N[a]+N[b]+N[c])+y*(N[a+1]+N[b+1]+N[c+1])+z*(N[a+2]+N[b+2]+N[c+2])<-.02*Math.hypot(x,y,z)){const k=I[t+1];I[t+1]=I[t+2];I[t+2]=k}}}
+const g=new T.BufferGeometry(),n=new Int8Array(B.n.length/3*4);for(let i=0,j=0;i<B.n.length;i+=3,j+=4){n[j]=Math.round(B.n[i]*127);n[j+1]=Math.round(B.n[i+1]*127);n[j+2]=Math.round(B.n[i+2]*127)}
 g.setAttribute('position',new T.Float32BufferAttribute(B.p,3));{const b=new T.InterleavedBuffer(n,4);g.setAttribute('normal',new T.InterleavedBufferAttribute(b,3,0,true))}g.setAttribute('aM',new T.Float32BufferAttribute(B.m,4));g.setAttribute('aU',new T.Float32BufferAttribute(B.u,2));g.setAttribute('aB',new T.Float32BufferAttribute(B.b,4));g.setIndex(B.p.length/3>65535?new T.Uint32BufferAttribute(B.i,1):new T.Uint16BufferAttribute(B.i,1));g.computeBoundingSphere();return g};
 
 /* ---- 窗的明暗：每一扇窗一個格子，代禱點亮 ---- */

@@ -18,7 +18,7 @@
 | `nave-floor/`、`ishtar-tiles/` | 大教堂地板、伊施他爾門的釉磚（`a/mfl.webp`、`a/ish*`） | 無 |
 | `music-sound/` | 配樂、環境聲、腳步（`a/m_*.mp3`、`a/s_*.mp3`） | VSCO 2 CE、game-sound-effects |
 | `bibles/` | 各語言的整本聖經（`a/bible.json`、`a/b_*.json`） | 各譯本的原始文字檔 |
-| `website-images/`、`map-paper/` | 網站的橫幅、徽章、物件、地圖（`s/`、`a/map.webp`） | 從島上拍的畫面 |
+| `website-images/`、`map-paper/` | 網站的橫幅、徽章、物件、地圖（`s/`、`a/map.webp`、`a/map_city.webp`）。`city4.py` 把拍好的畫面做成現在網站上的圖，`pins.py` 算旗子的位置 | 從島上拍的畫面 |
 | `three/` | 改過的 three.js（`a/three.js`） | three.js r128 |
 | `pack/` | 把模型壓成 `.json`、把畫面轉成 `.webp` | |
 

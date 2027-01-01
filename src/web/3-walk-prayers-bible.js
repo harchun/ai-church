@@ -15,9 +15,11 @@ const blob=new Map(),bmp=new Map(),busy=new Set(),dec=new Set();let cur=0,tgt=0,
 const lev=i=>i<5||i%16==0?0:i%8==0?1:i%4==0?2:i%2==0?3:4,at=()=>cl(Math.round(tgt),0,M);
 const pull=()=>{while(busy.size<6){let b=-1,s=1e9;const c=at();for(let i=0;i<=M;i++){if(blob.has(i)||busy.has(sh(i))||lev(i)>deep)continue;const q=lev(i)*40+Math.abs(i-c);if(q<s){s=q;b=i}}if(b<0)return;const q=sh(b),F=x=>{for(let k=q*SH;k<q*SH+SH&&k<=M;k++)blob.set(k,x)};busy.add(q);
   fetch((TALL?'s/m2/':'s/w2/')+String(q).padStart(3,'0')+'.webp').then(r=>r.ok?r.blob():Promise.reject()).then(x=>{F(x);kick()},()=>F(null)).finally(()=>{busy.delete(q);pull()})}};
-const near=(i,c)=>Math.abs(i-c)<11||lev(i)==0,open=()=>{const c=at();for(const [i,b] of bmp)if(!near(i,c)&&Math.abs(i-cur)>11){b.close();bmp.delete(i)}
-  for(let d=0;d<11&&dec.size<4;d++)for(const i of [c+d,c-d])one(i);for(let i=0;i<=M&&dec.size<3;i++)if(lev(i)==0)one(i)};
-const one=i=>{const b=blob.get(i);if(!b||bmp.has(i)||dec.has(i))return;dec.add(i);(SH>1?createImageBitmap(b,i%SH*FW,0,FW,FH):createImageBitmap(b)).then(m=>{bmp.set(i,m)},()=>blob.set(i,null)).finally(()=>{dec.delete(i);kick()})};
+/* 一個檔案裡有四格：整張解一次，要用的幾格一起裁下來 */
+const held=(i,c)=>{if(lev(i)==0)return true;const q=sh(i)*SH;for(let k=q;k<q+SH;k++)if(Math.abs(k-c)<11)return true;return false},open=()=>{const c=at();for(const [i,b] of bmp)if(!held(i,c)&&Math.abs(i-cur)>11){b.close();bmp.delete(i)}
+  for(let d=0;d<11&&dec.size<8;d++)for(const i of [c+d,c-d])one(i);for(let i=0;i<=M&&dec.size<5;i++)if(lev(i)==0)one(i)};
+const one=i=>{const b=blob.get(i);if(!b||bmp.has(i)||dec.has(i))return;const c=at(),q=sh(i)*SH,K=[];for(let k=q;k<q+SH&&k<=M;k++)if(!bmp.has(k)&&!dec.has(k)&&(k==i||held(k,c))){dec.add(k);K.push(k)}
+  createImageBitmap(b).then(m=>Promise.all(K.map(k=>createImageBitmap(m,k%SH*FW,0,FW,FH).then(x=>{bmp.set(k,x)}))).finally(()=>m.close())).catch(()=>{for(const k of K)blob.set(k,null)}).finally(()=>{for(const k of K)dec.delete(k);kick()})};
 const put=(m,s,a,X,Y,B,al)=>{const w=cv.width,h=cv.height;s=Math.max(s,w/(FW*B),h/(FH*B));const W_=FW*B*s,H_=FH*B*s,l=cl(X-a[0]*W_,w-W_,0),t=cl(Y-a[1]*H_,h-H_,0);cx.globalAlpha=al;cx.drawImage(m,l,t,W_,H_)};
 const paint=()=>{let L=-1,U=-1;for(const i of bmp.keys()){if(i<=cur&&i>L)L=i;if(i>cur&&(U<0||i<U))U=i}if(L<0)L=U;if(L<0)return;const w=cv.width,h=cv.height,B=Math.max(w/FW,h/FH)/.94*(1+br);
   if(U<0||U==L){put(bmp.get(L),1,[.5,.5],w/2,h/2,B,1);return}
