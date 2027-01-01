@@ -46,7 +46,7 @@ const goTo=(h,back)=>{const t=h&&h!='#'?$(decodeURIComponent(h.slice(1))):$('top
   if(t.tagName=='DETAILS')t.open=true;
   const s0=seenAt[h||'#top'],y=back&&s0!=null?s0:t==v?0:t.getBoundingClientRect().top+scrollY-($('walk').contains(t)||t.classList.contains('sec')||t==$('places')?BARH():BARH()+18);
   scrollTo({top:y,behavior:other||back||calm||Math.abs(y-scrollY)>9e3?'auto':'smooth'});if(other&&!back){const f=Q('h1',v);if(f){f.tabIndex=-1;f.style.outline='none';f.focus({preventScroll:true})}}return true};
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.dataset.mine!=null){$('pfilter').value='mine';draw()}else if(a.closest('#nav')&&a.hash=='#wall'){$('pfilter').value='';draw()}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.dataset.mine!=null)show1('mine');else if(a.dataset.tab){pick(a.dataset.tab);show1(a.dataset.tab)}else if(a.closest('#nav')&&a.hash=='#wall')show1('');
   seenAt[location.hash||'#top']=scrollY;click=1;setTimeout(()=>click=0,400);nav.classList.remove('open');$('more').setAttribute('aria-expanded',false);if(a.hash==location.hash||a.hash=='#top'&&!location.hash)goTo(a.hash);if(a.dataset.pf!=null)setTimeout(()=>$('pf').hidden||$('ptext').focus({preventScroll:innerWidth<900}),500);if(document.activeElement?.closest('#nav p'))document.activeElement.blur()});
 addEventListener('hashchange',()=>{const h=location.hash,m=/^#world(?:-([a-z]+))?$/.exec(h);
   if(m){if(!W.f)enter(m[1]||'')}else{const iw=!!W.f;if(iw){W.mine=false;AISITE.exit()}if((hold||iw)&&(h||'#top')==(lastH||'#top')){}else goTo(h,!click);lastH=h;hold=0}});
@@ -101,7 +101,7 @@ const tab=v=>{for(const r of T.children)r.hidden=OUT.test(r.dataset.k)!=v;for(co
 for(const k in PL){const q=PL[k],r=el('tr'),b=el('button','n'),[bk,ch]=refs(q[5]);r.dataset.k=k;b.append(coin(k),el('b','',q[0]));r.append(td('',b),td('c2',...two(bk,I18N.src?ch.replace(':',bk=='詩篇'?' 篇 ':' 章 ')+' 節':ch)),td('c3',el('span','wd',q[7])),td('c4',el('b','',tf('{0} 公尺',far(k)))),td('c5',secs(k)),td('c6',mini(k),el('span','',way(k))));r.onclick=e=>{place(k)};T.append(r)}tab(false)}
 
 /* ===== 橫幅 ===== */
-const HS=$('hs'),SL=[...HS.children],HT=$('ht'),TT=['走進大教堂','聖城','聖經人物','會幕與約櫃','過紅海','諾亞方舟','十戒山','代禱牆','十二扇窗'],N=SL.length;let hi=0,play=!calm,hT=0,hov=0;
+const HS=$('hs'),SL=[...HS.children],HT=$('ht'),TT=['走進大教堂','聖城','聖經人物','會幕與約櫃','過紅海','諾亞方舟','十戒山','禱告牆','十二扇窗'],N=SL.length;let hi=0,play=!calm,hT=0,hov=0;
 const hb=TT.map((t,i)=>{const b=el('button','',t);b.onclick=()=>toS(i);HT.append(b);return b});
 const load=i=>{const m=Q('img[data-src]',SL[mod(i,N)]);if(m){m.src=m.dataset.src;m.removeAttribute('data-src')}};
 const mark=i=>{hi=i;load(i);load(i+1);load(i-1);SL.forEach((s,k)=>{s.classList.toggle('on',k==i);s.inert=k!=i});const u=innerWidth<1200?[-368,-196,196,368]:[-535,-285,285,535];hb.forEach((b,k)=>{const d=mod(k-i+1,N)-1;b.style.setProperty('--x',(d<3?u[d+1]:u[3]+(d-2)*250)+'px');b.style.opacity=d<3?1:0;b.style.pointerEvents=d<3?'':'none';b.tabIndex=d<3?0:-1;b.setAttribute('aria-current',d==0)});Q('#cnt span').textContent=(i+1)+' / '+N};

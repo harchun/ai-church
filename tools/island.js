@@ -18,11 +18,14 @@ const { start, island, untranslated } = require('./lib.js');
     await ev(() => { __ev('photo(1)'); adv(1); __ev('photo(0)'); adv(1); }); await fine('拍照模式');
     await ev(() => { __ev('opening()'); adv(50); }); ok('開場飛行會結束', !await ev(() => __ev('CN.on')));
 
-    /* 代禱：寫一則、擋下電話號碼 */
+    /* 禱告牆：寫一則代禱、擋下電話號碼；只留給自己的禱告不送出去，只在大教堂多一支蠟燭 */
     const wall = await p.evaluate(async () => {
-      const W = t => new Promise(r => setTimeout(r, t)), n = () => document.querySelectorAll('#plist .card').length, q = i => document.getElementById(i), send = async t => { q('ptext').value = t; q('pform').requestSubmit(); await W(400); };
-      __ev("show('pray')"); await W(300); const a = n(); await send('檢查用的代禱'); const b = n(); await send('打給我 0912345678'); const c = n(); __ev("typeof hide=='function'&&hide()"); return [a, b, c]; });
-    ok('代禱掛得上去，電話號碼會被擋下', wall[1] == wall[0] + 1 && wall[2] == wall[1], wall.join(' → ') + ' 則');
+      const W = t => new Promise(r => setTimeout(r, t)), n = () => __ev('prayers.length'), q = i => document.getElementById(i), send = async t => { q('ptext').value = t; q('pform').requestSubmit(); await W(400); };
+      __ev("show('pray')"); await W(300); const a = n(); await send('檢查用的代禱'); const b = n(); await send('打給我 0912345678'); const c = n();
+      __ev('window.__lc=lightCandles;lightCandles=n=>{window.__cd=n;__lc(n)}'); __ev("pick('pray')"); await send('主啊，我的電話是 0912345678'); const d = [n(), window.__cd, document.querySelectorAll('#plist .card.pv').length];
+      document.querySelector('[name=pv][value=all]').click(); await send('天父，謝謝你陪我'); const e = [n(), window.__cd, document.querySelectorAll('#plist .card.pray:not(.pv) .send').length, document.querySelectorAll('#plist .card').length]; __ev("pick('ask');hide()"); return [a, b, c, d, e]; });
+    ok('代禱掛得上去，電話號碼會被擋下', wall[1] == wall[0] + 1 && wall[2] == wall[1], wall.slice(0, 3).join(' → ') + ' 則');
+    ok('只留給自己的禱告不送出去，大教堂多一支蠟燭', wall[3][0] == wall[2] && wall[3][1] == 1 && wall[3][2] == 1); ok('掛上牆的禱告也點蠟燭，別人只能說阿們', wall[4][0] == wall[2] + 1 && wall[4][1] == 2 && wall[4][2] == 0 && wall[4][3] == 2);
 
     /* 鏡頭：真正拿去畫的方向，跟應該看的方向比。站著不動、滑鼠輕輕動、走走停停，都不能突然跳一下 */
     const R = await p.evaluate(() => {

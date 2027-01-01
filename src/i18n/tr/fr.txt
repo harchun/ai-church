@@ -506,7 +506,6 @@
 609|Temps forts
 610|Se déplacer
 611|Lieux
-612|Lire les prières
 613|Écrire une prière
 614|Mes prières
 615|La Bible complète
@@ -514,7 +513,6 @@
 617|Nouvelles
 618|À propos
 619|Langue
-620|Mes prières
 621|J’ai besoin d’aide
 622|Menu
 623|Haut de page
@@ -597,7 +595,6 @@
 705|Le mur de prière la nuit, la lueur des cierges sur le lac
 706|Ce mur se trouve au bord du lac de l’île. Ce que vous écrivez ici y est accroché aussi, et le lac compte une lampe de plus
 707|Pour quoi aimeriez-vous que l’on prie ?
-708|Écrivez un besoin, un merci ou une phrase que vous n’arrivez pas à dire
 709|Nom (facultatif)
 710|Sujet
 711|Santé
@@ -790,7 +787,6 @@
 900|Chaque prière allume une fenêtre dans la ville
 901|Écrivez une prière : une lampe de plus apparaît sur le lac et une fenêtre s’allume dans la ville. Quand d’autres disent « Amen » pour vous, cette fenêtre brille davantage.
 902|La caméra descend sur l’île, franchit le pont, entre dans la ville, suit le fleuve de vie à travers le jardin, longe la mer de bronze de la place, franchit les portes de bronze et lève enfin les yeux vers la coupole.
-903|Une lampe au bord du lac, un cierge dans la cathédrale et une fenêtre dans la ville brûlent pour vous
 904|Ruben
 905|Juda
 906|Joseph
@@ -880,3 +876,41 @@
 990|Un jardin s’étend devant la cathédrale. Des fleurs le bordent, des moutons broutent. Approchez-vous des gens que vous croisez, ils vous diront un mot.
 991|Chaque prière sur le mur ajoute une lampe au lac et allume une fenêtre dans la ville
 992|Le jardin de la cathédrale
+993|Intercession
+994|Demandez pour quelqu’un d’autre, ou demandez que l’on prie pour vous.
+995|Par exemple : priez pour l’opération de ma mère mercredi
+996|Dites à Dieu ce que vous avez sur le cœur.
+997|Que voulez-vous dire à Dieu ?
+998|Vos propres mots suffisent, même s’ils sont maladroits
+999|Dites ce que Dieu a déjà fait.
+1000|De quoi voulez-vous remercier Dieu ?
+1001|Par exemple : l’opération s’est bien passée. Merci à Dieu et à ceux qui ont prié
+1002|Dire amen
+1003|Vous avez dit amen
+1004|Remercier aussi
+1005|Vous avez remercié aussi
+1006|Offrir cette prière
+1007|Visible par vous seul
+1008|{0} personne a dit amen|{0} personnes ont dit amen
+1009|{0} personne remercie aussi|{0} personnes remercient aussi
+1010|C’est fait. Cette prière reste avec vous seul
+1011|Ce navigateur empêche les pages d’enregistrer quoi que ce soit : la prière disparaîtra quand vous fermerez cette page
+1012|C’est accroché, et la cathédrale de l’île compte un cierge de plus
+1013|Allumer un cierge et accrocher la prière
+1014|Un cierge brûle pour vous dans la cathédrale. Cette prière reste avec vous seul
+1015|Un cierge de plus brûle dans la cathédrale et une fenêtre est allumée pour vous dans la ville
+1016|Une lampe de plus flotte sur le lac et une fenêtre est allumée pour vous dans la ville
+1017|Filtrer
+1018|La prière, c’est dire à Dieu ce que vous avez sur le cœur. L’intercession, c’est demander pour les autres, et que d’autres demandent pour vous. La gratitude, c’est dire ce que Dieu a déjà fait.
+1019|Vous pouvez tout de même écrire ci-dessous une prière qui reste à vous seul.
+1020|Que voulez-vous écrire
+1021|Qui peut la voir ?
+1022|Seulement moi
+1023|L’accrocher au mur pour que d’autres disent amen
+1024|Cette prière reste uniquement dans le navigateur de cet appareil. Elle n’est envoyée nulle part et personne d’autre ne peut la voir. Si vous effacez les données du navigateur, elle disparaît.
+1025|Tout
+1026|Prière, intercession et gratitude sont désormais séparées
+1027|Avant d’écrire, choisissez. L’intercession demande aux autres de prier pour vous. La prière s’adresse à Dieu et peut rester à vous seul : elle reste sur votre appareil et n’est pas envoyée. La gratitude dit ce que Dieu a déjà fait.
+1028|De nouvelles terrasses au Mont des Dix Commandements
+1029|Les quatre virages de l’escalier sont devenus des terrasses de pierre en demi-lune, avec des bancs le long du muret, pour s’arrêter et regarder la mer.
+1030|Aller au mont

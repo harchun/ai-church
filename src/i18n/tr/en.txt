@@ -506,7 +506,6 @@
 609|Highlights
 610|How to walk
 611|Places
-612|Read prayers
 613|Write a prayer
 614|Mine
 615|The whole Bible
@@ -514,7 +513,6 @@
 617|News
 618|About
 619|Language
-620|My prayers
 621|I need someone to talk to
 622|Menu
 623|Back to top
@@ -597,7 +595,6 @@
 705|The Prayer Wall at night, candlelight on the lake
 706|This wall stands by the lake on the island. What you write here hangs there too, and one more lamp shines on the water
 707|What would you like people to pray for?
-708|Write a need, a thank-you, or something you can’t say out loud
 709|Name (optional)
 710|About
 711|Health
@@ -790,7 +787,6 @@
 900|Every prayer lights a window in the city
 901|Write a prayer, and another lamp appears on the lake and a window lights up in the city. When others say Amen for you, that window shines brighter.
 902|The camera drops from above the island, crosses the bridge into the city, follows the river of life through the garden, passes the bronze sea in the plaza, goes through the bronze doors and looks up at last into the dome.
-903|A lamp by the lake, a candle in the cathedral and a window in the city are lit for you
 904|Reuben
 905|Judah
 906|Joseph
@@ -880,3 +876,41 @@
 990|A garden lies in front of the cathedral. Flowers grow on both sides and sheep are grazing. Walk up to the people on the way and they will speak to you.
 991|Every prayer on the wall adds a lamp to the lake and lights a window in the city
 992|The garden before the cathedral
+993|Prayer request
+994|Pray for someone else, or ask others to pray for you.
+995|For example: Please pray for my mother’s surgery on Wednesday
+996|Tell God what is on your own heart.
+997|What would you like to say to God?
+998|Your own words are enough, even if they don’t come out right
+999|Say what God has already done.
+1000|What do you want to thank God for?
+1001|For example: The surgery went well. Thank God, and thank you to everyone who prayed
+1002|Say Amen
+1003|You said Amen
+1004|Give thanks too
+1005|You gave thanks too
+1006|Offer this prayer
+1007|Only you can see this
+1008|{0} person said Amen|{0} people said Amen
+1009|{0} person gave thanks too|{0} people gave thanks too
+1010|Offered. This prayer stays with you alone
+1011|This browser doesn’t let web pages save anything, so the prayer will be gone when you close this page
+1012|It’s on the wall, and there’s one more candle in the island’s cathedral
+1013|Light a candle and hang the prayer
+1014|A candle is burning for you in the cathedral. This prayer stays with you alone
+1015|There’s one more candle in the cathedral, and a window in the city is lit for you
+1016|There’s one more lamp on the lake, and a window in the city is lit for you
+1017|Filter
+1018|Prayer is telling God what is on your own heart. A prayer request is asking for someone else, or asking others to pray for you. Thanks is saying what God has already done.
+1019|You can still write a prayer below that stays with you alone.
+1020|What kind to write
+1021|Who can see it?
+1022|Only me
+1023|Put it on the wall, so others can say Amen
+1024|This prayer is kept only in the browser on this device. It is never sent anywhere and nobody else can see it. Clearing your browser data deletes it.
+1025|All
+1026|Prayers, requests and thanks are now separate
+1027|Choose first which one you are writing. A prayer request asks others to pray for you. A prayer is spoken to God, and you can keep it to yourself: it stays on your device and is never sent. Thanks says what God has already done.
+1028|New landings on Ten Commandments Mountain
+1029|Each of the four turns in the mountain steps is now a half-moon stone terrace with benches along the wall, a good place to stop and look at the sea.
+1030|Walk up the mountain

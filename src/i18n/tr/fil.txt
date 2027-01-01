@@ -506,7 +506,6 @@
 609|Mga tampok
 610|Paano maglakad
 611|Mga lugar
-612|Basahin ang mga panalangin
 613|Sumulat ng panalangin
 614|Sa akin
 615|Buong Biblia
@@ -514,7 +513,6 @@
 617|Balita
 618|Tungkol
 619|Wika
-620|Mga panalangin ko
 621|Kailangan ko ng tulong
 622|Menu
 623|Bumalik sa itaas
@@ -597,7 +595,6 @@
 705|Ang Pader ng Panalangin sa gabi, may aninag ng kandila sa lawa
 706|Nasa tabi ng lawa ng isla ang pader na ito. Nakasabit din doon ang isinusulat mo rito, at may dagdag na ilaw sa lawa
 707|Ano ang gusto mong ipanalangin namin?
-708|Isulat ang kailangan mo, ang pasasalamat mo, o ang hindi mo masabi nang malakas
 709|Pangalan (opsiyonal)
 710|Paksa
 711|Kalusugan
@@ -790,7 +787,6 @@
 900|Bawat panalangin ay nagsisindi ng isang bintana sa lungsod
 901|Sumulat ng panalangin: madaragdagan ng ilaw ang lawa, at may bintanang magliliwanag sa lungsod. Kapag may nagsabi ng “Amen” para sa iyo, lalong liliwanag ang bintanang iyon.
 902|Bumababa ang kamera mula sa itaas ng isla, tumatawid sa tulay papasok ng lungsod, sinusundan ang ilog ng buhay sa halamanan, dumaraan sa dagat na tanso sa plasa, pumapasok sa mga pintong tanso, at sa huli ay tumitingala sa simboryo.
-903|May ilaw sa tabi ng lawa, kandila sa katedral at bintana sa lungsod na nagniningas para sa iyo
 904|Ruben
 905|Juda
 906|Jose
@@ -880,3 +876,41 @@
 990|May halamanan sa harap ng katedral. May mga bulaklak sa magkabilang gilid at mga tupang nanginginain. Lumapit sa mga tao sa daan at may sasabihin sila sa iyo.
 991|Bawat panalanging isabit ay dagdag na ilaw sa lawa, at nagsisindi ng isang bintana sa lungsod
 992|Halamanan sa harap ng katedral
+993|Pamamagitan
+994|Humiling para sa iba, o hilinging ipanalangin ka.
+995|Halimbawa: Ipanalangin po ang operasyon ng nanay ko sa Miyerkules
+996|Sabihin sa Diyos ang nasa puso mo.
+997|Ano ang gusto mong sabihin sa Diyos?
+998|Sapat na ang sarili mong salita, kahit hindi buo
+999|Sabihin ang nagawa na ng Diyos.
+1000|Ano ang gusto mong ipagpasalamat sa Diyos?
+1001|Halimbawa: Naging maayos ang operasyon. Salamat sa Diyos, at sa lahat ng nanalangin
+1002|Mag-Amen
+1003|Nag-Amen ka na
+1004|Magpasalamat din
+1005|Nagpasalamat ka rin
+1006|Ialay ang panalanging ito
+1007|Ikaw lang ang nakakakita
+1008|{0} ang nag-Amen
+1009|{0} ang nagpasalamat din
+1010|Naialay na. Sa iyo lang mananatili ang panalanging ito
+1011|Hindi pinapayagan ng browser na ito ang pag-save ng mga page. Kapag isinara mo ito, mawawala ang panalangin
+1012|Nakasabit na sa pader, at may isa pang kandila sa katedral ng isla
+1013|Magsindi ng kandila at isabit ang panalangin
+1014|May kandilang nagniningas para sa iyo sa katedral. Sa iyo lang mananatili ang panalanging ito
+1015|May isa pang kandila sa katedral, at may bintana sa lungsod na maliwanag para sa iyo
+1016|May isa pang ilaw sa lawa, at may bintana sa lungsod na maliwanag para sa iyo
+1017|Salain
+1018|Ang panalangin ay pagsasabi sa Diyos ng nasa puso mo. Ang pamamagitan ay paghiling para sa iba, at pagpapahiling sa iba para sa iyo. Ang pasasalamat ay pagsasabi ng nagawa na ng Diyos.
+1019|Puwede ka pa ring sumulat sa ibaba ng panalanging para sa iyo lang.
+1020|Ano ang isusulat mo
+1021|Sino ang makakakita?
+1022|Ako lang
+1023|Isabit sa pader para makapag-Amen ang iba
+1024|Nasa browser lang ng device na ito ang panalanging ito. Hindi ito ipinapadala kahit saan at walang ibang makakakita. Kapag binura mo ang data ng browser, mawawala rin ito.
+1025|Lahat
+1026|Magkakahiwalay na ang panalangin, pamamagitan at pasasalamat
+1027|Piliin muna kung alin ang isusulat mo. Sa pamamagitan, hinihiling mong ipanalangin ka ng iba. Ang panalangin ay para sa Diyos at puwedeng sa iyo lang: nasa device mo at hindi ipinapadala. Ang pasasalamat ay nagsasabi ng nagawa na ng Diyos.
+1028|Mga bagong pahingahan sa Bundok ng Sampung Utos
+1029|Ang apat na liko ng hagdan ay naging mga batong terasa na hugis kalahating buwan, may mga bangko sa tabi ng pader, para tumigil at tumanaw sa dagat.
+1030|Pumunta sa bundok

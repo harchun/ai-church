@@ -38,7 +38,7 @@
 #ht{display:none}
 #stat{height:auto;padding:118px 0 22px}#stat .in{grid-template-columns:1fr;gap:16px;height:auto}#stat a{height:auto}#medal{top:0;width:196px;height:196px;margin:-86px 0 0 -98px}}
 
-/* ---- 淺色區：最新消息、代禱牆 ---- */
+/* ---- 淺色區：最新消息、禱告牆 ---- */
 #two{position:relative;background:url(s/u/light.webp) 50% 0/cover #efedea;padding:78px 0 236px}
 #two .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
 #two h2{color:#1a1816}
@@ -113,7 +113,7 @@
     <li class="sl" style="--p:78% 40%"><img data-src="s/b/sea.webp" alt="海水在兩旁立起成牆，百姓走在中間的乾地"><div class="tx"><h2>舉起摩西的杖，從海底走到對岸</h2><button class="bt" data-pl="sea">查看詳情</button></div></li>
     <li class="sl" style="--p:80% 46%"><img data-src="s/b/ark.webp" alt="黃昏停在岸邊的諾亞方舟"><div class="tx"><h2>登上諾亞方舟，走進船艙，再爬上甲板</h2><button class="bt" data-pl="ark">查看詳情</button></div></li>
     <li class="sl" style="--p:76% 22%"><img data-src="s/b/law.webp" alt="手持石版的摩西像，背後是十戒山"><div class="tx"><h2>沿石階登上十戒山，山頂立著兩塊石版</h2><button class="bt" data-pl="law">查看詳情</button></div></li>
-    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的代禱牆，水面上漂著燈"><div class="tx"><h2>寫下一則代禱，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
+    <li class="sl" style="--p:78% 50%"><img data-src="s/b/wall.webp" alt="夜裡湖邊的禱告牆，水面上漂著燈"><div class="tx"><h2>寫下一則代禱，湖上就多一盞燈</h2><a class="bt" href="#wall">查看詳情</a></div></li>
     <li class="sl" style="--p:74% 40%"><img data-src="s/b/glass.webp" alt="陽光穿過大教堂的彩繪玻璃"><div class="tx"><h2>十二扇彩繪玻璃，從創世記排到使徒行傳</h2><a class="bt" href="#windows">查看詳情</a></div></li>
   </ul>
   <canvas id="em" aria-hidden="true"></canvas>
@@ -127,8 +127,8 @@
 
 <section id="two" class="paper"><div class="in">
   <div><div class="h"><h2>最新消息</h2><a class="mr" href="#news" aria-label="全部最新消息"></a></div><ul class="nl" id="nh"></ul></div>
-  <div><div class="h"><h2>代禱牆</h2><a class="mr" href="#wall" aria-label="走到代禱牆"></a></div>
-    <div class="tabs" id="pt" role="group" aria-label="篩選代禱"><button data-f="">最新</button><button data-f="open">等候中</button><button data-f="done">已蒙應允</button><button data-f="mine">我寫的</button></div>
+  <div><div class="h"><h2>禱告牆</h2><a class="mr" href="#wall" aria-label="走到禱告牆"></a></div>
+    <div class="tabs" id="pt" role="group" aria-label="篩選"><button data-f="">最新</button><button data-f="ask">代禱</button><button data-f="pray">禱告</button><button data-f="thank">感謝</button></div>
     <ul class="pr" id="ph" aria-live="polite"></ul></div>
 </div><div class="t1"></div></section>
 

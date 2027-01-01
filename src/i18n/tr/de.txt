@@ -506,7 +506,6 @@
 609|Höhepunkte
 610|Steuerung
 611|Orte
-612|Gebete lesen
 613|Gebet schreiben
 614|Meine Gebete
 615|Die ganze Bibel
@@ -514,7 +513,6 @@
 617|Neues
 618|Über uns
 619|Sprache
-620|Meine Gebete
 621|Ich brauche Hilfe
 622|Menü
 623|Nach oben
@@ -597,7 +595,6 @@
 705|Die Gebetswand bei Nacht, Kerzenlicht spiegelt sich im See
 706|Diese Wand steht am Seeufer der Insel. Was du hier schreibst, hängt auch dort, und auf dem See leuchtet ein Licht mehr
 707|Wofür sollen wir beten?
-708|Schreibe, was du brauchst, wofür du dankbar bist oder was du nicht aussprechen kannst
 709|Name (freiwillig)
 710|Thema
 711|Gesundheit
@@ -790,7 +787,6 @@
 900|Jedes Gebet erhellt ein Fenster in der Stadt
 901|Schreib ein Gebet: Auf dem See erscheint ein weiteres Licht, und in der Stadt geht ein Fenster an. Wenn andere für dich „Amen“ sagen, leuchtet dieses Fenster heller.
 902|Die Kamera sinkt über der Insel herab, zieht über die Brücke in die Stadt, folgt dem Strom des Lebens durch den Garten, am ehernen Meer auf dem Platz vorbei, durch die Bronzetüren und blickt am Ende hinauf in die Kuppel.
-903|Ein Licht am See, eine Kerze in der Kathedrale und ein Fenster in der Stadt brennen für dich
 904|Ruben
 905|Juda
 906|Joseph
@@ -880,3 +876,41 @@
 990|Vor der Kathedrale liegt ein Garten. An den Seiten blühen Blumen, Schafe grasen. Geh auf die Menschen am Weg zu, sie sagen dir ein paar Worte.
 991|Jedes Gebet an der Wand bringt dem See ein Licht mehr und erhellt ein Fenster in der Stadt
 992|Garten vor der Kathedrale
+993|Fürbitte
+994|Bitte für jemand anderen oder lass andere für dich beten.
+995|Zum Beispiel: Bitte betet für die Operation meiner Mutter am Mittwoch
+996|Sag Gott, was dir auf dem Herzen liegt.
+997|Was möchtest du Gott sagen?
+998|Deine eigenen Worte genügen, auch wenn sie unfertig sind
+999|Erzähl, was Gott schon getan hat.
+1000|Wofür möchtest du Gott danken?
+1001|Zum Beispiel: Die Operation ist gut verlaufen. Gott sei Dank, und danke allen, die gebetet haben
+1002|Amen sagen
+1003|Du hast Amen gesagt
+1004|Mitdanken
+1005|Du dankst mit
+1006|Dieses Gebet darbringen
+1007|Nur für dich sichtbar
+1008|{0} Person hat Amen gesagt|{0} Personen haben Amen gesagt
+1009|{0} Person dankt mit|{0} Personen danken mit
+1010|Dargebracht. Dieses Gebet bleibt nur bei dir
+1011|Dieser Browser lässt Webseiten nichts speichern. Wenn du diese Seite schließt, ist das Gebet weg
+1012|Es hängt an der Wand, und in der Kathedrale der Insel brennt eine Kerze mehr
+1013|Kerze anzünden und Gebet aufhängen
+1014|In der Kathedrale brennt eine Kerze für dich. Dieses Gebet bleibt nur bei dir
+1015|In der Kathedrale brennt eine Kerze mehr, und in der Stadt leuchtet ein Fenster für dich
+1016|Auf dem See leuchtet ein Licht mehr, und in der Stadt ein Fenster für dich
+1017|Filtern
+1018|Gebet heißt, Gott zu sagen, was dir auf dem Herzen liegt. Fürbitte heißt, für andere zu bitten und andere für dich beten zu lassen. Dank heißt, zu erzählen, was Gott schon getan hat.
+1019|Du kannst unten trotzdem ein Gebet schreiben, das nur bei dir bleibt.
+1020|Was möchtest du schreiben
+1021|Wer darf es sehen?
+1022|Nur ich
+1023|An die Wand hängen, damit andere Amen sagen
+1024|Dieses Gebet bleibt nur im Browser dieses Geräts. Es wird nirgendwohin gesendet, und niemand sonst kann es sehen. Wenn du die Browserdaten löschst, ist es weg.
+1025|Alle
+1026|Gebet, Fürbitte und Dank sind jetzt getrennt
+1027|Beim Schreiben wählst du zuerst aus. Die Fürbitte bittet andere, für dich zu beten. Das Gebet richtet sich an Gott und kann nur bei dir bleiben: Es liegt auf deinem Gerät und wird nicht gesendet. Der Dank erzählt, was Gott schon getan hat.
+1028|Neue Terrassen am Berg der Zehn Gebote
+1029|Die vier Kehren der Treppe sind jetzt halbrunde Steinterrassen mit Bänken an der Brüstung, ein guter Platz, um anzuhalten und aufs Meer zu schauen.
+1030|Zum Berg gehen

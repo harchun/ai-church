@@ -28,9 +28,11 @@ const walk = async S => {
   await p.click('#plt [data-o="1"]'); await W(200); ok('換成城外的', await E(() => [...document.querySelectorAll('#tb tbody tr')].filter(r => !r.hidden).length) == 8);
   await p.click('#tb tr[data-k=ark]'); await W(400); await p.click('#pd .go'); await W(700); ok('從方舟進去', await hash() == '#world-ark' && await E(() => document.querySelector('#play iframe').contentDocument.title) == 'ark');
   await p.goBack(); await W(600); ok('瀏覽器的上一頁也能離開，捲動位置不變', await E(() => document.getElementById('play').hidden) && Math.abs(await E(() => scrollY) - y0) < 4);
-  await go('wall'); await W(500); ok('代禱牆', await vis() == 'wall' && await num('#ls .slip') == 2);
-  await p.fill('#ptext', '請為家人禱告'); await p.click('#psend'); await W(700); ok('掛上一則代禱', await num('#ls .slip') == 3 && await txt('#ls .slip.lit .tx') == '請為家人禱告');
-  await p.fill('#ptext', '我的電話 0912345678'); await p.click('#psend'); await W(300); ok('電話號碼會被擋下', await num('#ls .slip') == 3); await p.fill('#ptext', '');
+  await go('wall'); await W(500); ok('禱告牆', await vis() == 'wall' && await num('#ls .slip') == 2);
+  await p.fill('#ptext', '請為家人禱告'); await p.click('#psend'); await W(700); ok('掛上一則代禱', await txt('#pfl [data-f=""] small') == '3' && await num('#ls .slip.ask') == 2 && await txt('#ls .slip.lit .tx') == '請為家人禱告');
+  await p.fill('#ptext', '我的電話 0912345678'); await p.click('#psend'); await W(300); ok('電話號碼會被擋下', await txt('#pfl [data-f=""] small') == '3'); await p.fill('#ptext', '');
+  await E(() => document.querySelector('#pk [value=pray]').click()); await W(100); ok('禱告可以選要給誰看，預設只留給自己', await E(() => !document.getElementById('pv').hidden && document.getElementById('pwho').hidden && !document.getElementById('pnm').hidden));
+  await p.fill('#ptext', '主啊，陪我過這一天'); await p.click('#psend'); await W(500); ok('只留給自己的禱告', await num('#ls .slip.pv') == 1 && await E(() => JSON.parse(localStorage['church-diary']).length) == 1); await p.click('#pfl [data-f=""]'); await W(200); ok('不會混在大家的裡面', await num('#ls .slip.pv') == 0);
   await go('island'); await W(900); await E(() => { location.hash = 'people'; }); await W(900); await p.click('.dm[data-k=elijah]'); await W(500); ok('人物換成以利亞', await txt('#pi h3') == '以利亞');
   await p.click('#pi li:nth-child(1) button'); await W(1500); ok('從人物翻到經文', await vis() == 'bible' && /列王紀上 17/.test(await txt('#bt h3')) && /烏鴉/.test(await txt('#bt .hit')));
   await go('island'); await W(700); await E(() => { location.hash = 'map'; }); await W(1200); await p.click('#dial button:nth-child(4)'); await W(500); ok('地圖轉到夜晚', /^夜晚/.test(await txt('#dl')));

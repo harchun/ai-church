@@ -506,7 +506,6 @@
 609|Destaques
 610|Como andar
 611|Lugares
-612|Ler orações
 613|Escrever uma oração
 614|Minhas orações
 615|A Bíblia completa
@@ -514,7 +513,6 @@
 617|Notícias
 618|Sobre
 619|Idioma
-620|Minhas orações
 621|Preciso conversar com alguém
 622|Menu
 623|Voltar ao topo
@@ -597,7 +595,6 @@
 705|O Mural de Oração à noite, com a luz das velas no lago
 706|Este mural fica à beira do lago da ilha. O que você escreve aqui também aparece lá, e o lago ganha mais uma lâmpada
 707|Pelo que você gostaria que orássemos?
-708|Escreva uma necessidade, um agradecimento ou algo que você não consegue dizer em voz alta
 709|Nome (opcional)
 710|Assunto
 711|Saúde
@@ -790,7 +787,6 @@
 900|Cada oração acende uma janela na cidade
 901|Escreva uma oração: mais uma lâmpada surge no lago e uma janela se acende na cidade. Quando outros dizem “Amém” por você, essa janela brilha mais.
 902|A câmera desce sobre a ilha, cruza a ponte e entra na cidade, segue o rio da vida pelo jardim, passa pelo mar de bronze da praça, entra pelas portas de bronze e, no fim, olha para a cúpula.
-903|Uma lâmpada à beira do lago, uma vela na catedral e uma janela na cidade estão acesas por você
 904|Rúben
 905|Judá
 906|José
@@ -880,3 +876,41 @@
 990|Em frente à catedral há um jardim. Há flores dos dois lados e ovelhas pastando. Aproxime-se das pessoas no caminho e elas falarão com você.
 991|Cada oração no mural acrescenta uma lâmpada ao lago e acende uma janela na cidade
 992|O jardim da catedral
+993|Intercessão
+994|Interceda por outra pessoa ou peça que orem por você.
+995|Por exemplo: orem pela cirurgia da minha mãe na quarta-feira
+996|Diga a Deus o que está no seu coração.
+997|O que você quer dizer a Deus?
+998|Suas próprias palavras bastam, mesmo que não saiam perfeitas
+999|Conte o que Deus já fez.
+1000|Pelo que você quer agradecer a Deus?
+1001|Por exemplo: a cirurgia correu bem. Graças a Deus e a quem orou
+1002|Dizer amém
+1003|Você disse amém
+1004|Agradecer também
+1005|Você também agradeceu
+1006|Oferecer esta oração
+1007|Só você vê
+1008|{0} pessoa disse amém|{0} pessoas disseram amém
+1009|{0} pessoa também agradeceu|{0} pessoas também agradeceram
+1010|Oferecida. Esta oração fica só com você
+1011|Este navegador não permite que páginas salvem nada: ao fechar esta página, a oração se perde
+1012|Já está no mural, e há mais uma vela na catedral da ilha
+1013|Acender uma vela e colocar no mural
+1014|Uma vela está acesa por você na catedral. Esta oração fica só com você
+1015|Há mais uma vela na catedral e uma janela acesa por você na cidade
+1016|Há mais uma lâmpada no lago e uma janela acesa por você na cidade
+1017|Filtrar
+1018|Oração é dizer a Deus o que está no seu coração. Intercessão é pedir pelos outros e que outros peçam por você. Gratidão é contar o que Deus já fez.
+1019|Mesmo assim, você pode escrever abaixo uma oração só para você.
+1020|O que você quer escrever
+1021|Quem pode ver?
+1022|Só eu
+1023|Colocar no mural para que outros digam amém
+1024|Esta oração fica só no navegador deste aparelho. Ela não é enviada a lugar nenhum e ninguém mais pode ver. Se você limpar os dados do navegador, ela some.
+1025|Tudo
+1026|Oração, intercessão e gratidão, agora separadas
+1027|Ao escrever, escolha primeiro qual é. A intercessão pede que outros orem por você. A oração é dita a Deus e pode ficar só com você: fica no seu aparelho e não é enviada. A gratidão conta o que Deus já fez.
+1028|Novos terraços no Monte dos Dez Mandamentos
+1029|As quatro curvas da escadaria agora são terraços de pedra em meia-lua, com bancos junto ao muro, para parar e olhar o mar.
+1030|Ir ao monte

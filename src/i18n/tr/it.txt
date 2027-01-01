@@ -506,7 +506,6 @@
 609|In evidenza
 610|Come muoversi
 611|Luoghi
-612|Leggi le preghiere
 613|Scrivi una preghiera
 614|Le mie preghiere
 615|La Bibbia completa
@@ -514,7 +513,6 @@
 617|Notizie
 618|Chi siamo
 619|Lingua
-620|Le mie preghiere
 621|Ho bisogno di aiuto
 622|Menu
 623|Torna in alto
@@ -597,7 +595,6 @@
 705|Il muro di preghiera di notte, la luce delle candele sul lago
 706|Questo muro è in riva al lago dell’isola. Quello che scrivi qui viene appeso anche lì, e il lago ha una lampada in più
 707|Per che cosa vorresti che pregassimo?
-708|Scrivi un bisogno, un grazie o qualcosa che non riesci a dire
 709|Nome (facoltativo)
 710|Tema
 711|Salute
@@ -790,7 +787,6 @@
 900|Ogni preghiera accende una finestra in città
 901|Scrivi una preghiera: sul lago appare un’altra lampada e in città si accende una finestra. Quando altri dicono «Amen» per te, quella finestra brilla di più.
 902|La telecamera scende sull’isola, attraversa il ponte ed entra in città, segue il fiume della vita nel giardino, passa accanto al mare di bronzo della piazza, entra dalle porte di bronzo e alla fine guarda in alto verso la cupola.
-903|Una lampada in riva al lago, una candela nella cattedrale e una finestra in città ardono per te
 904|Ruben
 905|Giuda
 906|Giuseppe
@@ -880,3 +876,41 @@
 990|Davanti alla cattedrale c’è un giardino. Ai lati ci sono fiori e pecore al pascolo. Avvicinati alle persone lungo la strada: ti diranno qualche parola.
 991|Ogni preghiera sul muro aggiunge una lampada al lago e accende una finestra in città
 992|Il giardino della cattedrale
+993|Intercessione
+994|Chiedi per un’altra persona, o chiedi che preghino per te.
+995|Per esempio: pregate per l’intervento di mia madre mercoledì
+996|Di’ a Dio quello che hai nel cuore.
+997|Che cosa vuoi dire a Dio?
+998|Bastano le tue parole, anche se non sono perfette
+999|Racconta quello che Dio ha già fatto.
+1000|Per che cosa vuoi ringraziare Dio?
+1001|Per esempio: l’intervento è andato bene. Grazie a Dio e a chi ha pregato
+1002|Di’ amen
+1003|Hai detto amen
+1004|Ringrazia anche tu
+1005|Hai ringraziato anche tu
+1006|Offri questa preghiera
+1007|La vedi solo tu
+1008|{0} persona ha detto amen|{0} persone hanno detto amen
+1009|{0} persona ha ringraziato|{0} persone hanno ringraziato
+1010|Offerta. Questa preghiera resta solo con te
+1011|Questo browser non permette alle pagine di salvare nulla: chiudendo questa pagina la preghiera andrà persa
+1012|È appesa al muro, e nella cattedrale dell’isola c’è una candela in più
+1013|Accendi una candela e appendi la preghiera
+1014|Nella cattedrale arde una candela per te. Questa preghiera resta solo con te
+1015|C’è una candela in più nella cattedrale e in città una finestra è accesa per te
+1016|C’è una lampada in più sul lago e in città una finestra è accesa per te
+1017|Filtra
+1018|La preghiera è dire a Dio quello che hai nel cuore. L’intercessione è chiedere per gli altri, e che altri chiedano per te. La gratitudine è raccontare quello che Dio ha già fatto.
+1019|Puoi comunque scrivere qui sotto una preghiera che resta solo a te.
+1020|Che cosa vuoi scrivere
+1021|Chi può vederla?
+1022|Solo io
+1023|Appenderla al muro, perché altri dicano amen
+1024|Questa preghiera resta solo nel browser di questo dispositivo. Non viene inviata da nessuna parte e nessun altro può vederla. Se cancelli i dati del browser, sparisce.
+1025|Tutto
+1026|Preghiera, intercessione e gratitudine ora sono distinte
+1027|Quando scrivi, scegli prima quale. L’intercessione chiede agli altri di pregare per te. La preghiera è rivolta a Dio e può restare solo a te: rimane sul tuo dispositivo e non viene inviata. La gratitudine racconta quello che Dio ha già fatto.
+1028|Nuove terrazze sul Monte dei Dieci Comandamenti
+1029|Le quattro curve della scalinata sono ora terrazze di pietra a mezzaluna, con panchine lungo il muretto, per fermarsi a guardare il mare.
+1030|Andare al monte
