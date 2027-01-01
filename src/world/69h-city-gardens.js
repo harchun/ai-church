@@ -5,9 +5,9 @@ cy=(x,z,s)=>{const Y=HL(x,z)-.05;cyp.push([x,5.9*s+Y,z,1.25*s,11*s]);rounds.push
 palm=(x,z,h)=>{pt.push([x,h/2+HL(x,z)+.02,z,1.2,h]);rounds.push([x,z,.3]);ocA([x,z,.4])},
 tree=(k,x,z,h,sm)=>{const Y=HL(x,z)-.05;TR.push([x,z,h??rr(),k,sm?Y+.001:0,Y]);rounds.push([x,z,sm?.3:.6]);ocA([x,z,.6,sm?3:5])},
 row=(x0,z0,x1,z1,st,f)=>{const n=Math.max(1,Math.round(Math.hypot(x1-x0,z1-z0)/st));for(let i=0;i<=n;i++)f(x0+(x1-x0)*i/n,z0+(z1-z0)*i/n,i)},
-/* 園子裡能種東西的地方：不壓到路、建築與已經有的樹 */ok=(x,z,p=.8)=>!PTH.some(q=>x>q[0]-p&&x<q[1]+p&&z>q[2]-p&&z<q[3]+p)&&!PBR.some(q=>x>q[0]+2-p&&x<q[1]-2+p&&z>q[2]+2-p&&z<q[3]-2+p)&&!FNT.some(q=>Math.hypot(x-q[0],z-q[1])<4.4+p),
+/* 園子裡能種東西的地方：不壓到路、建築與已經有的樹 */ok=(x,z,p=.8)=>!inBld(x,z,.3)&&!PTH.some(q=>x>q[0]-p&&x<q[1]+p&&z>q[2]-p&&z<q[3]+p)&&!PBR.some(q=>x>q[0]+2-p&&x<q[1]-2+p&&z>q[2]+2-p&&z<q[3]-2+p)&&!FNT.some(q=>Math.hypot(x-q[0],z-q[1])<4.4+p),
 fre=(x,z,d)=>!ocN(x,z,()=>d),
-/* 沿著步道兩旁的花籬 */hedge=(x0,z0,x1,z1,k,s=.42,st=1.25)=>row(x0,z0,x1,z1,st,(x,z,i)=>{if(ok(x,z,.35))bush(k<0?(i%5==2?1:0):k,x+rr()*.16-.08,z+rr()*.16-.08,s*(.9+rr()*.22))}),
+/* 沿著步道兩旁的花籬 */hedge=(x0,z0,x1,z1,k,s=.42,st=1.25,y)=>row(x0,z0,x1,z1,st,(x,z,i)=>{if(ok(x,z,.35))bush(k<0?(i%5==2?1:0):k,x+rr()*.16-.08,z+rr()*.16-.08,s*(.9+rr()*.22),y)}),
 /* 石椅 */BN=[],seat=(x,z,ry)=>{if(ok(x,z,.3)){BN.push([x,z,ry,HL(x,z)-.01]);const c=Math.abs(Math.cos(ry))>.5;boxes.push(c?[x-1.0,x+1.0,z-.32,z+.32]:[x-.32,x+.32,z-1.0,z+1.0])}};
 /* 每一條步道：兩旁花籬，路口留空；長的路邊擺石椅 */
 for(const [a,b,c,d] of PTH){if(a<=-60&&b<=60&&d-c>60||a>=60&&b<=76&&d-c>60||c<-290)continue;const L=b-a>d-c;if(L){for(const [z,k] of [[c-.75,0],[d+.75,0]]){hedge(a+.8,z,b-.8,z,-1);row(a+7,z,b-7,z,13,(x,zz,i)=>{if(b-a>30&&i%2==(z>c?1:0))seat(x,z>c?c+.62:c+.62,z>c?0:0)})}}else for(const x of [a-.75,b+.75])hedge(x,c+.8,x,d-.8,-1)}
@@ -25,7 +25,7 @@ for(const s of [-1,1]){row(-142+s*5.2,-164.5,-142+s*5.2,-138,5.3,(x,z)=>palm(x,z
 row(-166,-206,-118,-206,8,(x,z,i)=>{if(ok(x,z,1.5)&&fre(x,z,4))i%2?cy(x,z,.8):tree(3,x,z,.4,1)});
 /* 客店的後園 */for(const z of [-262,-286])row(-130,z,-116,z,7,(x,Z,i)=>{if(ok(x,Z,1.4)&&fre(x,Z,4))tree(i%2?1:3,x,Z,.4,1)});for(const z of [-262,-286])row(-100,z,-90,z,7,(x,Z)=>{if(ok(x,Z,1.4)&&fre(x,Z,4))tree(3,x,Z,.4,1)});
 /* 教堂兩旁：沿著步道的柏樹大道 */
-for(const s of [-1,1]){row(s*57.6,-286,s*57.6,-126,10,(x,z)=>{if(fre(x,z,2))cy(x,z,1.12)});for(const x of [58.7,77.4])hedge(s*x,-289,s*x,-122,-1,.40,1.7);for(let z=-280;z<-120;z+=20)seat(s*60.9,z,Math.PI/2)}
+for(const s of [-1,1]){row(s*57.6,-286,s*57.6,-126,10,(x,z)=>{if(fre(x,z,2))cy(x,z,1.12)});hedge(s*58.7,-289,s*58.7,-122,-1,.40,1.7);for(const b of BEDS)if(b[0]*s>0)hedge(s*77.4,b[2]+.8,s*77.4,b[3]-.8,-1,.44,1.5,.14);for(let z=-280;z<-120;z+=20)seat(s*60.9,z,Math.PI/2)}
 /* ---- 城外：葡萄園（木樁、鐵絲與一行行的葡萄樹） ---- */
 {const f=FLD.find(q=>q[0]=='vine'),PO_=[],WR=mbN();for(let z=f[3]+2;z<f[4]-1;z+=3){row(f[1]+2,z,f[2]-2,z,1.32,(x,Z,i)=>{if(rr()<.96)bush(i%2?0:2,x+rr()*.2-.1,Z+rr()*.12-.06,.40+rr()*.09)});row(f[1]+1.2,z,f[2]-1.2,z,7.4,(x,Z)=>PO_.push([x,Z,rr()*.3,HL(x,Z)]))}
 const B=mbN();mbL(B,(x,y,z,e)=>[x,y,z],[[.055,-.2],[.05,1.65],[0,1.70]],6,4);CTYL.many(B,PO_,0);
