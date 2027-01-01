@@ -17,6 +17,7 @@ const parse = r => { const m = REF.exec(r.trim()); return m && [ZH.indexOf(m[1])
 const locate = (l, b, c, v) => {
   if (b == 18) {
     if (['de', 'fr', 'ru'].includes(l) && [46, 42, 4, 5, 19].includes(c)) v++;
+    if (['de', 'fr', 'ru'].includes(l) && c == 52) v += 2;   // 標題佔兩節
     if (l == 'ru' && c >= 10 && c <= 147) c--;
   }
   if (b == 26 && ['de', 'ru'].includes(l) && c == 4) { if (v <= 3) { c = 3; v += 30; } else v -= 3; }

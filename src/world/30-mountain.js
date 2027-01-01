@@ -62,5 +62,5 @@ for(const s of [-1,1]){const q=new T.Shape(),w=2.15;q.moveTo(-w,0);q.lineTo(w,0)
   const e=new T.Mesh(new T.PlaneGeometry(4.1,7.1),new T.MeshStandardMaterial({transparent:true,map:inkT(820,1420,c=>{c.textAlign='center';c.textBaseline='middle';const a=L.slice(s<0?0:5,s<0?5:10);if(!ZH){LAW.slice(s<0?0:5,s<0?5:10).forEach((v,i)=>{const y=322+i*236;c.fillStyle='#7c2d1e';fitT(c,I18N.han?a[i][0]:'I II III IV V VI VII VIII IX X'.split(' ')[i+(s<0?0:5)],104,y,170,110,88,{n:1});c.fillStyle='#20244c';fitT(c,_T(v).replace(/[.。]$/,''),500,y,580,206,66,{n:4,lh:1.14})});return}a.forEach((v,i)=>{const y=330+i*232;c.fillStyle='#7c2d1e';c.font='900 96px '+FSer;c.fillText(v[0],120,y);c.fillStyle='#20244c';c.font='900 72px '+FSer;if(v[2]){c.fillText(v[1],480,y-44,600);c.fillText(v[2],480,y+44,600)}else c.fillText(v[1],480,y,600)})},LAW.map(q=>_T(q)).join(''))}));e.position.set(MX+s*2.45,MH+4.4,MC-3.74);sc.add(e);rounds.push([MX+s*2.45,MC-4.2,2.4])}
 for(const s of [-1,1]){add(new T.CylinderGeometry(.7,.4,1,12),bronze,MX+s*6.6,MH+.5,MC-3);FI.push([MX+s*6.6,MH+.98,MC-3,1.15],[MX+s*6.6+.12,MH+.98,MC-3.1,.8]);rounds.push([MX+s*6.6,MC-3,.8])}
 }
-strip(38,-11,70,-70,3);strip(70,-70,MX,MC+150,3.4);strip(94,4,100,3,5);strip(100,4,100,-4,5);
+strip(94,4,100,3,5);strip(100,4,100,-4,5);
 

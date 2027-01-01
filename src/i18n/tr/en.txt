@@ -3,10 +3,6 @@
 2|Open it another way
 3|The island hasn’t opened yet.
 4|It still won’t open. Check your connection and reload the page.
-5|The cathedral above the garden at dawn, with mountains on either side
-6|The cathedral above the garden by day, with mountains on either side
-7|The cathedral above the garden at dusk, with mountains on either side
-8|The cathedral above the garden at night, with mountains on either side
 9|Cathedral
 10|155 metres high, with twelve stained-glass windows along its sides. Sit down for a while, or light a candle.
 11|Sit quietly, light a candle
@@ -117,7 +113,6 @@
 119|To think about: who could you stop for today, just for a minute?
 120|Reflection
 121|From the sky into the cathedral
-122|The camera drops from above the island, crosses the garden, passes the bronze sea in the plaza, goes through the bronze doors and looks up at last into the dome.
 123|The Red Sea parts
 124|The water stands up like walls on both sides and the people walk through on dry ground.
 125|Start at the Red Sea shore
@@ -303,7 +298,6 @@
 346|Delete reply
 347|{0} lamp by the lake|{0} lamps by the lake
 348|Connecting…
-349|A lamp by the lake and a candle in the cathedral are lit for you
 350|The fire is burning and nobody has spoken yet. The first testimony will appear here.
 351|Testimony shared
 352|Turn sound off
@@ -454,7 +448,6 @@
 541|Automatic
 542|Automatic follows the sun where you are. Your time of day now: {0}.
 544|The island’s doors stay open. Come back and walk whenever you like.
-545|Start at the garden entrance
 546|Start here: {0}
 547|Drag to frame the picture, WASD to move, Q down, E up
 548|{0} file didn’t load, so the view may be incomplete|{0} files didn’t load, so the view may be incomplete
@@ -557,7 +550,6 @@
 653|From the entrance
 654|On foot
 655|Direction
-656|Straight-line distance from the garden entrance. Walking times use the walking speed on the island.
 657|Stained glass
 658|See all twelve windows
 659|Go to the Bible
@@ -566,10 +558,7 @@
 662|Play the film: from the sky into the cathedral
 663|Statue of Moses with the tablets and his staff
 664|From the sky all the way into the cathedral
-665|The island from the air: the cathedral in the middle of the garden, the mountain behind it
-666|Scroll down to drop from the sky into the garden and follow the path into the cathedral.
 667|The garden
-668|The path begins here. Flowers grow on both sides and sheep are grazing. Walk up to the people on the way and they will speak to you.
 669|The ivy-covered stone wall on your left holds everyone’s prayers. What you write on this website hangs there too.
 670|The bronze sea
 671|Twelve bronze oxen carry the bronze sea described in 1 Kings 7. Water falls from its lily-shaped rim, and you can cup it in your hands.
@@ -592,7 +581,6 @@
 688|Go into the Holy Place, light the seven lamps yourself, then come to the veil
 689|All 66 books are in the library, to read and to search
 690|Prayer lamps
-691|Every prayer on the wall adds a lamp to the lake
 692|Try the keys on your keyboard
 693|On a computer
 694|You need a computer with a keyboard and mouse to walk the island. It has been tested in Chrome on desktop. Other browsers haven’t been checked one by one.
@@ -654,7 +642,6 @@
 750|Stay on the website
 751|Go in anyway
 752|If you are in danger or thinking about hurting yourself, please call now. If no one answers, try the next number.
-753|A church you can walk into. A garden, an ark, a mountain and a parted sea, all on one island.
 754|The 3D island of AI Church. Walk with the arrow keys, or open everything from the list of places.
 755|Enter
 756|Back to where I was
@@ -759,3 +746,136 @@
 856|Bible translations used here
 857|Find a verse or chapter, such as: shepherd, John 3:16
 858|Such as: shepherd, John 3:16
+859|Dawn over the Holy City: walls around the cathedral, high mountains behind
+860|Daytime in the Holy City: walls around the cathedral, high mountains behind
+861|Dusk over the Holy City: walls around the cathedral, high mountains behind
+862|Night in the Holy City: walls around the cathedral, high mountains behind
+863|South Gate of the Holy City
+864|Just across the Bridge of the Saints. The gate is one whole pearl, with the name of Issachar written above it.
+865|Enter the city through a gate of pearl
+866|River of Life Avenue
+867|The river of life runs down the middle of a street of pure gold. Twelve trees of life line its banks, each bearing a different fruit.
+868|Follow the river to the cathedral
+869|Market
+870|More than fifty stalls and eight shops and houses you can walk into. Nothing costs money.
+871|Browse the stalls and step into the shops
+872|Furnished Upper Room
+873|Take the stairs on your right as you enter. The long table, thirteen places, the bread and the cup are all ready.
+874|Sit down at the table
+875|Bell Tower
+876|The ramp winds round ten times to the top, 66 metres up, with the whole city in view.
+877|Climb the tower and ring the bells yourself
+878|City Wall Walk
+879|Stone steps inside the gate lead to the top of the wall, 21 metres up. You can walk all the way round the city.
+880|Walk round the city on top of the wall
+881|Pool of Bethesda
+882|Two pools and five colonnades in the Garden of Healing.
+883|Sit by the pool for a while
+884|Open-Air Theatre
+885|Sit on the stone steps and listen to Scripture being read, or stand on the stage and read aloud yourself.
+886|Stand on the stage and read aloud
+887|Vineyard
+888|A vineyard outside the east gates, with a watchtower and a winepress, right next to the wheat field.
+889|Look at the watchtower in the vineyard
+890|Holy City
+891|A holy city now stands around the cathedral
+892|Walls surround the cathedral, with twelve gates of pearl, twelve quarters and more than five hundred houses, and a golden street and the river of life at the centre. The island has grown too: the garden, the ark and Ten Commandments Mountain all lie outside the city.
+893|Enter by the South Gate
+894|The market is open, and nothing costs money
+895|More than fifty stalls, and eight shops and houses you can walk into. The northernmost one has stairs up to a large, furnished upper room.
+896|Visit the market
+897|You can climb the bell tower and the city walls
+898|The bell tower is 66 metres high, and you can ring the bells at the top yourself. The walls are 21 metres high, and you can walk all the way round on top of them.
+899|Climb the bell tower
+900|Every prayer lights a window in the city
+901|Write a prayer, and another lamp appears on the lake and a window lights up in the city. When others say Amen for you, that window shines brighter.
+902|The camera drops from above the island, crosses the bridge into the city, follows the river of life through the garden, passes the bronze sea in the plaza, goes through the bronze doors and looks up at last into the dome.
+903|A lamp by the lake, a candle in the cathedral and a window in the city are lit for you
+904|Reuben
+905|Judah
+906|Joseph
+907|Benjamin
+908|Simeon
+909|Issachar
+910|Gad
+911|Asher
+912|Levi
+913|Dan
+914|Zebulun
+915|Naphtali
+916|Read the words by the pool
+917|Rest under the tree of life
+918|Drink from the well
+919|Listen to the water
+920|Look at the sheaves at the edge of the field
+921|Take a loaf of bread
+922|Look at the yoke
+923|Watch the potter at work
+924|Feel the tent cloth
+925|Breathe in the fragrance
+926|Pluck the strings
+927|Tap the drum
+928|Sit down and rest
+929|Look at the basin
+930|Take a pomegranate
+931|See today’s vegetables
+932|Look at the five loaves and two fish
+933|Feel the fine linen
+934|Look at the clay jars
+935|Smell the spices
+936|Smell the flowers
+937|Taste a little honey
+938|Nothing here costs money
+939|Listen to the gatekeeper
+940|Listen to them
+941|Listen to the teacher
+942|Listen to them sing
+943|Listen to the watchman
+944|Listen to the bell ringer
+945|Listen to Ruth
+946|Listen to the gardener
+947|Gate of {0}
+948|{0} Quarter
+949|Look up at the prayer in this window
+950|Whole island
+951|See the city map
+952|A city centred on the cathedral, with twelve gates, twelve quarters, streets of gold and the river of life
+953|Start on the road to the city
+954|Top of the Bell Tower
+955|On the City Wall
+956|Bridge of the Saints
+957|Road to the City
+958|Wheat Field
+959|Orchard
+960|Olive Grove
+961|Bakery
+962|Carpenter’s Shop
+963|Potter’s Shop
+964|Tentmaker’s Shop
+965|Spice Shop
+966|Harps and Trumpets
+967|Family Home
+968|Upper Room House
+969|Market Hall
+970|Academy
+971|Hall of Nations
+972|Inn
+973|Street of Gold
+974|Learning Quarter
+975|Garden of Healing
+976|Garden of Nations
+977|A church you can walk into. A holy city, a garden, an ark, a mountain and a parted sea, all on one island.
+978|Market stalls under striped awnings beside the arcaded market hall
+979|Step through a gate of pearl into a market where nothing costs money
+980|In the Holy City
+981|Outside the walls
+982|Straight-line distance from the starting point on the island. Walking times use the walking speed on the island.
+983|A holy city, a garden, an ark, a mountain and a parted sea, all on one island
+984|The island from the air: the cathedral in the middle of the Holy City, the mountain behind it
+985|Scroll down to drop from the sky onto the road outside the walls, then cross the bridge, enter the city and walk on into the cathedral.
+986|Eight statues line the bridge. The letter to the Hebrews says we are surrounded by a great cloud of witnesses.
+987|Gates of Pearl
+988|The city has twelve gates. Each is a single pearl, with the name of one of the tribes of Israel written above it.
+989|The river of life runs down the middle of a street of pure gold, with twelve trees of life along its banks. Turn left and you are in the market.
+990|A garden lies in front of the cathedral. Flowers grow on both sides and sheep are grazing. Walk up to the people on the way and they will speak to you.
+991|Every prayer on the wall adds a lamp to the lake and lights a window in the city

@@ -3,10 +3,6 @@
 2|Ouvrir autrement
 3|L’île ne s’est pas encore ouverte.
 4|Toujours rien. Vérifiez votre connexion, puis rechargez la page.
-5|La cathédrale au-dessus du jardin à l’aube, entre de hautes montagnes
-6|La cathédrale au-dessus du jardin en plein jour, entre de hautes montagnes
-7|La cathédrale au-dessus du jardin au crépuscule, entre de hautes montagnes
-8|La cathédrale au-dessus du jardin la nuit, entre de hautes montagnes
 9|Cathédrale
 10|Haute de 155 mètres, avec douze vitraux de part et d’autre. Vous pouvez vous asseoir un moment ou allumer un cierge.
 11|S’asseoir en silence, allumer un cierge
@@ -117,7 +113,6 @@
 119|À méditer : pour qui pourriez-vous vous arrêter une minute aujourd’hui ?
 120|Méditation
 121|Du ciel jusque dans la cathédrale
-122|La caméra descend sur l’île, traverse le jardin, longe la mer de bronze de la place, franchit les portes de bronze et lève enfin les yeux vers la coupole.
 123|La mer Rouge s’ouvre
 124|L’eau se dresse comme un mur de chaque côté et le peuple passe à pied sec.
 125|Partir de la rive de la mer Rouge
@@ -303,7 +298,6 @@
 346|Supprimer la réponse
 347|{0} lampe au bord du lac|{0} lampes au bord du lac
 348|Connexion…
-349|Une lampe au bord du lac et un cierge dans la cathédrale brûlent pour vous
 350|Le feu brûle déjà et personne n’a encore parlé. Le premier témoignage apparaîtra ici.
 351|Témoignage partagé
 352|Couper le son
@@ -454,7 +448,6 @@
 541|Automatique
 542|En mode automatique, le ciel suit le soleil de l’endroit où vous êtes. Là-bas, maintenant : {0}.
 544|Les portes de l’île restent ouvertes. Revenez marcher quand vous voulez.
-545|Partir de l’entrée du jardin
 546|Point de départ : {0}
 547|Faites glisser pour cadrer, WASD pour bouger, Q descend, E monte
 548|{0} fichier ne s’est pas chargé, la vue peut être incomplète|{0} fichiers ne se sont pas chargés, la vue peut être incomplète
@@ -557,7 +550,6 @@
 653|Depuis l’entrée
 654|À pied
 655|Direction
-656|Distance en ligne droite depuis l’entrée du jardin. Le temps à pied est calculé à la vitesse de marche de l’île.
 657|Vitraux
 658|Voir les douze vitraux
 659|Aller à la Bible
@@ -566,10 +558,7 @@
 662|Lire la vidéo : du ciel jusque dans la cathédrale
 663|Statue de Moïse avec les tables et le bâton
 664|Du ciel jusqu’à l’intérieur de la cathédrale
-665|L’île vue du ciel : la cathédrale au milieu du jardin, le mont derrière
-666|Faites défiler pour descendre du ciel au jardin, puis suivre le chemin jusque dans la cathédrale.
 667|Le jardin
-668|Le chemin commence ici. Des fleurs le bordent, des moutons broutent. Approchez-vous des gens que vous croisez, ils vous diront un mot.
 669|À gauche, sur le mur de pierre couvert de lierre, sont accrochées les prières de chacun. Ce que vous écrivez sur ce site y est accroché aussi.
 670|La mer de bronze
 671|Douze bœufs de bronze portent la mer de bronze décrite en 1 Rois 7. L’eau tombe du bord en forme de fleur de lis, et l’on peut en prendre dans ses mains.
@@ -592,7 +581,6 @@
 688|Entrez dans le lieu saint, allumez vous-même les sept lampes et avancez jusqu’au voile
 689|Les 66 livres sont à la bibliothèque, avec recherche
 690|Les lampes de prière
-691|Chaque prière sur le mur ajoute une lampe au lac
 692|Essayez les touches de votre clavier
 693|Sur ordinateur
 694|Pour parcourir l’île, il faut un ordinateur avec clavier et souris. Elle a été testée avec Chrome sur ordinateur ; les autres navigateurs n’ont pas encore été testés un par un.
@@ -654,7 +642,6 @@
 750|Rester sur le site
 751|Entrer quand même
 752|Si vous êtes en danger ou si vous pensez à vous faire du mal, appelez maintenant. Si personne ne répond, essayez le numéro suivant.
-753|Une église où l’on entre à pied. Un jardin, une arche, un mont et une mer ouverte, réunis sur une seule île.
 754|L’île en 3D d’Église AI. Marchez avec les flèches du clavier ou ouvrez les contenus depuis la liste des lieux.
 755|Entrer
 756|Revenir où j’étais
@@ -759,3 +746,136 @@
 856|Traductions de la Bible utilisées ici
 857|Chercher un verset ou un chapitre, par exemple : berger, Jean 3:16
 858|Par exemple : berger, Jean 3:16
+859|La Ville sainte à l’aube : des remparts autour de la cathédrale, de hautes montagnes derrière
+860|La Ville sainte en plein jour : des remparts autour de la cathédrale, de hautes montagnes derrière
+861|La Ville sainte au crépuscule : des remparts autour de la cathédrale, de hautes montagnes derrière
+862|La Ville sainte la nuit : des remparts autour de la cathédrale, de hautes montagnes derrière
+863|Porte sud de la Ville sainte
+864|Juste après le pont des Saints. La porte est une seule perle entière, avec le nom d’Issacar inscrit au-dessus.
+865|Entrer dans la ville par une porte de perle
+866|Avenue du Fleuve de vie
+867|Le fleuve de vie coule au milieu d’une rue d’or pur. Douze arbres de vie bordent ses rives, chacun avec un fruit différent.
+868|Suivre le fleuve jusqu’à la cathédrale
+869|Marché
+870|Plus de cinquante étals, et huit boutiques et maisons où l’on peut entrer. Rien ne coûte d’argent.
+871|Parcourir les étals et entrer dans les boutiques
+872|Chambre haute toute prête
+873|En entrant, prenez l’escalier à droite. La longue table, les treize places, le pain et la coupe sont prêts.
+874|S’asseoir à table
+875|Clocher
+876|La rampe fait dix tours jusqu’à 66 mètres de haut, avec toute la ville sous les yeux.
+877|Monter au clocher et sonner les cloches
+878|Chemin des remparts
+879|Des marches de pierre, côté intérieur de la porte, mènent en haut des remparts, à 21 mètres. On peut faire le tour de la ville.
+880|Faire le tour de la ville sur les remparts
+881|Piscine de Béthesda
+882|Deux bassins et cinq portiques dans le jardin de la Guérison.
+883|S’asseoir un moment au bord du bassin
+884|Théâtre en plein air
+885|Asseyez-vous sur les gradins de pierre pour écouter la lecture de la Bible, ou montez sur scène et lisez vous-même à voix haute.
+886|Monter sur scène et lire à voix haute
+887|Vigne
+888|Une vigne hors des portes de l’est, avec une tour de garde et un pressoir, juste à côté du champ de blé.
+889|Regarder la tour de garde de la vigne
+890|Ville sainte
+891|Une ville sainte entoure désormais la cathédrale
+892|Des remparts entourent la cathédrale, avec douze portes de perle, douze quartiers et plus de cinq cents maisons, et au centre une rue d’or et le fleuve de vie. L’île s’est agrandie aussi : le jardin, l’arche et le Mont des Dix Commandements se trouvent hors de la ville.
+893|Entrer par la porte sud
+894|Le marché est ouvert, et rien ne coûte d’argent
+895|Plus de cinquante étals, et huit boutiques et maisons où l’on peut entrer. La plus au nord a un escalier qui monte à une grande chambre haute toute prête.
+896|Aller au marché
+897|On peut monter au clocher et sur les remparts
+898|Le clocher mesure 66 mètres, et vous pouvez sonner vous-même les cloches du sommet. Les remparts mesurent 21 mètres, et on peut en faire tout le tour.
+899|Monter au clocher
+900|Chaque prière allume une fenêtre dans la ville
+901|Écrivez une prière : une lampe de plus apparaît sur le lac et une fenêtre s’allume dans la ville. Quand d’autres disent « Amen » pour vous, cette fenêtre brille davantage.
+902|La caméra descend sur l’île, franchit le pont, entre dans la ville, suit le fleuve de vie à travers le jardin, longe la mer de bronze de la place, franchit les portes de bronze et lève enfin les yeux vers la coupole.
+903|Une lampe au bord du lac, un cierge dans la cathédrale et une fenêtre dans la ville brûlent pour vous
+904|Ruben
+905|Juda
+906|Joseph
+907|Benjamin
+908|Siméon
+909|Issacar
+910|Gad
+911|Aser
+912|Lévi
+913|Dan
+914|Zabulon
+915|Nephthali
+916|Lire les mots au bord du bassin
+917|S’arrêter sous l’arbre de vie
+918|Boire l’eau du puits
+919|Écouter l’eau
+920|Regarder les gerbes au bord du champ
+921|Prendre un pain
+922|Regarder le joug
+923|Regarder le potier travailler
+924|Toucher la toile de tente
+925|Respirer le parfum
+926|Pincer les cordes
+927|Frapper le tambour
+928|S’asseoir et se reposer
+929|Regarder la bassine
+930|Prendre une grenade
+931|Voir les légumes du jour
+932|Regarder les cinq pains et les deux poissons
+933|Toucher le fin lin
+934|Regarder les vases de terre
+935|Sentir les épices
+936|Sentir les fleurs
+937|Goûter un peu de miel
+938|Ici, rien ne coûte d’argent
+939|Écouter le portier
+940|Les écouter
+941|Écouter le maître
+942|Les écouter chanter
+943|Écouter le guetteur
+944|Écouter le sonneur de cloches
+945|Écouter Ruth
+946|Écouter le vigneron
+947|Porte de {0}
+948|Quartier de {0}
+949|Lever les yeux vers la prière de cette fenêtre
+950|Toute l’île
+951|Voir le plan de la ville
+952|Une ville autour de la cathédrale : douze portes, douze quartiers, des rues d’or et le fleuve de vie
+953|Commencer sur la route de la ville
+954|Sommet du clocher
+955|Sur les remparts
+956|Pont des Saints
+957|Route de la ville
+958|Champ de blé
+959|Verger
+960|Oliveraie
+961|Boulangerie
+962|Atelier du charpentier
+963|Atelier du potier
+964|Atelier de tentes
+965|Boutique d’épices
+966|Harpes et trompettes
+967|Maison familiale
+968|Maison de la chambre haute
+969|Halle du marché
+970|Académie
+971|Maison des Nations
+972|Auberge
+973|Rue d’or
+974|Quartier du Savoir
+975|Jardin de la Guérison
+976|Jardin des Nations
+977|Une église où l’on entre à pied. Une ville sainte, un jardin, une arche, un mont et une mer ouverte, réunis sur une seule île.
+978|Des étals de marché sous des auvents rayés, à côté de la halle à arcades
+979|Passez une porte de perle et entrez dans un marché où rien ne coûte d’argent
+980|Dans la Ville sainte
+981|Hors des remparts
+982|Distance en ligne droite depuis le point de départ sur l’île. Le temps à pied est calculé à la vitesse de marche de l’île.
+983|Une ville sainte, un jardin, une arche, un mont et une mer ouverte, réunis sur une seule île
+984|L’île vue du ciel : la cathédrale au milieu de la Ville sainte, le mont derrière
+985|Faites défiler pour descendre du ciel sur la route hors des remparts, passer le pont, entrer dans la ville et marcher jusque dans la cathédrale.
+986|Huit statues bordent le pont. L’épître aux Hébreux dit qu’une grande nuée de témoins nous environne.
+987|Portes de perle
+988|La ville a douze portes. Chacune est une seule perle, avec le nom d’une tribu d’Israël inscrit au-dessus.
+989|Le fleuve de vie coule au milieu d’une rue d’or pur, entre douze arbres de vie. Tournez à gauche et vous voilà au marché.
+990|Un jardin s’étend devant la cathédrale. Des fleurs le bordent, des moutons broutent. Approchez-vous des gens que vous croisez, ils vous diront un mot.
+991|Chaque prière sur le mur ajoute une lampe au lac et allume une fenêtre dans la ville

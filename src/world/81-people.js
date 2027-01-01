@@ -15,7 +15,7 @@ vec2 wq=vUv*4200.,wf=fwidth(wq);float wk=hCl*(1.-smoothstep(.10,.27,max(wf.x,wf.
 #include <alphatest_fragment>`)
 .replace('#include <roughnessmap_fragment>','float roughnessFactor=pt==0?.56:pt==4?.09:pt==5?.58:pt==6?.60:.95;')
 .replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\nif(pt==6&&!gl_FrontFacing)normal=-normal;')};
-const ky=(o.in?'ppl':'z-ppl');m.customProgramCacheKey=()=>ky;return m};
+const ky=(o.in?'ppl':'z-ppl');m.customProgramCacheKey=()=>ky;m.userData.U=U;return m};
 const pLoad=jget('people');
 /* o：a 內衣、b 披巾或外袍、s 膚色深淺、in 會走進室內 */
 const MECUT=1.47,person=(c,o={})=>{const g=new T.Group(),k=c||'pilgrim',z={e:g,k,s:1,w:0,o:o.o||0};g.userData={ph:o.o||0,z};sc.add(g);if(!o.me&&!o.peer)PPS.push(g);pLoad.then(D=>{if(!D)return;const d=D[k],G=PPL[k]||(PPL[k]=d.l.map(pGeo)),m=pMat(k,o),bs=d.b.map(b=>{const q=new T.Bone(),p=b.k<0?[0,0,0]:d.b[b.k].p;q.position.set(b.p[0]-p[0],b.p[1]-p[1],b.p[2]-p[2]);return q});d.b.forEach((b,i)=>{if(b.k>=0)bs[b.k].add(bs[i])});bs[0].updateMatrixWorld(true);const sk=new T.Skeleton(bs),I=new T.Matrix4(),L=G.map(q=>{const e=new T.SkinnedMesh(q,m);e.bind(sk,I);e.castShadow=e.receiveShadow=true;return e});
@@ -28,4 +28,4 @@ const s=Math.sin(u.ph)*w,c=Math.cos(u.ph)*w,kf=.62+.13*sp,kL=Math.pow(Math.max(0
 B[m.BLu].rotation.x=s*A-kL*.40;B[m.BRu].rotation.x=-s*A-kR*.40;B[m.BLl].rotation.x=kL+.05*w;B[m.BRl].rotation.x=kR+.05*w;
 B[m.FLu].rotation.x=-s*.42*ar-.04+br;B[m.FRu].rotation.x=s*.42*ar-.04+br;B[m.FLl].rotation.x=-.10-Math.max(0,s)*.42*ar;B[m.FRl].rotation.x=-.10-Math.max(0,-s)*.42*ar;
 B[0].rotation.set(g===me&&fp?0:w*Math.min(.16,.012+.022*sp),s*.055,c*.018);B[0].position.y=r.y0-r.hy*(1-Math.cos(A*s))+br*.12;const lk=Math.sin(t*.4+z.o)*Math.sin(t*.23+z.o*2.1);B[m.neck].rotation.set(-B[0].rotation.x*.7+br,-s*.05+lk*.22*(1-w),0);B[m.head].rotation.set(lk*.05*(1-w),lk*.28*(1-w),0);
-if(r.L){const d=g===me?0:Math.hypot(g.position.x-cam.position.x,g.position.z-cam.position.z),f=d>(z.f?12:14);if(f!=z.f){z.f=f;r.L[0].visible=!f;r.L[1].visible=f}}};
+if(r.L){const d=g===me?0:Math.hypot(g.position.x-cam.position.x,g.position.z-cam.position.z),f=d>(z.f?12:14);if(f!=z.f){z.f=f;r.L[0].visible=!f;r.L[1].visible=f}/* 遠處的人不進近的影子圖 */const s=d<(z.sh?46:43);if(s!=z.sh){z.sh=s;r.L[1].castShadow=s}}};

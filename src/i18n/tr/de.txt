@@ -3,10 +3,6 @@
 2|Anders öffnen
 3|Die Insel ist noch nicht geöffnet.
 4|Sie öffnet sich noch immer nicht. Prüfe deine Verbindung und lade die Seite neu.
-5|Die Kathedrale über dem Garten in der Morgendämmerung, hohe Berge zu beiden Seiten
-6|Die Kathedrale über dem Garten am Tag, hohe Berge zu beiden Seiten
-7|Die Kathedrale über dem Garten in der Abenddämmerung, hohe Berge zu beiden Seiten
-8|Die Kathedrale über dem Garten bei Nacht, hohe Berge zu beiden Seiten
 9|Kathedrale
 10|155 Meter hoch, mit zwölf Buntglasfenstern an den Seiten. Setz dich eine Weile hin oder zünde eine Kerze an.
 11|Still sitzen, eine Kerze anzünden
@@ -117,7 +113,6 @@
 119|Zum Nachdenken: Für wen könntest du heute eine Minute innehalten?
 120|Andacht
 121|Vom Himmel bis in die Kathedrale
-122|Die Kamera sinkt über der Insel herab, zieht durch den Garten, am ehernen Meer auf dem Platz vorbei, durch die Bronzetüren und blickt am Ende hinauf in die Kuppel.
 123|Das Rote Meer teilt sich
 124|Das Wasser steht zu beiden Seiten wie eine Mauer, und das Volk geht trocken hindurch.
 125|Am Ufer des Roten Meeres beginnen
@@ -303,7 +298,6 @@
 346|Antwort löschen
 347|{0} Licht am See|{0} Lichter am See
 348|Verbindung wird aufgebaut …
-349|Ein Licht am See und eine Kerze in der Kathedrale brennen für dich
 350|Das Feuer brennt schon, und noch hat niemand erzählt. Das erste Zeugnis erscheint hier.
 351|Zeugnis geteilt
 352|Ton aus
@@ -454,7 +448,6 @@
 541|Automatisch
 542|Die Automatik folgt der Sonne an deinem Ort. Dort ist es gerade: {0}.
 544|Die Türen der Insel bleiben offen. Komm wieder, wann immer du willst.
-545|Am Garteneingang beginnen
 546|Start: {0}
 547|Ziehen für den Bildausschnitt, WASD zum Bewegen, Q nach unten, E nach oben
 548|{0} Datei wurde nicht geladen, die Ansicht ist vielleicht unvollständig|{0} Dateien wurden nicht geladen, die Ansicht ist vielleicht unvollständig
@@ -557,7 +550,6 @@
 653|Vom Eingang
 654|Zu Fuß
 655|Richtung
-656|Luftlinie vom Garteneingang. Die Gehzeit rechnet mit dem Gehtempo auf der Insel.
 657|Buntglasfenster
 658|Alle zwölf Fenster ansehen
 659|Zur Bibel
@@ -566,10 +558,7 @@
 662|Video abspielen: vom Himmel bis in die Kathedrale
 663|Steinstatue des Mose mit Tafeln und Stab
 664|Vom Himmel bis in die Kathedrale
-665|Die Insel aus der Luft: die Kathedrale mitten im Garten, dahinter der Berg
-666|Scrolle nach unten: vom Himmel in den Garten und den Weg entlang bis in die Kathedrale.
 667|Der Garten
-668|Hier beginnt der Weg. An den Seiten blühen Blumen, Schafe grasen. Geh auf die Menschen am Weg zu, sie sagen dir ein paar Worte.
 669|Links, an der efeubewachsenen Steinmauer, hängen die Gebete aller. Was du auf dieser Website schreibst, hängt auch dort.
 670|Das eherne Meer
 671|Zwölf eherne Rinder tragen das eherne Meer aus 1. Könige 7. Vom Rand, der wie eine Lilie geformt ist, fällt Wasser, das du mit den Händen auffangen kannst.
@@ -592,7 +581,6 @@
 688|Geh ins Heilige, zünde selbst die sieben Lampen an und tritt vor den Vorhang
 689|Alle 66 Bücher stehen in der Bibliothek, zum Lesen und Durchsuchen
 690|Gebetslichter
-691|Jedes Gebet an der Wand bringt dem See ein Licht mehr
 692|Probiere die Tasten deiner Tastatur aus
 693|Am Computer
 694|Für die Insel brauchst du einen Computer mit Tastatur und Maus. Getestet wurde sie mit Chrome am Computer; andere Browser wurden noch nicht einzeln getestet.
@@ -654,7 +642,6 @@
 750|Auf der Website bleiben
 751|Trotzdem eintreten
 752|Wenn du in Gefahr bist oder daran denkst, dir etwas anzutun, ruf bitte jetzt an. Geht niemand dran, versuch die nächste Nummer.
-753|Eine Kirche zum Hineingehen. Ein Garten, eine Arche, ein Berg und ein geteiltes Meer, alles auf einer Insel.
 754|Die 3D-Insel von AI Kirche. Geh mit den Pfeiltasten oder öffne alle Inhalte über die Liste der Orte.
 755|Eintreten
 756|Zurück an meinen letzten Ort
@@ -759,3 +746,136 @@
 856|Verwendete Bibelübersetzungen
 857|Vers oder Kapitel suchen, zum Beispiel: Hirte, Johannes 3:16
 858|Zum Beispiel: Hirte, Johannes 3:16
+859|Die Heilige Stadt in der Morgendämmerung: Mauern rings um die Kathedrale, dahinter hohe Berge
+860|Die Heilige Stadt am Tag: Mauern rings um die Kathedrale, dahinter hohe Berge
+861|Die Heilige Stadt in der Abenddämmerung: Mauern rings um die Kathedrale, dahinter hohe Berge
+862|Die Heilige Stadt bei Nacht: Mauern rings um die Kathedrale, dahinter hohe Berge
+863|Südtor der Heiligen Stadt
+864|Gleich hinter der Brücke der Heiligen. Das Tor ist eine einzige ganze Perle, darüber steht der Name Isaschar.
+865|Durch ein Perlentor in die Stadt gehen
+866|Allee am Strom des Lebens
+867|Mitten in einer Gasse aus lauterem Gold fließt der Strom des Lebens. An seinen Ufern stehen zwölf Bäume des Lebens, jeder mit anderen Früchten.
+868|Dem Strom bis zur Kathedrale folgen
+869|Markt
+870|Mehr als fünfzig Stände, dazu acht Läden und Häuser zum Hineingehen. Nichts kostet Geld.
+871|Über den Markt schlendern, in die Läden gehen
+872|Der bereitete Saal
+873|Gleich rechts führt die Treppe hinauf. Der lange Tisch, dreizehn Plätze, Brot und Kelch stehen bereit.
+874|Sich an den Tisch setzen
+875|Glockenturm
+876|Die Rampe führt in zehn Runden auf 66 Meter Höhe, von dort siehst du die ganze Stadt.
+877|Auf den Turm steigen und selbst läuten
+878|Mauerweg
+879|Steinstufen innen am Tor führen auf die 21 Meter hohe Mauer. Du kannst einmal um die ganze Stadt gehen.
+880|Auf der Mauer um die Stadt gehen
+881|Teich Bethesda
+882|Zwei Teiche und fünf Hallen im Garten der Heilung.
+883|Eine Weile am Teich sitzen
+884|Freilichttheater
+885|Setz dich auf die Steinstufen und hör zu, wie aus der Bibel gelesen wird, oder lies selbst auf der Bühne vor.
+886|Auf die Bühne treten und vorlesen
+887|Weinberg
+888|Ein Weinberg vor den Osttoren, mit Wachtturm und Kelter, gleich neben dem Weizenfeld.
+889|Den Wachtturm im Weinberg ansehen
+890|Heilige Stadt
+891|Rings um die Kathedrale steht jetzt eine heilige Stadt
+892|Mauern umgeben die Kathedrale, mit zwölf Perlentoren, zwölf Vierteln und über fünfhundert Häusern, in der Mitte eine goldene Gasse und der Strom des Lebens. Auch die Insel ist gewachsen: Garten, Arche und der Berg der Zehn Gebote liegen außerhalb der Stadt.
+893|Durch das Südtor eintreten
+894|Der Markt ist offen, und nichts kostet Geld
+895|Mehr als fünfzig Stände, dazu acht Läden und Häuser zum Hineingehen. Im nördlichsten Haus führt eine Treppe hinauf in den großen, bereiteten Saal.
+896|Zum Markt gehen
+897|Glockenturm und Stadtmauer lassen sich besteigen
+898|Der Glockenturm ist 66 Meter hoch, die Glocken oben kannst du selbst läuten. Die Mauer ist 21 Meter hoch, oben kannst du einmal ganz herumgehen.
+899|Auf den Glockenturm steigen
+900|Jedes Gebet erhellt ein Fenster in der Stadt
+901|Schreib ein Gebet: Auf dem See erscheint ein weiteres Licht, und in der Stadt geht ein Fenster an. Wenn andere für dich „Amen“ sagen, leuchtet dieses Fenster heller.
+902|Die Kamera sinkt über der Insel herab, zieht über die Brücke in die Stadt, folgt dem Strom des Lebens durch den Garten, am ehernen Meer auf dem Platz vorbei, durch die Bronzetüren und blickt am Ende hinauf in die Kuppel.
+903|Ein Licht am See, eine Kerze in der Kathedrale und ein Fenster in der Stadt brennen für dich
+904|Ruben
+905|Juda
+906|Joseph
+907|Benjamin
+908|Simeon
+909|Isaschar
+910|Gad
+911|Asser
+912|Levi
+913|Dan
+914|Sebulon
+915|Naphthali
+916|Die Worte am Teich lesen
+917|Unter dem Baum des Lebens ausruhen
+918|Wasser aus dem Brunnen trinken
+919|Dem Wasser zuhören
+920|Die Garben am Feldrand ansehen
+921|Ein Brot nehmen
+922|Das Joch ansehen
+923|Dem Töpfer zusehen
+924|Den Zeltstoff anfassen
+925|Den Duft einatmen
+926|Die Saiten zupfen
+927|Die Trommel schlagen
+928|Hinsetzen und ausruhen
+929|Das Waschbecken ansehen
+930|Einen Granatapfel nehmen
+931|Das Gemüse von heute ansehen
+932|Die fünf Brote und zwei Fische ansehen
+933|Das feine Leinen anfassen
+934|Die irdenen Gefäße ansehen
+935|An den Gewürzen riechen
+936|An den Blumen riechen
+937|Ein wenig Honig kosten
+938|Hier kostet nichts Geld
+939|Dem Torwächter zuhören
+940|Ihnen zuhören
+941|Dem Lehrer zuhören
+942|Ihrem Gesang zuhören
+943|Dem Wächter zuhören
+944|Dem Glöckner zuhören
+945|Ruth zuhören
+946|Dem Weingärtner zuhören
+947|{0}-Tor
+948|{0}-Viertel
+949|Zum Gebet in diesem Fenster aufsehen
+950|Ganze Insel
+951|Den Stadtplan ansehen
+952|Eine Stadt rings um die Kathedrale: zwölf Tore, zwölf Viertel, goldene Gassen und der Strom des Lebens
+953|Auf dem Weg zur Stadt beginnen
+954|Oben auf dem Glockenturm
+955|Auf der Stadtmauer
+956|Brücke der Heiligen
+957|Weg zur Stadt
+958|Weizenfeld
+959|Obstgarten
+960|Olivenhain
+961|Bäckerei
+962|Zimmermannswerkstatt
+963|Töpferei
+964|Zeltmacherei
+965|Gewürzladen
+966|Harfen und Posaunen
+967|Wohnhaus
+968|Haus mit dem Saal
+969|Markthalle
+970|Schule
+971|Haus der Völker
+972|Herberge
+973|Goldene Gasse
+974|Viertel des Lernens
+975|Garten der Heilung
+976|Garten der Völker
+977|Eine Kirche zum Hineingehen. Eine heilige Stadt, ein Garten, eine Arche, ein Berg und ein geteiltes Meer, alles auf einer Insel.
+978|Marktstände unter gestreiften Markisen neben der Markthalle mit ihren Bögen
+979|Durch ein Perlentor auf einen Markt, auf dem nichts Geld kostet
+980|In der Heiligen Stadt
+981|Vor den Mauern
+982|Luftlinie vom Startpunkt auf der Insel. Die Gehzeit rechnet mit dem Gehtempo auf der Insel.
+983|Eine heilige Stadt, ein Garten, eine Arche, ein Berg und ein geteiltes Meer, alles auf einer Insel
+984|Die Insel aus der Luft: die Kathedrale mitten in der Heiligen Stadt, dahinter der Berg
+985|Scrolle nach unten: vom Himmel auf den Weg vor der Mauer, über die Brücke in die Stadt und weiter bis in die Kathedrale.
+986|Acht Statuen säumen die Brücke. Der Hebräerbrief sagt, dass uns eine große Wolke von Zeugen umgibt.
+987|Perlentore
+988|Die Stadt hat zwölf Tore. Jedes ist eine einzige Perle, darüber steht der Name eines Stammes Israels.
+989|Mitten in einer Gasse aus lauterem Gold fließt der Strom des Lebens, an den Ufern stehen zwölf Bäume des Lebens. Biegst du links ab, bist du auf dem Markt.
+990|Vor der Kathedrale liegt ein Garten. An den Seiten blühen Blumen, Schafe grasen. Geh auf die Menschen am Weg zu, sie sagen dir ein paar Worte.
+991|Jedes Gebet an der Wand bringt dem See ein Licht mehr und erhellt ein Fenster in der Stadt

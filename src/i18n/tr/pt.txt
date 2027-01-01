@@ -3,10 +3,6 @@
 2|Abrir de outra forma
 3|A ilha ainda não abriu.
 4|Ainda não abriu. Verifique a conexão e recarregue a página.
-5|A catedral acima do jardim ao amanhecer, com montanhas dos dois lados
-6|A catedral acima do jardim durante o dia, com montanhas dos dois lados
-7|A catedral acima do jardim ao entardecer, com montanhas dos dois lados
-8|A catedral acima do jardim à noite, com montanhas dos dois lados
 9|Catedral
 10|Com 155 metros de altura e doze vitrais ao longo das laterais. Você pode se sentar um pouco ou acender uma vela.
 11|Sentar em silêncio, acender uma vela
@@ -117,7 +113,6 @@
 119|Para pensar: por quem você poderia parar um minuto hoje?
 120|Reflexão
 121|Do céu até dentro da catedral
-122|A câmera desce sobre a ilha, atravessa o jardim, passa pelo mar de bronze da praça, entra pelas portas de bronze e, no fim, olha para a cúpula.
 123|O Mar Vermelho se abre
 124|A água se ergue como um muro de cada lado, e o povo passa em terra seca.
 125|Começar na margem do Mar Vermelho
@@ -303,7 +298,6 @@
 346|Excluir resposta
 347|{0} lâmpada à beira do lago|{0} lâmpadas à beira do lago
 348|Conectando…
-349|Uma lâmpada à beira do lago e uma vela na catedral estão acesas por você
 350|O fogo já está aceso e ninguém falou ainda. O primeiro testemunho aparecerá aqui.
 351|Testemunho compartilhado
 352|Desligar o som
@@ -454,7 +448,6 @@
 541|Automático
 542|O modo automático segue o sol do lugar onde você está. Aí agora é: {0}.
 544|As portas da ilha continuam abertas. Volte para caminhar quando quiser.
-545|Começar na entrada do jardim
 546|Começar em: {0}
 547|Arraste para enquadrar, WASD para se mover, Q desce, E sobe
 548|{0} arquivo não carregou, e a vista pode estar incompleta|{0} arquivos não carregaram, e a vista pode estar incompleta
@@ -557,7 +550,6 @@
 653|Da entrada
 654|A pé
 655|Direção
-656|Distância em linha reta a partir da entrada do jardim. O tempo a pé usa a velocidade de caminhada da ilha.
 657|Vitrais
 658|Ver os doze vitrais
 659|Ir para a Bíblia
@@ -566,10 +558,7 @@
 662|Reproduzir o vídeo: do céu até dentro da catedral
 663|Estátua de Moisés com as tábuas e a vara
 664|Do céu até o interior da catedral
-665|A ilha vista do alto: a catedral no meio do jardim e o monte atrás
-666|Role para baixo para descer do céu ao jardim e seguir o caminho até a catedral.
 667|O jardim
-668|O caminho começa aqui. Há flores dos dois lados e ovelhas pastando. Aproxime-se das pessoas no caminho e elas falarão com você.
 669|No muro de pedra coberto de hera, à esquerda, ficam as orações de todos. O que você escreve neste site também vai para lá.
 670|O mar de bronze
 671|Doze bois de bronze carregam o mar de bronze descrito em 1 Reis 7. A água cai da borda em forma de lírio, e dá para pegá-la com as mãos.
@@ -592,7 +581,6 @@
 688|Entre no Lugar Santo, acenda as sete lâmpadas e vá até o véu
 689|Os 66 livros estão na biblioteca, para ler e pesquisar
 690|Lâmpadas de oração
-691|Cada oração no mural acrescenta uma lâmpada ao lago
 692|Experimente as teclas do seu teclado
 693|No computador
 694|Para percorrer a ilha é preciso um computador com teclado e mouse. Ela foi testada no Chrome para computador; os outros navegadores ainda não foram testados um a um.
@@ -654,7 +642,6 @@
 750|Ficar no site
 751|Entrar mesmo assim
 752|Se você está em perigo ou pensando em se machucar, por favor, ligue agora. Se ninguém atender, tente o próximo número.
-753|Uma igreja em que você pode entrar. Um jardim, uma arca, um monte e um mar aberto, tudo em uma só ilha.
 754|A ilha em 3D da Igreja AI. Ande com as setas do teclado ou abra tudo pela lista de lugares.
 755|Entrar
 756|Voltar para onde eu estava
@@ -759,3 +746,136 @@
 856|Traduções da Bíblia usadas aqui
 857|Buscar um versículo ou capítulo, por exemplo: pastor, João 3:16
 858|Por exemplo: pastor, João 3:16
+859|A Cidade Santa ao amanhecer: muralhas em torno da catedral e altas montanhas ao fundo
+860|A Cidade Santa de dia: muralhas em torno da catedral e altas montanhas ao fundo
+861|A Cidade Santa ao entardecer: muralhas em torno da catedral e altas montanhas ao fundo
+862|A Cidade Santa à noite: muralhas em torno da catedral e altas montanhas ao fundo
+863|Porta Sul da Cidade Santa
+864|Logo depois da Ponte dos Santos. A porta é uma só pérola inteira, com o nome de Issacar escrito em cima.
+865|Entrar na cidade por uma porta de pérola
+866|Avenida do Rio da Vida
+867|O rio da vida corre pelo meio de uma rua de ouro puro. Nas margens há doze árvores da vida, cada uma com um fruto diferente.
+868|Seguir o rio até a catedral
+869|Mercado
+870|Mais de cinquenta barracas e oito lojas e casas em que você pode entrar. Nada custa dinheiro.
+871|Percorrer as barracas e entrar nas lojas
+872|Cenáculo preparado
+873|Ao entrar, suba a escada à direita. A mesa comprida, os treze lugares, o pão e o cálice estão preparados.
+874|Sentar-se à mesa
+875|Torre dos Sinos
+876|A rampa dá dez voltas até 66 metros de altura, com a cidade inteira à vista.
+877|Subir à torre e tocar os sinos
+878|Caminho da Muralha
+879|Degraus de pedra junto à porta levam ao alto da muralha, a 21 metros. Dá para dar a volta inteira na cidade.
+880|Dar a volta na cidade sobre a muralha
+881|Tanque de Betesda
+882|Dois tanques e cinco alpendres no Jardim da Cura.
+883|Sentar-se um pouco junto ao tanque
+884|Teatro ao ar livre
+885|Sente-se nos degraus de pedra e ouça a leitura da Bíblia, ou suba ao palco e leia você em voz alta.
+886|Subir ao palco e ler em voz alta
+887|Vinha
+888|Uma vinha fora das portas do leste, com torre de vigia e lagar, ao lado do campo de trigo.
+889|Olhar a torre de vigia da vinha
+890|Cidade Santa
+891|Uma cidade santa agora cerca a catedral
+892|As muralhas cercam a catedral, com doze portas de pérola, doze bairros e mais de quinhentas casas, e no centro uma rua de ouro e o rio da vida. A ilha também cresceu: o jardim, a arca e o Monte dos Dez Mandamentos ficam fora da cidade.
+893|Entrar pela Porta Sul
+894|O mercado abriu, e nada custa dinheiro
+895|Mais de cinquenta barracas, e oito lojas e casas em que você pode entrar. A que fica mais ao norte tem uma escada que leva a um grande cenáculo já preparado.
+896|Ir ao mercado
+897|Agora dá para subir à torre e às muralhas
+898|A torre tem 66 metros, e você mesmo pode tocar os sinos lá em cima. As muralhas têm 21 metros, e dá para dar a volta inteira por cima delas.
+899|Subir à torre
+900|Cada oração acende uma janela na cidade
+901|Escreva uma oração: mais uma lâmpada surge no lago e uma janela se acende na cidade. Quando outros dizem “Amém” por você, essa janela brilha mais.
+902|A câmera desce sobre a ilha, cruza a ponte e entra na cidade, segue o rio da vida pelo jardim, passa pelo mar de bronze da praça, entra pelas portas de bronze e, no fim, olha para a cúpula.
+903|Uma lâmpada à beira do lago, uma vela na catedral e uma janela na cidade estão acesas por você
+904|Rúben
+905|Judá
+906|José
+907|Benjamim
+908|Simeão
+909|Issacar
+910|Gade
+911|Aser
+912|Levi
+913|Dã
+914|Zebulom
+915|Naftali
+916|Ler as palavras junto ao tanque
+917|Descansar debaixo da árvore da vida
+918|Beber água do poço
+919|Ouvir a água
+920|Olhar os feixes no canto do campo
+921|Pegar um pão
+922|Olhar o jugo
+923|Ver o oleiro trabalhar
+924|Tocar o tecido das tendas
+925|Sentir o perfume
+926|Dedilhar as cordas
+927|Tocar o tambor
+928|Sentar-se e descansar
+929|Olhar a bacia
+930|Pegar uma romã
+931|Ver as verduras de hoje
+932|Olhar os cinco pães e os dois peixes
+933|Tocar o linho fino
+934|Olhar os vasos de barro
+935|Cheirar as especiarias
+936|Cheirar as flores
+937|Provar um pouco de mel
+938|Aqui nada custa dinheiro
+939|Ouvir o porteiro
+940|Ouvi-los
+941|Ouvir o mestre
+942|Ouvi-los cantar
+943|Ouvir o vigia
+944|Ouvir o sineiro
+945|Ouvir Rute
+946|Ouvir o vinhateiro
+947|Porta de {0}
+948|Bairro de {0}
+949|Olhar para a oração nesta janela
+950|A ilha toda
+951|Ver o mapa da cidade
+952|Uma cidade em torno da catedral, com doze portas, doze bairros, ruas de ouro e o rio da vida
+953|Começar no caminho para a cidade
+954|O alto da torre
+955|Sobre a muralha
+956|Ponte dos Santos
+957|Caminho para a cidade
+958|Campo de trigo
+959|Pomar
+960|Olival
+961|Padaria
+962|Oficina do carpinteiro
+963|Oficina do oleiro
+964|Oficina de tendas
+965|Loja de especiarias
+966|Harpas e trombetas
+967|Casa de família
+968|Casa do cenáculo
+969|Salão do Mercado
+970|Academia
+971|Casa das Nações
+972|Hospedaria
+973|Rua de Ouro
+974|Bairro do Saber
+975|Jardim da Cura
+976|Jardim das Nações
+977|Uma igreja em que você pode entrar. Uma cidade santa, um jardim, uma arca, um monte e um mar aberto, tudo em uma só ilha.
+978|Barracas do mercado sob toldos listrados, ao lado do salão de arcos
+979|Passe por uma porta de pérola e entre em um mercado onde nada custa dinheiro
+980|Dentro da Cidade Santa
+981|Fora das muralhas
+982|Distância em linha reta a partir do ponto de partida na ilha. O tempo a pé usa a velocidade de caminhada da ilha.
+983|Uma cidade santa, um jardim, uma arca, um monte e um mar aberto, tudo em uma só ilha
+984|A ilha vista do alto: a catedral no meio da Cidade Santa e o monte atrás
+985|Role para baixo para descer do céu ao caminho fora das muralhas, cruzar a ponte, entrar na cidade e seguir até a catedral.
+986|Oito estátuas ladeiam a ponte. A carta aos Hebreus diz que estamos rodeados por uma grande nuvem de testemunhas.
+987|Portas de pérola
+988|A cidade tem doze portas. Cada uma é uma só pérola, com o nome de uma tribo de Israel escrito em cima.
+989|O rio da vida corre pelo meio de uma rua de ouro puro, com doze árvores da vida nas margens. Virando à esquerda, você chega ao mercado.
+990|Em frente à catedral há um jardim. Há flores dos dois lados e ovelhas pastando. Aproxime-se das pessoas no caminho e elas falarão com você.
+991|Cada oração no mural acrescenta uma lâmpada ao lago e acende uma janela na cidade
