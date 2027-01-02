@@ -21,7 +21,7 @@ const fram=(w,d)=>[[w,0],[w,d*.7],...bow([w,d*.7],[w*.84,d],'n',1),[w*.72,d],...
 const arcP=(w,h,y,k=20)=>{const r=w/2,P=[[r,y],[r,y+h-r]];for(let i=1;i<k;i++){const a=i/k*Math.PI;P.push([r*Math.cos(a),y+h-r+r*Math.sin(a)])}P.push([-r,y+h-r],[-r,y]);return P};
 const rnd2=(cx,cy,r,k=40)=>Array.from({length:k},(_,i)=>[cx+r*Math.cos(i/k*TAU),cy+r*Math.sin(i/k*TAU)]);
 const lathe=(pr,seg)=>{const g=new T.LatheGeometry(pr.map(q=>new T.Vector2(q[0],q[1])),seg);return g.toNonIndexed()};
-const join=L=>{const p=[],n=[];for(const g0 of L){const g=g0.index?g0.toNonIndexed():g0;p.push(...g.attributes.position.array);n.push(...g.attributes.normal.array)}return rawG(p,n)};
+const join=L=>{const G=L.map(g=>g.index?g.toNonIndexed():g),l=G.reduce((a,g)=>a+g.attributes.position.array.length,0),p=new Float32Array(l),n=new Float32Array(l);let o=0;for(const g of G){p.set(g.attributes.position.array,o);n.set(g.attributes.normal.array,o);o+=g.attributes.position.array.length}return rawG(p,n)};
 const mv=(g,x,y,z,sx=1,sy=1,sz=1,rx=0,ry=0,rz=0)=>{const o=new T.Object3D();o.position.set(x,y,z);o.scale.set(sx,sy,sz);o.rotation.set(rx,ry,rz);o.updateMatrix();const q=g.clone();q.applyMatrix4(o.matrix);return q};
 /* 大量重複的構件 */
 const BAG=new Map(),zoneK=(x,z)=>z>120?'A':x<-150?(z<-270?'B':z>-90?'H':'T'):x>70?(z<-150?'m':'l'):z>-111?'c':z>-200?'f':'b',rep=(g,m,x,y,z,sx,sy,sz,ry=0,cast=true,rx=0,rz=0)=>{if(ZN&&ZN!='ak'&&m.inm)m=m.inm;const k=g.uuid+m.uuid+ZN+cast+zoneK(x,z);if(!BAG.has(k))BAG.set(k,{g,m,z:ZN,cast,L:[]});BAG.get(k).L.push([x,y,z,sx,sy??sx,sz??sx,ry,rx,rz])};

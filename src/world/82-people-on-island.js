@@ -22,6 +22,7 @@ face=(x,z,X,Z)=>Math.atan2(X-x,Z-z);
 F('pilgrim',LB.x-6.4-1.48,LB.z+4.4,Math.PI/2,{in:2,y:.0,ps:'sit',h:.645,a:U[1],b:M_[4],s:.94});
 /* 大教堂：來敬拜的人 */for(const [k,x,i,a,b,s] of [['pilgrim3',-4.1,5,0,3,1],['pilgrim5',-5.2,5,1,0,1],['pilgrim4',4.6,10,3,0,.95],['pilgrim2',6.2,16,7,1,1],['pilgrim3',-10.6,13,6,1,.93],['pilgrim',11.2,8,5,6,1],['pilgrim3',4.2,22,2,0,1.05]])F(k,x,-141-i*1.3-.03,Math.PI,{in:1,y:.0,ps:'sit',h:.655,a:U[a],b:M_[b],s,k:k=='pilgrim5'?.96:1});
 F('pilgrim3',-3.7,-243.6,Math.PI+.10,{in:1,ps:'kneel',a:U[7],b:M_[0],r:1.8,say:say('在她旁邊跪下','來啊，我們要屈身敬拜，在造我們的耶和華面前跪下。','詩篇 95:6')});F('pilgrim4',3.5,-245.2,Math.PI-.12,{in:1,ps:'kneel',a:U[1]});
+/* 聖體小堂裡跪著的人、修和室外等著的人 */F('pilgrim3',28.05-.24,CHR.z+1.45,Math.PI/2,{in:1,y:.40,ps:'kneel',a:U[4],b:M_[2]});F('pilgrim2',-29.3,CHR.z+3.3,-Math.PI/2+.25,{in:1,ps:'fold',a:U[6],b:M_[5],s:.96});
 /* 營火：圍坐的人 */{const L=(i,o)=>{const a=i/5*TAU+.95;return [FIRE.x+Math.cos(a)*3.62-Math.sin(a)*o,FIRE.z+Math.sin(a)*3.62+Math.cos(a)*o]},S=(k,i,o,q)=>{const [x,z]=L(i,o);F(k,x,z,face(x,z,FIRE.x,FIRE.z),{ps:'sit',h:.60,...q})};
 S('pilgrim2',2,0,{a:U[0],b:M_[3],say:say('聽長者說','看哪，弟兄和睦同居，是何等的善，何等的美！','詩篇 133:1')});S('pilgrim4',3,.48,{a:U[5]});S('pilgrim5',3,-.46,{a:U[2]});S('pilgrim3',4,0,{a:U[8],b:M_[4]})}
 /* 禱告牆前 */F('pilgrim3',-12.3,3.35,Math.PI+.12,{ps:'fold',a:U[5],b:M_[6],r:1.5,say:say('聽她說','應當一無掛慮，只要凡事藉着禱告、祈求，和感謝，將你們所要的告訴神。','腓立比書 4:6')});

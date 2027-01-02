@@ -64,7 +64,7 @@ else if(p.z>-112.&&p.z<4.&&ax<72.){float r=length(p.xz-vec2(0.,-55.));f+=smooths
 return vec3(1.,.72,.42)*f;}
 vec3 cndl(vec3 p,vec3 n,float rm){if(rm>4.5){vec3 a=vec3(0.),q=vec3(abs(p.x-BPC.x),p.y,abs(p.z-BPC.y)),m=vec3(p.x<BPC.x?-n.x:n.x,n.y,p.z<BPC.y?-n.z:n.z);a+=cLp(q,m,vec3(0.,4.75,2.62),7.5,3.2)+cLp(q,m,vec3(2.62,4.75,0.),7.5,3.2)+cLp(q,m,vec3(1.85,4.75,1.85),11.5,3.2);/* 白大理石的牆把燈光反射回來 */return a+vec3(1.,.74,.50)*(.27-.05*n.y)*smoothstep(13.,5.,p.y)+vec3(1.,.70,.46)*.07;}vec3 a=vec3(0.),q=vec3(abs(p.x),p.yz),m=vec3(p.x<0.?-n.x:n.x,n.yz);
 if(rm<.5){if(p.z<-104.&&p.z>-121.&&q.x<33.&&p.y<38.)for(int i=0;i<4;i++)a+=cLp(q,m,vec3(i==0?3.3:i==1?10.7:i==2?18.1:25.4,1.3,-112.9),34.,3.);return a+flo(p,n);}
-if(rm<1.5){for(int i=0;i<5;i++){float z=-138.-14.*float(i);a+=cLp(q,m,vec3(8.,20.2,z),34.,14.)+cLp(q,m,vec3(-8.,20.2,z),34.,14.);}a*=mix(1.,.40,smoothstep(20.5,25.,q.x));a+=cLp(q,m,vec3(0.,31.,-224.),110.,22.)+cLp(q,m,vec3(14.5,2.1,-206.4),4.2,.8)+cLp(q,m,vec3(5.4,3.1,-256.),3.2,.6)+cLp(q,m,vec3(1.4,4.1,-262.9),3.4,.7);return a+vec3(1.,.70,.46)*(.070-.02*n.y);}
+if(rm<1.5){for(int i=0;i<5;i++){float z=-138.-14.*float(i);a+=cLp(q,m,vec3(8.,20.2,z),34.,14.)+cLp(q,m,vec3(-8.,20.2,z),34.,14.);}a*=mix(1.,.40,smoothstep(20.5,25.,q.x));a+=cLp(q,m,vec3(0.,31.,-224.),110.,22.)+cLp(q,m,vec3(14.5,2.1,-206.4),4.2,.8)+cLp(q,m,vec3(5.4,3.1,-256.),3.2,.6)+cLp(q,m,vec3(1.4,4.1,-262.9),3.4,.7);/* 修和室與聖體小堂的燈 */if(q.x>24.)a+=cLp(q,m,vec3(31.3,2.9,-155.75),3.0,1.1);return a+vec3(1.,.70,.46)*(.070-.02*n.y);}
 for(int i=0;i<3;i++)a+=cLp(p,n,vec3(100.,11.5,-48.+14.*float(i)),19.,5.);return a+vec3(1.,.70,.46)*(.11-.03*n.y);}
 #endif
 `;
