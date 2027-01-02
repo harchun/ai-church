@@ -868,3 +868,191 @@
 1039|Go to the site where you can write a prayer
 1040|Everyone can pray, and others pray for you
 1041|Write your prayer and hang it on the wall. Those who see it press “Pray for them” and can leave a short prayer of their own. Each time, one more candle burns in the island’s cathedral.
+1042|The cottage beyond the east gate
+1043|A small cottage the pastor hands over to you. The roof leaks, and it’s yours to fix up. Behind it is a garden where vegetables grow in real time.
+1044|Fix up the cottage and grow your own vegetables
+1045|Your home
+1046|The pastor is waiting at the door with a cottage for you
+1047|Talk to the pastor at the cathedral door. He’ll show you around, then hand you the key to a cottage beyond the east gate. The roof has a hole, the floor is covered in leaves, and putting it in order is up to you.
+1048|Meet the pastor
+1049|There’s a garden behind the cottage, and it grows in real time
+1050|Leeks are ready in four hours, watermelons take five days, and there are six crops in all. If you forget to water them they won’t wither. They just stop and wait for you. Put your harvest in the market box, and someone will collect it before dawn.
+1051|Open your bag
+1052|leeks
+1053|cucumbers
+1054|red lentils
+1055|barley
+1056|wheat
+1057|watermelons
+1058|wood
+1059|stones
+1060|leek seeds
+1061|cucumber seeds
+1062|lentil seeds
+1063|barley seeds
+1064|wheat seeds
+1065|watermelon seeds
+1066|hoe
+1067|water jar
+1068|sickle
+1069|basket
+1070|broom
+1071|hammer
+1072|key
+1073|{0} d {1} h
+1074|{0} day|{0} days
+1075|{0} h {1} min
+1076|{0} h
+1077|{0} min
+1078|A cottage beyond the east gate, with a garden behind it
+1079|Clear the junk
+1080|Sweep the floor
+1081|Mend the roof
+1082|Fix the door and windows
+1083|Light the hearth
+1084|The junk is cleared
+1085|The floor is clean
+1086|The roof is mended
+1087|The door and windows are fixed
+1088|The hearth is lit
+1089|You need {0} more wood. Look in the junk piles and around the cottage
+1090|Unlock the door
+1091|The top hinge is loose, and the door sags
+1092|The door is locked
+1093|This cottage has been empty a long time. The pastor at the cathedral door has the key
+1094|Clear away this junk
+1095|Take the broom
+1096|Take the hammer
+1097|Clear the ashes and light a fire
+1098|Open the chest
+1099|Lie down and rest
+1100|Put the shutter back
+1101|Repair the front door
+1102|Climb the ladder and mend the roof
+1103|You need a hammer first. One hangs on the west wall inside
+1104|Pick up the wood
+1105|Fill the water jar
+1106|Take the money from your sales: {0}
+1107|Open the market box
+1108|coins
+1109|Open up the field next to it first, then this one
+1110|Open up this field for {0} coins (24 more plots)
+1111|You’re {0} coins short. Put crops in the market box, and the money will be there in the morning
+1112|Cut the weeds
+1113|Pry out the stone
+1114|Dig out the stump
+1115|There were ripe leeks under the weeds
+1116|Till the soil
+1117|The soil is ready, but you’re out of seeds. Buy more at the seed stall in the market
+1118|Plant {0}
+1119|Harvest {0}
+1120|{0}: needs water, but your jar is empty. Fill it at the well
+1121|Water the {0}
+1122|{0}: {1} to go
+1123|The cathedral door
+1124|It’s open day and night. Anyone can come in and sit down.
+1125|The windows tell the story from the beginning to the end. When you have time, look at them one by one.
+1126|Hold E or the left mouse button to keep working
+1127|Use the mouse wheel or the number keys to change seeds
+1128|Pastor
+1129|Seed seller
+1130|Yes, I will.
+1131|Wonderful. Come, walk in with me first.
+1132|I’d like to look around first.
+1133|No hurry, take your time. When you’ve decided, come and find me. I’ll be right here.
+1134|Good to see you again. Have you decided? Would you like to stay and serve with us?
+1135|Peace be with you! Is this your first time here? I’m the pastor.
+1136|It’s a big city, and we’re always short of hands. There are gardens to plant, old houses to mend, and neighbors who need a bit of help.
+1137|Would you like to stay and serve with us as a fellow worker?
+1138|Look up. Not one of the people who built this dome carved their name on it.
+1139|Serving here is like that too. When the work is done, everyone has a place to come to.
+1140|Come on, I’ll take you to the market. If you’re going to grow things, you’ll need seeds.
+1141|She sells seeds. Every vegetable in this city started at her stall. Go and say hello.
+1142|Your home is just beyond the east gate. Follow this road past the wheat field, then take the path up on your left.
+1143|I should be honest with you: that cottage has been empty a long time, and there’s a hole in the roof. You’ll have to put it in order yourself.
+1144|Here’s the key, and four tools.
+1145|There’s a broom and a hammer inside, and you’ll find wood nearby. Take your time. I’ll come and see you later.
+1146|Follow the main road east
+1147|Follow this road past the wheat field, then take the path up on your left.
+1148|How’s the cottage coming along? If you’re short of wood, look through the junk piles, or pick some up in the yard.
+1149|I saw the smoke from the road. It’s been a long time since smoke came from this chimney.
+1150|We all pitched in: a bed, a table, two stools and a chest. Let us carry them in for you.
+1151|Now it feels like a home.
+1152|The land out back is yours too. It’s been wild for years, but the soil is good. Cut the weeds, move the stones, and you can plant.
+1153|The well is right next to it. Come on, I’ll wait for you by the garden.
+1154|Cut the weeds with the sickle first, and pry out stones and stumps with the hoe. Four clear plots are enough to start.
+1155|Now turn the cleared ground with the hoe. Loose soil is easier to plant.
+1156|Tilled soil is ready for seeds. Start with the two packets you got at the market.
+1157|Seeds need a drink. Fill your jar at the well and water them plot by plot.
+1158|See the leeks under those weeds? Someone planted them long ago, and they’re ripe. Cut them and put them in the market box by the gate.
+1159|You learn fast.
+1160|The leeks can be cut again in four hours. Cucumbers take a day. A day here is a real day.
+1161|Rest when you’re tired, and go wherever you like. The plants won’t wither. They’ll wait for you.
+1162|Someone empties the market box before dawn. Remember to check it tomorrow morning.
+1163|This land and this house are yours now. Welcome, fellow worker.
+1164|Something’s ripe in your garden, isn’t it? I could smell it as I walked by.
+1165|Your plants are thirsty. No hurry, though. They’ll wait for you.
+1166|Lovely weather today. A good day to be in the garden.
+1167|The seed seller was asking about you. She says your vegetables look beautiful.
+1168|There’s plenty of land, so take it slowly. Fill one field before you open the next.
+1169|Take a walk by the sea sometime. You can see it from your east window.
+1170|So you’re the new helper? Good! Take these two packets, leeks and cucumbers. They’re the easiest to grow.
+1171|Put what you grow in the market box by your garden gate. Someone collects it before dawn and leaves the money in the box.
+1172|Food in this market is free, but seeds are different. People take better care of what they’ve earned. Come back when you have a harvest.
+1173|Come, I’ll show you where you’ll live.
+1174|What would you like to grow? Take your pick.
+1175|Back again? Today’s seeds are freshly gathered.
+1176|They keep well. Seeds don’t go bad.
+1177|Talk to the pastor
+1178|Say hello to the seed seller
+1179|Buy seeds
+1180|The pastor is waiting for you at the cathedral door
+1181|Follow the pastor into the cathedral
+1182|The pastor is waiting outside the east gate
+1183|Follow the main road east to your home
+1184|Put the cottage in order
+1185|Someone’s knocking. Go to the door
+1186|Clear 4 plots in the garden out back
+1187|Till 4 plots with the hoe
+1188|Plant 4 plots
+1189|Fill your jar at the well and water the seeds
+1190|Harvest the leeks under the weeds and put them in the market box
+1191|The pastor is at the garden gate. Go and talk to him
+1192|There’s money for you in the market box
+1193|{0} plot is ready to harvest|{0} plots are ready to harvest
+1194|{0} plot needs water|{0} plots need water
+1195|Next crop ripens in {0}
+1196|Bag
+1197|Seed stall
+1198|Market box
+1199|Chest
+1200|Sells for {0}
+1201|Ripens in {0}
+1202|For mending the roof, fixing the door and lighting the fire
+1203|Keep these. You can build with them later
+1204|Your bag is empty.
+1205|One packet plants one plot. Leeks grow back after cutting, so there’s no need to replant.
+1206|Ripens in {0}. Yields {1}, sells for {2} each
+1207|Buy 1
+1208|Buy 6
+1209|Someone collects what you put here before dawn and leaves the money in the box.
+1210|Put everything in
+1211|Add 1
+1212|In the box now
+1213|Take back
+1214|You’ll get {0} tomorrow morning
+1215|Nothing here yet. You can sell what you harvest from the garden.
+1216|Store
+1217|Take out
+1218|In the chest
+1219|The chest is empty. Keep things here that you don’t need right now.
+1220|In your bag
+1221|Your garden
+1222|A stone cottage on a grassy slope, with a fenced garden behind it
+1223|A cottage beyond the east gate is waiting for you to put it in order
+1224|Your own garden
+1225|Put the cottage beyond the east gate in order, and the garden behind it is yours
+1226|Continue
+1227|Scanned furniture, tools and baskets: Poly Haven, CC0
+1228|An empty cottage
+1229|An overgrown garden

@@ -868,3 +868,191 @@
 1039|Ir ao site onde você pode escrever uma oração
 1040|Todos podem orar, e outros oram por você
 1041|Escreva sua oração e coloque-a no mural. Quem a vir toca em “Orar por esta pessoa” e pode deixar uma breve oração. A cada vez, mais uma vela se acende na catedral da ilha.
+1042|A casa fora da porta leste
+1043|Uma casinha que o pastor confia a você. O telhado tem um buraco, e arrumar tudo é por sua conta. Atrás há uma horta onde as verduras crescem em tempo real.
+1044|Arrumar a casa e cultivar suas verduras
+1045|Sua casa
+1046|O pastor espera você na porta, com uma casa para entregar
+1047|Fale com o pastor na porta da catedral. Ele vai mostrar o lugar e depois entregar a chave de uma casa fora da porta leste. O telhado tem um buraco, o chão está cheio de folhas, e colocar tudo em ordem é com você.
+1048|Ir falar com o pastor
+1049|Atrás da casa há uma horta, e ela cresce em tempo real
+1050|O alho-poró fica pronto em quatro horas, a melancia leva cinco dias, e são seis culturas ao todo. Se você esquecer de regar, elas não murcham: param e esperam. Ponha a colheita na caixa de vendas, e alguém vem buscar antes do amanhecer.
+1051|Abrir a bolsa
+1052|alho-poró
+1053|pepinos
+1054|lentilhas vermelhas
+1055|cevada
+1056|trigo
+1057|melancias
+1058|madeira
+1059|pedras
+1060|sementes de alho-poró
+1061|sementes de pepino
+1062|sementes de lentilha
+1063|sementes de cevada
+1064|sementes de trigo
+1065|sementes de melancia
+1066|enxada
+1067|cântaro
+1068|foice
+1069|cesto
+1070|vassoura
+1071|martelo
+1072|chave
+1073|{0} d {1} h
+1074|{0} dia|{0} dias
+1075|{0} h {1} min
+1076|{0} h
+1077|{0} min
+1078|Uma casinha fora da porta leste, com uma horta atrás
+1079|Tirar a tralha
+1080|Varrer o chão
+1081|Consertar o telhado
+1082|Consertar a porta e as janelas
+1083|Acender a lareira
+1084|A tralha foi retirada
+1085|O chão está limpo
+1086|O telhado está consertado
+1087|A porta e as janelas estão consertadas
+1088|A lareira está acesa
+1089|Falta madeira: {0}. Procure nas pilhas de tralha e em volta da casa
+1090|Abrir com a chave
+1091|A dobradiça de cima está solta, e a porta ficou torta
+1092|A porta está trancada
+1093|Esta casa está vazia há muito tempo. O pastor, na porta da catedral, tem a chave
+1094|Tirar esta tralha
+1095|Pegar a vassoura
+1096|Pegar o martelo
+1097|Limpar as cinzas e acender o fogo
+1098|Abrir o baú
+1099|Deitar e descansar
+1100|Recolocar a veneziana
+1101|Consertar a porta da frente
+1102|Subir a escada e consertar o telhado
+1103|Primeiro você precisa de um martelo. Há um pendurado na parede oeste, dentro da casa
+1104|Pegar a madeira
+1105|Encher o cântaro
+1106|Pegar o dinheiro das vendas: {0}
+1107|Abrir a caixa de vendas
+1108|moedas
+1109|Abra primeiro o terreno ao lado, depois este
+1110|Abrir este terreno por {0} moedas (mais 24 canteiros)
+1111|Faltam {0} moedas. Ponha a colheita na caixa de vendas, e de manhã o dinheiro estará lá
+1112|Cortar o mato
+1113|Arrancar a pedra
+1114|Arrancar o toco
+1115|Debaixo do mato havia alho-poró maduro
+1116|Revolver a terra
+1117|A terra está pronta, mas suas sementes acabaram. Compre mais na banca de sementes do mercado
+1118|Plantar {0}
+1119|Colher {0}
+1120|{0}: precisa de água, mas o cântaro está vazio. Encha-o no poço
+1121|Regar: {0}
+1122|{0}: faltam {1}
+1123|A porta da catedral
+1124|Fica aberta dia e noite. Qualquer pessoa pode entrar e se sentar.
+1125|Os vitrais contam a história do começo ao fim. Quando tiver tempo, olhe um por um.
+1126|Segure a tecla E ou o botão esquerdo do mouse para continuar trabalhando
+1127|Use a roda do mouse ou as teclas numéricas para trocar de semente
+1128|Pastor
+1129|Vendedora de sementes
+1130|Sim, eu quero.
+1131|Que bom! Venha, entre comigo primeiro.
+1132|Antes eu gostaria de dar uma volta.
+1133|Sem pressa, ande à vontade. Quando decidir, venha me procurar. Estarei bem aqui.
+1134|Que bom ver você de novo. Já pensou? Quer ficar e servir conosco?
+1135|A paz esteja com você! É a primeira vez que vem? Sou o pastor daqui.
+1136|A cidade é grande, e sempre faltam mãos. Há hortas para plantar, casas velhas para consertar e vizinhos que precisam de ajuda.
+1137|Você quer ficar e trabalhar conosco nesta obra?
+1138|Olhe para cima. Nenhum dos que construíram esta cúpula gravou nela o próprio nome.
+1139|Servir aqui é assim também. Quando o trabalho fica pronto, todos têm um lugar para vir.
+1140|Vamos, levo você ao mercado. Para plantar alguma coisa, primeiro é preciso ter sementes.
+1141|Ela vende sementes. Todas as verduras da cidade começaram na banca dela. Vá dizer olá.
+1142|Sua casa fica logo depois da porta leste. Siga esta estrada, passe o campo de trigo e suba pelo caminho à esquerda.
+1143|Vou ser sincero: aquela casa está vazia há muito tempo, e o telhado tem um buraco. Você vai ter de arrumá-la com as próprias mãos.
+1144|Aqui está a chave, e quatro ferramentas.
+1145|Lá dentro há uma vassoura e um martelo, e por perto você encontra madeira. Vá com calma. Mais tarde passo para ver você.
+1146|Siga a estrada principal para o leste
+1147|Siga esta estrada, passe o campo de trigo e suba pelo caminho à esquerda.
+1148|Como vai a casa? Se faltar madeira, procure nas pilhas de tralha ou pegue no quintal.
+1149|Vi a fumaça da estrada. Fazia muito tempo que não saía fumaça desta casa.
+1150|Cada um trouxe um pouco: uma cama, uma mesa, dois bancos e um baú. Nós ajudamos a levar para dentro.
+1151|Agora sim, parece um lar.
+1152|O terreno de trás também é seu. Ficou anos abandonado, mas a terra é boa. Corte o mato, tire as pedras e já pode plantar.
+1153|O poço fica bem ao lado. Vamos, espero você perto da horta.
+1154|Primeiro corte o mato com a foice e arranque pedras e tocos com a enxada. Quatro canteiros limpos já bastam para começar.
+1155|Agora revolva com a enxada o que você limpou. Em terra fofa é mais fácil plantar.
+1156|A terra revolvida já pode receber sementes. Comece com os dois pacotes que ganhou no mercado.
+1157|As sementes precisam de água. Encha o cântaro no poço e regue canteiro por canteiro.
+1158|Está vendo o alho-poró debaixo do mato? Alguém plantou há muito tempo, e já está maduro. Corte e ponha na caixa de vendas, perto do portão.
+1159|Você aprende rápido.
+1160|O alho-poró pode ser cortado de novo em quatro horas. O pepino leva um dia. Aqui, um dia é um dia de verdade.
+1161|Descanse quando quiser e vá aonde quiser. As plantas não murcham: elas esperam por você.
+1162|Alguém esvazia a caixa de vendas antes do amanhecer. Lembre-se de olhar amanhã de manhã.
+1163|Esta terra e esta casa agora são suas. Boas-vindas à obra.
+1164|Tem alguma coisa madura na sua horta, não tem? Senti o cheiro ao passar.
+1165|Suas plantas estão com sede. Mas não há pressa: elas esperam por você.
+1166|Que tempo bom hoje. Um bom dia para a horta.
+1167|A vendedora de sementes perguntou por você. Disse que suas verduras são lindas.
+1168|A terra é grande, então vá com calma. Encha um terreno antes de abrir o próximo.
+1169|Caminhe à beira-mar de vez em quando. Dá para ver o mar da sua janela do leste.
+1170|Então é você quem veio ajudar? Que bom! Leve estes dois pacotes, alho-poró e pepino. São os mais fáceis.
+1171|O que você colher, ponha na caixa de vendas, perto do portão da horta. Alguém busca antes do amanhecer e deixa o dinheiro na caixa.
+1172|Neste mercado a comida é de graça, mas as sementes não. A gente cuida melhor do que conquistou. Volte quando tiver uma colheita.
+1173|Venha, vou mostrar onde você vai morar.
+1174|O que quer plantar? Pode escolher.
+1175|De volta? As sementes de hoje são recém-colhidas.
+1176|Pode guardar sem medo: semente não estraga.
+1177|Falar com o pastor
+1178|Cumprimentar a vendedora de sementes
+1179|Comprar sementes
+1180|O pastor espera você na porta da catedral
+1181|Entre na catedral com o pastor
+1182|O pastor espera você fora da porta leste
+1183|Siga a estrada principal para o leste até sua casa
+1184|Coloque a casa em ordem
+1185|Alguém está batendo. Vá até a porta
+1186|Limpe 4 canteiros na horta atrás da casa
+1187|Revolva 4 canteiros com a enxada
+1188|Plante 4 canteiros
+1189|Encha o cântaro no poço e regue as sementes
+1190|Colha o alho-poró debaixo do mato e ponha na caixa de vendas
+1191|O pastor está no portão da horta. Vá falar com ele
+1192|Há dinheiro para você na caixa de vendas
+1193|{0} canteiro pronto para colher|{0} canteiros prontos para colher
+1194|{0} canteiro precisa de água|{0} canteiros precisam de água
+1195|A próxima colheita amadurece em {0}
+1196|Bolsa
+1197|Banca de sementes
+1198|Caixa de vendas
+1199|Baú
+1200|Vende por {0}
+1201|Amadurece em {0}
+1202|Para consertar o telhado e a porta e acender o fogo
+1203|Guarde. Mais tarde vai servir para construir
+1204|A bolsa está vazia.
+1205|Um pacote planta um canteiro. O alho-poró cresce de novo depois de cortado, então não precisa replantar.
+1206|Amadurece em {0}. Rende {1}, cada um por {2}
+1207|Comprar 1
+1208|Comprar 6
+1209|Alguém busca antes do amanhecer o que você puser aqui e deixa o dinheiro na caixa.
+1210|Pôr tudo
+1211|Pôr 1
+1212|Agora na caixa
+1213|Pegar de volta
+1214|Amanhã de manhã você recebe {0}
+1215|Ainda não há nada. Você pode vender o que colher na horta.
+1216|Guardar
+1217|Tirar
+1218|No baú
+1219|O baú está vazio. Guarde aqui o que não precisar agora.
+1220|Na bolsa
+1221|Sua horta
+1222|Uma casinha de pedra numa encosta gramada, com uma horta cercada atrás
+1223|Fora da porta leste há uma casa esperando por você
+1224|Sua própria horta
+1225|Coloque em ordem a casa fora da porta leste, e a horta de trás será sua
+1226|Continuar
+1227|Móveis, ferramentas e cestos escaneados: Poly Haven, CC0
+1228|Uma casinha vazia
+1229|Uma horta abandonada

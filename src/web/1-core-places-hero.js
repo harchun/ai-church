@@ -89,10 +89,11 @@ law:['十戒山',465,-565,'在大教堂右後方。沿石階一路登頂，山�
 sea:['過紅海',-114.7,555.8,'在南岸舉起摩西的杖，海水就分開，可以從海底走到對岸。','以色列人下海中走乾地，水在他們的左右作了牆垣。','出埃及記 14:22','#3f9aa8','舉起杖，從海底走過去'],
 tent:['會幕與約櫃',-480,-215,'照出埃及記的尺寸搭的會幕。點亮燈臺，一路走到約櫃前。','又當為我造聖所，使我可以住在他們中間。','出埃及記 25:8','#d6b04a','點亮燈臺，走到約櫃前'],
 babel:['巴別塔',-470,-490,'沿著坡道走上 66 公尺高的塔頂，那裡可以親手砌磚。','於是耶和華使他們從那裏分散在全地上；他們就停工，不造那城了。','創世記 11:8','#b5673f','走到塔頂，親手砌磚'],
+home:['東門外的住所',606,-187,'牧師交給你的小屋，屋頂破了，要自己整理。屋後的園子可以種菜，照真的時間長。','至於我和我家，我們必定事奉耶和華。','約書亞記 24:15','#b07a45','整理屋子、種自己的菜'],
 hang:['空中花園',-492,70,'登上五層平臺，打開水閘，花園就會開花。','他的神蹟何其大！他的奇事何其盛！他的國是永遠的；他的權柄存到萬代！','但以理書 4:3','#4f78b0','打開水閘，讓花園開花']};
 const coin=(k,c)=>{const s=el('span','co');s.style.setProperty('--c',c||PL[k][6]);s.append(ic(k));return s};
 /* 離起點（城外大路的南端，0, 360）的直線距離、走路時間、方向 */
-const Z0=360,OUT=/^(eden|ark|law|sea|tent|babel|hang|vine)$/,far=k=>Math.round(Math.hypot(PL[k][1],PL[k][2]-Z0)),secs=k=>{const s=Math.round(far(k)/7.5),m=Math.floor(s/60);return s<60?tf('{0} 秒',s):s%60?tf('{0} 分 {1} 秒',m,s%60):tf('{0} 分',m)},way=k=>['北','東北','東','東南','南','西南','西','西北'][mod(Math.round(Math.atan2(PL[k][1],Z0-PL[k][2])/Math.PI*4),8)];
+const Z0=360,OUT=/^(eden|ark|law|sea|tent|babel|hang|vine|home)$/,far=k=>Math.round(Math.hypot(PL[k][1],PL[k][2]-Z0)),secs=k=>{const s=Math.round(far(k)/7.5),m=Math.floor(s/60);return s<60?tf('{0} 秒',s):s%60?tf('{0} 分 {1} 秒',m,s%60):tf('{0} 分',m)},way=k=>['北','東北','東','東南','南','西南','西','西北'][mod(Math.round(Math.atan2(PL[k][1],Z0-PL[k][2])/Math.PI*4),8)];
 const mini=k=>{const s=document.createElementNS(NS,'svg'),X=x=>(22+x*.0252).toFixed(1),Y=z=>(22+(z+150)*.0252).toFixed(1),q=PL[k];s.setAttribute('viewBox','0 0 44 44');s.setAttribute('class','gr');s.setAttribute('aria-hidden','true');for(const [t,o] of [['circle',{cx:22,cy:22,r:19,stroke:'#8d8272',fill:'#ffffff0d'}],['path',{d:`M${X(0)} ${Y(Z0)}L${X(q[1])} ${Y(q[2])}`,'stroke-width':1.6}],['circle',{cx:X(0),cy:Y(Z0),r:1.8,fill:'#b7ab98',stroke:'none'}],['circle',{cx:X(q[1]),cy:Y(q[2]),r:3.4,fill:'currentColor',stroke:'none'}]]){const e=document.createElementNS(NS,t);for(const n in o)e.setAttribute(n,o[n]);s.append(e)}return s};
 const D1=$('pd'),place=k=>{const q=PL[k];if(!q)return;const i=Q('img',D1);i.src='s/p/'+k+'.webp';i.alt=tf('島上的{0}',q[0]);$('pdh').replaceChildren(coin(k),q[0]);Q('.d',D1).textContent=q[3];vs(Q('.ve',D1),q[4]);Q('.re',D1).textContent=tr(q[5]);const b=Q('.go',D1);b.textContent='從這裡開始走';b.dataset.go=k;D1.showModal()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-pl]');if(b)place(b.dataset.pl)});
@@ -101,7 +102,7 @@ const tab=v=>{for(const r of T.children)r.hidden=OUT.test(r.dataset.k)!=v;for(co
 for(const k in PL){const q=PL[k],r=el('tr'),b=el('button','n'),[bk,ch]=refs(q[5]);r.dataset.k=k;b.append(coin(k),el('b','',q[0]));r.append(td('',b),td('c2',...two(bk,I18N.src?ch.replace(':',bk=='詩篇'?' 篇 ':' 章 ')+' 節':ch)),td('c3',el('span','wd',q[7])),td('c4',el('b','',tf('{0} 公尺',far(k)))),td('c5',secs(k)),td('c6',mini(k),el('span','',way(k))));r.onclick=e=>{place(k)};T.append(r)}tab(false)}
 
 /* ===== 橫幅 ===== */
-const HS=$('hs'),SL=[...HS.children],HT=$('ht'),TT=['走進大教堂','聖城','聖經人物','會幕與約櫃','過紅海','諾亞方舟','十戒山','禱告牆','十二扇窗'],N=SL.length;let hi=0,play=!calm,hT=0,hov=0;
+const HS=$('hs'),SL=[...HS.children],HT=$('ht'),TT=['走進大教堂','你的住所','聖城','聖經人物','會幕與約櫃','過紅海','諾亞方舟','十戒山','禱告牆','十二扇窗'],N=SL.length;let hi=0,play=!calm,hT=0,hov=0;
 const hb=TT.map((t,i)=>{const b=el('button','',t);b.onclick=()=>toS(i);HT.append(b);return b});
 const load=i=>{const m=Q('img[data-src]',SL[mod(i,N)]);if(m){m.src=m.dataset.src;m.removeAttribute('data-src')}};
 const mark=i=>{hi=i;load(i);load(i+1);load(i-1);SL.forEach((s,k)=>{s.classList.toggle('on',k==i);s.inert=k!=i});const u=innerWidth<1200?[-368,-196,196,368]:[-535,-285,285,535];hb.forEach((b,k)=>{const d=mod(k-i+1,N)-1;b.style.setProperty('--x',(d<3?u[d+1]:u[3]+(d-2)*250)+'px');b.style.opacity=d<3?1:0;b.style.pointerEvents=d<3?'':'none';b.tabIndex=d<3?0:-1;b.setAttribute('aria-current',d==0)});Q('#cnt span').textContent=(i+1)+' / '+N};

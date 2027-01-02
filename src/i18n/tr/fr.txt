@@ -868,3 +868,191 @@
 1039|Aller sur le site où vous pouvez écrire une prière
 1040|Chacun peut prier, et d’autres prient pour vous
 1041|Écrivez votre prière et accrochez-la au mur. Ceux qui la voient choisissent « Prier pour cette personne » et peuvent laisser une courte prière. Chaque fois, un cierge de plus brûle dans la cathédrale de l’île.
+1042|La maison hors de la porte est
+1043|Une petite maison que le pasteur vous confie. Le toit est percé, à vous de la remettre en état. Derrière, un potager où les légumes poussent en temps réel.
+1044|Remettre la maison en état et cultiver ses légumes
+1045|Votre maison
+1046|Le pasteur vous attend à la porte, avec une maison à vous confier
+1047|Parlez au pasteur à la porte de la cathédrale. Il vous fera visiter, puis vous donnera la clé d’une maison hors de la porte est. Le toit est percé, le sol est couvert de feuilles, et c’est à vous de tout remettre en ordre.
+1048|Aller voir le pasteur
+1049|Derrière la maison, un potager qui pousse en temps réel
+1050|Les poireaux sont prêts en quatre heures, les pastèques en cinq jours, et il y a six cultures en tout. Si vous oubliez de les arroser, elles ne fanent pas : elles s’arrêtent et vous attendent. Déposez la récolte dans la caisse de vente, quelqu’un passe la prendre avant l’aube.
+1051|Ouvrir le sac
+1052|poireaux
+1053|concombres
+1054|lentilles rouges
+1055|orge
+1056|blé
+1057|pastèques
+1058|bois
+1059|pierres
+1060|graines de poireau
+1061|graines de concombre
+1062|graines de lentille
+1063|graines d’orge
+1064|graines de blé
+1065|graines de pastèque
+1066|houe
+1067|cruche
+1068|faucille
+1069|panier
+1070|balai
+1071|marteau
+1072|clé
+1073|{0} j {1} h
+1074|{0} jour|{0} jours
+1075|{0} h {1} min
+1076|{0} h
+1077|{0} min
+1078|Une petite maison hors de la porte est, avec un potager derrière
+1079|Débarrasser le fouillis
+1080|Balayer le sol
+1081|Réparer le toit
+1082|Réparer la porte et les fenêtres
+1083|Allumer le foyer
+1084|Le fouillis est débarrassé
+1085|Le sol est propre
+1086|Le toit est réparé
+1087|La porte et les fenêtres sont réparées
+1088|Le foyer est allumé
+1089|Il manque du bois : {0}. Cherchez dans le fouillis et autour de la maison
+1090|Ouvrir avec la clé
+1091|Le gond du haut a du jeu, et la porte penche
+1092|La porte est fermée à clé
+1093|Cette maison est vide depuis longtemps. Le pasteur, à la porte de la cathédrale, a la clé
+1094|Débarrasser ce fouillis
+1095|Prendre le balai
+1096|Prendre le marteau
+1097|Vider les cendres et allumer le feu
+1098|Ouvrir le coffre
+1099|S’allonger et se reposer
+1100|Remettre le volet
+1101|Réparer la porte d’entrée
+1102|Monter à l’échelle et réparer le toit
+1103|Il vous faut d’abord un marteau. Il y en a un au mur ouest, à l’intérieur
+1104|Ramasser le bois
+1105|Remplir la cruche
+1106|Prendre l’argent des ventes : {0}
+1107|Ouvrir la caisse de vente
+1108|pièces
+1109|Ouvrez d’abord le terrain d’à côté, puis celui-ci
+1110|Ouvrir ce terrain pour {0} pièces (24 parcelles de plus)
+1111|Il vous manque {0} pièces. Mettez des récoltes dans la caisse de vente, l’argent y sera demain matin
+1112|Couper les herbes
+1113|Déloger la pierre
+1114|Arracher la souche
+1115|Sous les herbes, il restait des poireaux mûrs
+1116|Retourner la terre
+1117|La terre est prête, mais vous n’avez plus de graines. On en trouve à l’étal de graines du marché
+1118|Planter : {0}
+1119|Récolter : {0}
+1120|{0} : il faut de l’eau, mais la cruche est vide. Remplissez-la au puits
+1121|Arroser : {0}
+1122|{0} : encore {1}
+1123|La porte de la cathédrale
+1124|C’est ouvert jour et nuit. Tout le monde peut entrer et s’asseoir.
+1125|Les vitraux racontent l’histoire du commencement à la fin. Quand vous aurez le temps, regardez-les un par un.
+1126|Maintenez E ou le bouton gauche de la souris pour continuer à travailler
+1127|La molette ou les touches numériques changent de graines
+1128|Pasteur
+1129|Marchande de graines
+1130|Oui, je le veux bien.
+1131|Formidable. Venez, entrons d’abord ensemble.
+1132|J’aimerais d’abord faire un tour.
+1133|Rien ne presse, prenez votre temps. Quand vous aurez décidé, venez me voir. Je serai ici.
+1134|Ravi de vous revoir. Avez-vous réfléchi ? Voulez-vous rester et servir avec nous ?
+1135|La paix soit avec vous ! C’est votre première visite ? Je suis le pasteur d’ici.
+1136|La ville est grande et nous manquons toujours de bras. Il y a des potagers à planter, de vieilles maisons à réparer et des voisins à aider.
+1137|Voulez-vous rester et œuvrer avec nous ?
+1138|Levez les yeux. Aucun de ceux qui ont bâti cette coupole n’y a gravé son nom.
+1139|Servir ici, c’est pareil. Quand le travail est fait, tout le monde a un endroit où venir.
+1140|Venez, je vous emmène au marché. Pour cultiver, il faut d’abord des graines.
+1141|Elle vend des graines. Tous les légumes de la ville ont commencé à son étal. Allez la saluer.
+1142|Votre maison est juste après la porte est. Suivez cette route, passez le champ de blé, puis montez par le sentier à gauche.
+1143|Je serai franc : cette maison est vide depuis longtemps, et le toit est percé. Ce sera à vous de la remettre en état.
+1144|Voici la clé, et quatre outils.
+1145|Il y a un balai et un marteau à l’intérieur, et du bois dans les environs. Prenez votre temps. Je passerai vous voir plus tard.
+1146|Suivez la grande route vers l’est
+1147|Suivez cette route, passez le champ de blé, puis montez par le sentier à gauche.
+1148|Alors, cette maison ? S’il vous manque du bois, fouillez dans le fouillis ou ramassez-en dans la cour.
+1149|J’ai vu la fumée depuis la route. Cela faisait longtemps que cette maison ne fumait plus.
+1150|Chacun a apporté quelque chose : un lit, une table, deux tabourets et un coffre. Nous allons vous aider à les rentrer.
+1151|Voilà, on se sent chez soi.
+1152|Le terrain derrière est aussi à vous. Il est en friche depuis des années, mais la terre est bonne. Coupez les herbes, enlevez les pierres, et vous pourrez planter.
+1153|Le puits est juste à côté. Venez, je vous attends près du potager.
+1154|Coupez d’abord les herbes à la faucille, et délogez pierres et souches à la houe. Quatre parcelles dégagées suffisent pour commencer.
+1155|Retournez maintenant à la houe ce que vous avez dégagé. On plante mieux dans une terre meuble.
+1156|La terre retournée peut recevoir des graines. Commencez par les deux sachets du marché.
+1157|Les graines ont soif. Remplissez la cruche au puits et arrosez parcelle par parcelle.
+1158|Vous voyez les poireaux sous les herbes ? Quelqu’un les a plantés il y a longtemps, ils sont mûrs. Coupez-les et mettez-les dans la caisse de vente, près du portail.
+1159|Vous apprenez vite.
+1160|Les poireaux se recoupent au bout de quatre heures. Les concombres prennent un jour. Ici, un jour est un vrai jour.
+1161|Reposez-vous quand vous voulez, allez où vous voulez. Les légumes ne fanent pas, ils vous attendent.
+1162|Quelqu’un vide la caisse de vente avant l’aube. Pensez à y regarder demain matin.
+1163|Ce terrain et cette maison sont à vous maintenant. Bienvenue à l’œuvre avec nous.
+1164|Quelque chose est mûr dans votre potager, non ? Je l’ai senti en passant.
+1165|Vos légumes ont soif. Mais rien ne presse, ils vous attendront.
+1166|Quel beau temps aujourd’hui. Une bonne journée pour le potager.
+1167|La marchande de graines a demandé de vos nouvelles. Elle trouve vos légumes magnifiques.
+1168|Le terrain est grand, allez-y doucement. Remplissez une partie avant d’ouvrir la suivante.
+1169|Allez marcher au bord de la mer, à l’occasion. On la voit de votre fenêtre de l’est.
+1170|C’est vous, la nouvelle aide ? Très bien ! Prenez ces deux sachets, poireaux et concombres. Ce sont les plus faciles.
+1171|Mettez vos récoltes dans la caisse de vente, près du portail du potager. Quelqu’un passe avant l’aube et laisse l’argent dans la caisse.
+1172|Au marché, la nourriture est gratuite, mais pas les graines. On soigne mieux ce qu’on a gagné. Revenez quand vous aurez une récolte.
+1173|Venez, je vous montre où vous allez habiter.
+1174|Que voulez-vous planter ? Choisissez.
+1175|Déjà de retour ? Les graines d’aujourd’hui viennent d’être récoltées.
+1176|Gardez-les sans crainte, les graines ne s’abîment pas.
+1177|Parler au pasteur
+1178|Saluer la marchande de graines
+1179|Acheter des graines
+1180|Le pasteur vous attend à la porte de la cathédrale
+1181|Suivez le pasteur dans la cathédrale
+1182|Le pasteur vous attend hors de la porte est
+1183|Suivez la grande route vers l’est jusqu’à votre maison
+1184|Remettez la maison en ordre
+1185|On frappe. Allez à la porte
+1186|Dégagez 4 parcelles dans le potager derrière la maison
+1187|Retournez 4 parcelles à la houe
+1188|Plantez 4 parcelles
+1189|Remplissez la cruche au puits et arrosez les graines
+1190|Récoltez les poireaux sous les herbes et mettez-les dans la caisse de vente
+1191|Le pasteur est au portail du potager. Allez lui parler
+1192|De l’argent vous attend dans la caisse de vente
+1193|{0} parcelle à récolter|{0} parcelles à récolter
+1194|{0} parcelle à arroser|{0} parcelles à arroser
+1195|Prochaine récolte dans {0}
+1196|Sac
+1197|Étal de graines
+1198|Caisse de vente
+1199|Coffre
+1200|Se vend {0}
+1201|Mûr en {0}
+1202|Pour réparer le toit et la porte, et allumer le feu
+1203|Gardez-les. Ils serviront plus tard à construire
+1204|Le sac est vide.
+1205|Un sachet plante une parcelle. Les poireaux repoussent après la coupe, inutile de replanter.
+1206|Mûr en {0}. Donne {1}, vendu {2} pièce
+1207|Acheter 1
+1208|Acheter 6
+1209|Quelqu’un passe avant l’aube prendre ce que vous mettez ici et laisse l’argent dans la caisse.
+1210|Tout mettre
+1211|Mettre 1
+1212|Dans la caisse
+1213|Reprendre
+1214|Demain matin, vous recevrez {0}
+1215|Rien pour l’instant. Vous pouvez vendre ce que vous récoltez au potager.
+1216|Ranger
+1217|Sortir
+1218|Dans le coffre
+1219|Le coffre est vide. Rangez-y ce dont vous n’avez pas besoin.
+1220|Dans le sac
+1221|Votre potager
+1222|Une petite maison de pierre sur une pente herbeuse, avec un potager clôturé derrière
+1223|Hors de la porte est, une maison vous attend
+1224|Votre potager à vous
+1225|Remettez en ordre la maison hors de la porte est, et le potager derrière est à vous
+1226|Continuer
+1227|Meubles, outils et paniers numérisés : Poly Haven, CC0
+1228|Une petite maison vide
+1229|Un potager en friche

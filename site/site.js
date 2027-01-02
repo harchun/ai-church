@@ -89,10 +89,11 @@ law:[tr('十戒山'),465,-565,tr('在大教堂右後方。沿石階一路登頂�
 sea:[tr('過紅海'),-114.7,555.8,tr('在南岸舉起摩西的杖，海水就分開，可以從海底走到對岸。'),'以色列人下海中走乾地，水在他們的左右作了牆垣。','出埃及記 14:22','#3f9aa8',tr('舉起杖，從海底走過去')],
 tent:[tr('會幕與約櫃'),-480,-215,tr('照出埃及記的尺寸搭的會幕。點亮燈臺，一路走到約櫃前。'),'又當為我造聖所，使我可以住在他們中間。','出埃及記 25:8','#d6b04a',tr('點亮燈臺，走到約櫃前')],
 babel:[tr('巴別塔'),-470,-490,tr('沿著坡道走上 66 公尺高的塔頂，那裡可以親手砌磚。'),'於是耶和華使他們從那裏分散在全地上；他們就停工，不造那城了。','創世記 11:8','#b5673f',tr('走到塔頂，親手砌磚')],
+home:[tr('東門外的住所'),606,-187,tr('牧師交給你的小屋，屋頂破了，要自己整理。屋後的園子可以種菜，照真的時間長。'),tr('至於我和我家，我們必定事奉耶和華。'),'約書亞記 24:15','#b07a45',tr('整理屋子、種自己的菜')],
 hang:[tr('空中花園'),-492,70,tr('登上五層平臺，打開水閘，花園就會開花。'),'他的神蹟何其大！他的奇事何其盛！他的國是永遠的；他的權柄存到萬代！','但以理書 4:3','#4f78b0',tr('打開水閘，讓花園開花')]};
 const coin=(k,c)=>{const s=el('span','co');s.style.setProperty('--c',c||PL[k][6]);s.append(ic(k));return s};
 /* 離起點（城外大路的南端，0, 360）的直線距離、走路時間、方向 */
-const Z0=360,OUT=/^(eden|ark|law|sea|tent|babel|hang|vine)$/,far=k=>Math.round(Math.hypot(PL[k][1],PL[k][2]-Z0)),secs=k=>{const s=Math.round(far(k)/7.5),m=Math.floor(s/60);return s<60?tf('{0} 秒',s):s%60?tf('{0} 分 {1} 秒',m,s%60):tf('{0} 分',m)},way=k=>[tr('北'),tr('東北'),tr('東'),tr('東南'),tr('南'),tr('西南'),tr('西'),tr('西北')][mod(Math.round(Math.atan2(PL[k][1],Z0-PL[k][2])/Math.PI*4),8)];
+const Z0=360,OUT=/^(eden|ark|law|sea|tent|babel|hang|vine|home)$/,far=k=>Math.round(Math.hypot(PL[k][1],PL[k][2]-Z0)),secs=k=>{const s=Math.round(far(k)/7.5),m=Math.floor(s/60);return s<60?tf('{0} 秒',s):s%60?tf('{0} 分 {1} 秒',m,s%60):tf('{0} 分',m)},way=k=>[tr('北'),tr('東北'),tr('東'),tr('東南'),tr('南'),tr('西南'),tr('西'),tr('西北')][mod(Math.round(Math.atan2(PL[k][1],Z0-PL[k][2])/Math.PI*4),8)];
 const mini=k=>{const s=document.createElementNS(NS,'svg'),X=x=>(22+x*.0252).toFixed(1),Y=z=>(22+(z+150)*.0252).toFixed(1),q=PL[k];s.setAttribute('viewBox','0 0 44 44');s.setAttribute('class','gr');s.setAttribute('aria-hidden','true');for(const [t,o] of [['circle',{cx:22,cy:22,r:19,stroke:'#8d8272',fill:'#ffffff0d'}],['path',{d:`M${X(0)} ${Y(Z0)}L${X(q[1])} ${Y(q[2])}`,'stroke-width':1.6}],['circle',{cx:X(0),cy:Y(Z0),r:1.8,fill:'#b7ab98',stroke:'none'}],['circle',{cx:X(q[1]),cy:Y(q[2]),r:3.4,fill:'currentColor',stroke:'none'}]]){const e=document.createElementNS(NS,t);for(const n in o)e.setAttribute(n,o[n]);s.append(e)}return s};
 const D1=$('pd'),place=k=>{const q=PL[k];if(!q)return;const i=Q('img',D1);i.src='s/p/'+k+'.webp';i.alt=tf('島上的{0}',q[0]);$('pdh').replaceChildren(coin(k),q[0]);Q('.d',D1).textContent=q[3];vs(Q('.ve',D1),q[4]);Q('.re',D1).textContent=tr(q[5]);const b=Q('.go',D1);b.textContent=tr('從這裡開始走');b.dataset.go=k;D1.showModal()};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-pl]');if(b)place(b.dataset.pl)});
@@ -101,7 +102,7 @@ const tab=v=>{for(const r of T.children)r.hidden=OUT.test(r.dataset.k)!=v;for(co
 for(const k in PL){const q=PL[k],r=el('tr'),b=el('button','n'),[bk,ch]=refs(q[5]);r.dataset.k=k;b.append(coin(k),el('b','',q[0]));r.append(td('',b),td('c2',...two(bk,I18N.src?ch.replace(':',bk=='詩篇'?tr(' 篇 '):tr(' 章 '))+tr(' 節'):ch)),td('c3',el('span','wd',q[7])),td('c4',el('b','',tf('{0} 公尺',far(k)))),td('c5',secs(k)),td('c6',mini(k),el('span','',way(k))));r.onclick=e=>{place(k)};T.append(r)}tab(false)}
 
 /* ===== 橫幅 ===== */
-const HS=$('hs'),SL=[...HS.children],HT=$('ht'),TT=[tr('走進大教堂'),tr('聖城'),tr('聖經人物'),tr('會幕與約櫃'),tr('過紅海'),tr('諾亞方舟'),tr('十戒山'),tr('禱告牆'),tr('十二扇窗')],N=SL.length;let hi=0,play=!calm,hT=0,hov=0;
+const HS=$('hs'),SL=[...HS.children],HT=$('ht'),TT=[tr('走進大教堂'),tr('你的住所'),tr('聖城'),tr('聖經人物'),tr('會幕與約櫃'),tr('過紅海'),tr('諾亞方舟'),tr('十戒山'),tr('禱告牆'),tr('十二扇窗')],N=SL.length;let hi=0,play=!calm,hT=0,hov=0;
 const hb=TT.map((t,i)=>{const b=el('button','',t);b.onclick=()=>toS(i);HT.append(b);return b});
 const load=i=>{const m=Q('img[data-src]',SL[mod(i,N)]);if(m){m.src=m.dataset.src;m.removeAttribute('data-src')}};
 const mark=i=>{hi=i;load(i);load(i+1);load(i-1);SL.forEach((s,k)=>{s.classList.toggle('on',k==i);s.inert=k!=i});const u=innerWidth<1200?[-368,-196,196,368]:[-535,-285,285,535];hb.forEach((b,k)=>{const d=mod(k-i+1,N)-1;b.style.setProperty('--x',(d<3?u[d+1]:u[3]+(d-2)*250)+'px');b.style.opacity=d<3?1:0;b.style.pointerEvents=d<3?'':'none';b.tabIndex=d<3?0:-1;b.setAttribute('aria-current',d==0)});Q('#cnt span').textContent=(i+1)+' / '+N};
@@ -128,6 +129,8 @@ A.addEventListener('click',e=>{if(A.dataset.k){e.preventDefault();e.stopPropagat
 
 /* ===== 最新消息 ===== */
 const NW=[
+['2027.01.02','g',tr('牧師在門口等你，有一間屋子要交給你'),tr('跟大教堂門口的牧師說話，他會帶你走一圈，再把東門外住所的鑰匙交給你。屋頂破了，地上都是落葉，要靠你自己整理。'),'s/p/home.webp',['go:door',tr('去找牧師')]],
+['2027.01.02','r',tr('屋後有一塊園子，菜照真的時間長'),tr('韭菜四個小時就能割，西瓜要五天，一共六種。忘了澆水也不會枯，只會停下來等你。收成放進寄賣箱，天亮前會有人來收。'),'s/p/farm.webp',['#places',tr('看島上的地方')]],
 ['2027.01.02','g',tr('大家都能禱告，別人為你代禱'),tr('把你的禱告寫下來，掛到牆上。看見的人按「為他代禱」，也可以留一句代禱的話。每一次代禱，島上的大教堂就多一支蠟燭。'),'s/b/wall.webp',['#wall',tr('到禱告牆')]],
 ['2027.01.02','b',tr('十戒山的轉角鋪了平臺'),tr('登山石階的四個轉角都改成半月形的石板平臺，靠欄杆有石椅，可以停下來看海。'),'s/p/law2.webp',['go:law',tr('到十戒山走走')]],
 ['2026.12.28','b',tr('大教堂四周建起一座聖城'),tr('城牆圍著大教堂，十二座珍珠門、十二個坊、五百多棟房子，中間是精金的街和生命河。島也擴大了，園子、方舟和十戒山都在城外。'),'s/b/main_noon.webp',['go:gate',tr('從南門進城')]],
@@ -179,7 +182,7 @@ Q('img',BG0).onclick=()=>BG0.classList.toggle('z');BG0.addEventListener('click',
 BG0.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();big(bi+d)}};
 
 /* ===== 世界地圖：旗子插在真的位置上，盤子轉一格換一個時辰 ===== */
-const MP={"chapel": [50.17, 37.62, 0, -0.71], "pray": [48.26, 56.12, -4.6, 6.76], "verse": [53.26, 54.39, 4.2, 4.62], "gate": [46.76, 64.62, 1.4, 4.8], "mkt": [43.71, 54.1, -5.0, 6.04], "bell": [44.95, 47.77, -3.6, -6.4], "pool": [55.84, 45.89, 3.4, -4.27], "eden": [33.78, 74.71, 0, 0.0], "ark": [74.98, 87.34, 0, -0.53], "law": [68.6, 28.34, 1.6, -0.53], "sea": [35.03, 93.46, 0, 0.0], "tent": [32.16, 44.36, -1.0, -0.71], "babel": [35.82, 33.03, 0.8, -0.53], "hang": [26.53, 54.65, -1.2, 1.24], "vine": [66.23, 58.01, 1.6, 0.0]},TM=[['morning',tr('清晨'),'M24 30a10 10 0 0 1 20 0M4 38h40M14 38v0M24 12v5M10 20l3 3M38 20l-3 3'],['noon',tr('白晝'),'M24 15a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM24 4v5M24 39v5M4 24h5M39 24h5M10 10l3.500 3.500M34.500 34.500L38 38M10 38l3.500-3.500M34.500 13.500L38 10'],['dusk',tr('黃昏'),'M14 30a10 10 0 0 1 20 0M4 30h40M10 37h28M17 43h14M24 8v6M9 16l4 4M39 16l-4 4'],['night',tr('夜晚'),'M38 30A17 17 0 1 1 20 9a13 13 0 0 0 18 21zM36 9v6M33 12h6']];
+const MP={"chapel": [50.17, 37.62, 0, -0.71], "pray": [48.26, 56.12, -4.6, 6.76], "verse": [53.26, 54.39, 4.2, 4.62], "gate": [46.76, 64.62, 1.4, 4.8], "mkt": [43.71, 54.1, -5.0, 6.04], "bell": [44.95, 47.77, -3.6, -6.4], "pool": [55.84, 45.89, 3.4, -4.27], "eden": [33.78, 74.71, 0, 0.0], "ark": [74.98, 87.34, 0, -0.53], "law": [68.6, 28.34, 1.6, -0.53], "sea": [35.03, 93.46, 0, 0.0], "tent": [32.16, 44.36, -1.0, -0.71], "babel": [35.82, 33.03, 0.8, -0.53], "hang": [26.53, 54.65, -1.2, 1.24], "vine": [66.23, 58.01, 1.6, 0.0], "home": [74.4, 51.4, 0, 0]},TM=[['morning',tr('清晨'),'M24 30a10 10 0 0 1 20 0M4 38h40M14 38v0M24 12v5M10 20l3 3M38 20l-3 3'],['noon',tr('白晝'),'M24 15a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM24 4v5M24 39v5M4 24h5M39 24h5M10 10l3.500 3.500M34.500 34.500L38 38M10 38l3.500-3.500M34.500 13.500L38 10'],['dusk',tr('黃昏'),'M14 30a10 10 0 0 1 20 0M4 30h40M10 37h28M17 43h14M24 8v6M9 16l4 4M39 16l-4 4'],['night',tr('夜晚'),'M38 30A17 17 0 1 1 20 9a13 13 0 0 0 18 21zM36 9v6M33 12h6']];
 onView.island=()=>{const I=$('mi');TM.forEach(([k],i)=>{const m=el('img');m.alt=i?'':tr('從空中看整座島');m.dataset.k=k;m.src='s/m4/'+k+'.webp';I.append(m)});
   for(const c of 'abc'){const m=el('img','cl '+c);m.alt='';m.src='s/u/cloud.webp';m.style.opacity='';I.append(m)}
   const LN=document.createElementNS(NS,'svg');LN.setAttribute('viewBox','0 0 100 100');LN.setAttribute('preserveAspectRatio','none');LN.setAttribute('class','mln');LN.setAttribute('aria-hidden','true');I.append(LN);
@@ -333,7 +336,7 @@ onView.bible=()=>{if(!BB&&!bp)chap()};
 
 
 /* ===== 怎麼走：按真的鍵盤，石頭鍵也會跟著按下去 ===== */
-const KD={KeyW:['W',tr('往前走')],KeyA:['A',tr('往左走')],KeyS:['S',tr('往後退')],KeyD:['D',tr('往右走')],Shift:['Shift',tr('跑步，和方向鍵一起按')],KeyE:['E',tr('互動：開門、點燈、拿東西、跟人說話')],KeyC:['C',tr('跪下')],KeyM:['M',tr('打開地圖，選一個地方過去')],KeyJ:['J',tr('旅程：照著聖經的次序走十二站')],KeyF:['F',tr('拍照')],Escape:['Esc',tr('放開滑鼠，打開選單')]};
+const KD={KeyW:['W',tr('往前走')],KeyA:['A',tr('往左走')],KeyS:['S',tr('往後退')],KeyD:['D',tr('往右走')],Shift:['Shift',tr('跑步，和方向鍵一起按')],KeyE:['E',tr('互動：開門、點燈、拿東西、跟人說話')],KeyC:['C',tr('跪下')],KeyM:['M',tr('打開地圖，選一個地方過去')],KeyJ:['J',tr('旅程：照著聖經的次序走十二站')],KeyF:['F',tr('拍照')],KeyB:['B',tr('打開背包')],Escape:['Esc',tr('放開滑鼠，打開選單')]};
 const KR=[['Escape'],['KeyQ','KeyW','KeyE','KeyR','KeyT','KeyY','KeyU'],['KeyA','KeyS','KeyD','KeyF','KeyG','KeyH','KeyJ'],['Shift','KeyZ','KeyX','KeyC','KeyV','KeyB','KeyN','KeyM']],kb={};
 const tell=k=>{const d=$('kd'),q=KD[k];d.replaceChildren(el('b','',q?q[0]:tr('滑鼠環顧，W A S D 走')),q?q[1]:tr('按按看你鍵盤上的鍵，或是點這裡的鍵。'))};
 for(const r of KR){const d=el('div');for(const k of r){const q=KD[k],b=el('button',(q?'k':'')+(q&&q[0].length>1?' w':''),q?q[0]:k.slice(3));if(q){kb[k]=b;b.onclick=()=>{press(k,1);setTimeout(()=>press(k,0),260)}}else{b.tabIndex=-1;b.disabled=true;b.setAttribute('aria-hidden','true')}d.append(b)}$('kb').append(d)}

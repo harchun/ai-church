@@ -10,7 +10,8 @@
     "pages": "node scripts/pages.js",
     "check:prayers": "node tools/prayers.js",
     "check:site": "node tools/site.js",
-    "check:island": "node tools/island.js"
+    "check:island": "node tools/island.js",
+    "check:farm": "node tools/farm.js"
   },
   "engines": {
     "node": ">=20"

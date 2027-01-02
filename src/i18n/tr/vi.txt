@@ -868,3 +868,191 @@
 1039|Đến trang web nơi bạn có thể viết lời cầu nguyện
 1040|Ai cũng có thể cầu nguyện, và người khác cầu thay cho bạn
 1041|Hãy viết lời cầu nguyện của bạn và treo lên tường. Người nhìn thấy sẽ bấm “Cầu thay cho người này” và có thể để lại một lời cầu thay ngắn. Mỗi lần như thế, thánh đường trên đảo có thêm một ngọn nến.
+1042|Ngôi nhà ngoài cổng đông
+1043|Ngôi nhà nhỏ mục sư giao cho bạn. Mái bị thủng một chỗ, bạn phải tự tay dọn dẹp. Sau nhà có mảnh vườn, rau lớn theo thời gian thật.
+1044|Dọn nhà và trồng rau của riêng bạn
+1045|Nhà của bạn
+1046|Mục sư đang chờ ở cửa, có một ngôi nhà muốn giao cho bạn
+1047|Hãy nói chuyện với mục sư ở cửa thánh đường. Mục sư sẽ dẫn bạn đi một vòng rồi trao chìa khóa ngôi nhà ngoài cổng đông. Mái thủng, sàn đầy lá khô, và bạn phải tự dọn dẹp.
+1048|Đến gặp mục sư
+1049|Sau nhà có mảnh vườn, rau lớn theo thời gian thật
+1050|Hẹ bốn tiếng là cắt được, dưa hấu mất năm ngày, tất cả có sáu loại. Quên tưới cây cũng không héo, chỉ dừng lại chờ bạn. Bỏ rau trái vào thùng bán hàng, trước khi trời sáng sẽ có người đến lấy.
+1051|Mở túi đồ
+1052|hẹ
+1053|dưa chuột
+1054|đậu lăng đỏ
+1055|lúa mạch
+1056|lúa mì
+1057|dưa hấu
+1058|gỗ
+1059|đá
+1060|hạt giống hẹ
+1061|hạt giống dưa chuột
+1062|hạt giống đậu lăng
+1063|hạt giống lúa mạch
+1064|hạt giống lúa mì
+1065|hạt giống dưa hấu
+1066|cuốc
+1067|bình nước
+1068|liềm
+1069|giỏ
+1070|chổi
+1071|búa
+1072|chìa khóa
+1073|{0} ngày {1} giờ
+1074|{0} ngày
+1075|{0} giờ {1} phút
+1076|{0} giờ
+1077|{0} phút
+1078|Ngôi nhà nhỏ ngoài cổng đông, sau nhà có mảnh vườn
+1079|Dọn đồ bỏ
+1080|Quét nhà
+1081|Vá mái nhà
+1082|Sửa cửa và cửa sổ
+1083|Nhóm lò sưởi
+1084|Đồ bỏ đã dọn xong
+1085|Sàn nhà đã sạch
+1086|Mái nhà đã vá xong
+1087|Cửa và cửa sổ đã sửa xong
+1088|Lò sưởi đã cháy
+1089|Còn thiếu {0} thanh gỗ. Tìm trong đống đồ bỏ hoặc quanh nhà
+1090|Mở cửa bằng chìa khóa
+1091|Bản lề trên bị lỏng, cửa bị xệ
+1092|Cửa đang khóa
+1093|Ngôi nhà này bỏ trống đã lâu. Mục sư ở cửa thánh đường giữ chìa khóa
+1094|Dọn đống đồ bỏ này
+1095|Cầm chổi
+1096|Cầm búa
+1097|Hốt tro và nhóm lửa
+1098|Mở rương
+1099|Nằm nghỉ
+1100|Lắp lại cánh chớp
+1101|Sửa cửa chính
+1102|Leo thang vá mái nhà
+1103|Cần có búa trước đã. Có một cái treo trên tường phía tây trong nhà
+1104|Nhặt gỗ
+1105|Đổ đầy bình nước
+1106|Lấy tiền bán hàng: {0}
+1107|Mở thùng bán hàng
+1108|đồng tiền
+1109|Mở mảnh đất bên cạnh trước, rồi đến mảnh này
+1110|Mở mảnh đất này (thêm 24 ô) với giá {0}
+1111|Còn thiếu {0}. Bỏ rau trái vào thùng bán hàng, sáng hôm sau sẽ có tiền
+1112|Cắt cỏ
+1113|Bẩy tảng đá
+1114|Đào gốc cây
+1115|Dưới cỏ vẫn còn hẹ đã đến lứa
+1116|Xới đất
+1117|Đất đã xới xong nhưng hết hạt giống rồi. Mua thêm ở sạp hạt giống ngoài chợ
+1118|Trồng {0}
+1119|Thu hoạch {0}
+1120|{0}: cần nước, nhưng bình đã cạn. Ra giếng lấy nước
+1121|Tưới {0}
+1122|{0}: còn {1}
+1123|Cửa thánh đường
+1124|Nơi này mở cửa cả ngày lẫn đêm, ai cũng có thể vào ngồi.
+1125|Tranh trên cửa sổ kể câu chuyện từ ban đầu cho đến cuối cùng. Khi rảnh bạn hãy xem từng ô một.
+1126|Giữ phím E hoặc chuột trái để làm liên tục
+1127|Dùng con lăn chuột hoặc phím số để đổi hạt giống
+1128|Mục sư
+1129|Cô bán hạt giống
+1130|Tôi sẵn lòng.
+1131|Tốt quá. Nào, cùng tôi vào trong trước đã.
+1132|Tôi muốn đi xem một vòng trước.
+1133|Không vội, cứ thong thả. Khi nào quyết định thì đến tìm tôi, tôi luôn ở đây.
+1134|Lại gặp nhau rồi. Bạn nghĩ xong chưa? Bạn có muốn ở lại cùng phục vụ với chúng tôi không?
+1135|Bình an cho bạn! Lần đầu đến đây phải không? Tôi là mục sư ở đây.
+1136|Thành này rộng lắm mà lúc nào cũng thiếu người. Vườn cần trồng, nhà cũ cần sửa, hàng xóm cũng hay có việc.
+1137|Bạn có muốn ở lại làm đồng công với chúng tôi không?
+1138|Hãy nhìn lên. Những người xây mái vòm này, không ai khắc tên mình lên đó.
+1139|Đồng công cũng vậy. Khi việc xong, mọi người có một nơi để đến.
+1140|Đi nào, tôi dẫn bạn ra chợ. Muốn trồng gì thì trước hết phải có hạt giống.
+1141|Cô này bán hạt giống. Rau trong cả thành đều bắt đầu từ chỗ cô. Bạn đến chào cô một tiếng nhé.
+1142|Nhà của bạn ở ngay ngoài cổng đông. Cứ đi theo đường này, qua ruộng lúa mì, rồi lên con đường nhỏ bên trái là tới.
+1143|Nói thật với bạn: ngôi nhà đó bỏ trống lâu rồi, mái còn thủng một chỗ. Bạn phải tự tay dọn dẹp.
+1144|Đây là chìa khóa, và bốn món dụng cụ.
+1145|Chổi và búa có sẵn trong nhà, gỗ thì nhặt được quanh đó. Cứ từ từ. Lát nữa tôi sẽ ghé thăm.
+1146|Đi theo đường lớn về phía đông
+1147|Cứ đi theo đường này, qua ruộng lúa mì, rồi lên con đường nhỏ bên trái là tới.
+1148|Dọn nhà đến đâu rồi? Nếu thiếu gỗ, hãy lục trong đống đồ bỏ, ngoài sân cũng nhặt được.
+1149|Từ ngoài đường tôi đã thấy khói. Lâu lắm rồi ngôi nhà này mới có khói.
+1150|Mọi người góp được mấy thứ: một cái giường, một cái bàn, hai cái ghế đẩu và một cái rương. Để chúng tôi khiêng vào giúp bạn.
+1151|Giờ thì giống một mái nhà rồi.
+1152|Mảnh đất sau nhà cũng là của bạn. Bỏ hoang mấy năm, nhưng đất tốt lắm. Cắt cỏ, dời đá đi là trồng được.
+1153|Giếng ở ngay bên cạnh. Đi nào, tôi chờ bạn bên vườn.
+1154|Trước hết dùng liềm cắt cỏ, đá và gốc cây thì lấy cuốc bẩy lên. Dọn được bốn ô là đủ để bắt đầu.
+1155|Đất dọn xong thì lấy cuốc xới lên. Đất tơi mới dễ trồng.
+1156|Đất đã xới là gieo hạt được. Hãy trồng hai gói bạn nhận ở chợ trước.
+1157|Hạt giống cần nước. Ra giếng đổ đầy bình rồi tưới từng ô một.
+1158|Dưới cỏ có mấy bụi hẹ phải không? Người xưa trồng đấy, đã đến lứa lâu rồi. Cắt về, bỏ vào thùng bán hàng cạnh cổng.
+1159|Bạn học nhanh thật.
+1160|Hẹ bốn tiếng sau lại cắt được, dưa chuột mất một ngày. Một ngày ở đây là một ngày thật.
+1161|Mệt thì nghỉ, muốn đi đâu thì đi. Rau không héo đâu, chỉ chờ bạn thôi.
+1162|Trước khi trời sáng sẽ có người đến lấy hàng trong thùng. Sáng mai nhớ ra xem nhé.
+1163|Mảnh đất này, ngôi nhà này giờ là của bạn. Chào mừng bạn, người đồng công.
+1164|Trong vườn có gì đến lứa rồi phải không? Đi ngang qua tôi đã ngửi thấy mùi.
+1165|Rau đang khát đấy. Nhưng không vội, chúng sẽ chờ bạn.
+1166|Hôm nay trời đẹp quá, hợp để làm vườn.
+1167|Cô ở chợ hỏi thăm bạn, khen rau bạn trồng đẹp lắm.
+1168|Đất rộng, cứ từ từ. Trồng kín một mảnh rồi hãy mở mảnh tiếp theo.
+1169|Rảnh thì ra bờ biển dạo một chút, từ cửa sổ phía đông nhà bạn là thấy biển.
+1170|Người đồng công mới đây à? Tốt quá! Cầm hai gói này trước đi, hẹ và dưa chuột, dễ trồng nhất đấy.
+1171|Trồng được gì thì bỏ vào thùng bán hàng cạnh cổng vườn. Trước khi trời sáng sẽ có người đến lấy, tiền để lại trong thùng.
+1172|Đồ ăn ở chợ này không lấy tiền, hạt giống thì khác. Thứ mình làm ra mới chịu chăm cho tốt. Khi nào có rau trái thì quay lại tìm tôi.
+1173|Đi nào, tôi dẫn bạn đi xem chỗ ở.
+1174|Muốn trồng gì? Cứ chọn đi.
+1175|Lại đến rồi à? Hạt giống hôm nay mới thu đấy.
+1176|Để lâu cũng không sao, hạt giống không hỏng đâu.
+1177|Nói chuyện với mục sư
+1178|Chào cô bán hạt giống
+1179|Mua hạt giống
+1180|Mục sư đang chờ bạn ở cửa thánh đường
+1181|Theo mục sư vào thánh đường
+1182|Mục sư đang chờ bạn ngoài cổng đông
+1183|Đi theo đường lớn về phía đông, đến nhà của bạn
+1184|Dọn dẹp ngôi nhà
+1185|Có người gõ cửa. Ra xem thử
+1186|Ra vườn sau nhà, dọn trống 4 ô
+1187|Dùng cuốc xới 4 ô đất
+1188|Gieo hạt vào 4 ô
+1189|Ra giếng lấy nước và tưới hạt giống
+1190|Thu hoạch hẹ dưới đám cỏ và bỏ vào thùng bán hàng
+1191|Mục sư đang ở cổng vườn. Đến nói chuyện với mục sư
+1192|Trong thùng bán hàng có tiền của bạn
+1193|Trong vườn có {0} ô thu hoạch được
+1194|Trong vườn có {0} ô đang chờ tưới
+1195|Lứa tiếp theo còn {0}
+1196|Túi đồ
+1197|Sạp hạt giống
+1198|Thùng bán hàng
+1199|Rương
+1200|Mỗi phần bán {0}
+1201|Trồng {0} là thu hoạch được
+1202|Dùng để vá mái, sửa cửa, nhóm lửa
+1203|Cứ giữ lại, sau này xây nhà cửa sẽ cần
+1204|Túi đồ đang trống.
+1205|Một gói trồng một ô. Hẹ cắt rồi lại mọc, không cần trồng lại.
+1206|{0} thu hoạch, được {1} phần, mỗi phần {2}
+1207|Mua 1 gói
+1208|Mua 6 gói
+1209|Bỏ gì vào đây, trước khi trời sáng sẽ có người đến lấy, tiền để lại trong thùng.
+1210|Bỏ hết vào
+1211|Bỏ 1 phần
+1212|Đang có trong thùng
+1213|Lấy lại
+1214|Sáng mai bạn nhận được {0}
+1215|Chưa có gì. Bạn có thể đem bán rau trái trong vườn.
+1216|Cất vào rương
+1217|Lấy ra
+1218|Trong rương
+1219|Rương đang trống. Thứ gì chưa dùng thì cất ở đây.
+1220|Trong túi đồ
+1221|Vườn của bạn
+1222|Ngôi nhà đá nhỏ trên sườn cỏ, sau nhà là mảnh vườn có hàng rào
+1223|Ngoài cổng đông có một ngôi nhà đang chờ bạn
+1224|Rau tự trồng
+1225|Dọn xong ngôi nhà ngoài cổng đông, mảnh vườn sau nhà là của bạn
+1226|Tiếp tục
+1227|Đồ đạc, dụng cụ và giỏ quét từ vật thật: Poly Haven, CC0
+1228|Ngôi nhà nhỏ bỏ trống
+1229|Mảnh vườn bỏ hoang

@@ -10,6 +10,7 @@ for(const [a,b,r] of RV)stamp(GDw,a-r-8,a+r+8,b-r-8,b+r+8,(x,z)=>Math.hypot(x-a,
 stamp(GDw,LAKE.x-24,LAKE.x+24,LAKE.z-24,LAKE.z+24,(x,z)=>Math.hypot(x-LAKE.x,z-LAKE.z)-LAKE.r+.4-.6*wob(Math.atan2(z-LAKE.z,x-LAKE.x),2.4));
 stamp(GDw,EDEN.x-24,EDEN.x+24,EDEN.z-24,EDEN.z+24,(x,z)=>{const d=Math.hypot(x-EDEN.x,z-EDEN.z);return Math.max(d-12.9,6.6-d)});
 for(let j=EDEN.z-7;j<=EDEN.z+7;j++)for(let i=EDEN.x-7;i<=EDEN.x+7;i++){const d=Math.hypot(i-EDEN.x,j-EDEN.z);if(d<6.3)GDw[(j+LZ)*LN+i+LX]=6.6-d}
+/* 住所的院子：門前和園子裡是泥土地 */for(const q of [HOM.G,[HOB[0]+1,HOB[0]+4.6,HOB[3]-.2,HOB[3]+2.2],[HOB[0]+1.2,HOB[1]+1,HOB[2]-3.2,HOB[2]+.2]])stamp(GDp,q[0]-9,q[1]+9,q[2]-9,q[3]+9,(x,z)=>recD(x,z,q)+.3);
 /* 只有水邊需要磨平：先記下格子，再磨三次 */
 {const W=[];for(let j=1;j<LN-1;j++)for(let i=1;i<LN-1;i++){const v=GDw[j*LN+i];if(v<=7.9&&v>=-7)W.push(j*LN+i)}const B=new Float32Array(W.length);for(let q=0;q<3;q++){for(let n=0;n<W.length;n++){const k=W[n],a=GDw[k];B[n]=a>4.5||a<-4?a:a*.25+(GDw[k-1]+GDw[k+1]+GDw[k-LN]+GDw[k+LN])*.125+(GDw[k-LN-1]+GDw[k-LN+1]+GDw[k+LN-1]+GDw[k+LN+1])*.0625}for(let n=0;n<W.length;n++)GDw[W[n]]=B[n]}}
 /* EG：離草地邊緣多遠。只有靠岸的一圈才細算 */
@@ -21,7 +22,7 @@ const n=HN,D=new Float32Array(n*n);for(let j=0;j<n;j++)for(let i=0;i<n;i++){cons
 for(let j=1;j<n;j++)for(let i=1;i<n-1;i++){const k=j*n+i;D[k]=Math.min(D[k],D[k-1]+2,D[k-n]+2,D[k-n-1]+2.83,D[k-n+1]+2.83)}for(let j=n-2;j>=0;j--)for(let i=n-2;i>0;i--){const k=j*n+i;D[k]=Math.min(D[k],D[k+1]+2,D[k+n]+2,D[k+n+1]+2.83,D[k+n-1]+2.83)}
 for(let j=0;j<n;j++)for(let i=0;i<n;i++){const k=j*n+i;if(D[k]<3)continue;const x=i*2-LX,z=j*2-LZ,cd=ctyD(x,z),h=vns(x/64+3,z/64+8,1)*.58+vns(x/31,z/31,2)*.29+vns(x/14,z/14,3)*.13;HG[k]=(cd<0?3.2:9.5+7*sst(60,240,cd))*sst(3,40,D[k])*Math.pow(h,1.25)}
 for(let q=0;q<3;q++){const A=HG.slice();for(let j=1;j<n-1;j++)for(let i=1;i<n-1;i++){const k=j*n+i;if(A[k]||A[k-1]||A[k+1]||A[k-n]||A[k+n])HG[k]=A[k]*.36+(A[k-1]+A[k+1]+A[k-n]+A[k+n])*.12+(A[k-n-1]+A[k-n+1]+A[k+n-1]+A[k+n+1])*.04}}
-RV.push(...sv);SG.push(...sg);
+homHG(HG,HN);RV.push(...sv);SG.push(...sg);
 for(let j=0;j<LN;j++)for(let i=0;i<LN;i++){const k=j*LN+i,c=EG[k];if(c<=-40){LY[k]=-.5;continue}const x=i-LX,z=j-LZ;if(ctyF(x,z,8)){LY[k]=0;continue}const w=GDw[k];let y=grd(HG,HN,i/2,j/2)-.5*sst(2.2,-1.6,GDs[k]<4?c:9);const e=Math.hypot(x-EDEN.x,z-EDEN.z);if(e<7)y+=.42*sst(6.6,3.2,e);if(w<1.8)y=Math.min(y,-.52+.52*sst(-1.2,1.8,w)-.38*sst(-1.2,-3.4,w));LY[k]=y}}
 HL=(x,z)=>grd(LY,LN,x+LX,z+LZ);WDf=(x,z)=>grd(GDw,LN,x+LX,z+LZ);
 gyO=(x,z)=>{const c=grassR(Math.atan2(z-ZC,x))-Math.hypot(x,z-ZC);return c<.2?Math.min(Math.max(bchY(x,z),HL(x,z)),0):HL(x,z)};
@@ -40,7 +41,7 @@ vec2 w=vW.xz;vec4 mk=texture2D(uMk,${MUV});vec3 mA1=texture2D(uMc,w*.0045).rgb,m
 float nz=(mA3.g-.5)*1.5+(mA3.b-.5)*.9,pd=(mk.g-.5)*16.+nz*.62,sd=(mk.b-.5)*16.+nz*1.1,wd=(mk.a-.5)*16.;
 vec3 g0=L3(texture2D(tG,w/3.2).rgb),g1=L3(texture2D(tG,w*.0531+.37).rgb),gc=turfm(mix(g0,g1,.45),mA1,mA2)*(.90+.22*mA3.b);{float gd=length(vViewPosition);gc*=mix(1.,mix(.74,1.,smoothstep(5.,24.,gd)),smoothstep(.35,.8,mk.r)*smoothstep(.0,.7,pd)*smoothstep(.3,1.2,sd));}
 float fp=smoothstep(.34,-.30,pd),fs=max(smoothstep(.45,-.55,sd),smoothstep(1.5,.55,wd+nz*.7)),wt=smoothstep(.75,.0,wd+nz*.2);
-vec3 pc=L3(texture2D(tP,w/3.).rgb)/vec3(.5415,.2668,.0978),pq=L3(texture2D(tP,w*.057+.4).rgb)/vec3(.5415,.2668,.0978);pc=vec3(.345,.245,.140)*mix(vec3(1.),clamp(mix(pc,pq,.35),0.,2.4),.85)*(.80+.4*mA2.b);pc*=mix(.72,1.,smoothstep(.1,-.9,pd));
+vec3 pc=L3(texture2D(tP,w/3.).rgb)/vec3(.5415,.2668,.0978),pq=L3(texture2D(tP,w*.057+.4).rgb)/vec3(.5415,.2668,.0978);pc=vec3(.345,.245,.140)*mix(vec3(1.),clamp(mix(pc,pq,.35),0.,2.4),.85)*(.80+.4*mA2.b);pc*=mix(.72,1.,smoothstep(.1,-.9,pd));{/* 住所的園子：比小路深的土 */vec2 gq=abs(w-vec2(${((HOM.G[0]+HOM.G[1])/2).toFixed(2)},${((HOM.G[2]+HOM.G[3])/2).toFixed(2)}))-vec2(${((HOM.G[1]-HOM.G[0])/2-.5).toFixed(2)},${((HOM.G[3]-HOM.G[2])/2-.5).toFixed(2)});pc*=mix(vec3(.60,.50,.42),vec3(1.),smoothstep(-.9,.5,max(gq.x,gq.y)+nz*.9));}
 vec3 zc=L3(texture2D(tS,w/3.4).rgb)/vec3(.4353,.3303,.1406);zc=vec3(.475,.385,.250)*mix(vec3(1.),clamp(zc,0.,2.2),.8)*(.86+.28*mA2.g);zc*=mix(1.,.46,wt);
 /* 草與土交界：先露出枯草與泥土 */
 gc=mix(gc,mix(gc,pc,.55),smoothstep(1.5,.1,pd)*.55);
@@ -77,7 +78,7 @@ for(let i=0;i<60000&&TR.length+cyp.length+pt.length<2100;i++){const [x,z]=rP();i
   else if(k>.9){cyp.push([x,5.9*s+Y,z,1.25*s,11*s]);tr.push([x,.4+Y,z,.8*s,.4])}
   else TR.push([x,z,rnd(),k<.28?0:k<.52?1:k<.74?2:3,0,Y])}
 for(let i=0,n=0;i<14000&&n<3400;i++){const [x,z]=rP();if(rnd()<.35+.65*wood(x,z)&&free(x,z,.3)){n++;bu[i%3].push([x,.35,z,.6+rnd()*.6,.5+rnd()*.35,HL(x,z)])}}
-BBD[2]=35;SG.push(...SGB);{const hit=(x,z)=>SGB.some(s=>segD(x,z,s)<s[4]/2+1.6)||Math.hypot(x-BAB.x-49,z-BAB.z-25)<15||Math.hypot(x-BAB.x-59,z-BAB.z+22)<13,un=(x,z)=>{const i=rounds.findIndex(r=>r[0]==x&&r[1]==z);if(i>=0)rounds.splice(i,1)};for(const [A,j] of [[TR,1],[cyp,2],[pt,2],[JC,2],[bu[0],2],[bu[1],2],[bu[2],2]])for(let i=A.length-1;i>=0;i--)if(hit(A[i][0],A[i][j])){un(A[i][0],A[i][j]);A.splice(i,1)}}
+BBD[2]=35;SG.push(...SGB);{const hit=(x,z)=>SGB.some(s=>segD(x,z,s)<s[4]/2+1.6)||Math.hypot(x-BAB.x-49,z-BAB.z-25)<15||Math.hypot(x-BAB.x-59,z-BAB.z+22)<13||homT(x,z),un=(x,z)=>{const i=rounds.findIndex(r=>r[0]==x&&r[1]==z);if(i>=0)rounds.splice(i,1)};for(const [A,j] of [[TR,1],[cyp,2],[pt,2],[JC,2],[bu[0],2],[bu[1],2],[bu[2],2]])for(let i=A.length-1;i>=0;i--)if(hit(A[i][0],A[i][j])){un(A[i][0],A[i][j]);A.splice(i,1)}}
 LD.g2=performance.now();MTF();for(const q of MTB)q[0]=='b'?bu[q[1]].push(q[2]):q[0]=='c'?cyp.push(q[1]):TR.push(q[1]);
 const kD=jget('ark'),kN=tx('ark_n',0,false);
 const arkCov=(D,im,rd,kx)=>{

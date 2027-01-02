@@ -28,7 +28,7 @@ const from = 1 + parts.slice(0, parts.indexOf('90-tools.js')).reduce((a, f) => a
 code(read('site.js'), '網站'); code(app, '島', from, from + rows('90-tools.js')); code(read('i18n.js'), '語言核心');
 /* 島上當識別字用、顯示時才翻的地名 */
 for (const l of app.split('\n')) {
-  if (/^scName=|scName=\(\)=>/.test(l) || /const w=scName\(\)\|\|/.test(l)) for (const [, s] of l.matchAll(/'([^']*[\u3400-\u9fff][^']*)'/g)) if (!/公尺|還有|^，|^登山$|^巴別塔，$|^巴$|\{/.test(s)) add(s, '地名');
+  if (/^const homNm=|^scName=|scName=\(\)=>/.test(l) || /const w=scName\(\)\|\|/.test(l)) for (const [, s] of l.matchAll(/'([^']*[\u3400-\u9fff][^']*)'/g)) if (!/公尺|還有|^，|^登山$|^巴別塔，$|^巴$|\{/.test(s)) add(s, '地名');
   if (/^CTYL\.(hiName|name)=/.test(l)) for (const [, s] of l.matchAll(/'([^']*[\u3400-\u9fff][^']*)'/g)) if (!/^[門坊]$/.test(s)) add(s, '城裡的地名');
   if (/^const ZS=\{/.test(l)) for (const [, m] of l.matchAll(/'([^']*)'/g)) for (const q of m.split('　')) add(q, '地名');
 }

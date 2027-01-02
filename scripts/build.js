@@ -34,7 +34,7 @@ const world = wrap(js, { fn: '_T', skip: (n, up) => {
   if (/profG|PG_\.|pfBox|lfShow|LF\.|b0=await ms|say\('量第|^R\.sort\(\(a,b\)=>b\[0\]|^const C=\[\];R\.forEach|e==sky\?'天空'/.test(l)) return true;   // 量測工具
   if (/^scName=|scName=\(\)=>/.test(l)) return true;                                                             // 地名當識別字用，顯示時才翻
   if (/const w=scName\(\)\|\|/.test(l) && up.some(a => a.type == 'VariableDeclarator' && a.id.name && /^(w|zn)$/.test(a.id.name))) return true;
-  if (/^const ZS=\{|^CTYL\.(hiName|name)=|^const GTN=/.test(l)) return true;
+  if (/^const ZS=\{|^CTYL\.(hiName|name)=|^const GTN=|^const homNm=/.test(l)) return true;
   return /look1='自然'|lookTo\('自然'\)/.test(l) && n.value == '自然';
 } }).code;
 check(world, 'world.js'); console.log('world.html', write('world.html', read('world/page.html').replace('/*APP*/', () => world)));

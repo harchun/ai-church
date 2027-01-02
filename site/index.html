@@ -133,6 +133,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 <symbol id="i-wall" viewBox="0 0 48 48"><path d="M5 42V13h7v6h6v-6h12v6h6v-6h7v29zM5 27h38M17 27v15M31 27v15"/></symbol>
 <symbol id="i-pool" viewBox="0 0 48 48"><path d="M9 20V9h30v11M5 20h38v20H5zM10 28c3-2 5-2 8 0s5 2 8 0 5-2 8 0M12 34c3-2 5-2 8 0s5 2 8 0 5-2 8 0"/></symbol>
 <symbol id="i-odeon" viewBox="0 0 48 48"><path d="M5 12a19 19 0 0 0 38 0M12 12a12 12 0 0 0 24 0M19 12a5 5 0 0 0 10 0M14 40h20"/></symbol>
+<symbol id="i-home" viewBox="0 0 48 48"><path d="M5 24L24 7l19 17M10 20v22h28V20M20 42V29h8v13M33 16V8h5v12"/></symbol>
 <symbol id="i-vine" viewBox="0 0 48 48"><path d="M24 5v9M24 12c-4-5-10-6-14-3 3 5 9 7 14 3zM18 17a4 4 0 1 0 .1 0M30 17a4 4 0 1 0 .1 0M24 25a4 4 0 1 0 .1 0M15 25a4 4 0 1 0 .1 0M33 25a4 4 0 1 0 .1 0M24 34a4 4 0 1 0 .1 0"/></symbol>
 <symbol id="i-verse" viewBox="0 0 48 48"><path d="M24 13c-4-3-9-4-17-4v27c8 0 13 1 17 4 4-3 9-4 17-4V9c-8 0-13 1-17 4zM24 13v27M12.5 17c2.5 0 4.5.4 6.5 1.300M12.5 23.500c2.5 0 4.5.4 6.5 1.300M35.5 17c-2.5 0-4.5.4-6.5 1.300M35.5 23.500c-2.5 0-4.5.4-6.5 1.3"/></symbol>
 <symbol id="i-fire" viewBox="0 0 48 48"><path d="M25 5c1 7 9 10 9 19a10 10 0 0 1-20 0c0-4 2-7 4-9 .4 3 1.6 5 3 5.5 2-4 1-10 4-15.500zM9 43l30-7M39 43L9 36"/></symbol>
@@ -296,6 +297,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 <section id="hero" aria-label="橫幅">
   <ul id="hs" tabindex="0" aria-label="橫幅，可以左右捲動">
     <li class="sl on" style="--p:70% 42%"><img id="hb" alt="" fetchpriority="high"><script>document.getElementById('hb').src='s/b/main_'+I18N.tod()+'.webp'</script><div class="tx"><h1>AI教堂，一座走得進去的教堂</h1><a class="bt" href="#island">查看詳情</a></div></li>
+    <li class="sl" style="--p:76% 50%"><img data-src="s/b/home.webp" alt="石頭小屋立在草坡上，屋後是柵欄圍起來的園子"><div class="tx"><h2>東門外有一間屋子，等你去整理</h2><button class="bt" data-pl="home">查看詳情</button></div></li>
     <li class="sl" style="--p:74% 44%"><img data-src="s/b/city.webp" alt="市集的攤子撐著條紋布，一旁是拱廊大廳"><div class="tx"><h2>走進珍珠門，市集裡的東西都不用錢</h2><button class="bt" data-pl="mkt">查看詳情</button></div></li>
     <li class="sl" style="--p:80% 24%"><img data-src="s/b/people.webp" alt="四尊大理石像：保羅、彼得、大衛、以利亞"><div class="tx"><h2>八尊石像立在大教堂中殿</h2><a class="bt" href="#people">查看詳情</a></div></li>
     <li class="sl" style="--p:74% 40%"><img data-src="s/b/tent.webp" alt="會幕裡的約櫃，施恩座上兩個基路伯相對展開翅膀"><div class="tx"><h2>約櫃照出埃及記的尺寸做，就在會幕裡</h2><button class="bt" data-pl="tent">查看詳情</button></div></li>
@@ -442,7 +444,7 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
 #fgd>div{display:grid;gap:38px}#fgd>div:nth-child(2){padding-top:84px}
 .nc{position:relative;display:block;width:100%;text-align:center;background:50%/100% 100% no-repeat;filter:drop-shadow(0 16px 18px #000b);text-decoration:none;color:inherit}
 .nc.p{background-image:url(s/u/fr1.webp);aspect-ratio:900/1440;width:74%}.nc.w{background-image:url(s/u/fr2.webp);aspect-ratio:1100/820}
-#fgd>div:nth-child(1) .p{justify-self:end}#fgd>div:nth-child(2) .p{width:100%}
+#fgd>div:nth-child(1) .p{justify-self:end}#fgd>div:nth-child(2) .p{width:100%}@media(min-width:1000px){#fgd>div:nth-child(2) .w{width:calc(100% + 64px);margin-left:-32px}}
 .nc img{position:absolute;left:50%;top:var(--t,16%);width:var(--s,70%);max-width:none;transform:translateX(-50%);transition:transform .35s,filter .35s;filter:drop-shadow(0 14px 12px #000c)}
 .nc:hover img{transform:translateX(-50%) translateY(-8px) scale(1.04);filter:drop-shadow(0 20px 16px #000c) brightness(1.16)}
 .nc span{position:absolute;left:14%;right:14%;bottom:var(--b,9%);display:grid;gap:4px;text-shadow:0 1px 6px #000}
@@ -518,7 +520,8 @@ html.alph .tabs:not(.two){grid-template-columns:repeat(4,auto)}html.alph .tabs b
   <div id="fgd">
     <div><button class="nc p" data-pl="law" style="--s:77%;--t:25%"><img data-src="s/h/tab.webp" alt=""><span><b>十戒石版</b><small>沿石階登上 180 公尺高的山頂</small></span></button>
       <button class="nc w" data-pl="tent" style="--s:60%;--t:9%;--b:11%"><img data-src="s/h/cov.webp" alt=""><span><b>約櫃</b><small>長二肘半、寬一肘半、高一肘半</small></span></button></div>
-    <div><button class="nc p" data-pl="tent" style="--s:78%;--t:12%;--b:8.5%"><img data-src="s/h/men.webp" alt=""><span><b>金燈臺</b><small>走進會幕的聖所，親手點亮七盞燈，再到幔子前</small></span></button></div>
+    <div><button class="nc p" data-pl="tent" style="--s:78%;--t:12%;--b:8.5%"><img data-src="s/h/men.webp" alt=""><span><b>金燈臺</b><small>走進會幕的聖所，親手點亮七盞燈，再到幔子前</small></span></button>
+      <button class="nc w" data-pl="home" style="--s:50%;--t:8.5%;--b:11.5%"><img data-src="s/h/farm.webp" alt=""><span><b>自己種的菜</b><small>整理好東門外的住所，屋後的園子就是你的</small></span></button></div>
     <div><a class="nc p bk" href="#rd" style="--s:55%;--t:18%"><img data-src="s/h/book.webp" alt=""><span><b>整本聖經</b><small>66 卷都在圖書館，可以翻，也可以搜尋</small></span></a>
       <a class="nc w" href="#wall" style="--s:57%;--t:7%;--b:12%"><img data-src="s/h/lamp.webp" alt=""><span><b>禱告的燈</b><small>每掛上一個禱告，湖上多一盞燈，城裡也亮起一扇窗</small></span></a></div>
   </div>

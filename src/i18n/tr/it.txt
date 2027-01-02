@@ -868,3 +868,191 @@
 1039|Vai al sito dove puoi scrivere una preghiera
 1040|Tutti possono pregare, e altri pregano per te
 1041|Scrivi la tua preghiera e appendila al muro. Chi la vede preme «Prega per questa persona» e può lasciare una breve preghiera. Ogni volta nella cattedrale dell’isola si accende una candela in più.
+1042|La casa fuori dalla porta est
+1043|Una casetta che il pastore ti affida. Il tetto ha un buco e tocca a te rimetterla a posto. Dietro c’è un orto dove gli ortaggi crescono in tempo reale.
+1044|Sistemare la casa e coltivare i tuoi ortaggi
+1045|La tua casa
+1046|Il pastore ti aspetta alla porta, con una casa da affidarti
+1047|Parla con il pastore alla porta della cattedrale. Ti farà vedere il posto e poi ti darà la chiave di una casa fuori dalla porta est. Il tetto ha un buco, il pavimento è pieno di foglie e rimetterla in ordine tocca a te.
+1048|Vai dal pastore
+1049|Dietro la casa c’è un orto che cresce in tempo reale
+1050|I porri sono pronti in quattro ore, le angurie in cinque giorni, e in tutto ci sono sei colture. Se dimentichi di annaffiarle non appassiscono: si fermano e ti aspettano. Metti il raccolto nella cassa di vendita e qualcuno passerà a prenderlo prima dell’alba.
+1051|Apri la borsa
+1052|porri
+1053|cetrioli
+1054|lenticchie rosse
+1055|orzo
+1056|grano
+1057|angurie
+1058|legna
+1059|pietre
+1060|semi di porro
+1061|semi di cetriolo
+1062|semi di lenticchia
+1063|semi d’orzo
+1064|semi di grano
+1065|semi d’anguria
+1066|zappa
+1067|brocca
+1068|falcetto
+1069|cesto
+1070|scopa
+1071|martello
+1072|chiave
+1073|{0} g {1} h
+1074|{0} giorno|{0} giorni
+1075|{0} h {1} min
+1076|{0} h
+1077|{0} min
+1078|Una casetta fuori dalla porta est, con un orto dietro
+1079|Togli le cianfrusaglie
+1080|Spazza il pavimento
+1081|Ripara il tetto
+1082|Sistema la porta e le finestre
+1083|Accendi il camino
+1084|Le cianfrusaglie non ci sono più
+1085|Il pavimento è pulito
+1086|Il tetto è riparato
+1087|La porta e le finestre sono a posto
+1088|Il camino è acceso
+1089|Manca legna: {0}. Cerca tra le cianfrusaglie e intorno alla casa
+1090|Apri con la chiave
+1091|Il cardine in alto è allentato e la porta pende
+1092|La porta è chiusa a chiave
+1093|Questa casa è vuota da tanto tempo. La chiave ce l’ha il pastore, alla porta della cattedrale
+1094|Porta via queste cianfrusaglie
+1095|Prendi la scopa
+1096|Prendi il martello
+1097|Togli la cenere e accendi il fuoco
+1098|Apri la cassapanca
+1099|Sdraiati e riposa
+1100|Rimetti l’imposta
+1101|Ripara la porta d’ingresso
+1102|Sali sulla scala e ripara il tetto
+1103|Prima ti serve un martello. Ce n’è uno appeso alla parete ovest, in casa
+1104|Raccogli la legna
+1105|Riempi la brocca
+1106|Prendi il denaro delle vendite: {0}
+1107|Apri la cassa di vendita
+1108|monete
+1109|Apri prima il terreno accanto, poi questo
+1110|Apri questo terreno per {0} monete (altre 24 aiuole)
+1111|Ti mancano {0} monete. Metti il raccolto nella cassa di vendita e domattina troverai il denaro
+1112|Taglia le erbacce
+1113|Smuovi la pietra
+1114|Sradica il ceppo
+1115|Sotto le erbacce c’erano dei porri maturi
+1116|Zappa la terra
+1117|La terra è pronta, ma hai finito i semi. Comprane altri al banco dei semi, al mercato
+1118|Pianta: {0}
+1119|Raccogli: {0}
+1120|{0}: serve acqua, ma la brocca è vuota. Riempila al pozzo
+1121|Annaffia: {0}
+1122|{0}: ancora {1}
+1123|La porta della cattedrale
+1124|È aperta giorno e notte. Chiunque può entrare e sedersi.
+1125|Le vetrate raccontano la storia dal principio alla fine. Quando hai tempo, guardale una per una.
+1126|Tieni premuto E o il tasto sinistro del mouse per continuare a lavorare
+1127|Con la rotellina del mouse o i tasti numerici cambi semi
+1128|Pastore
+1129|Venditrice di semi
+1130|Sì, volentieri.
+1131|Che bello. Vieni, entra prima con me.
+1132|Prima vorrei dare un’occhiata in giro.
+1133|Nessuna fretta, fai con calma. Quando avrai deciso, vieni a cercarmi. Sono sempre qui.
+1134|Ci rivediamo. Ci hai pensato? Ti va di restare e servire con noi?
+1135|La pace sia con te! È la prima volta che vieni? Sono il pastore di qui.
+1136|La città è grande e le braccia non bastano mai. Ci sono orti da piantare, vecchie case da riparare e vicini che hanno bisogno di una mano.
+1137|Ti va di restare e lavorare con noi in quest’opera?
+1138|Guarda in alto. Nessuno di quelli che hanno costruito questa cupola ci ha inciso il proprio nome.
+1139|Servire qui è la stessa cosa. Quando il lavoro è fatto, tutti hanno un posto dove venire.
+1140|Andiamo, ti porto al mercato. Per coltivare qualcosa servono prima i semi.
+1141|Lei vende semi. Tutti gli ortaggi della città sono partiti dal suo banco. Vai a salutarla.
+1142|La tua casa è appena fuori dalla porta est. Segui questa strada, passa il campo di grano e sali per il sentiero a sinistra.
+1143|Ti dico la verità: quella casa è vuota da tanto tempo e il tetto ha un buco. Dovrai rimetterla in ordine con le tue mani.
+1144|Ecco la chiave, e quattro attrezzi.
+1145|In casa ci sono una scopa e un martello, e lì vicino trovi la legna. Fai con calma. Più tardi passo a trovarti.
+1146|Segui la strada principale verso est
+1147|Segui questa strada, passa il campo di grano e sali per il sentiero a sinistra.
+1148|Come va la casa? Se ti manca legna, cerca tra le cianfrusaglie o raccoglila in cortile.
+1149|Ho visto il fumo dalla strada. Era tanto che non usciva fumo da questa casa.
+1150|Abbiamo messo insieme qualcosa: un letto, un tavolo, due sgabelli e una cassapanca. Te li portiamo dentro noi.
+1151|Adesso sì che sembra una casa.
+1152|Anche il terreno sul retro è tuo. È incolto da anni, ma la terra è buona. Taglia le erbacce, togli le pietre e potrai piantare.
+1153|Il pozzo è proprio accanto. Dai, ti aspetto vicino all’orto.
+1154|Prima taglia le erbacce con il falcetto, poi smuovi pietre e ceppi con la zappa. Quattro aiuole libere bastano per cominciare.
+1155|Ora zappa la terra che hai ripulito. In una terra smossa si pianta meglio.
+1156|La terra zappata è pronta per i semi. Comincia con le due bustine che hai avuto al mercato.
+1157|I semi hanno bisogno d’acqua. Riempi la brocca al pozzo e annaffia un’aiuola alla volta.
+1158|Vedi i porri sotto le erbacce? Qualcuno li ha piantati tanto tempo fa e ormai sono maturi. Tagliali e mettili nella cassa di vendita vicino al cancello.
+1159|Impari in fretta.
+1160|I porri si possono tagliare di nuovo dopo quattro ore. Per i cetrioli ci vuole un giorno. Qui un giorno è un giorno vero.
+1161|Riposa quando vuoi e vai dove ti pare. Le piante non appassiscono: ti aspettano.
+1162|Qualcuno svuota la cassa di vendita prima dell’alba. Ricordati di guardarci domattina.
+1163|Questa terra e questa casa ora sono tue. Ti diamo il benvenuto nell’opera.
+1164|Nel tuo orto è maturato qualcosa, vero? L’ho sentito dal profumo, passando.
+1165|Le tue piante hanno sete. Ma niente fretta, ti aspettano.
+1166|Che bel tempo oggi. Una buona giornata per l’orto.
+1167|La venditrice di semi ha chiesto di te. Dice che i tuoi ortaggi sono bellissimi.
+1168|Il terreno è grande, vai con calma. Riempine uno prima di aprire il prossimo.
+1169|Ogni tanto fai una passeggiata in riva al mare. Si vede dalla tua finestra a est.
+1170|Sei tu il nuovo aiuto? Bene! Prendi queste due bustine, porri e cetrioli. Sono i più facili.
+1171|Quello che raccogli mettilo nella cassa di vendita, vicino al cancello dell’orto. Qualcuno passa prima dell’alba e lascia il denaro nella cassa.
+1172|In questo mercato il cibo è gratis, ma i semi no. Di quello che ci si guadagna si ha più cura. Torna quando avrai un raccolto.
+1173|Vieni, ti mostro dove abiterai.
+1174|Che cosa vuoi piantare? Scegli pure.
+1175|Di nuovo qui? I semi di oggi sono appena raccolti.
+1176|Puoi tenerli da parte: i semi non vanno a male.
+1177|Parla con il pastore
+1178|Saluta la venditrice di semi
+1179|Compra semi
+1180|Il pastore ti aspetta alla porta della cattedrale
+1181|Segui il pastore nella cattedrale
+1182|Il pastore ti aspetta fuori dalla porta est
+1183|Segui la strada principale verso est fino a casa tua
+1184|Rimetti in ordine la casa
+1185|Bussano. Vai alla porta
+1186|Libera 4 aiuole nell’orto dietro casa
+1187|Zappa 4 aiuole
+1188|Pianta 4 aiuole
+1189|Riempi la brocca al pozzo e annaffia i semi
+1190|Raccogli i porri sotto le erbacce e mettili nella cassa di vendita
+1191|Il pastore è al cancello dell’orto. Vai a parlargli
+1192|Nella cassa di vendita c’è del denaro per te
+1193|{0} aiuola pronta per il raccolto|{0} aiuole pronte per il raccolto
+1194|{0} aiuola ha bisogno d’acqua|{0} aiuole hanno bisogno d’acqua
+1195|Il prossimo raccolto matura tra {0}
+1196|Borsa
+1197|Banco dei semi
+1198|Cassa di vendita
+1199|Cassapanca
+1200|Si vende a {0}
+1201|Matura in {0}
+1202|Per riparare il tetto e la porta e accendere il fuoco
+1203|Tienile. Più avanti serviranno per costruire
+1204|La borsa è vuota.
+1205|Con una bustina pianti un’aiuola. I porri ricrescono dopo il taglio, quindi non serve ripiantarli.
+1206|Matura in {0}. Rende {1}, ognuno a {2}
+1207|Compra 1
+1208|Compra 6
+1209|Qualcuno passa prima dell’alba a prendere quello che metti qui e lascia il denaro nella cassa.
+1210|Metti tutto
+1211|Metti 1
+1212|Ora nella cassa
+1213|Riprendi
+1214|Domattina riceverai {0}
+1215|Ancora niente. Puoi vendere quello che raccogli nell’orto.
+1216|Riponi
+1217|Prendi
+1218|Nella cassapanca
+1219|La cassapanca è vuota. Metti qui quello che adesso non ti serve.
+1220|Nella borsa
+1221|Il tuo orto
+1222|Una casetta di pietra su un pendio erboso, con un orto recintato dietro
+1223|Fuori dalla porta est c’è una casa che ti aspetta
+1224|Un orto tutto tuo
+1225|Rimetti in ordine la casa fuori dalla porta est e l’orto sul retro sarà tuo
+1226|Continua
+1227|Mobili, attrezzi e cesti scansionati: Poly Haven, CC0
+1228|Una casetta vuota
+1229|Un orto incolto

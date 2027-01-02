@@ -80,6 +80,16 @@ body.cine #act,body.photo #act,body.hub #act{display:none}
 body.photo #cap,body.photo #zone{display:none}
 #dot{position:fixed;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#ffffffcc;box-shadow:0 0 3px #1b2350;display:none;pointer-events:none}
 body.in:not(.cine):not(.photo):not(.hub) #dot{display:block}
+/* 同工的日子：任務、錢、種子、對話 */
+#task{margin:7px 0 0;font-size:16px;line-height:1.5;font-weight:500;color:#ffe9b6;max-width:min(330px,32vw);text-wrap:pretty}#task::before{content:'';display:inline-block;width:9px;height:9px;margin:0 10px 1px 2px;background:#f0c56a;transform:rotate(45deg);box-shadow:0 0 8px #f0c56a99}#task+#chores+#goal{margin-top:6px;opacity:.85}
+#chores{list-style:none;width:max-content;max-width:min(330px,32vw);margin:8px 0 0 -8px;padding:6px 44px 7px 29px;font-size:15px;line-height:1.75;border-radius:10px;background:linear-gradient(90deg,#0c123399 45%,#0c123300)}#chores li{display:flex;gap:10px;align-items:baseline}#chores li::before{content:'';flex:none;width:11px;height:11px;border:1.5px solid #fbf4e2b3;border-radius:3px;transform:translateY(1px)}#chores li.ok{opacity:.62}#chores li.ok::before{background:#f0c56a;border-color:#f0c56a}#chores span{color:#f7d488;font-variant-numeric:tabular-nums}
+.ic{display:inline-block;flex:none;width:34px;height:34px;background:url(a/farm_ui.webp) 0 0/800% 300% no-repeat;font-style:normal}.ic.sd{position:relative}.ic.sd .ic{position:absolute;right:-5px;bottom:-5px;width:62%;height:62%}
+#purse{position:absolute;right:14px;bottom:14px;display:flex;align-items:center;gap:4px;padding:4px 12px 4px 8px;border-radius:12px;background:#0c123380;font-size:18px;font-variant-numeric:tabular-nums}#purse[hidden]{display:none}#purse b{font:700 20px/1 var(--sans);margin-right:12px}#purse .ic{width:30px;height:30px}
+#info{position:absolute;left:50%;top:calc(50% + 34px);transform:translateX(-50%);font-size:16px;text-align:center;width:max-content;max-width:min(460px,80vw);text-wrap:balance}#info:empty{display:none}
+body.sd #act{bottom:max(9vh,126px)}#seeds{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:6px;z-index:2;color:#fbf4e2}#seeds[hidden]{display:none}.sb{display:grid;grid-template-columns:auto auto;gap:0 6px;align-items:center;justify-items:center;padding:6px 10px 5px;border-radius:10px;background:#0c1233a6;border:1px solid #fbf4e22e;font-size:14px;opacity:.78}.sb.on{opacity:1;border-color:#f0c56a;background:#0c1233e0}.sb kbd{min-width:20px;padding:3px 4px;margin:0;justify-self:start;font-size:12px}.sb .ic{grid-row:1/3;grid-column:2;width:38px;height:38px}.sb b{display:none}.sb.on b{display:block;grid-column:1/3;font-weight:500}.sb span{font-variant-numeric:tabular-nums}
+#got{position:fixed;right:22px;bottom:74px;display:grid;justify-items:end;gap:6px;z-index:4;pointer-events:none}.gi{display:flex;align-items:center;gap:9px;padding:5px 16px 5px 8px;border-radius:10px;background:#0c1233d9;color:#fbf4e2;border:1px solid #f0c56a59;font-size:16px;animation:gi .35s cubic-bezier(.2,.8,.2,1);transition:opacity .6s}.gi.off{opacity:0}@keyframes gi{from{transform:translateX(30px);opacity:0}}.gi span{display:inline-block}.gi span::first-letter,.fm .it b::first-letter,.sb b::first-letter,.tls span::first-letter,#info::first-letter{text-transform:uppercase}
+#say{position:fixed;left:50%;bottom:5.5vh;transform:translateX(-50%);width:min(820px,calc(100vw - 32px));min-height:148px;background:#0c1233f0;color:#fbf4e2;border:1px solid #f0c56a80;border-radius:16px;padding:20px 28px 40px;z-index:5;box-shadow:0 18px 60px #0008}#say[hidden]{display:none}#sayn{font:900 20px/1.4 var(--serif);color:#f7d488;letter-spacing:.04em}#sayt{margin-top:6px;font:400 21px/1.75 var(--sans);min-height:1.75em;text-wrap:pretty}#sayc{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}#sayc button{background:#ffffff14;color:#fbf4e2;border:1px solid #f0c56a4d;font-size:18px;padding:8px 20px 8px 12px}#sayc button[aria-current=true],#sayc button:hover{background:#f0c56a;color:#1a1636;border-color:#f0c56a}#sayc button[aria-current=true] kbd{border-color:#1a1636;background:none}#sayc kbd{margin-right:10px}#sayh{position:absolute;right:22px;bottom:12px;font-size:14px;color:#d9cba8}#sayc:not(:empty)+#sayh{display:none}
+body.dlg #act,body.dlg #keys,body.dlg #purse,body.dlg #info,body.dlg #seeds,body.dlg #cap,body.hub #say,body.photo #seeds,body.photo #got{display:none!important}body.cine #seeds,body.hub #seeds,body.cine #got{display:none}
 /* 電影黑邊 */
 #lb{position:fixed;inset:0;pointer-events:none;z-index:2}#lb::before,#lb::after{content:"";position:absolute;left:0;right:0;height:0;background:#05070f;transition:height 1.1s}#lb::before{top:0}#lb::after{bottom:0}body.cine #lb::before,body.cine #lb::after{height:10.5vh}
 #skip{position:fixed;right:92px;bottom:calc(5.2vh - 12px);color:#d8d2c2;font-size:14px;opacity:0;transition:opacity 1s;pointer-events:none;z-index:4}body.cine #skip{opacity:1}
@@ -108,7 +118,7 @@ html:not([lang^=zh]) .zo{display:none}
 .pin i{font:900 15px/30px var(--serif);width:32px;height:32px;border-radius:50%;background:#141a40;color:#f7d488;border:1.5px solid #f0c56a;box-shadow:0 2px 8px #0008;transition:transform .2s}
 .pin.ok i{background:#f0c56a;color:#1a1636}.pin:hover i,.pin.sel i{transform:scale(1.28)}.pin.next i{box-shadow:0 0 0 5px #f0c56a66,0 2px 8px #0008}
 .pin span{position:absolute;top:39px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:700;color:#fff;text-shadow:0 0 4px #0b1030,0 1px 3px #0b1030,0 0 8px #0b1030;pointer-events:none}
-#mep{position:absolute;width:26px;height:26px;margin:-13px;pointer-events:none;filter:drop-shadow(0 1px 3px #000a)}
+#mep{position:absolute;width:26px;height:26px;margin:-13px;pointer-events:none;filter:drop-shadow(0 1px 3px #000a)}#mtk{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;background:#f7cf7a;border:2px solid #fff6dc;transform:rotate(45deg);box-shadow:0 0 0 2px #1a1636aa,0 0 14px #f0c56a;pointer-events:none;z-index:2}#mtk[hidden]{display:none}
 .pp{position:absolute;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:#ff9f86;box-shadow:0 0 0 2px #0b1030;pointer-events:none}
 #minfo>*+*{margin-top:14px}#minfo h3{font-size:32px}#minfo .v{font:400 20px/1.8 var(--kai);color:#fbf0d2}#minfo .r{font-size:14px;color:#d9cba8}
 #h-way .hd{display:flex;gap:8px 24px;align-items:baseline;flex-wrap:wrap;margin-bottom:20px}#h-way h2{font-size:30px}
@@ -148,14 +158,18 @@ rt{font-size:.5em;font-weight:500;letter-spacing:0}html:lang(ja) .verse,html:lan
   </div>
 </section>
 <div id="hud">
-  <div id="loc"><b id="where">進城的路</b><span id="goal"></span></div>
+  <div id="loc"><b id="where">進城的路</b><p id="task" hidden></p><ul id="chores" hidden></ul><span id="goal"></span></div>
   <canvas id="cmp" aria-hidden="true"></canvas>
   <button id="hubBtn">選單</button>
-  <div id="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走　<kbd>Shift</kbd> 跑步　<kbd>C</kbd> 跪下<br><kbd>E</kbd> 互動　<kbd>M</kbd> 地圖　<kbd>J</kbd> 旅程　<kbd>F</kbd> 拍照</div>
+  <div id="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走　<kbd>Shift</kbd> 跑步　<kbd>C</kbd> 跪下<br><kbd>E</kbd> 互動　<kbd>M</kbd> 地圖　<kbd>J</kbd> 旅程　<kbd>F</kbd> 拍照<span id="kbag" hidden>　<kbd>B</kbd> 背包</span></div>
+  <div id="purse" hidden><i class="ic" style="background-position:100% 0"></i><b></b><i class="ic" style="background-position:14.2857% 0"></i><span></span></div>
+  <p id="info"></p>
 </div>
 <div id="lb" aria-hidden="true"></div><div id="skip" aria-hidden="true">按任意鍵略過</div>
 <div id="zone" aria-hidden="true"><b></b><span></span></div><div id="cap" role="status"></div><i id="dot" aria-hidden="true"></i>
 <button id="act" class="main" hidden></button>
+<div id="seeds" hidden></div><div id="got" role="status"></div>
+<div id="say" role="dialog" aria-live="polite" hidden><b id="sayn"></b><p id="sayt"></p><div id="sayc"></div><span id="sayh"><kbd>E</kbd> 繼續</span></div>
 <div id="ach" role="status"><i class="seal"></i><b></b><p></p></div>
 <div id="stick" aria-hidden="true"><i></i></div>
 <div id="veil" aria-hidden="true"></div>
@@ -182,7 +196,7 @@ rt{font-size:.5em;font-weight:500;letter-spacing:0}html:lang(ja) .verse,html:lan
   </section>
   <section id="h-about" hidden><h3>AI教堂</h3><p>一座開在島上的教堂，隨時可以走進來。禱告牆像許願牆一樣，沒有人管理，寫下就會掛上去；沒有固定聚會，也不蒐集個人資料。</p><p style="margin:12px 0 22px">場景依聖經的描述搭建，經文沒有寫明的樣貌是想像的。</p>
 <h3>各語言用的聖經譯本</h3><ul id="bcr"></ul>
-<h3>素材</h3><ul><li>樹木、岩石、石材與地面的實拍掃描：Poly Haven，CC0</li><li>人物的身體與膚色：MakeHuman，CC0；衣服是自己打版、模擬布料披上去的</li><li>管弦樂與管風琴取樣：Versilian Studios Chamber Orchestra 2 社群版，CC0</li><li>流水、海浪、蟲鳥、營火與腳步的錄音：Kenney、OpenGameArt，CC0</li><li>3D 引擎：three.js，MIT 授權</li><li>字型來自 Google Fonts，SIL OFL 授權</li></ul>
+<h3>素材</h3><ul><li>樹木、岩石、石材與地面的實拍掃描：Poly Haven，CC0</li><li>屋裡家具、工具與籃子的實拍掃描：Poly Haven，CC0</li><li>人物的身體與膚色：MakeHuman，CC0；衣服是自己打版、模擬布料披上去的</li><li>管弦樂與管風琴取樣：Versilian Studios Chamber Orchestra 2 社群版，CC0</li><li>流水、海浪、蟲鳥、營火與腳步的錄音：Kenney、OpenGameArt，CC0</li><li>3D 引擎：three.js，MIT 授權</li><li>字型來自 Google Fonts，SIL OFL 授權</li></ul>
 <h3>製作</h3><ul><li>場景、配樂、短文和各種語言的翻譯由 AI 協助製作。大教堂裡的管風琴曲是公有領域聖詩〈Old Hundredth〉，1551 年</li></ul>
 </section>
 </div>
@@ -199,6 +213,7 @@ rt{font-size:.5em;font-weight:500;letter-spacing:0}html:lang(ja) .verse,html:lan
 #body{overflow-y:auto;padding:20px;flex:1;overscroll-behavior:contain}
 #body>section>*+*{margin-top:16px}
 @media(max-width:600px){#panel{top:auto;height:82%;border-radius:18px 18px 0 0}}
+.fm .it{display:flex;align-items:center;gap:10px 12px;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}.fm .it>div{flex:1;min-width:150px}.fm .it b{display:block;font-weight:700;line-height:1.4}.fm .it div span{display:block;font-size:14px;color:var(--soft);line-height:1.5}.fm .it>b.n{flex:none;min-width:30px;text-align:right;font-variant-numeric:tabular-nums;font-size:18px}.fm .it button{border:1px solid var(--line);padding:6px 12px;min-height:40px;font-size:15px}.fm .it .ic{width:46px;height:46px}.fm .ic .ic{width:62%!important;height:62%!important}.pr{display:inline-flex;align-items:center;gap:4px;font-weight:700;font-variant-numeric:tabular-nums}.pr .ic,.fm .it .pr .ic{width:24px;height:24px}.mny{display:flex;align-items:center;gap:8px;font-size:22px}.mny .ic{width:34px;height:34px}.fm h3{font-size:20px;margin-top:22px!important}.fm .sum{font-weight:700}.tls{display:flex;flex-wrap:wrap;gap:8px 14px}.tls div{display:grid;justify-items:center;font-size:14px;gap:2px}.tls .ic{width:48px;height:48px}.fm>button.main{width:100%}
 .verse{font-family:var(--kai);font-size:25px;line-height:1.7}
 .ref,.note{color:var(--soft);font-size:14px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -333,6 +348,7 @@ article+article{border-top:1px solid var(--line);padding-top:18px}
       <p class="note">花園造型是想像的。經文採用《和合本》；短文由 AI 代擬。</p>
     </section>
     <section id="p-places" hidden></section>
+    <section id="p-bag" class="fm" hidden></section><section id="p-shop" class="fm" hidden></section><section id="p-box" class="fm" hidden></section><section id="p-chest" class="fm" hidden></section>
   </div>
 </aside>
 

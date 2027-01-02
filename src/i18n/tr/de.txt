@@ -868,3 +868,191 @@
 1039|Zur Website, auf der du ein Gebet schreiben kannst
 1040|Jeder kann beten, und andere beten für dich
 1041|Schreib dein Gebet und häng es an die Wand. Wer es sieht, drückt auf „Für diesen Menschen beten“ und kann ein kurzes Gebet dazuschreiben. Jedes Mal brennt in der Kathedrale der Insel eine Kerze mehr.
+1042|Das Haus vor dem Osttor
+1043|Ein kleines Haus, das dir der Pastor anvertraut. Das Dach hat ein Loch, und herrichten musst du es selbst. Dahinter liegt ein Garten, in dem das Gemüse in Echtzeit wächst.
+1044|Das Haus herrichten und eigenes Gemüse anbauen
+1045|Dein Zuhause
+1046|Der Pastor wartet am Portal und hat ein Haus für dich
+1047|Sprich mit dem Pastor am Portal der Kathedrale. Er zeigt dir alles und gibt dir dann den Schlüssel zu einem Haus vor dem Osttor. Das Dach hat ein Loch, der Boden liegt voller Laub, und aufräumen musst du selbst.
+1048|Zum Pastor gehen
+1049|Hinter dem Haus liegt ein Garten, und er wächst in Echtzeit
+1050|Lauch ist in vier Stunden reif, Wassermelonen brauchen fünf Tage, und es gibt insgesamt sechs Sorten. Vergisst du das Gießen, verwelkt nichts. Die Pflanzen halten an und warten auf dich. Leg die Ernte in die Verkaufskiste, vor Sonnenaufgang holt sie jemand ab.
+1051|Tasche öffnen
+1052|Lauch
+1053|Gurken
+1054|rote Linsen
+1055|Gerste
+1056|Weizen
+1057|Wassermelonen
+1058|Holz
+1059|Steine
+1060|Lauchsamen
+1061|Gurkensamen
+1062|Linsensamen
+1063|Gerstensaat
+1064|Weizensaat
+1065|Melonensamen
+1066|Hacke
+1067|Wasserkrug
+1068|Sichel
+1069|Korb
+1070|Besen
+1071|Hammer
+1072|Schlüssel
+1073|{0} T. {1} Std.
+1074|{0} Tag|{0} Tage
+1075|{0} Std. {1} Min.
+1076|{0} Std.
+1077|{0} Min.
+1078|Ein kleines Haus vor dem Osttor, dahinter ein Garten
+1079|Gerümpel wegräumen
+1080|Boden fegen
+1081|Dach ausbessern
+1082|Tür und Fenster reparieren
+1083|Kamin anzünden
+1084|Das Gerümpel ist weg
+1085|Der Boden ist sauber
+1086|Das Dach ist dicht
+1087|Tür und Fenster sind repariert
+1088|Im Kamin brennt Feuer
+1089|Dir fehlt noch Holz: {0}. Schau im Gerümpel und rund ums Haus nach
+1090|Mit dem Schlüssel aufschließen
+1091|Das obere Scharnier ist locker, die Tür hängt schief
+1092|Die Tür ist verschlossen
+1093|Dieses Haus steht schon lange leer. Den Schlüssel hat der Pastor am Portal der Kathedrale
+1094|Dieses Gerümpel wegräumen
+1095|Besen nehmen
+1096|Hammer nehmen
+1097|Asche ausräumen und Feuer machen
+1098|Truhe öffnen
+1099|Hinlegen und ausruhen
+1100|Fensterladen wieder einhängen
+1101|Haustür reparieren
+1102|Auf die Leiter steigen und das Dach ausbessern
+1103|Du brauchst zuerst einen Hammer. Drinnen an der Westwand hängt einer
+1104|Holz aufheben
+1105|Krug füllen
+1106|Geld aus dem Verkauf nehmen: {0}
+1107|Verkaufskiste öffnen
+1108|Münzen
+1109|Mach erst das Feld daneben frei, dann dieses
+1110|Dieses Feld für {0} Münzen freimachen (24 Beete mehr)
+1111|Dir fehlen {0} Münzen. Leg Ernte in die Verkaufskiste, dann liegt morgen früh Geld darin
+1112|Unkraut schneiden
+1113|Stein aushebeln
+1114|Baumstumpf ausgraben
+1115|Unter dem Unkraut stand noch reifer Lauch
+1116|Erde umgraben
+1117|Die Erde ist bereit, aber du hast keine Samen mehr. Am Samenstand auf dem Markt gibt es neue
+1118|{0} pflanzen
+1119|{0} ernten
+1120|{0}: braucht Wasser, aber dein Krug ist leer. Füll ihn am Brunnen
+1121|{0} gießen
+1122|{0}: noch {1}
+1123|Das Portal der Kathedrale
+1124|Hier ist Tag und Nacht offen. Jeder kann hereinkommen und sich setzen.
+1125|Die Fenster erzählen die Geschichte vom Anfang bis zum Ende. Wenn du Zeit hast, schau sie dir eins nach dem anderen an.
+1126|Halte E oder die linke Maustaste gedrückt, um weiterzuarbeiten
+1127|Mit dem Mausrad oder den Zifferntasten wechselst du die Samen
+1128|Pastor
+1129|Samenhändlerin
+1130|Ja, gern.
+1131|Wie schön. Komm, geh zuerst mit mir hinein.
+1132|Ich möchte mich erst umsehen.
+1133|Keine Eile, lass dir Zeit. Wenn du dich entschieden hast, komm zu mir. Ich bin hier.
+1134|Schön, dich wiederzusehen. Hast du es dir überlegt? Möchtest du bleiben und mit uns dienen?
+1135|Friede sei mit dir! Bist du zum ersten Mal hier? Ich bin der Pastor.
+1136|Die Stadt ist groß, und es fehlt immer an Händen. Gärten wollen bepflanzt, alte Häuser repariert werden, und auch bei den Nachbarn gibt es immer etwas zu tun.
+1137|Möchtest du bleiben und hier mit uns zusammenarbeiten?
+1138|Schau nach oben. Keiner von denen, die diese Kuppel gebaut haben, hat seinen Namen hineingemeißelt.
+1139|So ist es auch mit dem Dienst hier. Ist die Arbeit getan, haben alle einen Ort, an den sie kommen können.
+1140|Komm, ich bringe dich zum Markt. Wer etwas anbauen will, braucht zuerst Samen.
+1141|Sie verkauft Samen. Alles Gemüse der Stadt hat an ihrem Stand angefangen. Geh und sag ihr Guten Tag.
+1142|Dein Zuhause liegt gleich vor dem Osttor. Folge dieser Straße am Weizenfeld vorbei und nimm dann links den Weg hinauf.
+1143|Ich sage es dir ehrlich: Das Haus steht schon lange leer, und das Dach hat ein Loch. Herrichten musst du es selbst.
+1144|Hier ist der Schlüssel, und dazu vier Werkzeuge.
+1145|Besen und Hammer findest du im Haus, Holz liegt in der Nähe. Lass dir Zeit. Ich schaue später vorbei.
+1146|Folge der großen Straße nach Osten
+1147|Folge dieser Straße am Weizenfeld vorbei und nimm dann links den Weg hinauf.
+1148|Wie geht es mit dem Haus voran? Wenn Holz fehlt, such im Gerümpel oder heb welches im Hof auf.
+1149|Ich habe den Rauch schon von der Straße aus gesehen. Aus diesem Haus kam lange keiner mehr.
+1150|Alle haben etwas beigesteuert: ein Bett, einen Tisch, zwei Hocker und eine Truhe. Wir tragen sie dir hinein.
+1151|Jetzt ist es ein Zuhause.
+1152|Das Land hinter dem Haus gehört auch dir. Es lag jahrelang brach, aber die Erde ist gut. Unkraut schneiden, Steine wegräumen, dann kannst du pflanzen.
+1153|Der Brunnen ist gleich daneben. Komm, ich warte drüben am Garten auf dich.
+1154|Schneide zuerst das Unkraut mit der Sichel und hebele Steine und Stümpfe mit der Hacke heraus. Vier freie Beete reichen für den Anfang.
+1155|Grab das freie Land jetzt mit der Hacke um. In lockerer Erde pflanzt es sich leichter.
+1156|Umgegrabene Erde ist bereit für Samen. Fang mit den zwei Päckchen vom Markt an.
+1157|Samen brauchen Wasser. Füll deinen Krug am Brunnen und gieß Beet für Beet.
+1158|Siehst du den Lauch unter dem Unkraut? Den hat vor langer Zeit jemand gepflanzt, und er ist reif. Schneide ihn und leg ihn in die Verkaufskiste am Tor.
+1159|Du lernst schnell.
+1160|Lauch kannst du nach vier Stunden wieder schneiden. Gurken brauchen einen Tag. Ein Tag hier ist ein echter Tag.
+1161|Ruh dich aus, wenn du müde bist, und geh, wohin du magst. Die Pflanzen verwelken nicht. Sie warten auf dich.
+1162|Die Verkaufskiste wird vor Sonnenaufgang geleert. Denk daran, morgen früh hineinzuschauen.
+1163|Dieses Land und dieses Haus gehören jetzt dir. Willkommen im Dienst.
+1164|In deinem Garten ist etwas reif, oder? Ich habe es im Vorbeigehen gerochen.
+1165|Deine Pflanzen haben Durst. Aber keine Eile, sie warten auf dich.
+1166|Schönes Wetter heute. Ein guter Tag für den Garten.
+1167|Die Samenhändlerin hat nach dir gefragt. Sie findet dein Gemüse wunderschön.
+1168|Das Land ist groß, also langsam. Mach erst ein Feld voll, bevor du das nächste öffnest.
+1169|Geh doch mal am Meer spazieren. Du siehst es von deinem Ostfenster aus.
+1170|Du bist also die neue Hilfe? Wunderbar! Nimm diese zwei Päckchen mit, Lauch und Gurken. Die sind am einfachsten.
+1171|Was du erntest, legst du in die Verkaufskiste am Gartentor. Vor Sonnenaufgang holt es jemand ab und lässt das Geld in der Kiste.
+1172|Essen gibt es auf diesem Markt umsonst, Samen nicht. Was man sich verdient hat, pflegt man besser. Komm wieder, wenn du geerntet hast.
+1173|Komm, ich zeige dir, wo du wohnst.
+1174|Was willst du anpflanzen? Such dir etwas aus.
+1175|Wieder da? Die Samen von heute sind frisch geerntet.
+1176|Die halten sich. Samen werden nicht schlecht.
+1177|Mit dem Pastor sprechen
+1178|Die Samenhändlerin begrüßen
+1179|Samen kaufen
+1180|Der Pastor wartet am Portal der Kathedrale auf dich
+1181|Folge dem Pastor in die Kathedrale
+1182|Der Pastor wartet vor dem Osttor
+1183|Folge der großen Straße nach Osten zu deinem Zuhause
+1184|Bring das Haus in Ordnung
+1185|Es klopft. Geh zur Tür
+1186|Mach im Garten hinter dem Haus 4 Beete frei
+1187|Grab 4 Beete mit der Hacke um
+1188|Bepflanze 4 Beete
+1189|Füll den Krug am Brunnen und gieß die Samen
+1190|Ernte den Lauch unter dem Unkraut und leg ihn in die Verkaufskiste
+1191|Der Pastor steht am Gartentor. Sprich mit ihm
+1192|In der Verkaufskiste liegt Geld für dich
+1193|{0} Beet ist reif zur Ernte|{0} Beete sind reif zur Ernte
+1194|{0} Beet braucht Wasser|{0} Beete brauchen Wasser
+1195|Nächste Ernte in {0}
+1196|Tasche
+1197|Samenstand
+1198|Verkaufskiste
+1199|Truhe
+1200|Verkauf: {0}
+1201|Reif in {0}
+1202|Zum Ausbessern von Dach und Tür und zum Feuermachen
+1203|Heb sie auf. Später kannst du damit bauen
+1204|Deine Tasche ist leer.
+1205|Ein Päckchen reicht für ein Beet. Lauch wächst nach dem Schneiden nach und muss nicht neu gepflanzt werden.
+1206|Reif in {0}, bringt {1}, je {2}
+1207|1 kaufen
+1208|6 kaufen
+1209|Was du hier hineinlegst, holt jemand vor Sonnenaufgang ab und lässt das Geld in der Kiste.
+1210|Alles hineinlegen
+1211|1 hineinlegen
+1212|Jetzt in der Kiste
+1213|Zurücknehmen
+1214|Morgen früh bekommst du {0}
+1215|Noch leer. Du kannst verkaufen, was du im Garten erntest.
+1216|Einlagern
+1217|Herausnehmen
+1218|In der Truhe
+1219|Die Truhe ist leer. Hier kannst du aufheben, was du gerade nicht brauchst.
+1220|In der Tasche
+1221|Dein Garten
+1222|Ein kleines Steinhaus auf einem Grashang, dahinter ein eingezäunter Garten
+1223|Vor dem Osttor wartet ein Haus auf dich
+1224|Eigenes Gemüse
+1225|Bring das Haus vor dem Osttor in Ordnung, dann gehört der Garten dahinter dir
+1226|Weiter
+1227|Gescannte Möbel, Werkzeuge und Körbe: Poly Haven, CC0
+1228|Ein leeres Häuschen
+1229|Ein verwilderter Garten

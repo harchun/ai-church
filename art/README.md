@@ -20,6 +20,7 @@
 | `bibles/` | 各語言的整本聖經（`a/bible.json`、`a/b_*.json`） | 各譯本的原始文字檔 |
 | `website-images/`、`map-paper/` | 網站的橫幅、徽章、物件、地圖（`s/`、`a/map.webp`、`a/map_city.webp`）。`city4.py` 把拍好的畫面做成現在網站上的圖，`pins.py` 算旗子的位置 | 從島上拍的畫面 |
 | `three/` | 改過的 three.js（`a/three.js`） | three.js r128 |
+| `home/` | 東門外的住所、園子、作物、工具與手、背包圖示（`a/farm*`、`a/plant*`、`a/h_*`、`s/h/farm.webp`）。做法和順序寫在裡面的 README | Poly Haven 的模型與貼圖、MakeHuman 的身體 |
 | `pack/` | 把模型壓成 `.json`、把畫面轉成 `.webp` | |
 
 用到的套件主要是 numpy、scipy、OpenCV、Pillow、cairocffi、meshoptimizer、scikit-image，有幾個需要 Blender 的 `bpy`；C 程式用 gcc 編成 `.so` 給 Python 呼叫；聲音和影片用 ffmpeg。

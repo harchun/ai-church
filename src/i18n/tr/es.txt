@@ -868,3 +868,191 @@
 1039|Ir al sitio donde puedes escribir una oración
 1040|Todos pueden orar, y otros oran por ti
 1041|Escribe tu oración y cuélgala en el muro. Quien la vea pulsa «Orar por esta persona» y puede dejar una breve oración. Cada vez se enciende una vela más en la catedral de la isla.
+1042|La casa fuera de la puerta este
+1043|Una casita que te confía el pastor. El tejado tiene un agujero y te toca a ti arreglarla. Detrás hay un huerto donde las verduras crecen en tiempo real.
+1044|Arreglar la casa y cultivar tus verduras
+1045|Tu casa
+1046|El pastor te espera en la puerta con una casa para ti
+1047|Habla con el pastor en la puerta de la catedral. Te enseñará el lugar y luego te dará la llave de una casa fuera de la puerta este. El tejado tiene un agujero, el suelo está lleno de hojas y ponerla en orden depende de ti.
+1048|Ir a ver al pastor
+1049|Detrás de la casa hay un huerto, y crece en tiempo real
+1050|Los puerros están listos en cuatro horas, las sandías tardan cinco días y hay seis cultivos en total. Si olvidas regarlos no se marchitan: se detienen y te esperan. Deja la cosecha en la caja de ventas y alguien la recogerá antes del amanecer.
+1051|Abrir la bolsa
+1052|puerros
+1053|pepinos
+1054|lentejas rojas
+1055|cebada
+1056|trigo
+1057|sandías
+1058|madera
+1059|piedras
+1060|semillas de puerro
+1061|semillas de pepino
+1062|semillas de lenteja
+1063|semillas de cebada
+1064|semillas de trigo
+1065|semillas de sandía
+1066|azada
+1067|cántaro
+1068|hoz
+1069|cesta
+1070|escoba
+1071|martillo
+1072|llave
+1073|{0} d {1} h
+1074|{0} día|{0} días
+1075|{0} h {1} min
+1076|{0} h
+1077|{0} min
+1078|Una casita fuera de la puerta este, con un huerto detrás
+1079|Quitar los trastos
+1080|Barrer el suelo
+1081|Reparar el tejado
+1082|Arreglar la puerta y las ventanas
+1083|Encender el hogar
+1084|Los trastos ya no están
+1085|El suelo está limpio
+1086|El tejado está reparado
+1087|La puerta y las ventanas están arregladas
+1088|El hogar está encendido
+1089|Te falta madera: {0}. Busca entre los trastos y alrededor de la casa
+1090|Abrir con la llave
+1091|La bisagra de arriba está suelta y la puerta cuelga torcida
+1092|La puerta está cerrada con llave
+1093|Esta casa lleva mucho tiempo vacía. El pastor, en la puerta de la catedral, tiene la llave
+1094|Sacar estos trastos
+1095|Coger la escoba
+1096|Coger el martillo
+1097|Limpiar la ceniza y encender el fuego
+1098|Abrir el arcón
+1099|Tumbarte a descansar
+1100|Volver a poner el postigo
+1101|Arreglar la puerta de entrada
+1102|Subir por la escalera y reparar el tejado
+1103|Primero necesitas un martillo. Hay uno colgado en la pared oeste, dentro de la casa
+1104|Recoger la madera
+1105|Llenar el cántaro
+1106|Recoger el dinero de las ventas: {0}
+1107|Abrir la caja de ventas
+1108|monedas
+1109|Abre primero el terreno de al lado y después este
+1110|Abrir este terreno por {0} monedas (24 parcelas más)
+1111|Te faltan {0} monedas. Pon cosechas en la caja de ventas y por la mañana tendrás el dinero
+1112|Cortar la hierba
+1113|Sacar la piedra
+1114|Arrancar el tocón
+1115|Bajo la hierba había puerros maduros
+1116|Labrar la tierra
+1117|La tierra está lista, pero no te quedan semillas. Cómpralas en el puesto de semillas del mercado
+1118|Plantar {0}
+1119|Cosechar {0}
+1120|{0}: necesita agua, pero el cántaro está vacío. Llénalo en el pozo
+1121|Regar: {0}
+1122|{0}: faltan {1}
+1123|La puerta de la catedral
+1124|Está abierta de día y de noche. Cualquiera puede entrar y sentarse.
+1125|Las vidrieras cuentan la historia desde el principio hasta el fin. Cuando tengas tiempo, míralas una por una.
+1126|Mantén pulsada la tecla E o el botón izquierdo del ratón para seguir trabajando
+1127|Usa la rueda del ratón o las teclas numéricas para cambiar de semilla
+1128|Pastor
+1129|Vendedora de semillas
+1130|Sí, quiero.
+1131|Estupendo. Ven, entra primero conmigo.
+1132|Antes me gustaría dar una vuelta.
+1133|No hay prisa, tómate tu tiempo. Cuando lo decidas, ven a buscarme. Estaré aquí mismo.
+1134|Nos vemos otra vez. ¿Lo has pensado? ¿Te gustaría quedarte y servir con nosotros?
+1135|¡La paz sea contigo! ¿Es la primera vez que vienes? Soy el pastor de aquí.
+1136|La ciudad es grande y siempre faltan manos. Hay huertos que plantar, casas viejas que reparar y vecinos que necesitan ayuda.
+1137|¿Te gustaría quedarte y trabajar con nosotros en esta obra?
+1138|Mira hacia arriba. Ninguno de los que levantaron esta cúpula grabó su nombre en ella.
+1139|Servir aquí es igual. Cuando el trabajo está hecho, todos tienen un lugar adonde venir.
+1140|Vamos, te llevo al mercado. Para cultivar algo, primero hacen falta semillas.
+1141|Ella vende semillas. Todas las verduras de la ciudad empezaron en su puesto. Ve a saludarla.
+1142|Tu casa está justo fuera de la puerta este. Sigue este camino, pasa el campo de trigo y sube por el sendero de la izquierda.
+1143|Te seré sincero: esa casa lleva mucho tiempo vacía y el tejado tiene un agujero. Tendrás que ponerla en orden con tus manos.
+1144|Aquí tienes la llave y cuatro herramientas.
+1145|Dentro hay una escoba y un martillo, y cerca encontrarás madera. Tómate tu tiempo. Más tarde iré a verte.
+1146|Sigue el camino principal hacia el este
+1147|Sigue este camino, pasa el campo de trigo y sube por el sendero de la izquierda.
+1148|¿Qué tal va la casa? Si te falta madera, busca entre los trastos o recógela en el patio.
+1149|Vi el humo desde el camino. Hacía mucho que no salía humo de esta casa.
+1150|Entre todos hemos reunido una cama, una mesa, dos taburetes y un arcón. Te ayudamos a meterlos.
+1151|Ahora sí parece un hogar.
+1152|El terreno de atrás también es tuyo. Lleva años abandonado, pero la tierra es buena. Corta la hierba, quita las piedras y ya puedes plantar.
+1153|El pozo está al lado. Vamos, te espero junto al huerto.
+1154|Primero corta la hierba con la hoz, y saca las piedras y los tocones con la azada. Con cuatro parcelas limpias basta para empezar.
+1155|Ahora labra con la azada lo que has limpiado. En tierra suelta se planta mejor.
+1156|La tierra labrada ya admite semillas. Empieza con los dos paquetes que te dieron en el mercado.
+1157|Las semillas necesitan agua. Llena el cántaro en el pozo y riega parcela por parcela.
+1158|¿Ves los puerros bajo la hierba? Alguien los plantó hace tiempo y ya están maduros. Córtalos y ponlos en la caja de ventas, junto a la entrada.
+1159|Aprendes rápido.
+1160|Los puerros se pueden cortar otra vez en cuatro horas. Los pepinos tardan un día. Aquí un día es un día de verdad.
+1161|Descansa cuando lo necesites y ve adonde quieras. Las plantas no se marchitan: te esperan.
+1162|Alguien recoge la caja de ventas antes del amanecer. Acuérdate de mirarla mañana por la mañana.
+1163|Este terreno y esta casa ya son tuyos. Te damos la bienvenida a la obra.
+1164|Algo ha madurado en tu huerto, ¿verdad? Lo olí al pasar.
+1165|Tus plantas tienen sed. Pero no corras: te esperarán.
+1166|Qué buen tiempo hace hoy. Un buen día para el huerto.
+1167|La vendedora de semillas preguntó por ti. Dice que tus verduras son preciosas.
+1168|Hay mucho terreno, así que ve con calma. Llena uno antes de abrir el siguiente.
+1169|Date un paseo por la orilla del mar. Se ve desde tu ventana del este.
+1170|¿Así que eres tú quien viene a ayudar? ¡Qué bien! Llévate estos dos paquetes, puerros y pepinos. Son los más fáciles.
+1171|Lo que coseches, ponlo en la caja de ventas, junto a la entrada del huerto. Alguien lo recoge antes del amanecer y deja el dinero en la caja.
+1172|En este mercado la comida es gratis, pero las semillas no. Lo que uno se gana lo cuida mejor. Vuelve cuando tengas cosecha.
+1173|Ven, te enseño dónde vas a vivir.
+1174|¿Qué quieres plantar? Elige tú.
+1175|¿Otra vez por aquí? Las semillas de hoy están recién recogidas.
+1176|Guárdalas sin miedo: las semillas no se estropean.
+1177|Hablar con el pastor
+1178|Saludar a la vendedora de semillas
+1179|Comprar semillas
+1180|El pastor te espera en la puerta de la catedral
+1181|Entra en la catedral con el pastor
+1182|El pastor te espera fuera de la puerta este
+1183|Sigue el camino principal hacia el este hasta tu casa
+1184|Pon la casa en orden
+1185|Llaman a la puerta. Ve a ver quién es
+1186|Limpia 4 parcelas en el huerto de atrás
+1187|Labra 4 parcelas con la azada
+1188|Planta 4 parcelas
+1189|Llena el cántaro en el pozo y riega las semillas
+1190|Cosecha los puerros que hay bajo la hierba y ponlos en la caja de ventas
+1191|El pastor está en la entrada del huerto. Ve a hablar con él
+1192|Tienes dinero en la caja de ventas
+1193|{0} parcela lista para cosechar|{0} parcelas listas para cosechar
+1194|{0} parcela necesita agua|{0} parcelas necesitan agua
+1195|La próxima cosecha madura en {0}
+1196|Bolsa
+1197|Puesto de semillas
+1198|Caja de ventas
+1199|Arcón
+1200|Se vende por {0}
+1201|Madura en {0}
+1202|Para reparar el tejado y la puerta y encender el fuego
+1203|Guárdalo. Más adelante servirá para construir
+1204|La bolsa está vacía.
+1205|Con un paquete se planta una parcela. Los puerros vuelven a crecer tras cortarlos, así que no hace falta replantarlos.
+1206|Madura en {0}. Da {1}, cada uno a {2}
+1207|Comprar 1
+1208|Comprar 6
+1209|Alguien recoge antes del amanecer lo que pongas aquí y deja el dinero en la caja.
+1210|Ponerlo todo
+1211|Poner 1
+1212|Ahora en la caja
+1213|Recuperar
+1214|Mañana por la mañana recibirás {0}
+1215|Todavía no hay nada. Puedes vender lo que coseches en el huerto.
+1216|Guardar
+1217|Sacar
+1218|En el arcón
+1219|El arcón está vacío. Guarda aquí lo que no necesites ahora.
+1220|En la bolsa
+1221|Tu huerto
+1222|Una casita de piedra en una ladera de hierba, con un huerto cercado detrás
+1223|Fuera de la puerta este hay una casa que te espera
+1224|Tu propio huerto
+1225|Pon en orden la casa fuera de la puerta este y el huerto de atrás será tuyo
+1226|Continuar
+1227|Muebles, herramientas y cestas escaneados: Poly Haven, CC0
+1228|Una casita vacía
+1229|Un huerto abandonado

@@ -61,10 +61,14 @@ const island = async (S, o = {}) => {
     for (const k of ['drawElements', 'drawArrays', 'drawElementsInstanced', 'drawArraysInstanced', 'drawRangeElements']) { const f = G[k]; G[k] = function (...a) { if (!window.NODRAW) return f.apply(this, a); }; }
     window.adv = sec => { for (let i = Math.max(1, Math.round(sec * 60)); i--;) { T += 1000 / 60; cb(T); } };
   }, o.ratio || 1);
-  await p.goto(S.url + 'test.html');
+  await p.goto(S.url + 'test.html'); await into(q);
+  return q;
+};
+/* 等島準備好、按下「進入」。重新整理以後也用這個走回去 */
+const into = async q => {
+  const { p } = q;
   for (let k = 0; await p.evaluate(() => document.getElementById('enter').disabled); k++) { if (k > 1200) throw Error('等了十分鐘，島還沒準備好\n' + q.errors.join('\n')); await p.waitForTimeout(500); }
   await p.evaluate(() => { adv(1); document.getElementById('enter').click(); adv(6); }).catch(e => { throw Error('島沒有動起來\n' + (q.errors.join('\n') || e.message)); }); await p.waitForTimeout(1500);
-  return q;
 };
 /* 真的畫一格 */
 const paint = p => p.evaluate(() => { window.NODRAW = 0; __ev('bake()'); adv(1 / 60); adv(1 / 60); window.NODRAW = 1; });
@@ -75,4 +79,4 @@ const skip = new Set([...JSON.parse(src('i18n/strings-zh-only.json')), ...[...sr
 const untranslated = async p => (await p.evaluate(() => { const P = window.I18N_PACK, done = new Set(P ? [...Object.values(P.t), ...Object.values(P.q)].map(I18N.plain) : []); return [...I18N.miss].filter(s => !done.has(s)); }))
   .filter(s => /[\u3400-\u9fff]/.test(s) && !skip.has(s));
 
-module.exports = { start, page, island, paint, untranslated };
+module.exports = { start, page, island, into, paint, untranslated };
