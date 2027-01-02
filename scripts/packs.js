@@ -45,6 +45,7 @@ const pack = l => {
     return { bn: ZH.map(b => toHans(b)), t, q };
   }
   const T = {}, N = books[l], A = table('verses/' + l), ja = l == 'ja';
+  if (l != 'en') for (const [i, v] of Object.entries(lines('en'))) if (strings[i]) T[strings[i]] = v;   // 還沒翻的先用英文頂著
   for (const [i, v] of Object.entries(lines(l))) if (strings[i]) T[strings[i]] = l == 'fr' ? frenchSpace(v) : v;
   for (const [k, b, c] of RANGES) T[k] = N[b] + ' ' + c;
   const q = {}; for (const [i, , k] of VERSES) if (i in A) q[k] = A[i]; for (const k in alias) q[k] = A[alias[k]];

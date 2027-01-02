@@ -83,8 +83,27 @@ def face(B,n):
         if not os.path.exists(p): print('no',f);continue
         A+=w*tgt(p)
     return B+A*.1*(B[:13380,1].max()/1.75 if n=='pilgrim5' else 1.)*(np.arange(len(B))<13380)[:,None]
+SRC={'bishop':'pilgrim2'}
+LOOK['bishop']=dict(tunic='#efe9dc',cloth2='#efe9dc',coat='#5b2450',edge='#c99a3c',hem='#c99a3c',belt='#c99a3c',hair='#dcd8cf',beard=(.085,1400,1.),skin=(.93,.82,.72),stripe=0)
+SKF['bishop']=SKF['pilgrim2'];EXPR['bishop']=dict(smile=.62,brow=.80,ex=[('eyes/{}-eye-bag-incr',.35),('cheek/{}-cheek-volume-incr',.30),('nose/nose-scale-vert-incr',.2),('chin/chin-width-incr',.2)])
+GOLD=hexc('#c9973a')
+def brocade(u,v,k=.06):
+    """織金：菱格裡一朵小花，亮暗交錯"""
+    a,b=u/k+v/k,u/k-v/k;p=np.abs((a%1)-.5),np.abs((b%1)-.5);ln=np.clip((.055-np.minimum(.5-p[0],.5-p[1]))/.03,0,1);fl=np.clip((.17+.05*np.cos(4*np.arctan2(p[1]-.0,p[0]+1e-6))-np.hypot(p[0],p[1]))/.04,0,1);return np.maximum(ln,fl)
+# 有名字的村民：衣服借用原來四種的版型，臉、膚色、鬚髮、布料各人不同
+def _sk(k): q=SKN+k+'/textures/';return k+'/textures/'+sorted(f for f in os.listdir(q) if 'diffuse' in f and 'special' not in f)[0]
+_cl=[('expression/units/caucasian/eye-left-closure',1.),('expression/units/caucasian/eye-right-closure',1.)]
+BASE={'naomi':'pilgrim3','susanna':'pilgrim3','abigail':'pilgrim3','jesse':'pilgrim','asaph':'pilgrim','simeon':'pilgrim2'}
+for n_,sk_,lk_,ex_ in (
+ ('naomi','old_caucasian_female',dict(tunic='#b98d63',cloth2='#7d4437',edge='#e0cfa6',hem='#6a3a30',belt='#5a3b28',hair='#a9a298',skin=(.95,.87,.79)),dict(smile=.62,brow=.55,ex=[('head/head-age-incr',.45),('head/head-fat-incr',.55),('cheek/{}-cheek-volume-incr',.55),('eyes/{}-eye-bag-incr',.5),('nose/nose-scale-horiz-incr',.4),('nose/nose-volume-incr',.3)])),
+ ('susanna','young_asian_female',dict(tunic='#d9b765',cloth2='#2f6c86',edge='#f0e2b8',hem='#b5533c',belt='#8a3f34',hair='#17110e',skin=(.97,.89,.80)),dict(smile=.85,brow=.75,ex=[('head/head-round',.6),('cheek/{}-cheek-volume-incr',.35),('eyes/{}-eye-scale-incr',.25)])),
+ ('abigail','young_african_female',dict(tunic='#8a5a78',cloth2='#3f2e52',edge='#c9a45c',hem='#c9a45c',belt='#c9a45c',hair='#120d0b',skin=(1.05,1.0,.97)),dict(smile=.40,brow=.42,ex=[('chin/chin-width-decr',.5),('cheek/{}-cheek-bones-incr',.6),('nose/nose-scale-vert-incr',.25)])),
+ ('jesse','middleage_asian_male',dict(tunic='#a08a6e',cloth2='#6b4a38',edge='#3f2e24',hem='#5a4030',belt='#3c2a1e',hair='#221a16',beard=(.018,620,.5),skin=(.92,.82,.70)),dict(smile=.50,brow=.60,ex=[('head/head-square',.6),('cheek/{}-cheek-volume-decr',.35),('chin/chin-width-incr',.4),('eyes/{}-eye-bag-incr',.4)])),
+ ('asaph','old_african_male',dict(tunic='#e3d8bf',cloth2='#3f625c',edge='#c9a45c',hem='#3f625c',belt='#6a4a2c',hair='#8f8a84',beard=(.030,800,.55),skin=(1.05,1.02,1.0)),dict(smile=.66,brow=.85,ex=_cl+[('cheek/{}-cheek-volume-decr',.3),('cheek/{}-cheek-bones-incr',.4)])),
+ ('simeon','old_caucasian_male',dict(tunic='#cdbf9a',cloth2='#e6dcc0',coat='#5b6a42',edge='#3c4a2c',hem='#8a7a4a',belt='#4a3a22',hair='#eeebe4',beard=(.125,1600,1.),skin=(.90,.79,.69)),dict(smile=.72,brow=.9,ex=[('head/head-age-incr',.9),('cheek/{}-cheek-volume-decr',.45),('eyes/{}-eye-bag-incr',.9),('nose/nose-scale-vert-incr',.5),('nose/nose-point-down',.5),('nose/nose-volume-incr',.5)]))):
+    LOOK[n_]={**LOOK[BASE[n_]],**lk_};SKF[n_]=_sk(sk_);EXPR[n_]=ex_;SRC[n_]=BASE[n_]
 def build(n,quick=False):
-    L=LOOK[n];d=np.load(f'{n}.npz');B=d['B'];C=d['C'].copy();F=d['F'];U=d['U'];ntf=int(d['ntf']);nt=int(d['nt']);J=joints(B);B=face(B,n);WB=bw();BF=[f for f,g in zip(F0,G0) if g=='body'];BU=[u for u,g in zip(FU0,G0) if g=='body'];M=Mesh();M1=Mesh();t0=time.time()
+    nm=n;L=LOOK[n];B_=face(np.load(f'{SRC.get(n,n)}.npz')['B'],n);SKF_=SKF[nm];n=BASE.get(n,n);hn={'bishop':'pilgrim5'}.get(n,n);d=np.load(f'{SRC.get(nm,nm)}.npz');d={k:d[k] for k in d.files if n!='bishop' or k not in('M','MV','MF','MU','mw','ml')};B=d['B'];C=d['C'].copy();F=d['F'];U=d['U'];ntf=int(d['ntf']);nt=int(d['nt']);J=joints(B);B=B_;WB=bw();BF=[f for f,g in zip(F0,G0) if g=='body'];BU=[u for u,g in zip(FU0,G0) if g=='body'];M=Mesh();M1=Mesh();t0=time.time()
     C=relax(C,F);tg_=np.arange(len(F))<ntf;F,U,tg_,CN=clean(C,F,U,tg_);ntf=int(tg_.sum());MV=relax(d['M'],d['MF'],2,4,4) if 'M' in d else None;fr=lambda u:u[:,:,0].mean(1)<1.
     q=U[:ntf];k=fr(q);parts=[('tf',C,F[:ntf][k],q[k]),('tb',C,F[:ntf][~k],q[~k]-np.array([2,0]))]
     if len(F)>ntf: q=U[ntf:]-np.array([10,0]);k=fr(q);parts+=[('cf',C,F[ntf:][k],q[k]),('cb',C,F[ntf:][~k],q[~k]-np.array([2,0]))]
@@ -108,7 +127,7 @@ def build(n,quick=False):
             O[i]=1-h/nd
         return O,see
     # ---- 版面
-    reg={'h':((326,90,512,438),1.5),'b':((4,12,388,442),.62),'f':((10,409,393,508),1.)};fix=[(k,int((a[2]-a[0])*s),int((a[3]-a[1])*s)) for k,(a,s) in reg.items()]+[('eye',72,72),('lea',160,56),('card',208,176),('bd',176,150),('hr',150,200)]+([('band',160,40)] if n in('pilgrim2','pilgrim4') else [])
+    reg={'h':((326,90,512,438),1.5),'b':((4,12,388,442),.62),'f':((10,409,393,508),1.)};fix=[(k,int((a[2]-a[0])*s),int((a[3]-a[1])*s)) for k,(a,s) in reg.items()]+[('eye',72,72),('lea',160,56),('card',208,176),('bd',176,150),('hr',150,200)]+([('band',160,40)] if n in('pilgrim2','pilgrim4') else [('mit',300,150),('sto',44,330),('gld',40,40),('clr',260,84)] if n=='bishop' else [])
     for PPM in range(320,120,-4):
         it=[(a,int(np.ptp(u[:,:,0])*PPM)+2,int(np.ptp(u[:,:,1])*PPM)+2) for a,v,f,u in parts];lay=pack(fix+it)
         if lay: break
@@ -118,7 +137,7 @@ def build(n,quick=False):
     kd=cKDTree(B[:13380]);hip=J['upperleg01.L____head'][1];kn=J['lowerleg01.L____head'][1]
     # 袖子跟著手臂，衣身不被手臂拉走
     import re as _re
-    src=open('sim.py').read();cfg=eval(src[src.index('CFG={')+4:src.index('def waist')]);tu=cfg[n]['tu'];ct=cfg[n].get('coat',{});pat=np.zeros((len(C),2));isc=np.zeros(len(C),bool)
+    src=open('sim.py').read();cfg=eval(src[src.index('CFG={')+4:src.index('def waist')]);tu=cfg[SRC.get(n,n)]['tu'];ct=cfg[SRC.get(n,n)].get('coat',{});pat=np.zeros((len(C),2));isc=np.zeros(len(C),bool)
     for f,u,t in zip(F,U,np.arange(len(F))<ntf):
         for i,p in zip(f,u): x=p[0]-(0 if t else 10);pat[i]=(x-2 if x>1. else x,p[1]);isc[i]=not t
     def sleeve(V,W):
@@ -165,7 +184,7 @@ def build(n,quick=False):
             ff.append(r)
         G=np.array(G);uv=np.array(X);T=tri(np.array(ff));px=np.c_[x0+1+(uv[:,0]-umin)*PPM,y0+1+(vmax-uv[:,1])*PPM];Nn=(MN if m_ else CN)[G];A=(AM if m_ else AO)[G];se=(SM if m_ else SE)[G];P=v[G];ras(Hi,HM,T,px,Nn)
         cc=np.zeros((N,N,4),np.float32);m1=np.zeros((N,N),np.uint8);ras(cc,m1,T,px,np.c_[uv,A,P[:,1]]);mm=m1>0;uu,vv,oc,hy=[cc[...,i] for i in range(4)];base=hexc(L['cloth2'] if m_ else L['coat'] if a[0]=='c' else L['tunic']);z=np.broadcast_to(base,(N,N,3)).copy().astype(np.float32)
-        if a[0]=='c': p=(uu/.115)%1;st=(p<.30)|((p>.42)&(p<.47));z=np.where(st[...,None],z*np.array([.42,.36,.32]),z)
+        if a[0]=='c' and n!='bishop': p=(uu/.115)%1;st=(p<.30)|((p>.42)&(p<.47));z=np.where(st[...,None],z*np.array([.42,.36,.32]),z)
         ed=hexc(L['edge']);hm=hexc(L['hem']);B_=lambda e,a,b:np.clip((e-a)*PPM+.5,0,1)*np.clip((b-e)*PPM+.5,0,1);mixc=lambda z,c,k:z*(1-k[...,None])+c*k[...,None]
         if m_:
             w_,l_=float(d['mw']),float(d['ml']);e=np.minimum(np.minimum(w_/2-abs(uu),-vv),l_+vv);bandw=B_(e,.035,.052)+B_(e,.062,.070)
@@ -176,6 +195,12 @@ def build(n,quick=False):
         else:
             e=vv-uv[:,1].min();z=mixc(z,hm if a[0]=='t' else ed*1.6,B_(e,.05,.085)+B_(e,.10,.112))
             if a[0]=='t': W_=uv[:,0].max();q=W_-abs(uu);z=mixc(z,hm,B_(q,.03,.055)*(vv>-.4));nk_=L.get('neck',(.115,.10,.045));s_=np.hypot(uu/nk_[0],vv/(nk_[1] if a=='tf' else nk_[2]));z=mixc(z,hm,np.clip((s_-1.06)*.1*PPM+.5,0,1)*np.clip((1.22-s_)*.1*PPM+.5,0,1)*(vv>-.14))
+        if n=='bishop' and a[0]=='c':
+            z=np.broadcast_to(base,(N,N,3)).astype(np.float32)*(1+.55*brocade(uu,vv,.085))[...,None];e=vv-uv[:,1].min();bd_=np.clip((.135-e)*PPM+.5,0,1)*np.clip((e-.018)*PPM+.5,0,1)
+            if a=='cf': bd_=np.maximum(bd_,np.clip((.088-abs(uu))*PPM+.5,0,1)*np.clip((abs(uu)-.006)*PPM+.5,0,1))
+            q=vv if a=='cf' else uu;c_=((vv+.02)%.19-.095) if a=='cf' else ((uu+.05)%.19-.095);o_=abs(uu)-.047 if a=='cf' else e-.077;o_=np.where(e<.135,e-.077,o_) if a=='cf' else o_;c_=np.where(e<.135,(uu+.05)%.19-.095,c_) if a=='cf' else c_;ro=np.hypot(c_,o_);cr=np.maximum(np.clip((.007-abs(c_))*PPM+.5,0,1)*(abs(o_)<.026),np.clip((.007-abs(o_))*PPM+.5,0,1)*(abs(c_)<.026));rg=np.clip((.036-ro)*PPM+.5,0,1)*np.clip((ro-.030)*PPM+.5,0,1)
+            g_=GOLD*(.72+.60*brocade(uu,vv,.030))[...,None];g_=mixc(g_,GOLD*.34,np.maximum(cr,rg));z=mixc(z,g_.astype(np.float32),bd_);z=mixc(z,GOLD*1.5,np.clip((.145-e)*PPM+.5,0,1)*np.clip((e-.135)*PPM+.5,0,1))
+            if a=='cf': z=mixc(z,GOLD*1.5,np.clip((.097-abs(uu))*PPM+.5,0,1)*np.clip((abs(uu)-.088)*PPM+.5,0,1))
         nz=noise(N,N,60,4,1)[...,None];n2=noise(N,N,5,2,2)[...,None];z=z*(.74+.52*nz)*(.90+.20*n2);dirt=np.clip((.30-hy)/.30,0,1)[...,None];z=z*(1-.40*dirt)+hexc('#8a7350')*.30*dirt;z*=(.26+.74*np.clip(oc,0,1)**1.1)[...,None];col[mm]=z[mm];PM[mm]=1
         # 永遠看不到的內層拿掉
         keep=se[T].any(1);T=T[keep];g=np.unique(T);re=-np.ones(len(G),int);re[g]=np.arange(len(g));T=re[T];W=(WM_ if m_ else WC)[G]
@@ -204,7 +229,7 @@ def build(n,quick=False):
     for u in BU: isl.setdefault(fd(u[0]),[]).append(np.c_[UV0[u][:,0],1-UV0[u][:,1]]*512)
     kind={}
     for k,v in isl.items(): p=np.concatenate(v);a,b=p.min(0),p.max(0);kind[k]='h' if a[0]>320 and b[1]<440 else 'x' if a[0]>380 or b[0]<80 and b[1]<240 else 'b' if b[1]<445 and a[1]<100 else 'f'
-    S=np.asarray(Image.open(SKN+SKF[n]).convert('RGB').resize((1024,1024),Image.LANCZOS),np.float32)/255;S=lin(S)*np.array(L['skin'])
+    S=np.asarray(Image.open(SKN+SKF_).convert('RGB').resize((1024,1024),Image.LANCZOS),np.float32)/255;S=lin(S)*np.array(L['skin'])
     for k,((a0,b0,a1,b1),s) in reg.items():
         w,h=int((a1-a0)*s),int((b1-b0)*s);X0,Y0=lay[k];col[Y0:Y0+h,X0:X0+w]=cv2.resize(S[b0*2:b1*2,a0*2:a1*2].astype(np.float32),(w,h),interpolation=cv2.INTER_AREA if s<2 else cv2.INTER_CUBIC);PM[Y0:Y0+h,X0:X0+w]=2
     key={};SI=[];SU=[];ST=[];bs0=bvh(B,BT)
@@ -282,7 +307,7 @@ def build(n,quick=False):
         V,nn,Q,T=ring(cl,c0,I3[0],I3[2],I3[1],64,[(-.027,-.004),(-.024,.007),(-.008,.0095),(.008,.0095),(.024,.007),(.027,-.004)],wob=.004,fn=lambda a:(lambda p,q:p*q/np.hypot(q*np.cos(a),p*np.sin(a))+.050)(float(d['wa'][0])+.006,float(d['wa'][1])+.006));V=under(V,c0);W=WC[:nt][kc.query(V,k=6)[1]].mean(1);M.add(V,nn,Q,T,W,5);M1.add(V,nn,Q,T,W,5)
         V=[];Q=[];T=[]
         hk=min(1,B[:13380,1].max()/1.72);hk=hk if hk>.9 else hk*.86
-        for s,(xx,ln) in enumerate(((.040,.40*hk),(.080,.32*hk))):
+        for s,(xx,ln) in enumerate(((.040,.40*hk),(.080,.32*hk)) if n!='bishop' else ()):
             o=len(V);n1=14;pz=None
             for i in range(n1+1):
                 t=i/n1;yy=yb-.008-ln*t;xc=xx+.012*np.sin(t*3+s)+.02*t*s
@@ -291,15 +316,16 @@ def build(n,quick=False):
             for i in range(n1):
                 for j in range(2): a=o+i*3+j;b=a+3;T+=[(a,b,b+1),(a,b+1,a+1)]
         # 結
-        o=len(V);kc_=np.array([.058,yb-.002,0]);h=cl.ray_cast(vec((.058,yb,.8)),vec((0,0,-1)),1.);kc_[2]=(h[0][2] if h[0] is not None else c0[2]+.14)+.013
-        for i in range(7):
+        o=len(V);KN=0 if n=='bishop' else 1;kc_=np.array([.058,yb-.002,0]);h=cl.ray_cast(vec((.058,yb,.8)),vec((0,0,-1)),1.);kc_[2]=(h[0][2] if h[0] is not None else c0[2]+.14)+.013
+        for i in range(7*KN):
             th=i/6*np.pi
             for j in range(10): ph=j/10*2*np.pi;V.append(kc_+np.array([.026*np.cos(th),.019*np.sin(th)*np.cos(ph),.013*np.sin(th)*np.sin(ph)]));Q.append([lx+30+i*10,ly+6+j*4.6])
-        for i in range(6):
+        for i in range(6*KN):
             for j in range(10): a=o+i*10+j;b=o+i*10+(j+1)%10;T+=[(a,a+10,b+10),(a,b+10,b)]
-        V=under(np.array(V),c0);T=np.array(T);nn=vnorm(V,T);k=nn[o:]*(V[o:]-kc_)
-        if k.sum()<0: T[-120:]=T[-120:][:,::-1];nn=vnorm(V,T)
-        W=WC[:nt][kc.query(V,k=6)[1]].mean(1);M.add(V,nn,Q:=np.array(Q),T,W,5);M1.add(V,nn,Q,T,W,5)
+        if KN:
+            V=under(np.array(V),c0);T=np.array(T);nn=vnorm(V,T);k=nn[o:]*(V[o:]-kc_)
+            if k.sum()<0: T[-120:]=T[-120:][:,::-1];nn=vnorm(V,T)
+            W=WC[:nt][kc.query(V,k=6)[1]].mean(1);Q=np.array(Q);M.add(V,nn,Q,T,W,5);M1.add(V,nn,Q,T,W,5)
     # ---- 涼鞋
     bb=bvh(B,BT)
     for s,sd in (('L',1),('R',-1)):
@@ -360,9 +386,9 @@ def build(n,quick=False):
             dr=np.array([np.sign(P[0])*.75 if must else P[0]*4.,-.9 if not must else -.55,.05])+rng.normal(0,.10 if not curl else .28,3);dr-=nn*(dr@nn)*.92;dr/=np.linalg.norm(dr);dr+=nn*(.13 if not curl else .24);card(P-nn*.0012,dr,nn,l*1.08,.0115+l*.10,.30,2 if not long else 3,c=.75+.7*rng.random())
     # 頭髮
     u0=np.full(len(B),-1);[u0.__setitem__(i,k) for f,u in zip(BF,BU) if kind[fd(u[0])]=='h' for i,k in zip(f,u)];g=np.where(u0>=0)[0];lum=cv2.GaussianBlur((S@np.array([.3,.59,.11])).astype(np.float32),(0,0),5);p=UV0[u0[g]];lv=lum[np.clip(((1-p[:,1])*1024).astype(int),0,1023),np.clip((p[:,0]*1024).astype(int),0,1023)];ck=(abs(B[g][:,1]-(ey[1]-.03))<.015)&(B[g][:,2]>ez-.01);ref=np.median(lv[ck]);hmV=np.zeros(len(B));hmV[g]=sst(.80,.50,lv/ref);x,y,z=B.T;hmV*=np.clip((y-(ey[1]-.075))/.02,0,1)*(1-((z>ez-.035)&(y<ey[1]+.036)));hmV*=np.clip(((ez-.030)-z)/.012+np.clip((y-ey[1]-.040)/.012,0,1),0,1)
-    if n in('pilgrim4','pilgrim5'): hmV=np.maximum(hmV,sst(ey[1]-.088,ey[1]-.066,y)*sst(ez-.108,ez-.124,z)*(u0>=0))  # 後腦勺
-    if n!='pilgrim4':  # 頭巾底下露出的髮際線
-        hl=np.interp(z-ez,[-.100,-.078,-.060,-.040,-.012,.02],[-.050,-.022,.004,.034,.050,.053] if n!='pilgrim2' else [-.055,-.030,.000,.045,.064,.068]);front=sst(-.004,.007,(y-ey[1])-hl)*(z>ez-.115)*(y>ey[1]-.055);ear=np.clip(1-np.hypot((z-(ez-.092))/.026,(y-(ey[1]-.022))/.036),0,1)*(abs(x)>.062);hmV=np.maximum(hmV*(z<ez-.05),front*(1-np.clip(ear*3,0,1)));hmV[u0<0]=0
+    if hn in('pilgrim4','pilgrim5'): hmV=np.maximum(hmV,sst(ey[1]-.088,ey[1]-.066,y)*sst(ez-.108,ez-.124,z)*(u0>=0))  # 後腦勺
+    if hn!='pilgrim4':  # 頭巾底下露出的髮際線
+        hl=np.interp(z-ez,[-.100,-.078,-.060,-.040,-.012,.02],[-.050,-.022,.004,.034,.050,.053] if hn!='pilgrim2' else [-.055,-.030,.000,.045,.064,.068]);front=sst(-.004,.007,(y-ey[1])-hl)*(z>ez-.115)*(y>ey[1]-.055);ear=np.clip(1-np.hypot((z-(ez-.092))/.026,(y-(ey[1]-.022))/.036),0,1)*(abs(x)>.062);hmV=np.maximum(hmV*(z<ez-.05),front*(1-np.clip(ear*3,0,1)));hmV[u0<0]=0
     lim=np.full(len(B),9.)
     if outer is not None:
         for i in g:
@@ -372,7 +398,7 @@ def build(n,quick=False):
     if len(T):
         if outer is not None:
             ze=MV[:,2][MV[:,1]>B[g,1].max()-.05].max();cov=np.zeros(len(B),bool);cov[np.unique(T)]=[outer.ray_cast(vec(B[i]),vec(NB[i]),.05)[0] is not None and B[i,2]<ze-.030 for i in np.unique(T)];T=T[~cov[T].all(1)]
-        th={'pilgrim5':.015,'pilgrim':.012,'pilgrim2':.007,'pilgrim3':.013,'pilgrim4':.013}[n];b=sst(0,.7,hmV);rough=(np.random.default_rng(5).random(len(B))-.5)*(.006 if curl else .002);disp=NB*np.minimum(b*(th+rough),lim)[:,None];X,Nn=shell(hmV,disp,T);g=np.unique(T);re=-np.ones(len(B),int);re[g]=np.arange(len(g));lm=lim[g];X,Nn,ms,T=sub(X[g],Nn[g],hmV[g],re[T]);hx2,hy2=lay['hr'];w,h=150,200;zf=X[:,2].max();ycc=ey[1]+.015;ang=np.arctan2(X[:,0],X[:,1]-ycc);uu=np.c_[hx2+3+np.clip((zf-X[:,2])/.235,0,1)*144,hy2+3+(ang/2.6+1)/2*194];im=np.ones((h,w),np.float32)*(.34 if not curl else .30)
+        th={'pilgrim5':.015,'pilgrim':.012,'pilgrim2':.007,'pilgrim3':.013,'pilgrim4':.013}[hn];b=sst(0,.7,hmV);rough=(np.random.default_rng(5).random(len(B))-.5)*(.006 if curl else .002);disp=NB*np.minimum(b*(th+rough),lim)[:,None];X,Nn=shell(hmV,disp,T);g=np.unique(T);re=-np.ones(len(B),int);re[g]=np.arange(len(g));lm=lim[g];X,Nn,ms,T=sub(X[g],Nn[g],hmV[g],re[T]);hx2,hy2=lay['hr'];w,h=150,200;zf=X[:,2].max();ycc=ey[1]+.015;ang=np.arctan2(X[:,0],X[:,1]-ycc);uu=np.c_[hx2+3+np.clip((zf-X[:,2])/.235,0,1)*144,hy2+3+(ang/2.6+1)/2*194];im=np.ones((h,w),np.float32)*(.34 if not curl else .30)
         for i in range(2200 if not curl else 3000):
             if curl: x0,y0=rng.random()*w,rng.random()*h;rr=1.5+rng.random()*3;a0=rng.random()*6;pts=[[x0+rr*np.cos(a0+t*4),y0+rr*np.sin(a0+t*4)] for t in np.linspace(0,1,8)]
             else: sg=1 if rng.random()<.5 else -1;x0=rng.random()*w*1.1-10;d0=rng.random()*90;l=18+rng.random()*34;y0=h/2+sg*d0;bk=.25+.5*rng.random();am=rng.normal(0,1.2);ph=rng.random()*6;pts=[[x0+bk*t*l+am*np.sin(t*4+ph),y0+sg*t*l] for t in np.linspace(0,1,10)]
@@ -383,11 +409,11 @@ def build(n,quick=False):
         HX,HT_,HN_=X,T,Nn;mc=ms[T].mean(1);A=np.linalg.norm(np.cross(X[T][:,1]-X[T][:,0],X[T][:,2]-X[T][:,0]),axis=1);edge=np.clip(1-abs(mc-.45)/.45,0,1);vis2=np.ones(len(T))
         if outer is not None:
             for i,t in enumerate(T): q=X[t].mean(0);w_=Nn[t].mean(0);vis2[i]=outer.ray_cast(vec(q),vec(w_/np.linalg.norm(w_)),.05)[0] is None
-        p=A*vis2*(mc>.15)*(edge*2.2+(1. if curl else .35));cnt=(860 if curl else 0 if n=='pilgrim2' else 620 if n=='pilgrim5' else 210) if p.sum()>0 else 0
+        p=A*vis2*(mc>.15)*(edge*2.2+(1. if curl else .35));cnt=(860 if curl else 0 if n=='pilgrim2' else 620 if hn=='pilgrim5' else 210) if p.sum()>0 else 0
         for i in (rng.choice(len(T),cnt,p=p/p.sum()) if cnt else []):
             r=rng.dirichlet([1,1,1]);P=(X[T[i]]*r[:,None]).sum(0);nn=Nn[T[i]].mean(0);nn/=np.linalg.norm(nn);s=np.sign(P[0]) or 1
             if curl: tv=rng.normal(0,1,3);tv-=nn*(tv@nn);tv/=np.linalg.norm(tv);card(P-nn*.002,tv+nn*.34,nn,.013+rng.random()*.010,.015,.1,1,c=.7+.9*rng.random())
-            else: dr=np.array([s*.55,-.42,-.72] if n!='pilgrim5' else [s*.45,-.6,.35 if P[2]>ez-.05 else -.45])+rng.normal(0,.06 if n!='pilgrim5' else .14,3);dr-=nn*(dr@nn)*(1.02 if n!='pilgrim5' else .90);dr/=np.linalg.norm(dr);card(P-nn*.001,dr,nn,.022+rng.random()*.022,.012,.12,3,c=.7+.7*rng.random())
+            else: dr=np.array([s*.55,-.42,-.72] if hn!='pilgrim5' else [s*.45,-.6,.35 if P[2]>ez-.05 else -.45])+rng.normal(0,.06 if hn!='pilgrim5' else .14,3);dr-=nn*(dr@nn)*(1.02 if hn!='pilgrim5' else .90);dr/=np.linalg.norm(dr);card(P-nn*.001,dr,nn,.022+rng.random()*.022,.012,.12,3,c=.7+.7*rng.random())
     if HV:
         HV=np.array(HV);HN=np.array(HN);HN/=np.linalg.norm(HN,axis=1,keepdims=True)
         if outer is not None:  # 不穿出頭巾
@@ -399,6 +425,88 @@ def build(n,quick=False):
     # ---- 頭箍、頭帶
     if n in('pilgrim2','pilgrim4'):
         X,Y=lay['band'];bc=hexc(L['band'] if n=='pilgrim4' else '#1c1512');col[Y:Y+40,X:X+160]=np.ones((40,160,3))*bc*(.6+.8*noise(40,160,6,3,14)[...,None])*(.8+.2*np.sin(np.arange(40)*1.1)[:,None,None]);PM[Y:Y+40,X:X+160]=1;tree=outer if n=='pilgrim2' else bvh(HX,HT_);bh=bvh(np.concatenate([B,HX]) if n=='pilgrim4' else np.concatenate([B,MV]),np.concatenate([BT,HT_+len(B)]) if n=='pilgrim4' else np.concatenate([BT,MT+len(B)]));tl=-.10 if n=='pilgrim4' else .10;ax_=np.array([0,np.cos(tl),np.sin(tl)]);uz=np.array([0,-np.sin(tl),np.cos(tl)]);c=np.array([0,ey[1]+(.060 if n=='pilgrim4' else .064),ez-.080]);prof=[(-.020,-.002),(-.018,.0035),(-.006,.0055),(.004,.0045),(.014,.0055),(.017,-.002)] if n=='pilgrim4' else [(-.011,.0),(-.009,.006),(-.002,.008),(.001,.004),(.004,.008),(.011,.006),(.013,.0)];V,nn,Q,T=ring(bh,c,I3[0],uz,ax_,44,prof,R=.3,rect=(X,Y,160,40),smooth=2,wob=.0015);W=np.zeros((len(V),12));W[:,2]=1;M.add(V,nn,Q,T,W,7);M1.add(V,nn,Q,T,W,7)
+    if n=='bishop':
+        KEEP0={id(Q_):len(Q_.V) for Q_ in (M,M1)}
+        X,Y=lay['mit'];w,h=300,150;yy,xx=np.mgrid[0:h,0:w].astype(np.float32);ang=xx/w*2*np.pi;hp,hs=.285,.120;tp_=lambda a:hp-(hp-hs)*np.abs(np.cos(a))**1.05;y_m=(1-yy/h)*hp;H_=tp_(ang);fx=np.minimum(abs(ang-np.pi/2),abs(ang-np.pi*1.5))*.098;im_=np.ones((h,w,3),np.float32)*hexc('#f3ecdc')*(.86+.22*brocade(ang*.098,y_m,.030))[...,None];gb=np.clip((.046-y_m)*520+.5,0,1);gb=np.maximum(gb,np.clip((.021-fx)*520+.5,0,1)*(np.sin(ang)**2>.3));gb=np.maximum(gb,np.clip((y_m-(H_-.015))*520+.5,0,1));g_=GOLD*(.80+.55*brocade(ang*.098,y_m,.016))[...,None];im_=im_*(1-gb[...,None])+g_*gb[...,None]
+        for c_ in (np.pi/2,np.pi*1.5):
+            for dx_,dy_,rc in ((.0,.024,(.30,.02,.03)),(.038,.024,(.02,.13,.06)),(-.038,.024,(.02,.13,.06)),(.0,.080,(.30,.02,.03)),(0,.215,(.30,.02,.03))):
+                rr_=np.hypot((ang-c_)*.098-dx_,y_m-dy_);k=np.clip((.0085-rr_)*520+.5,0,1)[...,None];im_=im_*(1-k)+GOLD*.40*k;k=np.clip((.0062-rr_)*520+.5,0,1)[...,None];im_=im_*(1-k)+np.array(rc,np.float32)*(1+1.4*np.clip(1-np.hypot((ang-c_)*.098-dx_+.002,y_m-dy_-.002)/.003,0,1))[...,None]*k
+            x1=(ang-c_)*.098;y1=y_m-.150;k=np.maximum(np.clip((.0065-abs(x1))*520+.5,0,1)*(abs(y1)<.045),np.clip((.0065-abs(y1-.010))*520+.5,0,1)*(abs(x1)<.033))[...,None];im_=im_*(1-k)+GOLD*.30*k
+        col[Y:Y+h,X:X+w]=im_;PM[Y:Y+h,X:X+w]=1
+        hy_=ey[1]+.046;pt=np.concatenate([HX,B[np.unique(BT)]]);sl=pt[(abs(pt[:,1]-hy_)<.02)&(pt[:,1]>ey[1])];Rx=np.percentile(abs(sl[:,0]),99)+.007;z0_,z1_=sl[:,2].min()-.006,sl[:,2].max()+.006;zc_=(z0_+z1_)/2;Rz=(z1_-z0_)/2;K,mv=96,18;V=[];Q=[];T=[];tl=-.14
+        for i in range(K+1):
+            a=i/K*2*np.pi
+            for j in range(mv+1):
+                yv=j/mv*tp_(a);t=yv/hp;p=np.array([np.cos(a)*Rx*(1+.16*t*(1.5-t)),yv,np.sin(a)*Rz*(1-.66*t**1.35)]);p=np.array([p[0],p[1]*np.cos(tl)-p[2]*np.sin(tl)*.0+(-p[2]*np.sin(-tl))*.55,p[2]+p[1]*np.sin(tl)]);V.append(p+np.array([0,hy_-.006,zc_]));Q.append([X+1+i/K*(w-2),Y+1+(1-t)*(h-2)])
+        for i in range(K):
+            for j in range(mv): a=i*(mv+1)+j;b=a+mv+1;T+=[(a,a+1,b+1),(a,b+1,b)]
+        V=np.array(V);T=np.array(T);nn=vnorm(V,T);c3=np.array([0,hy_+.10,zc_])
+        if (nn*(V-c3)).sum()<0: T=T[:,::-1];nn=vnorm(V,T)
+        e=nn[:mv+1]+nn[-mv-1:];e/=np.linalg.norm(e,axis=1,keepdims=True);nn[:mv+1]=nn[-mv-1:]=e;W=np.zeros((len(V),12));W[:,2]=1;M.add(V,nn,np.array(Q),T,W,1);M1.add(V,nn,np.array(Q),T,W,1)
+        # 聖帶：從肩上順著胸前垂下來；背後是主教冠的兩條飄帶
+        X,Y=lay['sto'];w,h=44,330;yy,xx=np.mgrid[0:h,0:w].astype(np.float32);u_=(xx-w/2)/w*.078;v_=yy/h*1.0;im_=np.ones((h,w,3),np.float32)*hexc('#f4eddd')*(.84+.26*brocade(u_,v_,.026))[...,None];k=np.clip((abs(u_)-.030)*520+.5,0,1);k=np.maximum(k,np.clip((v_-.955)*300,0,1));im_=im_*(1-k[...,None])+GOLD*k[...,None]
+        for cv_ in (.30,.52,.74,.90): x1=u_;y1=v_-cv_;k=np.maximum(np.clip((.0055-abs(x1))*520+.5,0,1)*(abs(y1)<.034),np.clip((.0055-abs(y1+.008))*520+.5,0,1)*(abs(x1)<.022))[...,None];im_=im_*(1-k)+GOLD*.55*k
+        col[Y:Y+h,X:X+w]=im_;PM[Y:Y+h,X:X+w]=1;allc=bvh(C2,tri(F));kc2=cKDTree(C);ys=J['neck01____head'][1]
+        def strip(xf,y0,y1,wd,sg,off,n1=34,Wt=None,zlim=None):
+            V=[];Q=[];T=[]
+            for i in range(n1+1):
+                t=i/n1;yy_=y0+(y1-y0)*t;xc=xf(t)
+                for j in range(5):
+                    dx=(j/4-.5)*wd;hh=allc.ray_cast(vec((xc+dx,yy_,.9*sg)),vec((0,0,-sg)),1.4);zz=hh[0][2] if hh[0] is not None else np.nan;V.append([xc+dx,yy_,zz+sg*off]);Q.append([X+2+j/4*(w-4),Y+2+t*(h-4)])
+            V=np.array(V);zz=V[:,2].reshape(-1,5)
+            for i in range(len(zz)):
+                if np.isnan(zz[i]).any(): zz[i]=np.where(np.isnan(zz[i]),np.nanmean(zz[i]) if not np.isnan(zz[i]).all() else zz[i-1].mean(),zz[i])
+            for _ in range(3): q_=zz.copy();q_[1:-1]=np.maximum(zz[1:-1],(zz[:-2]+2*zz[1:-1]+zz[2:])/4) if sg>0 else np.minimum(zz[1:-1],(zz[:-2]+2*zz[1:-1]+zz[2:])/4);zz[:]=q_
+            V[:,2]=zz.reshape(-1)
+            for i in range(n1):
+                for j in range(4): a=i*5+j;b=a+5;T+=[(a,b,b+1),(a,b+1,a+1)]
+            T=np.array(T);nn=vnorm(V,T)
+            if (nn[:,2]*sg).sum()<0: T=T[:,::-1];nn=vnorm(V,T)
+            W=WC[kc2.query(V,k=6)[1]].mean(1);M.add(V,nn,np.array(Q),T,W,1);M1.add(V,nn,np.array(Q),T,W,1);return V
+        for s in (1,-1): strip(lambda t,s=s:s*(.064-.006*min(1,t*3.2)),ys-.115,.30,.070,1,.011)
+        # 披肩：蓋住兩肩，外緣一道金邊，貼著脖子立起來一點
+        bl_=tri(BF);bl_=bl_[(B[bl_][:,:,1]<ys+.015).all(1)];sh_=bvh(np.concatenate([B,C2]),np.concatenate([bl_,tri(F)+len(B)]));nk=B[np.unique(BT)];nk=nk[abs(nk[:,1]-(ys+.035))<.012];nk=nk[np.hypot(nk[:,0],nk[:,2]-np.median(nk[:,2]))<.11];zn=(nk[:,2].max()+nk[:,2].min())/2;rn=(abs(nk[:,0]).max()+.006,(nk[:,2].max()-nk[:,2].min())/2+.006);K,mr=72,16;K_=K;c5=np.array([0,ys-.115,zn+.005]);RD=np.zeros((K,mr+1));DD=np.zeros((K,mr+1,3))
+        for i in range(K):
+            a=i/K*2*np.pi;ca,sa=np.cos(a),np.sin(a);r0=1/np.hypot(ca/rn[0],sa/rn[1]);f0=np.arctan2(r0,.115);f1=1.72+.10*abs(ca)+(.12 if sa>0 else .05)*abs(sa)**2
+            for j in range(mr+1):
+                t=max(0,(j-2)/(mr-2));f=f0+(f1-f0)*t;D=np.array([ca*np.sin(f),np.cos(f),sa*np.sin(f)]);DD[i,j]=D;hh=sh_.ray_cast(vec(c5+D*.50),vec(-D),.50);RD[i,j]=.50-hh[3] if hh[0] is not None else np.nan
+        for i in range(K):
+            g_=RD[i];ok_=~np.isnan(g_);g_[~ok_]=np.interp(np.where(~ok_)[0],np.where(ok_)[0],g_[ok_]) if ok_.any() else .2
+        for k_ in range(14):
+            q_=RD.copy();q_[:,1:-1]=.25*(RD[:,:-2]+RD[:,2:]+np.roll(RD,1,0)[:,1:-1]+np.roll(RD,-1,0)[:,1:-1]);q_[:,-1]=.5*RD[:,-1]+.25*(np.roll(RD[:,-1],1)+np.roll(RD[:,-1],-1));RD=np.maximum(q_,RD) if k_<9 else q_
+        PT_=c5+DD*(RD+.015)[...,None];XZ=PT_[:,:,[0,2]];YY=PT_[:,:,1].copy();XZ[:,0]=XZ[:,1]=XZ[:,2];XZ[:,0]=np.array([0,zn])+(XZ[:,2]-np.array([0,zn]))*.96;YY[:,0]=YY[:,2]+.040;YY[:,1]=YY[:,2]+.018
+        X,Y=lay['clr'];w,h=260,84;yy,xx=np.mgrid[0:h,0:w].astype(np.float32);uu_=xx/w*1.42;v_=yy/h*.23;im_=hexc(L['coat'])*(1+.55*brocade(uu_,v_,.0592))[...,None]*(.80+.42*noise(h,w,20,3,31)[...,None]);g_=GOLD*(.74+.60*brocade(uu_,v_,.0237))[...,None];k=np.clip((v_-.186)*400+.5,0,1);im_=im_*(1-k[...,None])+g_*k[...,None];k=np.clip((.0035-abs(v_-.184))*500+.5,0,1);im_=im_*(1-k[...,None])+GOLD*1.5*k[...,None];k=np.clip((.030-v_)*500+.5,0,1);im_=im_*(1-k[...,None])+hexc('#f3ecdc')*k[...,None];k=np.clip((.0030-abs(v_-.030))*500+.5,0,1);im_=im_*(1-k[...,None])+GOLD*1.4*k[...,None]
+        col[Y:Y+h,X:X+w]=im_;PM[Y:Y+h,X:X+w]=1;V=[];Q=[];T=[]
+        for i in range(K+1):
+            for j in range(mr+1): V.append([XZ[i%K,j,0],YY[i%K,j],XZ[i%K,j,1]]);Q.append([X+1+i/K*(w-2),Y+1+j/mr*(h-2)])
+        for i in range(K):
+            for j in range(mr): a=i*(mr+1)+j;b=a+mr+1;T+=[(a,a+1,b+1),(a,b+1,b)]
+        V=np.array(V);T=np.array(T);nn=vnorm(V,T)
+        if nn[:,1].sum()<0: T=T[:,::-1];nn=vnorm(V,T)
+        e=nn[:mr+1]+nn[-mr-1:];e/=np.linalg.norm(e,axis=1,keepdims=True);nn[:mr+1]=nn[-mr-1:]=e;W=WC[kc2.query(V,k=6)[1]].mean(1);up_=np.clip((V[:,1]-ys-.01)/.05,0,1)[:,None];Z=np.zeros_like(W);Z[:,1]=1;W=W*(1-up_)+Z*up_;M.add(V,nn,np.array(Q),T,W,1);M1.add(V,nn,np.array(Q),T,W,1)
+        # 胸前的十字架：金的，掛在鍊子上
+        X,Y=lay['gld'];col[Y:Y+40,X:X+40]=np.array([.86,.56,.18]);PM[Y:Y+40,X:X+40]=1;yc_=ys-.235;hh=allc.ray_cast(vec((0,yc_,.9)),vec((0,0,-1)),1.4);zc0=(hh[0][2] if hh[0] is not None else .15)+.022;V=[];T=[]
+        def bx(cx,cy,hx_,hy__,d_=.006):
+            o=len(V);V.extend([[cx+a*hx_,cy+b*hy__,zc0+c_*d_] for a in(-1,1) for b in(-1,1) for c_ in(-1,1)]);T.extend([(o+a,o+b,o+c_) for a,b,c_ in((0,1,3),(0,3,2),(4,6,7),(4,7,5),(0,4,5),(0,5,1),(2,3,7),(2,7,6),(1,5,7),(1,7,3),(0,2,6),(0,6,4))])
+        bx(0,yc_,.0075,.046);bx(0,yc_+.014,.029,.0075,.0052)
+        for s in (1,-1):
+            p0=np.array([0,yc_+.046,zc0]);p1=np.array([s*.052,ys-.120,0.])
+            hh=allc.ray_cast(vec((p1[0],p1[1],.9)),vec((0,0,-1)),1.4);p1[2]=(hh[0][2] if hh[0] is not None else .06)+.014;L_=[]
+            for i in range(25):
+                t=i/24;q_=p0*(1-t)+p1*t;hh=allc.ray_cast(vec((q_[0],q_[1],.9)),vec((0,0,-1)),1.4);q_[2]=max(q_[2],(hh[0][2] if hh[0] is not None else -9)+.015);L_.append(q_)
+            for i in range(24):
+                a,b=L_[i],L_[i+1];o=len(V);d_=np.array([b[1]-a[1],-(b[0]-a[0]),0]);d_=d_/np.linalg.norm(d_)*.0028;V.extend([a-d_,a+d_,b+d_,b-d_]);T.extend([(o,o+1,o+2),(o,o+2,o+3)])
+        V=np.array(V);T=np.array(T);V2=V[T].reshape(-1,3);T2=np.arange(len(V2)).reshape(-1,3);nn=vnorm(V2,T2);fl=nn[:,2]<-.5;W=WC[kc2.query(V2,k=6)[1]].mean(1);M.add(V2,nn,np.tile([X+20,Y+20],(len(V2),1)).astype(float),T2,W,8);M1.add(V2,nn,np.tile([X+20,Y+20],(len(V2),1)).astype(float),T2,W,8)
+    if n=='bishop':
+        KEEP_={id(Q_):set(range(KEEP0[id(Q_)],len(Q_.V))) for Q_ in (M,M1)}
+        for Q_ in (M,M1):
+            for i,(v,t,p) in enumerate(zip(Q_.V,Q_.T,Q_.P)):
+                if len(p) and p[0] in (0,6) and v[:,1].max()>hy_:
+                    o=sum(len(q) for q in Q_.V[:i]);yy_=v[t-o][:,:,1];k=(yy_.max(1)>hy_+.002) if p[0]==6 else (yy_.min(1)>hy_+.030);Q_.T[i]=t[~k]
+            # 披肩底下看不到的衣服和皮膚也拿掉，動起來才不會頂出來
+            for i,(v,t,p) in enumerate(zip(Q_.V,Q_.T,Q_.P)):
+                if i in KEEP_[id(Q_)] or not len(p) or p[0] not in (0,1,2): continue
+                o=sum(len(q) for q in Q_.V[:i]);q=v-c5;R_=np.linalg.norm(q,axis=1)+1e-9;f=np.arccos(np.clip(q[:,1]/R_,-1,1));a=np.arctan2(q[:,2],q[:,0])%(2*np.pi);ca,sa=np.cos(a),np.sin(a);f0=np.arctan2(1/np.hypot(ca/rn[0],sa/rn[1]),.115);f1=1.72+.10*abs(ca)+np.where(sa>0,.12,.05)*abs(sa)**2;tt=np.clip((f-f0)/(f1-f0),0,1);ii=np.round(a/(2*np.pi)*K_).astype(int)%K_;jj=np.round(2+tt*(mr-2)).astype(int);in_=(f>f0+.03)&(f<f1-.05)&(R_<RD[ii,jj]+.060);k=in_[t-o].all(1);Q_.T[i]=t[~k]
     V,Nn,Uu,T,Cc,W,Pd=M.cat();print(n,'verts',len(V),'tris',len(T),round(time.time()-t0,1),'s')
     # ---- 法線貼圖
     LN=np.zeros((N,N,3),np.float32);LT=LN.copy();LB=LN.copy();m2=np.zeros((N,N),np.uint8);ok_=np.isin(Pd[T[:,0]],(0,1,2,3));e1=V[T[:,1]]-V[T[:,0]];e2=V[T[:,2]]-V[T[:,0]];d1=(Uu[T[:,1]]-Uu[T[:,0]])*np.array([1,-1]);d2=(Uu[T[:,2]]-Uu[T[:,0]])*np.array([1,-1]);de=d1[:,0]*d2[:,1]-d2[:,0]*d1[:,1];de=np.where(abs(de)<1e-9,1e-9,de);tt=(e1*d2[:,1:2]-e2*d1[:,1:2])/de[:,None];bb_=(e2*d1[:,0:1]-e1*d2[:,0:1])/de[:,None];VT=np.zeros_like(V);VB=np.zeros_like(V)
@@ -406,8 +514,8 @@ def build(n,quick=False):
     ras(LN,m2,T[ok_],Uu,Nn);ras(LT,np.zeros((N,N),np.uint8),T[ok_],Uu,VT);ras(LB,np.zeros((N,N),np.uint8),T[ok_],Uu,VB);nz=lambda a:a/(np.linalg.norm(a,axis=2,keepdims=True)+1e-9);LN=nz(LN);LT=nz(LT-LN*(LT*LN).sum(2,keepdims=True));LB=nz(LB-LN*(LB*LN).sum(2,keepdims=True)-LT*(LB*LT).sum(2,keepdims=True));H=nz(Hi);ok=(HM>0)&(m2>0);TS=nz(np.stack([(H*LT).sum(2),(H*LB).sum(2),np.maximum((H*LN).sum(2),.15)],2));NM[ok]=TS[ok]
     lum=cv2.GaussianBlur((srgb(np.clip(col,0,1))@np.array([.3,.59,.11])).astype(np.float32),(0,0),.7);gx=cv2.Sobel(lum,cv2.CV_32F,1,0)*.55;gy=cv2.Sobel(lum,cv2.CV_32F,0,1)*.55;k=np.select([PM==2,PM==1,PM==5],[1.,.5,2.2],0)[...,None];NM=nz(NM+np.stack([-gx,gy,0*gx],2)*k)
     # 透明處的底色向外擴，縮圖時不會滲白
-    a8=(alp>.05).astype(np.uint8);hp=np.isin(PM,(4,5));inp=cv2.inpaint((np.clip(srgb(np.clip(col,0,1)),0,1)*255).astype(np.uint8),((a8==0)&hp).astype(np.uint8),3,cv2.INPAINT_TELEA);col=np.nan_to_num(col);NM=np.nan_to_num(NM);rgb=(np.clip(srgb(np.clip(col,0,1)),0,1)*255).astype(np.uint8);rgb[(a8==0)&hp]=inp[(a8==0)&hp];Image.fromarray(np.dstack([rgb,(alp*255).astype(np.uint8)])).save(f'{n}_c.png');Image.fromarray(((NM*.5+.5)*255).clip(0,255).astype(np.uint8)).save(f'{n}_n.png')
-    up=np.array([0,.012,0]);sv=lambda Q,s:(lambda V,Nn,Uu,T,Cc,W,Pd:np.savez(f'{n}_m{s}.npz',V=V+up,N=Nn,U=Uu/N,T=T,C=np.repeat(Cc[:,None],3,1),W=W,P=Pd))(*Q.cat());sv(M,'');sv(M1,'1');print('lod1 tris',len(M1.cat()[3]))
-    jp={'body':[0,hip+.03,0],'neck':J['neck01____head'],'head':J['head____head'],'tail':[0,hip,-.1],'FLu':J['upperarm01.L____head'],'FLl':J['lowerarm01.L____head'],'FRu':J['upperarm01.R____head'],'FRl':J['lowerarm01.R____head'],'BLu':J['upperleg01.L____head'],'BLl':J['lowerleg01.L____head'],'BRu':J['upperleg01.R____head'],'BRl':J['lowerleg01.R____head']};json.dump({k:[round(float(x)+(.012 if i==1 else 0),4) for i,x in enumerate(v)] for k,v in jp.items()},open(f'{n}_b.json','w'))
+    a8=(alp>.05).astype(np.uint8);hp=np.isin(PM,(4,5));inp=cv2.inpaint((np.clip(srgb(np.clip(col,0,1)),0,1)*255).astype(np.uint8),((a8==0)&hp).astype(np.uint8),3,cv2.INPAINT_TELEA);col=np.nan_to_num(col);NM=np.nan_to_num(NM);rgb=(np.clip(srgb(np.clip(col,0,1)),0,1)*255).astype(np.uint8);rgb[(a8==0)&hp]=inp[(a8==0)&hp];Image.fromarray(np.dstack([rgb,(alp*255).astype(np.uint8)])).save(f'{nm}_c.png');Image.fromarray(((NM*.5+.5)*255).clip(0,255).astype(np.uint8)).save(f'{nm}_n.png')
+    up=np.array([0,.012,0]);sv=lambda Q,s:(lambda V,Nn,Uu,T,Cc,W,Pd:np.savez(f'{nm}_m{s}.npz',V=V+up,N=Nn,U=Uu/N,T=T,C=np.repeat(Cc[:,None],3,1),W=W,P=Pd))(*Q.cat());sv(M,'');sv(M1,'1');print('lod1 tris',len(M1.cat()[3]))
+    jp={'body':[0,hip+.03,0],'neck':J['neck01____head'],'head':J['head____head'],'tail':[0,hip,-.1],'FLu':J['upperarm01.L____head'],'FLl':J['lowerarm01.L____head'],'FRu':J['upperarm01.R____head'],'FRl':J['lowerarm01.R____head'],'BLu':J['upperleg01.L____head'],'BLl':J['lowerleg01.L____head'],'BRu':J['upperleg01.R____head'],'BRl':J['lowerleg01.R____head']};json.dump({k:[round(float(x)+(.012 if i==1 else 0),4) for i,x in enumerate(v)] for k,v in jp.items()},open(f'{nm}_b.json','w'))
 if __name__=='__main__':
     for n in sys.argv[1:]: build(n,quick=os.environ.get('Q')=='1')

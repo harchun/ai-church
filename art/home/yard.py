@@ -16,6 +16,13 @@ def fence(P,f):
             o=f(P[i-1]);d=np.array([q[0]-o[0],q[1]-o[1]]);d=d/np.linalg.norm(d);s_=np.array([-d[1],d[0]])*.055
             for y in (.40,.80): pole([o[0]-d[0]*.14+s_[0],y+R.normal()*.03,o[1]-d[1]*.14+s_[1]],[q[0]+d[0]*.14+s_[0],y+R.normal()*.03,q[1]+d[1]*.14+s_[1]],.034+.007*R.random(),6,3,OLD*1.05)
 fence(run(x0,gx[0],0),lambda p:(p,z1));fence(run(gx[1],x1,0),lambda p:(p,z1));fence(run(x0,x1,0),lambda p:(p,z0));fence(run(z0,z1,0),lambda p:(x0,p));fence(run(z0,z1,0),lambda p:(x1,p))
+# 園子會跟著職分變大：柵欄拆成一根根的柱子（fp）和橫木（fr，長 1.5 公尺，沿 +x），大小由遊戲裡排；fn 只留園門
+PL.pop(('fn','W'));R_=R;R=np.random.default_rng(77)
+for v in range(4):
+    l=R.normal(size=2)*.03;pole([0,-.3,0],[l[0],1.0+.14*R.random(),l[1]],.050+.010*R.random(),7,3,OLD*.95);PL[(f'fp{v}','W')]=PL.pop(('fn','W'))
+for v in range(5):
+    pole([-.14,R.normal()*.03,0],[1.64,R.normal()*.03,0],.034+.007*R.random(),6,3,OLD*1.05);PL[(f'fr{v}','W')]=PL.pop(('fn','W'))
+R=R_
 # 園門：往裡開著
 for y in (.28,.82): W('fn',[gx[1]-.02,y,z1-.05],[gx[1]-.16,y,z1-1.10],.03,.08,seg=2)
 for i in range(6): t=.06+.97*i/5;W('fn',[gx[1]-.02-.14*t/1.0,.12,z1-.05-1.05*t],[gx[1]-.02-.14*t,.98+.05*R.random(),z1-.05-1.05*t],.075,.022,ups=(1,0,.1),seg=2)

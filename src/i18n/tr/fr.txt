@@ -869,12 +869,8 @@
 1040|Chacun peut prier, et d’autres prient pour vous
 1041|Écrivez votre prière et accrochez-la au mur. Ceux qui la voient choisissent « Prier pour cette personne » et peuvent laisser une courte prière. Chaque fois, un cierge de plus brûle dans la cathédrale de l’île.
 1042|La maison hors de la porte est
-1043|Une petite maison que le pasteur vous confie. Le toit est percé, à vous de la remettre en état. Derrière, un potager où les légumes poussent en temps réel.
 1044|Remettre la maison en état et cultiver ses légumes
 1045|Votre maison
-1046|Le pasteur vous attend à la porte, avec une maison à vous confier
-1047|Parlez au pasteur à la porte de la cathédrale. Il vous fera visiter, puis vous donnera la clé d’une maison hors de la porte est. Le toit est percé, le sol est couvert de feuilles, et c’est à vous de tout remettre en ordre.
-1048|Aller voir le pasteur
 1049|Derrière la maison, un potager qui pousse en temps réel
 1050|Les poireaux sont prêts en quatre heures, les pastèques en cinq jours, et il y a six cultures en tout. Si vous oubliez de les arroser, elles ne fanent pas : elles s’arrêtent et vous attendent. Déposez la récolte dans la caisse de vente, quelqu’un passe la prendre avant l’aube.
 1051|Ouvrir le sac à dos
@@ -919,7 +915,6 @@
 1090|Ouvrir avec la clé
 1091|Le gond du haut a du jeu, et la porte penche
 1092|La porte est fermée à clé
-1093|Cette maison est vide depuis longtemps. Le pasteur, à la porte de la cathédrale, a la clé
 1094|Débarrasser ce fouillis
 1095|Prendre le balai
 1096|Prendre le marteau
@@ -935,8 +930,6 @@
 1106|Prendre l’argent des ventes : {0}
 1107|Ouvrir la caisse de vente
 1108|pièces
-1109|Ouvrez d’abord le terrain d’à côté, puis celui-ci
-1110|Ouvrir ce terrain pour {0} pièces (24 parcelles de plus)
 1111|Il vous manque {0} pièces. Mettez des récoltes dans la caisse de vente, l’argent y sera demain matin
 1112|Couper les herbes
 1113|Déloger la pierre
@@ -950,24 +943,9 @@
 1121|Arroser : {0}
 1122|{0} : encore {1}
 1123|La porte de la cathédrale
-1124|C’est ouvert jour et nuit. Tout le monde peut entrer et s’asseoir.
-1125|Les vitraux racontent l’histoire du commencement à la fin. Quand vous aurez le temps, regardez-les un par un.
 1126|Maintenez E ou le bouton gauche de la souris pour continuer à travailler
-1127|La molette ou les touches numériques changent de graines
 1128|Pasteur
-1129|Marchande de graines
 1130|Oui, je le veux bien.
-1131|Formidable. Venez, entrons d’abord ensemble.
-1132|J’aimerais d’abord faire un tour.
-1133|Rien ne presse, prenez votre temps. Quand vous aurez décidé, venez me voir. Je serai ici.
-1134|Ravi de vous revoir. Avez-vous réfléchi ? Voulez-vous rester et servir avec nous ?
-1135|La paix soit avec vous ! C’est votre première visite ? Je suis le pasteur d’ici.
-1136|La ville est grande et nous manquons toujours de bras. Il y a des potagers à planter, de vieilles maisons à réparer et des voisins à aider.
-1137|Voulez-vous rester et œuvrer avec nous ?
-1138|Levez les yeux. Aucun de ceux qui ont bâti cette coupole n’y a gravé son nom.
-1139|Servir ici, c’est pareil. Quand le travail est fait, tout le monde a un endroit où venir.
-1140|Venez, je vous emmène au marché. Pour cultiver, il faut d’abord des graines.
-1141|Elle vend des graines. Tous les légumes de la ville ont commencé à son étal. Allez la saluer.
 1142|Votre maison est juste après la porte est. Suivez cette route, passez le champ de blé, puis montez par le sentier à gauche.
 1143|Je serai franc : cette maison est vide depuis longtemps, et le toit est percé. Ce sera à vous de la remettre en état.
 1144|Voici la clé, et quatre outils.
@@ -982,42 +960,21 @@
 1153|Le puits est juste à côté. Venez, je vous attends près du potager.
 1154|Coupez d’abord les herbes à la faucille, et délogez pierres et souches à la houe. Quatre parcelles dégagées suffisent pour commencer.
 1155|Retournez maintenant à la houe ce que vous avez dégagé. On plante mieux dans une terre meuble.
-1156|La terre retournée peut recevoir des graines. Commencez par les deux sachets du marché.
 1157|Les graines ont soif. Remplissez la cruche au puits et arrosez parcelle par parcelle.
 1158|Vous voyez les poireaux sous les herbes ? Quelqu’un les a plantés il y a longtemps, ils sont mûrs. Coupez-les et mettez-les dans la caisse de vente, près du portail.
 1159|Vous apprenez vite.
-1160|Les poireaux se recoupent au bout de quatre heures. Les concombres prennent un jour. Ici, un jour est un vrai jour.
-1161|Reposez-vous quand vous voulez, allez où vous voulez. Les légumes ne fanent pas, ils vous attendent.
 1162|Quelqu’un vide la caisse de vente avant l’aube. Pensez à y regarder demain matin.
-1163|Ce terrain et cette maison sont à vous maintenant. Bienvenue à l’œuvre avec nous.
 1164|Quelque chose est mûr dans votre potager, non ? Je l’ai senti en passant.
 1165|Vos légumes ont soif. Mais rien ne presse, ils vous attendront.
 1166|Quel beau temps aujourd’hui. Une bonne journée pour le potager.
-1167|La marchande de graines a demandé de vos nouvelles. Elle trouve vos légumes magnifiques.
-1168|Le terrain est grand, allez-y doucement. Remplissez une partie avant d’ouvrir la suivante.
 1169|Allez marcher au bord de la mer, à l’occasion. On la voit de votre fenêtre de l’est.
-1170|C’est vous, la nouvelle aide ? Très bien ! Prenez ces deux sachets, poireaux et concombres. Ce sont les plus faciles.
-1171|Mettez vos récoltes dans la caisse de vente, près du portail du potager. Quelqu’un passe avant l’aube et laisse l’argent dans la caisse.
-1172|Au marché, la nourriture est gratuite, mais pas les graines. On soigne mieux ce qu’on a gagné. Revenez quand vous aurez une récolte.
-1173|Venez, je vous montre où vous allez habiter.
-1174|Que voulez-vous planter ? Choisissez.
-1175|Déjà de retour ? Les graines d’aujourd’hui viennent d’être récoltées.
-1176|Gardez-les sans crainte, les graines ne s’abîment pas.
-1177|Parler au pasteur
-1178|Saluer la marchande de graines
-1179|Acheter des graines
-1180|Le pasteur vous attend à la porte de la cathédrale
-1181|Suivez le pasteur dans la cathédrale
-1182|Le pasteur vous attend hors de la porte est
 1183|Suivez la grande route vers l’est jusqu’à votre maison
 1184|Remettez la maison en ordre
 1185|On frappe. Allez à la porte
 1186|Dégagez 4 parcelles dans le potager derrière la maison
 1187|Retournez 4 parcelles à la houe
-1188|Plantez 4 parcelles
 1189|Remplissez la cruche au puits et arrosez les graines
 1190|Récoltez les poireaux sous les herbes et mettez-les dans la caisse de vente
-1191|Le pasteur est au portail du potager. Allez lui parler
 1192|De l’argent vous attend dans la caisse de vente
 1193|{0} parcelle à récolter|{0} parcelles à récolter
 1194|{0} parcelle à arroser|{0} parcelles à arroser
@@ -1027,7 +984,6 @@
 1198|Caisse de vente
 1199|Coffre
 1200|Se vend {0}
-1201|Mûr en {0}
 1202|Pour réparer le toit et la porte, et allumer le feu
 1203|Gardez-les. Ils serviront plus tard à construire
 1204|Le sac à dos est vide.
@@ -1057,7 +1013,6 @@
 1228|Une petite maison vide
 1229|Un potager en friche
 1230|Graines, récoltes et outils se rangent ici. Le bon outil se sort tout seul là où il le faut.
-1231|Aller voir le pasteur
 1232|Pour retourner la terre. Elle déloge aussi les pierres et les souches.
 1233|Pour couper les herbes.
 1234|Pour y mettre vos récoltes.
@@ -1066,7 +1021,288 @@
 1237|La clé de la porte de votre maison.
 1238|Remplissez-la au puits. Une cruche arrose {0} parcelles.
 1239|Vous ne l’avez pas encore. Il est dans votre maison.
-1240|Vous ne l’avez pas encore. Le pasteur vous remettra vos outils hors de la porte est.
-1241|Ce sont les graines que vous sèmerez en premier.
-1242|Semer celles-ci d’abord
 1243|Mettez-le dans la caisse de vente, près du portail du potager, et l’argent y sera demain matin.
+1244|Baptistère
+1245|Un bâtiment à huit côtés près de l’entrée de la cathédrale ; la lumière de la coupole tombe sur l’eau. Votre histoire sur l’île commence ici.
+1246|Recevoir le baptême et devenir collaborateur
+1247|La petite maison que l’évêque vous confie. Le toit est percé, à vous de la remettre en état. Au potager, derrière, les légumes poussent en temps réel.
+1248|À la porte, l’évêque demande : voulez-vous recevoir le baptême ?
+1249|Un baptistère se dresse maintenant près de l’entrée de la cathédrale. Après le baptême, vous devenez collaborateur, et l’évêque vous conduit à votre maison, au-delà de la porte est. Vous l’avez déjà reçu ? Dites-le-lui simplement.
+1250|Aller voir l’évêque
+1251|Neuf personnes vous attendent dans la ville
+1252|Un boulanger, un charpentier, un harpiste, un berger : chacun a son histoire. Parlez avec eux, offrez-leur ce que vous cultivez, partagez l’Évangile. De collaborateur, vous deviendrez pasteur principal, et votre potager grandira avec vous.
+1253|Une maison au-delà de la porte est, à vous de la remettre en ordre
+1254|Le toit est percé, le sol couvert de feuilles, le foyer éteint depuis longtemps. Il y a du bois tout près et des outils à l’intérieur. Le reste dépend de vous.
+1255|Rangs : votre service, et à quel point chacun vous connaît
+1256|Un bâtiment de pierre à huit côtés ; la lumière de la coupole tombe sur l’eau
+1257|Toucher l’eau du bassin
+1258|Haricot
+1259|Cette maison est vide depuis des années. L’évêque, à la porte de la cathédrale, a la clé
+1260|Choisissez une graine et prenez-la en main avant de planter
+1261|Vous n’avez plus de {0}
+1262|Ce bâtiment à huit côtés, là-devant, c’est le baptistère.
+1263|Tous ceux qui entrent dans cette famille commencent ici.
+1264|Appuyez sur un chiffre ou ouvrez le sac à dos, et prenez une graine en main
+1265|Écoutez. Dehors, les cloches sonnent pour vous.
+1266|Allez en paix. Ce soir, toute la ville se réjouira pour vous.
+1267|Je te baptise au nom du Père, et du Fils, et du Saint-Esprit.
+1268|Évêque
+1269|La ville est grande, et l’on manque toujours de bras. À partir d’aujourd’hui, soyez notre collaborateur.
+1270|Nous vous avons gardé un logis, au-delà de la porte est. Venez, je vous y conduis.
+1271|Oui, je veux recevoir le baptême.
+1272|Dieu soit loué ! Venez avec moi au baptistère.
+1273|J’ai déjà reçu le baptême.
+1274|Alors nous sommes déjà de la même famille. Soyez chez vous.
+1275|Voici le bassin du baptême. Descendre dans l’eau, c’est ensevelir l’ancien moi ; en remonter, c’est devenir quelqu’un de nouveau.
+1276|Voulez-vous suivre Jésus toute votre vie ?
+1277|Avant que vous entriez, j’aimerais vous demander une chose : voulez-vous recevoir le baptême ?
+1278|Nous nous retrouvons. Voulez-vous recevoir le baptême ?
+1279|La paix soit avec vous ! Bienvenue à la cathédrale. Je suis l’évêque d’ici.
+1280|La porte est toujours ouverte. Tout le monde peut entrer.
+1281|Naomi, au stand de graines, a appris votre arrivée et m’a confié deux sachets pour vous : poireau et concombre. Ce sont les plus faciles.
+1282|Prenez d’abord une sorte de graine en main, puis regardez la terre retournée et plantez-la.
+1283|Le poireau se recoupe au bout de quatre heures, le concombre demande un jour. Ici, un jour est un vrai jour. Les légumes ne se fanent pas : ils vous attendent.
+1284|Allez maintenant faire connaissance avec les gens de la ville. Parlez-leur, apportez-leur un peu de ce que vous cultivez. Et si quelqu’un a le cœur lourd, partagez-lui l’Évangile.
+1285|Quand tous vous feront confiance, revenez me voir. Collaborateur, diacre, missionnaire, pasteur, pasteur principal : un pas à la fois. Votre potager grandira avec vous.
+1286|Ouvrez « Rangs » dans le menu pour voir où trouver chacun
+1287|J’ai oublié de vous le demander l’autre fois : voulez-vous recevoir le baptême ?
+1288|Naomi demandait de vos nouvelles. Elle dit que vos légumes sont superbes.
+1289|Retenez d’abord le nom d’une personne, puis celui de la suivante.
+1290|Encore un petit effort avant l’étape suivante. Passez un peu plus de temps avec les gens.
+1291|Parler à l’évêque
+1292|Suivez l’évêque jusqu’au baptistère
+1293|L’évêque vous attend à la porte de la cathédrale
+1294|L’évêque vous attend au-delà de la porte est
+1295|Choisissez une graine et plantez 4 parcelles
+1296|L’évêque est à l’entrée du potager. Allez lui parler
+1297|L’évêque vous attend à la porte de la cathédrale. Il a quelque chose à vous dire
+1298|Faites connaissance : encore {0} cœur pour devenir {1}|Faites connaissance : encore {0} cœurs pour devenir {1}
+1299|Collaborateur
+1300|Diacre
+1301|Les uns me disent que vous vous rappelez ce qu’ils aiment manger. D’autres, que vous prenez le temps de vous asseoir et d’écouter. Servir, c’est cela.
+1302|Missionnaire
+1303|Vous avez porté l’Évangile au marché, et jusque dans les prés. En ville, on vous appelle missionnaire, et je trouve qu’on a raison.
+1304|Quand il arrive quelque chose, c’est à vous que l’on pense d’abord. Un berger, c’est cela : il connaît ses brebis, et elles le connaissent.
+1305|Pasteur principal
+1306|Je suis vieux, et je marche moins vite qu’avant. Désormais, c’est à vous que je confie cette ville.
+1307|Les oiseaux du ciel
+1308|Les oiseaux… C’est vrai, ils ne passent jamais la nuit éveillés. Ce soir, je me coucherai tôt.
+1309|Venez à moi, et reposez-vous
+1310|On a donc le droit de dire qu’on n’en peut plus. Rien qu’à l’entendre, j’ai déjà les épaules plus légères.
+1311|Avouer, et être pardonné
+1312|J’ai toujours cru qu’à force de le cacher, cela passerait. Il est peut-être temps d’en parler.
+1313|Je suis avec vous tous les jours
+1314|Tous les jours ? Même la nuit ? Alors, la solitude pèse un peu moins.
+1315|La brebis perdue
+1316|Jusqu’à ce qu’il la retrouve… Quelqu’un m’a donc cherché ainsi, moi aussi. Je retourne chercher.
+1317|Je vous laisse la paix
+1318|Que le cœur ne se trouble point, et ne s’alarme point. Je veux l’écrire et l’accrocher près de mon lit.
+1319|Il essuiera toute larme
+1320|Toute larme… Alors, j’imagine que je peux pleurer un peu, maintenant.
+1321|Se pardonner les uns aux autres
+1322|Ce n’est pas facile. Mais à force de colère, la fatigue vient. Un de ces jours, j’irai lui parler.
+1323|Alors que nous étions encore pécheurs
+1324|Il n’a pas attendu que j’aille mieux pour venir… C’est la première fois qu’on me dit cela.
+1325|Ils renouvellent leur force
+1326|Prendre son vol comme un aigle… D’accord, j’attendrai encore un peu. Ce n’est pas pareil quand quelqu’un attend avec vous.
+1327|Tout est devenu nouveau
+1328|Les choses anciennes sont passées… Vous voulez bien le redire ? J’aimerais l’entendre encore.
+1329|Votre travail n’est pas vain
+1330|Ce n’était donc pas pour rien. Bien. Demain, j’ouvre comme d’habitude.
+1331|Vous n’êtes plus des étrangers
+1332|De la maison de Dieu… J’ai donc un foyer depuis longtemps. Je vais tisser ces mots dans ma toile.
+1333|Moi, je ne t’oublierai point
+1334|Quelqu’un pense à moi depuis tout ce temps… De le savoir, j’ai le cœur en paix.
+1335|Ce n’est pas pour ce que j’ai donné : il m’a aimé le premier. Ce parfum-là, je saurai m’en souvenir.
+1336|Naomi
+1337|marchande de graines
+1338|Stand de graines, au marché
+1339|Ah, c’est vous, le nouveau collaborateur ? Moi, c’est Naomi. Tous les légumes d’ici sont partis de mon stand.
+1340|Vous tombez bien. Les graines d’aujourd’hui viennent de finir de sécher au soleil.
+1341|Ceux qui viennent le matin achètent des graines ; ceux du soir viennent bavarder. Et vous ?
+1342|Une graine, ça ne se presse pas. Ceux qui essaient finissent par tasser la terre à force de piétiner.
+1343|Mes trois fils vivent au loin. Ils viennent une fois par an, les bras chargés de choses dont je n’ai pas l’usage.
+1344|À mon arrivée ici, je n’avais qu’un baluchon. Une personne que je ne connaissais pas m’a glissé un sachet de graines dans la main, et elle est repartie sans dire son nom.
+1345|Il m’a fallu trois essais pour les faire pousser. La première fois, je les ai noyées ; la deuxième, elles ont séché. Vous vous débrouillez déjà bien mieux que moi à l’époque.
+1346|Mon mari est mort jeune. Il tenait le stand, et moi je le grondais quand il se trompait de monnaie. Maintenant, je n’ai plus personne à gronder.
+1347|Voilà pourquoi je donne deux sachets à tous ceux qui arrivent. Ce n’est pas de la générosité, c’est une dette. J’ai oublié ce visage depuis longtemps, alors je la rends à tout le monde.
+1348|Mon fils m’a écrit : il revient vivre ici l’an prochain. J’ai collé la lettre sur ma balance, je la vois à chaque pesée. Vous êtes la première personne à qui je le dis.
+1349|Mon fils ne m’a pas écrit depuis plus d’un mois. La nuit, je me tourne et me retourne en imaginant le pire.
+1350|Hier, en rangeant, je me suis retournée pour demander à mon mari de porter les paniers. Je l’avais déjà appelé quand je me suis souvenue qu’il n’est plus là.
+1351|Il y a dix ans, le stand d’à côté m’a emprunté ma balance, et ne me l’a jamais rendue. Je suis encore en colère. Je sais bien que cela dure depuis trop longtemps.
+1352|Des lentilles rouges ! Mon mari adorait la soupe de lentilles. Ce soir, j’en fais une marmite.
+1353|Joël
+1354|boulanger
+1355|Attention, c’est chaud ! Je suis Joël, le plus matinal de toute cette rangée de boutiques.
+1356|Vous sentez ? Encore un instant et ça sort du four.
+1357|À trois heures du matin, la rue est si calme. Il n’y a que le four et moi d’éveillés.
+1358|Ceux qui brûlent, je les mange moi-même. À la longue, je les trouve meilleurs.
+1359|Le bon blé, on le reconnaît en deux tours de main. Le vôtre a du ressort.
+1360|C’est mon père qui a bâti ce four. Le côté gauche chauffe plus que le droit, et jusqu’à son dernier jour il a refusé d’admettre qu’il l’avait monté de travers.
+1361|Le premier jour où j’ai tenu la boutique seul, j’ai brûlé quarante pains. Mon père ne m’a pas grondé : il en a rompu un et a dit que l’intérieur était encore bon.
+1362|En fait, je voulais être marin. Mon baluchon était prêt. Et puis, ce matin-là, j’ai senti le pain, et j’ai tout remis en place.
+1363|À la fin, les mains de mon père tremblaient trop pour pétrir. Il s’asseyait sur ce tabouret et il écoutait. Si la pâte sonne juste sur la table, disait-il, le pain sera bon.
+1364|Aujourd’hui, j’ai réparé le four : même chaleur des deux côtés. À la première fournée, je ne savais plus cuire. Je l’ai remis comme avant.
+1365|Cela fait bien longtemps que je n’ai pas dormi jusqu’au matin. Parfois, mes yeux se ferment pendant que je pétris.
+1366|Tout le monde dit que le pain de mon père était meilleur. Je crois que je ne l’égalerai jamais.
+1367|Son dernier hiver, je me suis disputé avec mon père. Je n’ai pas eu le temps de lui demander pardon.
+1368|Quel beau blé bien plein ! Demain, à la première fournée, le plus gros pain est pour vous.
+1369|Caleb
+1370|charpentier
+1371|Caleb. Charpentier. Restez là, et ne marchez pas sur les copeaux.
+1372|Hm. Vous voilà.
+1373|Mesurer deux fois, couper une fois. Faites l’inverse, et vous irez ramasser du petit bois.
+1374|Le bois a son caractère. Suivez le fil, et il vous obéira.
+1375|La porte de votre maison, c’est mon grand-père qui l’a faite. On a changé les clous trois fois ; le bois, lui, n’a pas bougé.
+1376|Je parle peu, mais je ne suis pas de mauvaise humeur. Si je parle en rabotant, ma main dévie.
+1377|Ce rabot m’accompagne depuis trente ans. J’ai changé la lame, et le fût aussi. Pour moi, c’est toujours le même.
+1378|Sous le drap, là-bas, c’est un berceau. Ma fille attend un enfant. J’y ai mis quatre mois, et je n’ai pas encore osé lui dire qu’il est fini.
+1379|J’ai porté le berceau. Elle n’a rien dit : elle a collé l’oreille et l’a balancé une fois. Pas un bruit. Alors elle a souri.
+1380|L’enfant est né, et il porte mon nom. Je crois que j’ai plus parlé aujourd’hui que pendant toute l’année dernière.
+1381|Ma fille va bientôt accoucher. La nuit, j’entends sans cesse frapper à la porte. Je me lève, et il n’y a personne.
+1382|J’y ai réfléchi. Toute ma vie, j’ai fait des tables et des chaises. Je n’ai jamais rien fait d’important.
+1383|Autrefois, mon frère a vendu les outils que notre père nous avait laissés. Voilà vingt ans que je ne lui ai pas dit un mot.
+1384|C’est du bon bois. Fil droit, pas de nœuds.
+1385|Isaï
+1386|potier
+1387|Je suis Isaï. Ce que vous voyez là, ce sont ceux qui n’ont pas été cassés.
+1388|Asseyez-vous. Ne touchez pas à la rangée de gauche, elle n’est pas sèche.
+1389|Quand le tour se met à tourner, le cœur s’apaise. Parfois j’oublie ce que je fais, et c’est là que je réussis le mieux.
+1390|L’argile qui part de travers, on ne la jette pas. Un peu d’eau, on la pétrit, et on recommence.
+1391|La cruche avec laquelle vous arrosez, c’est moi qui l’ai faite. Ce n’est pas la plus belle, mais c’est celle qui ne fuit jamais.
+1392|Avant ce métier, je jouais aux dés sur les quais. Ce que j’ai perdu aurait suffi à acheter la moitié de la rue.
+1393|Le jour où j’ai tout perdu, je me suis assis devant cette boutique. Le vieux potier ne m’a pas chassé. Il m’a lancé une motte d’argile : de toute façon, tes mains ne font rien.
+1394|Mon premier bol était si tordu qu’il ne tenait pas l’eau. Le maître y rangeait des clous, et il y est encore, là, sur l’étagère.
+1395|En me laissant la boutique, le maître m’a dit que les gens sont comme l’argile : tant qu’on n’est pas passé au four, il n’est jamais trop tard pour recommencer.
+1396|Hier, un jeune homme s’est assis devant la porte, les yeux rouges. Je n’ai rien demandé. Je lui ai lancé une motte d’argile.
+1397|Un homme que j’avais trompé autrefois est passé devant la boutique aujourd’hui. Je me suis caché derrière le four jusqu’à ce qu’il soit loin.
+1398|On m’a dit : qui a joué jouera toute sa vie. Croyez-vous qu’on puisse vraiment devenir quelqu’un de nouveau ?
+1399|Quelqu’un comme moi peut-il entrer dans cette cathédrale ? Je me suis arrêté tant de fois à la porte sans jamais entrer.
+1400|Réduite en poudre, cette pierre donne un gris magnifique. Comment saviez-vous que je la cherchais ?
+1401|Susanne
+1402|tisserande
+1403|Bonjour, bonjour ! Moi, c’est Susanne. Je vous préviens : quand je commence à parler, je ne m’arrête plus.
+1404|Venez, asseyez-vous là. On bavardera pendant que je tisse !
+1405|Je tisse une immense toile avec tous les gens de la ville. À côté de qui voulez-vous être ?
+1406|Pour le rouge, il faut bouillir la garance trois fois. Une fois, c’est rose ; deux fois, on dirait un malade ; la troisième, enfin, c’est rouge.
+1407|J’ai compté : je lance la navette quatre mille fois par jour. Pas étonnant que mon bras droit soit plus gros que le gauche.
+1408|Je viens de très loin, douze jours de bateau. Le jour de mon arrivée, je ne savais même pas dire « merci ».
+1409|Au début, je ne connaissais personne, alors je parlais à mon métier à tisser. Si je suis si bavarde aujourd’hui, c’est que je me suis entraînée.
+1410|Les toiles de mon pays ont un bleu que je n’arrivais pas à obtenir ici. J’ai essayé trois ans. Avec la toile gâchée, on couvrirait toute la rue.
+1411|Devinez quoi ! Les petits coquillages de la plage ! On les broie, on les ajoute, et le voilà, ce bleu ! J’ai serré la toile et pleuré si longtemps que les voisins m’ont crue blessée.
+1412|La grande toile est presque finie. Tout en bas, la mer de mon pays ; au-dessus, cette ville. Vous êtes au milieu. Je vous ai gardé la meilleure place.
+1413|Les jours de fête, tout le monde rentre manger chez soi, et la rue devient si calme. Moi, je reste assise ici et je fais semblant d’être occupée.
+1414|Et si un jour les gens n’aimaient plus ma toile ? De quoi est-ce que je vivrais ? Rien que d’y penser, je n’en dors plus.
+1415|Dans mon pays, on disait que ma mère était étrangère. Ici, l’étrangère, c’est moi. Alors, d’où suis-je vraiment ?
+1416|Des concombres ! Chez moi, tout l’été, on croque là-dedans à pleines dents.
+1417|Abigaïl
+1418|parfumeuse
+1419|Bienvenue. Je suis Abigaïl. Ouvrez et sentez tous les pots que vous voulez, même sans rien acheter.
+1420|Qu’aimeriez-vous sentir aujourd’hui ?
+1421|Les parfums se souviennent plus longtemps que les gens. Une bouffée de cannelle, et l’on retrouve un repas d’il y a trente ans.
+1422|Le plus difficile, dans un mélange, ce n’est pas ce qu’on ajoute. C’est de savoir quand s’arrêter.
+1423|La myrrhe sent l’amer. Mais sans elle, aucun autre parfum ne tient.
+1424|Je vais vous confier un secret : en ce moment, je ne sens rien. J’ai été malade il y a deux ans ; une fois guérie, toutes les odeurs avaient disparu.
+1425|Alors je compose de mémoire. Mes mains savent encore combien de cuillerées de chaque pot. Seul mon nez a oublié.
+1426|Ce que je redoute le plus, c’est qu’un client me demande si cela sent bon. Je réponds toujours : et vous, qu’en pensez-vous ? On me croit modeste.
+1427|Hier matin, il m’a semblé sentir la pluie. Un instant seulement. Je suis restée sur le seuil jusqu’à en avoir les vêtements trempés.
+1428|Aujourd’hui, j’ai senti le pain sortir du four ! Pour de vrai ! J’ai couru embrasser Joël, et de surprise il en a lâché sa pâte.
+1429|Le médecin dit que cela guérira peut-être, ou peut-être pas. J’attends depuis deux ans. Je ne sais pas s’il faut continuer.
+1430|Tout le monde me trouve si sereine. En vérité, une fois la porte fermée, je n’ai même plus la force d’allumer la lampe.
+1431|J’ai offert à tant de gens des choses qui sentent bon. Mais si je n’avais plus rien à donner, voudrait-on encore de moi ?
+1432|Des poireaux ! Avec une odeur aussi forte, je la sentirai peut-être.
+1433|Asaph
+1434|harpiste
+1435|Je ne connais pas ces pas : vous êtes ici depuis peu. Je suis Asaph. Je ne vois pas, mais vous souriez, cela s’entend.
+1436|C’est vous. Vous marchez plus lentement aujourd’hui. Fatigue ?
+1437|Chacun marche à son rythme. Caleb est à quatre temps. Susanne, même quand elle marche, on dirait qu’elle parle.
+1438|Trop tendue, la corde casse ; trop lâche, elle ne chante pas. Chaque matin, je cherche le point entre les deux.
+1439|Quand il pleut, ne courez pas tout de suite vous abriter. Restez sous l’avant-toit et écoutez : chaque toit a son propre son.
+1440|J’ai perdu la vue à sept ans. La dernière couleur dont je me souvienne, c’est le tablier jaune de ma mère.
+1441|Ma mère avait peur que je me cogne, alors elle a accroché une clochette à chaque angle. Je n’en ai plus besoin, mais on les a gardées : le son est si joli.
+1442|Jeune, j’étais en colère. Dix ans durant. C’est là que j’ai appris la harpe : je voulais quelque chose que je puisse frapper de toutes mes forces.
+1443|Un jour, en finissant de jouer, j’ai entendu un enfant pleurer. Lui non plus ne voyait pas. Depuis, je ne suis plus en colère. Je n’ai pas le temps : j’ai un élève.
+1444|Demain, cet enfant joue en public pour la première fois. Mes oreilles iront bien, mais mes mains tremblent plus que les siennes. Viendrez-vous vous asseoir près de moi ?
+1445|J’ai rêvé qu’un jour je n’entendais plus rien non plus. Une fois éveillé, j’avais peur de me rendormir.
+1446|Dites-moi, y a-t-il des couleurs au ciel ? J’aimerais revoir ce tablier jaune.
+1447|On vient de moins en moins m’écouter. J’ai beau bien jouer, si personne n’entend, est-ce encore utile ?
+1448|De l’orge ? Quand j’étais petit, ma mère en faisait une tisane. Sentez : c’est exactement cette odeur.
+1449|vieux jardinier
+1450|Attention à mes vignes en marchant, jeunesse. Je suis Siméon, un peu plus vieux que ce vignoble.
+1451|Vous êtes… oui, oui, oui, les légumes, c’est vous.
+1452|Une vigne, il faut la tailler sans pitié. Qui n’ose pas couper ne récolte que des feuilles.
+1453|Je ne sais plus ce que j’ai mangé aujourd’hui. Mais je sais en quelle année on a planté chacun de ces ceps.
+1454|L’ancien propriétaire de votre potager faisait des poireaux magnifiques. Il vit chez sa fille maintenant. Il sera content de savoir que vous en prenez soin.
+1455|Celui du fond, nous l’avons planté, ma femme et moi, l’année de notre mariage. Il y a soixante et un ans.
+1456|Elle trouvait mon trou trop peu profond, alors elle a sauté dedans pour creuser elle-même. Ce jour-là, elle portait sa robe neuve.
+1457|Ce cep est resté sept ans sans rien donner. Je disais : on le coupe. Elle disait : encore un an. Chaque année, elle le disait.
+1458|La huitième année, il a donné une grappe, acide comme tout. Assis par terre, nous l’avons mangée à deux, grain après grain, jusqu’au dernier.
+1459|Depuis qu’elle n’est plus là, c’est lui le plus sucré, chaque année. La première grappe, j’aimerais la partager avec vous. Asseyez-vous ici : c’était sa place.
+1460|J’ai encore mis deux bols sur la table. Ce n’est qu’après que je me suis souvenu : un seul suffit, maintenant.
+1461|J’oublie de plus en plus de choses. Et si un jour j’oubliais jusqu’à son nom ?
+1462|Jeune, j’ai fait des choses que je n’ai jamais racontées à personne. Si je vous les dis, me mépriserez-vous ?
+1463|Une pastèque ! Il ne me reste plus beaucoup de dents, mais ça, j’y arrive.
+1464|Amos
+1465|berger
+1466|Le pré devant chez vous
+1467|Ah… bonjour. Je suis Amos. Elles ne mordent pas.
+1468|Chut, doucement. Elles viennent de s’endormir.
+1469|Les brebis connaissent la voix. Même si vous appelez comme moi, elles ne lèveront pas la tête.
+1470|Quatre-vingt-dix-neuf, cent… tout le monde est là. Je compte trois fois avant de dormir.
+1471|C’est plus facile de parler aux brebis. Elles ne me demandent pas pourquoi je rougis.
+1472|La foule me fait peur. Quand je vais acheter du sel, j’attends à la porte de la ville qu’il n’y ait plus personne dans la file.
+1473|Celle qui a du blanc à la patte s’appelle Haricot. À la naissance, elle ne bougeait pas. Je l’ai glissée dans mon manteau et serrée contre moi toute la nuit.
+1474|Le mois dernier, Haricot a disparu. Je l’ai cherchée deux jours, j’en ai perdu la voix. Elle était coincée entre des rochers, et dès qu’elle m’a vu, elle m’a grondé.
+1475|Hier, je suis entré tout seul au marché, jusqu’au stand de Naomi. J’ai dit « bonjour ». Elle a dit « plus fort ». Alors je l’ai dit plus fort.
+1476|La semaine prochaine, tout le monde vient voir la tonte. C’est moi qui les ai invités. Moi ! J’ai déjà répété « bienvenue » cent fois.
+1477|Aujourd’hui, il en manque une. On me dit : une sur cent, laisse tomber. Mais je ne peux pas laisser tomber.
+1478|Je bégaie, et on ne me remarque pas. Dieu se souviendrait-il de quelqu’un comme moi ?
+1479|La nuit, il n’y a que moi d’éveillé. De l’autre côté du feu, tout est noir. J’aimerais tant que quelqu’un soit assis là.
+1480|Du bois ! Le feu tiendra jusqu’au matin.
+1481|{0} cœurs sur {1}
+1482|On vous fait confiance maintenant. Retournez à la porte de la cathédrale : l’évêque a quelque chose à vous dire
+1483|Acheter des graines
+1484|Bavarder
+1485|Offrir quelque chose
+1486|Partager l’Évangile
+1487|Au revoir
+1488|Vous n’avez rien à offrir. Ce que vous cultivez ou ramassez en chemin fera l’affaire.
+1489|Que voulez-vous offrir à {0} ?
+1490|Pour moi ? Merci de vous être donné cette peine.
+1491|Ça vient de votre potager, n’est-ce pas ? Je vais me régaler.
+1492|Pas maintenant
+1493|Quel passage touche au plus près ce souci ?
+1494|Merci de me l’avoir dit. Je vais y réfléchir.
+1495|Vous
+1496|Parler à {0}
+1497|Saluer : {0}
+1498|À partir d’aujourd’hui, vous êtes
+1499|Votre potager s’est agrandi. Vous pouvez planter {0} parcelles
+1500|Une maison et un potager vous sont confiés au-delà de la porte est
+1501|Beaucoup de gens m’ont parlé de vous.
+1502|J’ai fait déplacer la clôture de votre potager vers l’extérieur. Allez voir.
+1503|À partir d’aujourd’hui, vous êtes {0} ici.
+1504|{0} cœur|{0} cœurs
+1505|Après le baptême
+1506|Potager : {0} parcelle|Potager : {0} parcelles
+1507|Allez d’abord trouver l’évêque à la porte de la cathédrale pour devenir collaborateur.
+1508|On vous fait confiance maintenant. Retournez à la porte de la cathédrale : l’évêque a quelque chose à vous dire.
+1509|Vous avez {0} cœur. Encore {1} pour devenir {2}.|Vous avez {0} cœurs. Encore {1} pour devenir {2}.
+1510|Toute la ville vous connaît. Vous avez {0} cœur.|Toute la ville vous connaît. Vous avez {0} cœurs.
+1511|Chaque jour, avec chaque personne, vous pouvez bavarder une fois, offrir un cadeau et partager l’Évangile une fois. Si cela touche juste, cela compte double.
+1512|Aller voir
+1513|{0}. Aime : {1}
+1514|Discussion
+1515|Cadeau
+1516|Évangile
+1517|Choisissez-en une à prendre en main
+1518|Vous ne l’avez pas encore. L’évêque vous le remettra au-delà de la porte est.
+1519|Ranger
+1520|Prendre en main
+1521|Vous l’avez en main. Regardez la terre retournée pour la planter.
+1522|Vraiment tout recommencer ? Appuyez encore
+1523|Tout recommencer
+1524|Rangs
+1525|Progression
+1526|Votre vie de collaborateur
+1527|N’efface que la maison, le potager, les amitiés et le rang. Vos prières et votre voyage restent.

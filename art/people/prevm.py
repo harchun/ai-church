@@ -12,6 +12,10 @@ def face(ns,out):
         for i,e in enumerate(((.0,h-.12,.95),(.62,h-.10,.72),(-.95,h-.05,.05))): shot(f'q{i}.png',(0,h-.15,.05),e,560,640,75);P.append(Image.open(f'q{i}.png').convert('RGB'))
         r=Image.new('RGB',(1680,640));[r.paste(p,(i*560,0)) for i,p in enumerate(P)];H.append(r)
     o=Image.new('RGB',(1680,640*len(H)));[o.paste(r,(0,i*640)) for i,r in enumerate(H)];o.save(out,quality=90) # FACE
+def chest(n,out):
+    reset();bpy.context.scene.cycles.samples=24;o,V=load(n);h=1.62;P=[]
+    for i,e in enumerate(((.0,h-.10,1.35),(.9,h+.10,.95),(-.9,h+.15,-1.0))): shot(f'q{i}.png',(0,h-.22,.02),e,620,620,60);P.append(Image.open(f'q{i}.png').convert('RGB'))
+    r=Image.new('RGB',(1860,620));[r.paste(p,(i*620,0)) for i,p in enumerate(P)];r.save(out,quality=92) # --chest
 def go(ns,out):
     H=[]
     for n in ns:
@@ -21,4 +25,4 @@ def go(ns,out):
         for p in P: r.paste(p,(x,0));x+=p.width
         H.append(r)
     o=Image.new('RGB',(H[0].width,760*len(H)));[o.paste(r,(0,i*760)) for i,r in enumerate(H)];o.save(out,quality=90)
-if __name__=='__main__': (face if sys.argv[1][0]=='f' else go)(sys.argv[2:],sys.argv[1])
+if __name__=='__main__': chest(sys.argv[2],'/tmp/chest.jpg') if sys.argv[1]=='chest' else (face if sys.argv[1][0]=='f' else go)(sys.argv[2:],sys.argv[1])

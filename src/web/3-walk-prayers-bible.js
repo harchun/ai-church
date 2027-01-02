@@ -126,7 +126,7 @@ onView.bible=()=>{if(!BB&&!bp)chap()};
 
 
 /* ===== 怎麼走：按真的鍵盤，石頭鍵也會跟著按下去 ===== */
-const KD={KeyW:['W','往前走'],KeyA:['A','往左走'],KeyS:['S','往後退'],KeyD:['D','往右走'],Shift:['Shift','跑步，和方向鍵一起按'],KeyE:['E','互動：開門、點燈、拿東西、跟人說話'],KeyC:['C','跪下'],KeyM:['M','打開地圖，選一個地方過去'],KeyJ:['J','旅程：照著聖經的次序走十二站'],KeyF:['F','拍照'],KeyB:['B','打開背包'],Escape:['Esc','放開滑鼠，打開選單']};
+const KD={KeyW:['W','往前走'],KeyA:['A','往左走'],KeyS:['S','往後退'],KeyD:['D','往右走'],Shift:['Shift','跑步，和方向鍵一起按'],KeyE:['E','互動：開門、點燈、拿東西、跟人說話'],KeyC:['C','跪下'],KeyM:['M','打開地圖，選一個地方過去'],KeyJ:['J','旅程：照著聖經的次序走十二站'],KeyF:['F','拍照'],KeyB:['B','打開背包'],KeyR:['R','晉升：看自己的職分，和每個人跟你有多熟'],Escape:['Esc','放開滑鼠，打開選單']};
 const KR=[['Escape'],['KeyQ','KeyW','KeyE','KeyR','KeyT','KeyY','KeyU'],['KeyA','KeyS','KeyD','KeyF','KeyG','KeyH','KeyJ'],['Shift','KeyZ','KeyX','KeyC','KeyV','KeyB','KeyN','KeyM']],kb={};
 const tell=k=>{const d=$('kd'),q=KD[k];d.replaceChildren(el('b','',q?q[0]:'滑鼠環顧，W A S D 走'),q?q[1]:'按按看你鍵盤上的鍵，或是點這裡的鍵。')};
 for(const r of KR){const d=el('div');for(const k of r){const q=KD[k],b=el('button',(q?'k':'')+(q&&q[0].length>1?' w':''),q?q[0]:k.slice(3));if(q){kb[k]=b;b.onclick=()=>{press(k,1);setTimeout(()=>press(k,0),260)}}else{b.tabIndex=-1;b.disabled=true;b.setAttribute('aria-hidden','true')}d.append(b)}$('kb').append(d)}

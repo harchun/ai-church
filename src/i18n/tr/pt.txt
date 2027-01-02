@@ -869,12 +869,8 @@
 1040|Todos podem orar, e outros oram por você
 1041|Escreva sua oração e coloque-a no mural. Quem a vir toca em “Orar por esta pessoa” e pode deixar uma breve oração. A cada vez, mais uma vela se acende na catedral da ilha.
 1042|A casa fora da porta leste
-1043|Uma casinha que o pastor confia a você. O telhado tem um buraco, e arrumar tudo é por sua conta. Atrás há uma horta onde as verduras crescem em tempo real.
 1044|Arrumar a casa e cultivar suas verduras
 1045|Sua casa
-1046|O pastor espera você na porta, com uma casa para entregar
-1047|Fale com o pastor na porta da catedral. Ele vai mostrar o lugar e depois entregar a chave de uma casa fora da porta leste. O telhado tem um buraco, o chão está cheio de folhas, e colocar tudo em ordem é com você.
-1048|Ir falar com o pastor
 1049|Atrás da casa há uma horta, e ela cresce em tempo real
 1050|O alho-poró fica pronto em quatro horas, a melancia leva cinco dias, e são seis culturas ao todo. Se você esquecer de regar, elas não murcham: param e esperam. Ponha a colheita na caixa de vendas, e alguém vem buscar antes do amanhecer.
 1051|Abrir a mochila
@@ -919,7 +915,6 @@
 1090|Abrir com a chave
 1091|A dobradiça de cima está solta, e a porta ficou torta
 1092|A porta está trancada
-1093|Esta casa está vazia há muito tempo. O pastor, na porta da catedral, tem a chave
 1094|Tirar esta tralha
 1095|Pegar a vassoura
 1096|Pegar o martelo
@@ -935,8 +930,6 @@
 1106|Pegar o dinheiro das vendas: {0}
 1107|Abrir a caixa de vendas
 1108|moedas
-1109|Abra primeiro o terreno ao lado, depois este
-1110|Abrir este terreno por {0} moedas (mais 24 canteiros)
 1111|Faltam {0} moedas. Ponha a colheita na caixa de vendas, e de manhã o dinheiro estará lá
 1112|Cortar o mato
 1113|Arrancar a pedra
@@ -950,24 +943,9 @@
 1121|Regar: {0}
 1122|{0}: faltam {1}
 1123|A porta da catedral
-1124|Fica aberta dia e noite. Qualquer pessoa pode entrar e se sentar.
-1125|Os vitrais contam a história do começo ao fim. Quando tiver tempo, olhe um por um.
 1126|Segure a tecla E ou o botão esquerdo do mouse para continuar trabalhando
-1127|Use a roda do mouse ou as teclas numéricas para trocar de semente
 1128|Pastor
-1129|Vendedora de sementes
 1130|Sim, eu quero.
-1131|Que bom! Venha, entre comigo primeiro.
-1132|Antes eu gostaria de dar uma volta.
-1133|Sem pressa, ande à vontade. Quando decidir, venha me procurar. Estarei bem aqui.
-1134|Que bom ver você de novo. Já pensou? Quer ficar e servir conosco?
-1135|A paz esteja com você! É a primeira vez que vem? Sou o pastor daqui.
-1136|A cidade é grande, e sempre faltam mãos. Há hortas para plantar, casas velhas para consertar e vizinhos que precisam de ajuda.
-1137|Você quer ficar e trabalhar conosco nesta obra?
-1138|Olhe para cima. Nenhum dos que construíram esta cúpula gravou nela o próprio nome.
-1139|Servir aqui é assim também. Quando o trabalho fica pronto, todos têm um lugar para vir.
-1140|Vamos, levo você ao mercado. Para plantar alguma coisa, primeiro é preciso ter sementes.
-1141|Ela vende sementes. Todas as verduras da cidade começaram na banca dela. Vá dizer olá.
 1142|Sua casa fica logo depois da porta leste. Siga esta estrada, passe o campo de trigo e suba pelo caminho à esquerda.
 1143|Vou ser sincero: aquela casa está vazia há muito tempo, e o telhado tem um buraco. Você vai ter de arrumá-la com as próprias mãos.
 1144|Aqui está a chave, e quatro ferramentas.
@@ -982,42 +960,21 @@
 1153|O poço fica bem ao lado. Vamos, espero você perto da horta.
 1154|Primeiro corte o mato com a foice e arranque pedras e tocos com a enxada. Quatro canteiros limpos já bastam para começar.
 1155|Agora revolva com a enxada o que você limpou. Em terra fofa é mais fácil plantar.
-1156|A terra revolvida já pode receber sementes. Comece com os dois pacotes que ganhou no mercado.
 1157|As sementes precisam de água. Encha o cântaro no poço e regue canteiro por canteiro.
 1158|Está vendo o alho-poró debaixo do mato? Alguém plantou há muito tempo, e já está maduro. Corte e ponha na caixa de vendas, perto do portão.
 1159|Você aprende rápido.
-1160|O alho-poró pode ser cortado de novo em quatro horas. O pepino leva um dia. Aqui, um dia é um dia de verdade.
-1161|Descanse quando quiser e vá aonde quiser. As plantas não murcham: elas esperam por você.
 1162|Alguém esvazia a caixa de vendas antes do amanhecer. Lembre-se de olhar amanhã de manhã.
-1163|Esta terra e esta casa agora são suas. Boas-vindas à obra.
 1164|Tem alguma coisa madura na sua horta, não tem? Senti o cheiro ao passar.
 1165|Suas plantas estão com sede. Mas não há pressa: elas esperam por você.
 1166|Que tempo bom hoje. Um bom dia para a horta.
-1167|A vendedora de sementes perguntou por você. Disse que suas verduras são lindas.
-1168|A terra é grande, então vá com calma. Encha um terreno antes de abrir o próximo.
 1169|Caminhe à beira-mar de vez em quando. Dá para ver o mar da sua janela do leste.
-1170|Então é você quem veio ajudar? Que bom! Leve estes dois pacotes, alho-poró e pepino. São os mais fáceis.
-1171|O que você colher, ponha na caixa de vendas, perto do portão da horta. Alguém busca antes do amanhecer e deixa o dinheiro na caixa.
-1172|Neste mercado a comida é de graça, mas as sementes não. A gente cuida melhor do que conquistou. Volte quando tiver uma colheita.
-1173|Venha, vou mostrar onde você vai morar.
-1174|O que quer plantar? Pode escolher.
-1175|De volta? As sementes de hoje são recém-colhidas.
-1176|Pode guardar sem medo: semente não estraga.
-1177|Falar com o pastor
-1178|Cumprimentar a vendedora de sementes
-1179|Comprar sementes
-1180|O pastor espera você na porta da catedral
-1181|Entre na catedral com o pastor
-1182|O pastor espera você fora da porta leste
 1183|Siga a estrada principal para o leste até sua casa
 1184|Coloque a casa em ordem
 1185|Alguém está batendo. Vá até a porta
 1186|Limpe 4 canteiros na horta atrás da casa
 1187|Revolva 4 canteiros com a enxada
-1188|Plante 4 canteiros
 1189|Encha o cântaro no poço e regue as sementes
 1190|Colha o alho-poró debaixo do mato e ponha na caixa de vendas
-1191|O pastor está no portão da horta. Vá falar com ele
 1192|Há dinheiro para você na caixa de vendas
 1193|{0} canteiro pronto para colher|{0} canteiros prontos para colher
 1194|{0} canteiro precisa de água|{0} canteiros precisam de água
@@ -1027,7 +984,6 @@
 1198|Caixa de vendas
 1199|Baú
 1200|Vende por {0}
-1201|Amadurece em {0}
 1202|Para consertar o telhado e a porta e acender o fogo
 1203|Guarde. Mais tarde vai servir para construir
 1204|A mochila está vazia.
@@ -1057,7 +1013,6 @@
 1228|Uma casinha vazia
 1229|Uma horta abandonada
 1230|Aqui ficam as sementes, a colheita e as ferramentas. Cada ferramenta aparece sozinha onde é necessária.
-1231|Ir até o pastor
 1232|Serve para revolver a terra. Também arranca pedras e tocos.
 1233|Serve para cortar o mato.
 1234|Para levar o que você colhe.
@@ -1066,7 +1021,288 @@
 1237|A chave da porta da sua casa.
 1238|Encha no poço. Dá para regar {0} canteiros.
 1239|Ainda falta. Está dentro da sua casa.
-1240|Ainda falta. O pastor vai entregar as ferramentas fora da porta leste.
-1241|Na hora de plantar, você começa por esta.
-1242|Plantar esta primeiro
 1243|Ponha na caixa de vendas, perto do portão da horta, e de manhã o dinheiro estará lá.
+1244|Batistério
+1245|Um prédio de oito lados ao lado da entrada da catedral; a luz da cúpula cai sobre a água. Sua história na ilha começa aqui.
+1246|Batizar-se e ser cooperador
+1247|A casinha que o bispo confia a você. O telhado tem um buraco e cabe a você consertar. Na horta dos fundos, as verduras crescem em tempo real.
+1248|O bispo pergunta à porta: você quer receber o batismo?
+1249|Agora há um batistério ao lado da entrada da catedral. Com o batismo você se torna cooperador, e o bispo leva você até sua casa, fora da porta leste. Se já recebeu o batismo, basta dizer a ele.
+1250|Ir até o bispo
+1251|Nove pessoas da cidade esperam para conhecer você
+1252|Padeiro, carpinteiro, harpista, pastor de ovelhas: cada pessoa tem uma história. Converse, leve o que você cultiva e compartilhe o evangelho. Você vai de cooperador a pastor titular, e sua horta cresce junto.
+1253|Uma casa fora da porta leste, para você pôr em ordem
+1254|O telhado tem um buraco, o chão está cheio de folhas e a lareira se apagou há muito tempo. Há madeira por perto e ferramentas lá dentro. O resto é com você.
+1255|Funções: veja seu serviço e quanto cada pessoa conhece você
+1256|Um prédio de pedra de oito lados; a luz da cúpula cai sobre a água
+1257|Tocar a água da pia batismal
+1258|Feijão
+1259|Esta casa está vazia há anos. O bispo, na porta da catedral, tem a chave
+1260|Escolha uma semente e segure-a na mão antes de plantar
+1261|Acabaram as {0}
+1262|Aquele prédio de oito lados à frente é o batistério.
+1263|Todos os que entram nesta família começam aqui.
+1264|Aperte um número ou abra a mochila e segure uma semente na mão
+1265|Escute. Os sinos lá fora estão tocando por você.
+1266|Vá em paz. Esta noite a cidade inteira vai se alegrar por você.
+1267|Eu te batizo em nome do Pai, e do Filho, e do Espírito Santo.
+1268|Bispo
+1269|Esta cidade é grande e sempre faltam braços. A partir de hoje, trabalhe conosco como cooperador.
+1270|Já guardamos um lugar para você morar, fora da porta leste. Venha, eu levo você.
+1271|Sim, quero receber o batismo.
+1272|Graças a Deus! Venha comigo ao batistério.
+1273|Já recebi o batismo.
+1274|Então já somos família. Boas-vindas.
+1275|Esta é a pia batismal. Ao descer à água, o velho eu é sepultado. Ao sair dela, você é uma nova pessoa.
+1276|Você quer seguir Jesus por toda a vida?
+1277|Antes de entrar, quero lhe perguntar uma coisa: você quer receber o batismo?
+1278|Nos encontramos de novo. Você quer receber o batismo?
+1279|A paz esteja com você! Boas-vindas à catedral. Sou o bispo daqui.
+1280|A porta está sempre aberta. Qualquer pessoa pode entrar.
+1281|Noemi, da banca de sementes, soube que você chegou e me pediu para trazer dois pacotes: alho-poró e pepino. São os mais fáceis.
+1282|Primeiro segure um tipo de semente na mão; depois olhe para a terra revolvida e plante.
+1283|O alho-poró pode ser cortado de novo em quatro horas; o pepino leva um dia. Aqui, um dia é um dia de verdade. As plantas não murcham: só esperam por você.
+1284|Agora vá conhecer as pessoas da cidade. Converse com elas e leve um pouco do que você cultiva. Quando alguém estiver com o coração pesado, compartilhe o evangelho.
+1285|Quando todos confiarem em você, volte a me procurar. Cooperador, diácono, missionário, pastor, pastor titular: um passo de cada vez. Sua horta vai crescer junto.
+1286|Abra “Funções” no menu para ver onde cada pessoa está
+1287|Da outra vez esqueci de perguntar: você quer receber o batismo?
+1288|Noemi perguntou por você. Disse que suas verduras estão lindas.
+1289|Guarde primeiro o nome de uma pessoa, depois o da próxima.
+1290|Falta pouco para o próximo passo. Passe mais tempo com as pessoas.
+1291|Falar com o bispo
+1292|Siga o bispo até o batistério
+1293|O bispo espera você na porta da catedral
+1294|O bispo espera você fora da porta leste
+1295|Escolha uma semente e plante 4 canteiros
+1296|O bispo está na entrada da horta. Vá falar com ele
+1297|O bispo espera você na porta da catedral. Ele tem algo a dizer
+1298|Conheça as pessoas: mais {0} coração para ser {1}|Conheça as pessoas: mais {0} corações para ser {1}
+1299|Cooperador
+1300|Diácono
+1301|Uns dizem que você lembra do que eles gostam de comer. Outros, que você se senta para ouvir. Servir é isso.
+1302|Missionário
+1303|Você levou o evangelho ao mercado e também aos pastos. Na cidade chamam você de missionário, e acho que têm razão.
+1304|Quando acontece alguma coisa, a primeira pessoa em quem pensam é você. Pastor é assim: conhece suas ovelhas, e elas o conhecem.
+1305|Pastor titular
+1306|Estou velho e ando mais devagar do que antes. Daqui em diante, peço que você cuide desta cidade.
+1307|As aves do céu
+1308|As aves… É verdade, elas nunca passam a noite em claro. Hoje vou dormir cedo.
+1309|Vinde a mim e descansai
+1310|Então a gente pode dizer que não aguenta mais. Só de ouvir isso, os ombros já ficam mais leves.
+1311|Confessar e receber perdão
+1312|Sempre achei que, escondendo bastante, aquilo passaria. Talvez seja hora de falar.
+1313|Eu estou convosco todos os dias
+1314|Todos os dias? À noite também? Então já não parece tão solitário.
+1315|A ovelha perdida
+1316|Até que a encontre… Então alguém também me procurou assim. Vou procurar mais uma vez.
+1317|A paz vos deixo
+1318|Não se perturbe o coração, nem tenha medo. Quero anotar isso e colar ao lado da cama.
+1319|Limpará toda lágrima
+1320|Toda lágrima… Então acho que posso chorar um pouco agora.
+1321|Perdoando-vos uns aos outros
+1322|Não é fácil. Mas estou com raiva há tanto tempo que já cansei. Um dia desses vou falar com ele.
+1323|Quando ainda éramos pecadores
+1324|Ele não esperou eu melhorar para vir… É a primeira vez que alguém me diz isso.
+1325|Renovarão as forças
+1326|Subir como uma águia… Está bem, vou esperar mais um pouco. É diferente quando alguém espera com a gente.
+1327|Tudo se fez novo
+1328|As coisas velhas já passaram… Você pode dizer de novo? Quero ouvir mais uma vez.
+1329|O vosso trabalho não é vão
+1330|Então não foi em vão. Bom, amanhã abro como sempre.
+1331|Já não sois estrangeiros
+1332|Da família de Deus… Então eu já tinha uma casa há muito tempo. Vou tecer essas palavras.
+1333|Eu não me esquecerei de ti
+1334|Alguém se lembrou de mim esse tempo todo… Saber disso me dá paz.
+1335|Não por algo que eu dei: ele me amou primeiro. Desse perfume eu consigo me lembrar.
+1336|Noemi
+1337|vendedora de sementes
+1338|Banca de sementes do mercado
+1339|Ah, então é você o novo cooperador? Sou Noemi. Todas as verduras daqui saíram da minha banca.
+1340|Chegou em boa hora. As sementes de hoje acabaram de secar ao sol.
+1341|Quem vem de manhã compra sementes; quem vem à tarde quer conversar. Você é de qual tipo?
+1342|Semente não se apressa. Quem tenta só acaba pisando a terra até ela endurecer.
+1343|Meus três filhos moram longe. Vêm uma vez por ano, sempre carregados de coisas que não me servem.
+1344|Quando cheguei a esta cidade, só tinha uma trouxa. Alguém que eu não conhecia pôs na minha mão um pacote de sementes e foi embora sem dizer o nome.
+1345|Precisei de três tentativas para aquelas sementes vingarem. Na primeira afoguei, na segunda deixei secar. Você já faz muito melhor do que eu naquele tempo.
+1346|Meu marido morreu cedo. Ele cuidava da banca, e eu só ralhava quando ele errava o troco. Agora não tenho com quem ralhar.
+1347|Por isso dou dois pacotes a todo mundo que chega. Não é generosidade, é dívida. Já esqueci aquele rosto, então pago a todos.
+1348|Meu filho escreveu: no ano que vem volta a morar aqui. Colei a carta na balança e a vejo toda vez que peso alguma coisa. Você é a primeira pessoa a saber.
+1349|Faz mais de um mês que meu filho não escreve. À noite rolo na cama e penso em tudo de ruim.
+1350|Ontem, ao fechar a banca, virei para pedir ao meu marido que levasse os cestos. Só depois de chamar lembrei que ele já se foi.
+1351|A banca ao lado pegou minha balança emprestada há dez anos e nunca devolveu. Até hoje tenho raiva. Eu mesma sei que já é tempo demais.
+1352|Lentilhas vermelhas! Meu marido adorava sopa de lentilha. Hoje à noite vou fazer uma panela.
+1353|Joel
+1354|padeiro
+1355|Cuidado, está quente! Sou Joel, quem acorda mais cedo em toda esta fileira de lojas.
+1356|Está sentindo o cheiro? Daqui a pouco sai do forno.
+1357|Às três da manhã a rua fica em silêncio. Só eu e o forno estamos acordados.
+1358|Os que queimam, eu mesmo como. Com o tempo, passei a gostar mais deles.
+1359|Trigo bom a gente conhece em duas sovadas. O que você planta volta como mola.
+1360|Foi meu pai quem fez este forno. O lado esquerdo esquenta mais que o direito, e até o último dia ele nunca admitiu que tinha feito torto.
+1361|No primeiro dia em que cuidei da loja sozinho, queimei quarenta pães. Meu pai não ralhou: partiu um e disse que por dentro ainda estava bom.
+1362|Na verdade, eu queria ser marinheiro. A trouxa já estava pronta, mas naquela manhã senti o cheiro do pão e guardei tudo de volta.
+1363|Depois as mãos do meu pai tremiam tanto que ele não conseguia sovar. Ele se sentava naquele banquinho e escutava. Se o som da massa na mesa estiver certo, dizia, o pão dá certo.
+1364|Hoje consertei o forno: os dois lados com o mesmo calor. Saiu a primeira fornada e eu não sabia mais assar. Deixei como era antes.
+1365|Faz muito tempo que não durmo a noite inteira. Às vezes meus olhos se fecham enquanto sovo.
+1366|Todos dizem que o pão do meu pai era melhor. Acho que nunca vou chegar aos pés dele.
+1367|No último inverno dele, briguei com meu pai. Não deu tempo de pedir perdão.
+1368|Que trigo cheio! Da primeira fornada de amanhã, guardo o maior pão para você.
+1369|Calebe
+1370|carpinteiro
+1371|Calebe. Carpinteiro. Fique aí mesmo e não pise nas aparas.
+1372|Hum. Você veio.
+1373|Meça duas vezes, corte uma. Se fizer ao contrário, vai ter que catar lenha.
+1374|Madeira tem gênio. Siga o veio dela e ela obedece.
+1375|A porta da sua casa foi meu avô quem fez. Os pregos já foram trocados três vezes; a madeira é a mesma.
+1376|Falo pouco, mas não é mau humor. Se falo enquanto aplaino, a mão escapa.
+1377|Esta plaina está comigo há trinta anos. Troquei a lâmina e troquei o cabo. Para mim continua a mesma.
+1378|Aquilo debaixo do pano é um berço. Minha filha vai ter um bebê. Levei quatro meses e ainda não tive coragem de dizer que está pronto.
+1379|Levei o berço. Ela não disse nada: encostou o ouvido e balançou uma vez. Nenhum barulho. Aí ela sorriu.
+1380|O bebê nasceu e ganhou o meu nome. Acho que hoje falei mais do que no ano passado inteiro.
+1381|Minha filha está para dar à luz. De noite ouço alguém bater à porta. Levanto para ver e não há ninguém.
+1382|Andei pensando. A vida inteira só fiz mesas e cadeiras. Nunca fiz nada de importante.
+1383|Há muitos anos meu irmão vendeu as ferramentas que nosso pai deixou. Faz vinte anos que não lhe digo uma palavra.
+1384|Boa madeira. Veio reto, sem nós.
+1385|Jessé
+1386|oleiro
+1387|Sou Jessé. O que você vê aqui são os que não quebraram.
+1388|Sente-se. Não mexa na fileira da esquerda, ainda está úmida.
+1389|Quando o torno gira, o coração sossega. Às vezes esqueço o que estou fazendo, e é aí que sai melhor.
+1390|Barro torto não se joga fora. Um pouco de água, sova e começa de novo.
+1391|O cântaro com que você rega fui eu que fiz. Não é o mais bonito, mas é o que nunca vaza.
+1392|Antes disso, eu jogava dados no cais. O que perdi daria para comprar metade desta rua.
+1393|No dia em que perdi tudo, sentei na porta desta loja. O velho oleiro não me expulsou: jogou para mim um pedaço de barro e disse que minhas mãos estavam à toa mesmo.
+1394|Minha primeira tigela saiu tão torta que não segurava água. O mestre guardava pregos nela, e está lá até hoje, naquela prateleira.
+1395|Quando me passou a loja, o mestre disse que gente é como barro: antes de entrar no forno, nunca é tarde para recomeçar.
+1396|Ontem um rapaz se sentou na porta com os olhos vermelhos. Não perguntei nada. Joguei para ele um pedaço de barro.
+1397|Um homem que enganei no passado passou hoje em frente à loja. Fiquei escondido atrás do forno até ele ir embora.
+1398|Me disseram que quem foi jogador é jogador a vida toda. Você acha que alguém pode mesmo se tornar novo?
+1399|Alguém como eu pode entrar naquela catedral? Já parei na porta muitas vezes e nunca entrei.
+1400|Moída, esta pedra dá um cinza muito bonito. Como você sabia que eu estava procurando?
+1401|Susana
+1402|tecelã
+1403|Olá, olá! Sou Susana. Já aviso: quando começo a falar, não paro mais.
+1404|Venha, sente aqui. A gente conversa enquanto eu teço!
+1405|Estou tecendo um pano enorme com todas as pessoas da cidade. Ao lado de quem você quer ficar?
+1406|Para dar vermelho, a ruiva tem que ferver três vezes. Com uma fica rosa, com duas parece doente, só na terceira fica vermelho.
+1407|Eu contei: lanço a lançadeira quatro mil vezes por dia. Por isso meu braço direito é mais grosso que o esquerdo.
+1408|Vim de muito longe, doze dias de navio. No dia em que cheguei, não sabia nem dizer “obrigada”.
+1409|Quando cheguei, não conhecia ninguém, então conversava com o tear. É por isso que falo tanto agora: pratiquei muito.
+1410|Os panos da minha terra têm um azul que aqui não saía de jeito nenhum. Tentei três anos. Com o pano estragado dava para cobrir a rua inteira.
+1411|Adivinhe só! As conchinhas da praia! É só moer, misturar, e lá está aquele azul! Abracei o pano e chorei tanto que os vizinhos acharam que eu tinha me machucado.
+1412|O pano grande está quase pronto. Embaixo de tudo está o mar da minha terra; em cima, esta cidade. Você está no meio. Guardei o melhor lugar.
+1413|Nos dias de festa todos vão comer em casa, e a rua fica tão quieta. Fico sentada aqui fingindo que estou ocupada.
+1414|E se um dia as pessoas não gostarem mais do meu pano? Do que vou viver? Só de pensar, perco o sono.
+1415|Na minha terra diziam que minha mãe era de fora. Aqui, a de fora sou eu. Afinal, de onde eu sou?
+1416|Pepinos! Na minha terra a gente passa o verão mordendo isso, croc, croc.
+1417|Abigail
+1418|perfumista
+1419|Boas-vindas. Sou Abigail. Pode abrir e cheirar qualquer frasco. Não precisa comprar.
+1420|O que você quer cheirar hoje?
+1421|Os cheiros lembram por mais tempo que as pessoas. Alguém sente canela e volta a uma refeição de trinta anos atrás.
+1422|O mais difícil de misturar perfumes não é o que acrescentar, é saber a hora de parar.
+1423|A mirra tem um cheiro amargo. Mas sem ela nenhum outro perfume fica.
+1424|Vou contar um segredo: agora não sinto cheiro nenhum. Fiquei doente há dois anos e, quando sarei, todos os cheiros tinham sumido.
+1425|Por isso misturo de memória. As mãos ainda sabem quantas colheres de cada frasco. Só o nariz esqueceu.
+1426|O que mais temo é o cliente perguntar se está cheiroso. Sempre respondo: o que você acha? Pensam que é modéstia.
+1427|Ontem de manhã, achei que senti cheiro de chuva. Só por um instante. Fiquei na porta até a roupa ficar encharcada.
+1428|Hoje senti o cheiro do pão saindo do forno! De verdade! Corri e abracei o Joel, e ele levou tanto susto que derrubou a massa.
+1429|O médico diz que talvez sare, talvez não. Espero há dois anos. Não sei se devo continuar esperando.
+1430|Todos dizem que pareço tão tranquila. Na verdade, quando fecho a porta, não tenho força nem para acender a lamparina.
+1431|Dei coisas cheirosas a tanta gente. Mas, se eu não tivesse nada para oferecer, alguém ainda ia me querer?
+1432|Alho-poró! Com um cheiro forte assim, talvez até eu consiga sentir.
+1433|Asafe
+1434|harpista
+1435|Não conheço esses passos: gente nova. Sou Asafe. Não enxergo, mas você está sorrindo. Dá para ouvir.
+1436|É você. Hoje está andando mais devagar. Cansaço?
+1437|Cada um anda no seu compasso. Calebe anda em quatro tempos. Susana parece que conversa até andando.
+1438|Corda esticada demais arrebenta; frouxa demais, não canta. Toda manhã procuro o ponto do meio.
+1439|Quando chover, não corra logo para se abrigar. Fique debaixo do beiral e escute: cada telhado tem um som.
+1440|Perdi a visão aos sete anos. A última cor de que me lembro é o avental amarelo da minha mãe.
+1441|Minha mãe tinha medo de que eu esbarrasse nas coisas e pendurou um sininho em cada canto. Hoje não preciso mais, mas eles continuam lá. O som é bonito.
+1442|Quando jovem eu tinha raiva. Foram dez anos assim. Foi aí que aprendi harpa: queria algo em que pudesse bater com força.
+1443|Um dia terminei de tocar e ouvi um menino chorando. Ele disse que também não enxergava. Nesse dia a raiva passou. Não havia tempo: eu tinha um aluno.
+1444|Amanhã esse menino toca em público pela primeira vez. Meus ouvidos vão ficar bem, mas minhas mãos tremem mais que as dele. Você se senta ao meu lado?
+1445|Sonhei que um dia também não ouvia mais. Depois que acordei, tive medo de dormir.
+1446|Diga, há cores no céu? Eu queria ver mais uma vez aquele avental amarelo.
+1447|Cada vez menos gente vem ouvir. Por melhor que eu toque, se ninguém escuta, ainda serve para alguma coisa?
+1448|Cevada? Quando eu era pequeno, minha mãe fazia chá com ela. Sinta: é exatamente este cheiro.
+1449|velho jardineiro
+1450|Olhe por onde pisa, não machuque minhas videiras. Sou Simeão, um pouco mais velho que esta vinha.
+1451|Você é… isso, isso, isso, quem planta verduras.
+1452|Videira tem que ser podada sem dó. Quem não tem coragem de cortar acaba só com folhas.
+1453|Não lembro o que comi hoje, mas sei em que ano cada uma destas videiras foi plantada.
+1454|O antigo dono da sua horta plantava um alho-poró e tanto. Hoje mora com a filha. Vai ficar feliz de saber que você cuida dela.
+1455|Aquela lá no fundo eu plantei com minha esposa no ano em que nos casamos. Faz sessenta e um anos.
+1456|Ela achou que meu buraco não estava fundo e pulou lá dentro para cavar. Naquele dia, estava de vestido novo.
+1457|Aquela videira ficou sete anos sem dar fruto. Eu dizia: vamos cortar. Ela dizia: espere mais um ano. Todo ano ela dizia isso.
+1458|No oitavo ano deu um cacho, azedo que só. Sentamos no chão e comemos tudo, uma uva para cada um, até acabar.
+1459|Desde que ela se foi, aquela videira é a mais doce todos os anos. O primeiro cacho deste ano quero dividir com você. Sente aqui. Era aqui que ela se sentava.
+1460|Pus de novo duas tigelas na mesa. Só depois lembrei que agora uma basta.
+1461|Ando esquecendo cada vez mais coisas. E se um dia eu esquecer até o nome dela?
+1462|Quando jovem fiz coisas que nunca contei a ninguém. Se eu contar, você vai me desprezar?
+1463|Melancia! Sobraram poucos dentes, mas isto eu consigo morder.
+1464|Amós
+1465|pastor de ovelhas
+1466|O pasto em frente à sua casa
+1467|Ah… olá. Sou Amós. Elas não mordem.
+1468|Psiu, baixinho. Acabaram de dormir.
+1469|As ovelhas conhecem a voz. Se você chamar do meu jeito, elas nem levantam a cabeça.
+1470|Noventa e nove, cem… estão todas aqui. Conto três vezes antes de dormir.
+1471|É mais fácil falar com ovelhas. Elas não perguntam por que fico vermelho.
+1472|Tenho medo de lugar cheio. Quando vou comprar sal, espero na porta da cidade até não ter ninguém na fila.
+1473|A que tem pelo branco na pata se chama Feijão. Quando nasceu, não se mexia. Pus dentro da minha roupa e fiquei abraçado com ela a noite toda.
+1474|No mês passado, Feijão sumiu. Procurei dois dias e fiquei rouco de tanto chamar. Estava presa entre umas pedras e, assim que me viu, brigou comigo.
+1475|Ontem entrei sozinho no mercado, até a banca da Noemi. Eu disse “olá”. Ela disse “mais alto”. Então falei mais alto.
+1476|Na semana que vem todos vão ver a tosquia. Fui eu que convidei. Eu! Já treinei cem vezes dizer “sejam bem-vindos”.
+1477|Hoje está faltando uma. Todos dizem que é só uma em cem, deixa para lá. Mas eu não consigo deixar.
+1478|Eu gaguejo e ninguém repara em mim. Será que Deus se lembra de alguém como eu?
+1479|À noite só eu fico acordado. Do outro lado da fogueira é tudo escuro. Queria tanto que alguém estivesse sentado ali.
+1480|Lenha! Agora o fogo dura até amanhecer.
+1481|{0} de {1} corações
+1482|As pessoas confiam em você. Volte à porta da catedral: o bispo tem algo a dizer
+1483|Comprar sementes
+1484|Conversar
+1485|Dar algo
+1486|Compartilhar o evangelho
+1487|Até logo
+1488|Você não tem nada para dar. Serve o que cultivar ou o que encontrar pelo caminho.
+1489|O que você vai dar a {0}?
+1490|Para mim? Que gentileza vir até aqui só para isso.
+1491|Foi você que plantou, não foi? Vou comer com gosto.
+1492|Agora não
+1493|Qual passagem fala mais perto desta preocupação?
+1494|Agradeço por me contar. Vou pensar nisso.
+1495|Você
+1496|Falar com {0}
+1497|Cumprimentar: {0}
+1498|A partir de hoje você é
+1499|Sua horta cresceu. Agora você pode plantar {0} canteiros
+1500|Uma casa e uma horta fora da porta leste ficam aos seus cuidados
+1501|Muita gente me falou de você.
+1502|Pedi que levassem a cerca da sua horta mais para fora. Vá ver.
+1503|A partir de hoje, você é {0} desta casa.
+1504|{0} coração|{0} corações
+1505|Depois do batismo
+1506|Horta: {0} canteiro|Horta: {0} canteiros
+1507|Primeiro procure o bispo na porta da catedral e torne-se cooperador.
+1508|As pessoas confiam em você. Volte à porta da catedral: o bispo tem algo a dizer.
+1509|Você tem {0} coração. Mais {1} para ser {2}.|Você tem {0} corações. Mais {1} para ser {2}.
+1510|Todos na cidade conhecem você. Você tem {0} coração.|Todos na cidade conhecem você. Você tem {0} corações.
+1511|A cada dia você pode conversar com uma pessoa, dar um presente e compartilhar o evangelho uma vez. Se for bem o que ela precisa, vale o dobro.
+1512|Visitar
+1513|{0}. Gosta de: {1}
+1514|Conversa
+1515|Presente
+1516|Evangelho
+1517|Escolha uma para segurar na mão
+1518|Você ainda não tem. O bispo vai entregar fora da porta leste.
+1519|Guardar
+1520|Segurar na mão
+1521|Está na sua mão. Olhe para a terra revolvida para plantar.
+1522|Começar mesmo do zero? Aperte de novo
+1523|Começar do zero
+1524|Funções
+1525|Progresso
+1526|Seus dias de cooperador
+1527|Apaga só a casa, a horta, as amizades e a função. Suas orações e sua jornada continuam.

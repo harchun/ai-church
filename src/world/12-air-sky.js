@@ -24,5 +24,5 @@ return k;}
 const WU={uSe:{value:new T.Color()}};
 WU.uLt={value:new T.Color()};WU.uSR={value:1};WU.px={value:.001};
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
-let ZN='';const add=(g,m,x,y,z,o={})=>{if(ZN=='in'&&m.inm)m=m.inm;const e=new T.Mesh(g,m);e.position.set(x,y,z);if(o.ry)e.rotation.y=o.ry;if(o.rz)e.rotation.z=o.rz;if(o.rx)e.rotation.x=o.rx;e.castShadow=o.cast!==false;e.receiveShadow=true;e.userData.s=!o.to;e.userData.z=ZN;(o.to||sc).add(e);return e};
+let ZN='';const add=(g,m,x,y,z,o={})=>{if(ZN&&ZN!='ak'&&m.inm)m=m.inm;const e=new T.Mesh(g,m);e.position.set(x,y,z);if(o.ry)e.rotation.y=o.ry;if(o.rz)e.rotation.z=o.rz;if(o.rx)e.rotation.x=o.rx;e.castShadow=o.cast!==false;e.receiveShadow=true;e.userData.s=!o.to;e.userData.z=ZN;(o.to||sc).add(e);return e};
 const box=(w,h,d)=>new T.BoxGeometry(w,h,d);

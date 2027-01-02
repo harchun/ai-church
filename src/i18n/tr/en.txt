@@ -869,12 +869,8 @@
 1040|Everyone can pray, and others pray for you
 1041|Write your prayer and hang it on the wall. Those who see it press “Pray for them” and can leave a short prayer of their own. Each time, one more candle burns in the island’s cathedral.
 1042|The cottage beyond the east gate
-1043|A small cottage the pastor hands over to you. The roof leaks, and it’s yours to fix up. Behind it is a garden where vegetables grow in real time.
 1044|Fix up the cottage and grow your own vegetables
 1045|Your home
-1046|The pastor is waiting at the door with a cottage for you
-1047|Talk to the pastor at the cathedral door. He’ll show you around, then hand you the key to a cottage beyond the east gate. The roof has a hole, the floor is covered in leaves, and putting it in order is up to you.
-1048|Meet the pastor
 1049|There’s a garden behind the cottage, and it grows in real time
 1050|Leeks are ready in four hours, watermelons take five days, and there are six crops in all. If you forget to water them they won’t wither. They just stop and wait for you. Put your harvest in the market box, and someone will collect it before dawn.
 1051|Open your backpack
@@ -919,7 +915,6 @@
 1090|Unlock the door
 1091|The top hinge is loose, and the door sags
 1092|The door is locked
-1093|This cottage has been empty a long time. The pastor at the cathedral door has the key
 1094|Clear away this junk
 1095|Take the broom
 1096|Take the hammer
@@ -935,8 +930,6 @@
 1106|Take the money from your sales: {0}
 1107|Open the market box
 1108|coins
-1109|Open up the field next to it first, then this one
-1110|Open up this field for {0} coins (24 more plots)
 1111|You’re {0} coins short. Put crops in the market box, and the money will be there in the morning
 1112|Cut the weeds
 1113|Pry out the stone
@@ -950,24 +943,9 @@
 1121|Water the {0}
 1122|{0}: {1} to go
 1123|The cathedral door
-1124|It’s open day and night. Anyone can come in and sit down.
-1125|The windows tell the story from the beginning to the end. When you have time, look at them one by one.
 1126|Hold E or the left mouse button to keep working
-1127|Use the mouse wheel or the number keys to change seeds
 1128|Pastor
-1129|Seed seller
 1130|Yes, I will.
-1131|Wonderful. Come, walk in with me first.
-1132|I’d like to look around first.
-1133|No hurry, take your time. When you’ve decided, come and find me. I’ll be right here.
-1134|Good to see you again. Have you decided? Would you like to stay and serve with us?
-1135|Peace be with you! Is this your first time here? I’m the pastor.
-1136|It’s a big city, and we’re always short of hands. There are gardens to plant, old houses to mend, and neighbors who need a bit of help.
-1137|Would you like to stay and serve with us as a fellow worker?
-1138|Look up. Not one of the people who built this dome carved their name on it.
-1139|Serving here is like that too. When the work is done, everyone has a place to come to.
-1140|Come on, I’ll take you to the market. If you’re going to grow things, you’ll need seeds.
-1141|She sells seeds. Every vegetable in this city started at her stall. Go and say hello.
 1142|Your home is just beyond the east gate. Follow this road past the wheat field, then take the path up on your left.
 1143|I should be honest with you: that cottage has been empty a long time, and there’s a hole in the roof. You’ll have to put it in order yourself.
 1144|Here’s the key, and four tools.
@@ -982,42 +960,21 @@
 1153|The well is right next to it. Come on, I’ll wait for you by the garden.
 1154|Cut the weeds with the sickle first, and pry out stones and stumps with the hoe. Four clear plots are enough to start.
 1155|Now turn the cleared ground with the hoe. Loose soil is easier to plant.
-1156|Tilled soil is ready for seeds. Start with the two packets you got at the market.
 1157|Seeds need a drink. Fill your jar at the well and water them plot by plot.
 1158|See the leeks under those weeds? Someone planted them long ago, and they’re ripe. Cut them and put them in the market box by the gate.
 1159|You learn fast.
-1160|The leeks can be cut again in four hours. Cucumbers take a day. A day here is a real day.
-1161|Rest when you’re tired, and go wherever you like. The plants won’t wither. They’ll wait for you.
 1162|Someone empties the market box before dawn. Remember to check it tomorrow morning.
-1163|This land and this house are yours now. Welcome, fellow worker.
 1164|Something’s ripe in your garden, isn’t it? I could smell it as I walked by.
 1165|Your plants are thirsty. No hurry, though. They’ll wait for you.
 1166|Lovely weather today. A good day to be in the garden.
-1167|The seed seller was asking about you. She says your vegetables look beautiful.
-1168|There’s plenty of land, so take it slowly. Fill one field before you open the next.
 1169|Take a walk by the sea sometime. You can see it from your east window.
-1170|So you’re the new helper? Good! Take these two packets, leeks and cucumbers. They’re the easiest to grow.
-1171|Put what you grow in the market box by your garden gate. Someone collects it before dawn and leaves the money in the box.
-1172|Food in this market is free, but seeds are different. People take better care of what they’ve earned. Come back when you have a harvest.
-1173|Come, I’ll show you where you’ll live.
-1174|What would you like to grow? Take your pick.
-1175|Back again? Today’s seeds are freshly gathered.
-1176|They keep well. Seeds don’t go bad.
-1177|Talk to the pastor
-1178|Say hello to the seed seller
-1179|Buy seeds
-1180|The pastor is waiting for you at the cathedral door
-1181|Follow the pastor into the cathedral
-1182|The pastor is waiting outside the east gate
 1183|Follow the main road east to your home
 1184|Put the cottage in order
 1185|Someone’s knocking. Go to the door
 1186|Clear 4 plots in the garden out back
 1187|Till 4 plots with the hoe
-1188|Plant 4 plots
 1189|Fill your jar at the well and water the seeds
 1190|Harvest the leeks under the weeds and put them in the market box
-1191|The pastor is at the garden gate. Go and talk to him
 1192|There’s money for you in the market box
 1193|{0} plot is ready to harvest|{0} plots are ready to harvest
 1194|{0} plot needs water|{0} plots need water
@@ -1027,7 +984,6 @@
 1198|Market box
 1199|Chest
 1200|Sells for {0}
-1201|Ripens in {0}
 1202|For mending the roof, fixing the door and lighting the fire
 1203|Keep these. You can build with them later
 1204|Your backpack is empty.
@@ -1057,7 +1013,6 @@
 1228|An empty cottage
 1229|An overgrown garden
 1230|Seeds, crops and tools are all kept here. The right tool comes to hand by itself wherever you need it.
-1231|Go to the pastor
 1232|For turning the soil. It also pries out stones and stumps.
 1233|For cutting weeds.
 1234|Holds what you harvest.
@@ -1066,7 +1021,288 @@
 1237|The key to your cottage door.
 1238|Fill it at the well. One jar waters {0} plots.
 1239|You don’t have it yet. It’s in your cottage.
-1240|You don’t have it yet. The pastor will give you your tools outside the east gate.
-1241|You’ll plant this one first.
-1242|Plant this first
 1243|Put it in the market box by your garden gate, and the money will be there in the morning.
+1244|Baptistery
+1245|An eight-sided building beside the cathedral entrance, with light falling from its dome onto the water. Your story on the island begins here.
+1246|Be baptized and become a fellow worker
+1247|The bishop hands you a cottage with a hole in the roof, and it’s yours to fix up. Grow vegetables in the garden behind it, in real time.
+1248|The bishop asks at the door: would you like to be baptized?
+1249|A baptistery now stands beside the cathedral entrance. Once baptized, you’re a fellow worker, and the bishop takes you to your home beyond the east gate. Already baptized? Just tell him.
+1250|Go to the bishop
+1251|Nine people in the city are waiting to meet you
+1252|A baker, a carpenter, a harpist, a shepherd: each has a story. Talk with them, bring them what you’ve grown, and share the gospel with them. You’ll rise from fellow worker to senior pastor, and your garden will grow along with you.
+1253|A cottage beyond the east gate, yours to put in order
+1254|The roof has a hole, leaves cover the floor, and the hearth went cold long ago. There’s wood nearby and tools inside. The rest is up to you.
+1255|Ranks: see your calling and how well each person knows you
+1256|An eight-sided stone building where light falls from the dome onto the water
+1257|Touch the water in the font
+1258|Bean
+1259|This cottage has been empty for years. The bishop at the cathedral door has the key
+1260|Choose a seed and take it in your hand before planting
+1261|You’re out of {0}
+1262|That eight-sided building ahead is the baptistery.
+1263|Everyone who joins this family starts here.
+1264|Press a number key or open your backpack, and take a seed in your hand
+1265|Listen. The bells outside are ringing for you.
+1266|Go home in peace. Tonight the whole city will be glad for you.
+1267|I baptize you in the name of the Father, and of the Son, and of the Holy Spirit.
+1268|Bishop
+1269|This city is large, and there are never enough hands. From today on, come and be a fellow worker with us.
+1270|We’ve kept a place for you to live, beyond the east gate. Come, I’ll take you there.
+1271|Yes, I want to be baptized.
+1272|Thanks be to God! Come with me to the baptistery.
+1273|I’ve already been baptized.
+1274|Then we are family already. Welcome.
+1275|This is the font. Going down into the water, the old self is buried. Coming up out of it, you are made new.
+1276|Will you follow Jesus all your life?
+1277|Before you go in, I’d like to ask you one thing: would you like to be baptized?
+1278|We meet again. Would you like to be baptized?
+1279|Peace be with you! Welcome to the cathedral. I’m the bishop here.
+1280|The door is always open. Anyone may come in.
+1281|Naomi at the seed stall heard you were here and asked me to bring you two packets, leeks and cucumbers. They’re the easiest to grow.
+1282|Take one kind of seed in your hand first, then look at the turned soil and plant it.
+1283|Leeks can be cut again every four hours. Cucumbers take a day, and a day here is a real day. Your plants won’t wither. They’ll simply wait for you.
+1284|Next, go and get to know the people of the city. Talk with them, and bring them some of what you grow. When someone’s heart is heavy, share the gospel with them.
+1285|Once they’ve all come to trust you, come back to me. Fellow worker, deacon, missionary, pastor, senior pastor: one step at a time. Your garden will grow along with you.
+1286|Open “Ranks” in the menu to see where everyone is
+1287|I forgot to ask you last time: would you like to be baptized?
+1288|Naomi was asking about you. She says your vegetables look lovely.
+1289|Learn one person’s name before you move on to the next.
+1290|You’re almost at the next step. Spend some more time with people.
+1291|Talk to the bishop
+1292|Follow the bishop to the baptistery
+1293|The bishop is waiting at the cathedral door
+1294|The bishop is waiting beyond the east gate
+1295|Choose a seed and plant 4 plots
+1296|The bishop is at the garden gate. Go and talk to him
+1297|The bishop is waiting at the cathedral door. He has something to tell you
+1298|Get to know people: {0} more heart to become {1}|Get to know people: {0} more hearts to become {1}
+1299|Fellow Worker
+1300|Deacon
+1301|Some tell me you remember what they like to eat. Others say you’re willing to sit and listen. That is what a deacon does.
+1302|Missionary
+1303|You’ve taken the gospel to the market, and out to the pastures too. People call you a missionary, and I think they’re right.
+1304|When something happens, you’re the first one people think of. That’s how it is with a shepherd: he knows his sheep, and they know him.
+1305|Senior Pastor
+1306|I’m old, and I walk more slowly than I used to. From now on, I’ll be asking you to look after this city.
+1307|The birds of the air
+1308|The birds… You’re right, they never lie awake all night. I’ll go to bed early tonight.
+1309|Come to Me and rest
+1310|So it’s all right to say I’m tired. Just hearing that, my shoulders feel lighter.
+1311|Confess, and be forgiven
+1312|I always thought that if I hid it long enough, it would pass. Maybe it’s time to say it out loud.
+1313|I am with you always
+1314|Always? Even at night? Then it doesn’t feel quite so lonely.
+1315|The one lost sheep
+1316|Until he finds it… So someone went looking for me like that too. I’ll go and look again.
+1317|Peace I leave with you
+1318|Do not be troubled, do not be afraid. I want to write that down and pin it above my bed.
+1319|Every tear wiped away
+1320|Every tear… Then I suppose it’s all right if I cry a little now.
+1321|Forgiving each other
+1322|That isn’t easy. But I’ve been angry so long that I’m tired of it. I’ll go and talk to him one of these days.
+1323|While we were still sinners
+1324|He didn’t wait for me to get better first… No one has ever told me that before.
+1325|Those who wait find new strength
+1326|Rising up like an eagle… All right, I’ll wait a little longer. It’s different when someone waits with you.
+1327|The new has come
+1328|The old has passed away… Would you say it once more? I’d like to hear it again.
+1329|Your labor is not in vain
+1330|So it wasn’t for nothing. Good. Then I’ll open up tomorrow as usual.
+1331|No longer strangers
+1332|A member of God’s household… So I’ve had a home all along. I’m going to weave that in.
+1333|I will not forget you
+1334|Someone has been remembering me all this time… Knowing that, my heart is at rest.
+1335|Not because of anything I gave. He loved me first. Now that’s a scent I can remember.
+1336|Naomi
+1337|seed seller
+1338|Seed stall at the market
+1339|Oh, so you’re the new fellow worker? I’m Naomi. Every vegetable around here started at my stall.
+1340|Good timing. Today’s seeds have just finished drying in the sun.
+1341|People who come in the morning want seeds. People who come in the evening want to talk. Which kind are you?
+1342|You can’t rush a seed. People who try just end up trampling the soil hard.
+1343|My three sons all live far away. They come home once a year, each with an armful of things I can’t use.
+1344|When I first came to this city, all I had was one bundle. A stranger pressed a packet of seeds into my hand and never even left a name.
+1345|It took me three tries to grow those seeds. First I drowned them, then I let them dry out. You’re already doing far better than I did.
+1346|My husband died young. He used to run the stall while I scolded him for getting the change wrong. Now there’s no one left to scold.
+1347|That’s why I give two packets to everyone who’s new. I’m not being generous, I’m paying a debt. I’ve long forgotten that stranger’s face, so I pay it back to everybody.
+1348|My son wrote to say he’s moving back next year. I stuck the letter on my scale, so I see it every time I weigh something. You’re the first person I’ve told.
+1349|My son hasn’t written in over a month. I toss and turn all night, imagining every bad thing there is.
+1350|Yesterday, closing up, I turned to ask my husband to carry the baskets. I’d already called his name before I remembered he’s gone.
+1351|The stall next door borrowed my scale ten years ago and never gave it back. I’m still angry. I know myself that it’s been far too long.
+1352|Red lentils! My husband used to love red lentil soup. I’ll cook a pot tonight.
+1353|Joel
+1354|baker
+1355|Careful, hot! I’m Joel, the earliest riser on this whole row of shops.
+1356|Can you smell it? They’ll be out of the oven any minute.
+1357|At three in the morning the street is so quiet. Only the oven and I are awake.
+1358|I eat the burnt ones myself. After a while I started to like them better.
+1359|You can tell good wheat after two turns of kneading. The kind you grow springs back.
+1360|My father built this oven. The left side runs hotter than the right, and to his last day he never admitted he’d built it crooked.
+1361|The first day I ran the shop alone, I burnt forty loaves. My father didn’t scold me. He just broke one open and said it was still good inside.
+1362|I once wanted to be a sailor, you know. My bag was packed. Then that morning I smelled the bread, and I put the bag back.
+1363|Later my father’s hands shook too much to knead, so he sat on that stool and listened. If the dough sounds right on the table, he said, the bread will be right.
+1364|I fixed the oven today, both sides equally hot. Then the first batch came out, and I’d forgotten how to bake. So I changed it back.
+1365|I haven’t slept through the night in ages. Sometimes my eyes close while I’m still kneading.
+1366|Everyone says my father’s bread was better. I don’t think I’ll ever measure up to him.
+1367|That last winter, my father and I had a fight. I never got to say I was sorry.
+1368|What plump wheat! The biggest loaf of tomorrow’s first batch is yours.
+1369|Caleb
+1370|carpenter
+1371|Caleb. Carpenter. Stand over there, and mind the shavings.
+1372|Hm. You’re here.
+1373|Measure twice, cut once. Do it the other way round and you’ll be out looking for firewood.
+1374|Wood has a temper. Go with the grain, and it’ll do what you ask.
+1375|My grandfather made the door of your cottage. The nails have been changed three times, but the wood is the same.
+1376|I don’t talk much. It’s not that I’m unhappy. If I talk while I’m planing, my hand slips.
+1377|This plane has been with me thirty years. I’ve changed the blade, and the handle too. I still call it the same plane.
+1378|That thing under the cloth is a cradle. My daughter is having a baby. It took me four months, and I haven’t dared tell her it’s finished.
+1379|I took the cradle over. She didn’t say anything. She put her ear to it and rocked it once. Not a sound. Then she smiled.
+1380|The baby’s born, and has my name. I think I’ve said more today than I did all last year.
+1381|My daughter’s time is near. At night I keep hearing someone knock. I get up to look, and there’s nothing there.
+1382|I’ve been thinking. All my life I’ve made tables and chairs. I’ve never done anything that matters.
+1383|Years ago my brother sold the tools our father left us. It’s been twenty years, and I haven’t said one word to him.
+1384|That’s a good piece of wood. Straight grain, no knots.
+1385|Jesse
+1386|potter
+1387|I’m Jesse. What you see here are the ones that didn’t get dropped.
+1388|Have a seat. Don’t touch the row on the left, they’re still wet.
+1389|When the wheel turns, my heart goes quiet. Sometimes I forget what I’m doing, and those turn out the best.
+1390|You don’t throw away clay that’s gone crooked. Add a little water, knead it, and start again.
+1391|I made that jar you water your garden with. It isn’t the prettiest, but it’s the one that never leaks.
+1392|Before this, I threw dice down at the docks. I lost enough to buy half this street.
+1393|The day I lost everything, I sat down outside this shop. The old potter didn’t chase me off. He tossed me a lump of clay and said, your hands aren’t busy anyway.
+1394|My first bowl was too crooked to hold water. The old man kept nails in it, and it still does, up there on that shelf.
+1395|When he handed me the shop, he told me people are like clay. Until you go in the kiln, it’s never too late to start again.
+1396|Yesterday a young man sat down at the door with red eyes. I didn’t ask anything. I tossed him a lump of clay.
+1397|A man I once cheated walked past the shop today. I hid behind the kiln until he was gone.
+1398|Someone told me: once a gambler, always a gambler. Do you think a person can really become new?
+1399|Can someone like me go into that cathedral? I’ve stood at the door so many times and never gone in.
+1400|Ground to powder, this stone makes a beautiful gray. How did you know I was looking for it?
+1401|Susanna
+1402|weaver
+1403|Hello, hello! I’m Susanna. Fair warning: once I start talking, I can’t stop.
+1404|Come, sit here. We can talk while I weave!
+1405|I’m weaving a huge cloth with everyone in the city in it. Who would you like to stand next to?
+1406|For red, you boil madder root three times. Once gives you pink, twice looks sickly, and only the third time is it red.
+1407|I counted: I throw the shuttle four thousand times a day. No wonder my right arm is thicker than my left.
+1408|I come from very far away, twelve days by ship. The day I arrived, I couldn’t even say “thank you.”
+1409|When I first came I didn’t know anyone, so I talked to the loom. That’s why I talk so much now. I had practice.
+1410|There’s a blue in the cloth back home that I couldn’t get here, whatever I tried. Three years of trying. My spoiled cloth could cover this whole street.
+1411|Guess what? Those little shells on the beach! Grind them up, add them in, and there it is, that blue! I hugged the cloth and cried so long the neighbors thought I was hurt.
+1412|The big cloth is almost done. The sea from home runs along the bottom, with this city above it. You’re in the middle. I saved you the best spot.
+1413|On feast days everyone goes home to eat, and the street gets so quiet. I just sit here and pretend to be busy.
+1414|What if people stop liking my cloth one day? How would I live? Every time I think of it, I can’t sleep.
+1415|Back home, people called my mother a foreigner. Here, I’m the foreigner. So where do I really belong?
+1416|Cucumbers! Back home we crunch on these all summer long.
+1417|Abigail
+1418|perfumer
+1419|Welcome. I’m Abigail. Open any jar you like and smell it. You don’t have to buy.
+1420|What would you like to smell today?
+1421|Scents remember longer than people do. One breath of cinnamon, and someone is back at a meal from thirty years ago.
+1422|The hardest part of blending isn’t what to add. It’s knowing when to stop.
+1423|Myrrh smells bitter. But without it, none of the other scents will stay.
+1424|I’ll tell you a secret: I can’t smell anything now. I fell ill the year before last, and when I got better, every scent was gone.
+1425|So I blend from memory. My hands still know how many spoonfuls from which jar. Only my nose has forgotten.
+1426|What I dread most is a customer asking whether it smells nice. I always say, what do you think? They take it for modesty.
+1427|Yesterday morning I thought I smelled rain. Only for a moment. I stood in the doorway until my clothes were soaked.
+1428|Today I smelled fresh bread! I really did! I ran and hugged Joel, and he was so startled he dropped his dough.
+1429|The doctor says it may come back, or it may not. I’ve waited two years. I don’t know whether to keep waiting.
+1430|Everyone says I look so calm. The truth is, when I close the door each day, I’m too tired even to light the lamp.
+1431|I’ve given so many people lovely things to smell. But if I had nothing to give, would anyone still want me?
+1432|Leeks! With a smell this strong, I might just catch it.
+1433|Asaph
+1434|harpist
+1435|I don’t know those footsteps. You’re new. I’m Asaph. I can’t see, but you’re smiling. I can hear it.
+1436|It’s you. You’re walking slower today. Tired?
+1437|Everyone walks to their own beat. Caleb is in four. Susanna sounds like she’s talking even when she walks.
+1438|Too tight, and a string snaps. Too loose, and it won’t sing. Every morning I go looking for the place in between.
+1439|When it rains, don’t run for cover right away. Stand under the eaves and listen. Every roof sounds different.
+1440|I lost my sight when I was seven. The last color I remember is my mother’s yellow apron.
+1441|My mother was afraid I’d bump into things, so she hung a bell at every corner. I don’t need them anymore, but we kept them. They sound lovely.
+1442|When I was young I was angry, for ten years. That’s when I learned the harp. I wanted something I could hit hard.
+1443|One day I finished playing and heard a child crying. He told me he couldn’t see either. I stopped being angry that day. I had no time for it. I had a student.
+1444|Tomorrow that boy plays on stage for the first time. My ears will be fine, but my hands are shaking more than his. Will you come and sit beside me?
+1445|I dreamed that one day I couldn’t hear anymore either. After I woke up, I was afraid to sleep.
+1446|Tell me, are there colors in heaven? I’d like to see that yellow apron once more.
+1447|Fewer and fewer people come to listen. However well I play, if no one hears it, is it still worth anything?
+1448|Barley? When I was little, my mother made tea with it. Smell that. That’s it exactly.
+1449|old gardener
+1450|Mind my vines when you walk, young one. I’m Simeon. I’m a little older than this vineyard.
+1451|You’re… yes, yes, yes, the one who grows vegetables.
+1452|You have to prune a vine hard. People who can’t bear to cut end up with nothing but leaves.
+1453|I can’t remember what I ate today. But I can tell you which year every one of these vines was planted.
+1454|The man who had your plot before you grew wonderful leeks. He’s living with his daughter now. He’ll be glad to know you’re looking after it.
+1455|That one at the very back, my wife and I planted it the year we married. Sixty-one years ago.
+1456|She said I hadn’t dug the hole deep enough, and jumped in to dig it herself. She was wearing her new dress.
+1457|For seven years that vine bore nothing. I said, let’s cut it down. She said, give it one more year. She said that every year.
+1458|In the eighth year it gave one bunch, sour as anything. We sat on the ground and finished it between us, grape by grape.
+1459|Since she’s been gone, that vine has been the sweetest every single year. I’d like to share the first bunch with you. Sit here. This is where she used to sit.
+1460|I set out two bowls on the table again. Only afterwards did I remember that one is enough now.
+1461|I forget more and more these days. What if one day I even forget her name?
+1462|When I was young I did some things I’ve never told anyone. If I told you, would you think less of me?
+1463|Watermelon! I haven’t many teeth left, but this I can manage.
+1464|Amos
+1465|shepherd
+1466|The pasture in front of your home
+1467|Oh… hello. I’m Amos. They don’t bite.
+1468|Shh, quietly. They’ve only just fallen asleep.
+1469|Sheep know a voice. If you call the way I do, they won’t even lift their heads.
+1470|Ninety-nine, a hundred… all here. I count them three times before I sleep.
+1471|It’s easier to talk to sheep. They don’t ask me why my face is red.
+1472|I’m scared of crowds. When I go to buy salt, I wait at the city gate until there’s no one in line.
+1473|The one with white on its foot is called Bean. When it was born it wasn’t moving. I put it inside my coat and held it all night.
+1474|Last month Bean went missing. I searched for two days and shouted myself hoarse. It was stuck between some rocks, and it told me off the moment it saw me.
+1475|Yesterday I walked into the market all by myself, right up to Naomi’s stall. I said “hello.” She said “louder.” So I said it louder.
+1476|Everyone’s coming next week to watch the shearing. I invited them. Me! I’ve practiced saying “welcome” a hundred times.
+1477|One is missing today. Everyone says it’s only one out of a hundred, let it go. But I can’t let it go.
+1478|I stutter, and I’m nothing much to look at. Would God remember someone like me?
+1479|At night I’m the only one awake. The other side of the fire is all dark. I wish someone were sitting there.
+1480|Firewood! Now the fire will last until morning.
+1481|{0} of {1} hearts
+1482|People trust you now. Go back to the cathedral door. The bishop has something to tell you
+1483|Buy seeds
+1484|Chat
+1485|Give something
+1486|Share the gospel
+1487|Goodbye
+1488|You have nothing to give. Anything you’ve grown or picked up along the way will do.
+1489|What will you give {0}?
+1490|For me? Thank you, and you came all this way.
+1491|You grew this yourself, didn’t you? I’ll enjoy it.
+1492|Not now
+1493|Which passage speaks closest to this worry?
+1494|Thank you for telling me. I’ll think about it.
+1495|You
+1496|Talk to {0}
+1497|Greet the {0}
+1498|From today, you are
+1499|Your garden has grown. You can now plant {0} plots
+1500|A cottage and a garden beyond the east gate are yours to look after
+1501|So many people have told me about you.
+1502|I’ve had the fence around your garden moved outward. Go home and see.
+1503|From today on, you are our {0}.
+1504|{0} heart|{0} hearts
+1505|After baptism
+1506|Garden: {0} plot|Garden: {0} plots
+1507|First find the bishop at the cathedral door and become a fellow worker.
+1508|People trust you now. Go back to the cathedral door. The bishop has something to tell you.
+1509|You have {0} heart. {1} more to become {2}.|You have {0} hearts. {1} more to become {2}.
+1510|Everyone in the city knows you. You have {0} heart.|Everyone in the city knows you. You have {0} hearts.
+1511|Each day you can chat with a person, give one gift, and share the gospel once. If it’s just what they needed, it counts double.
+1512|Visit
+1513|{0}. Likes {1}
+1514|Chat
+1515|Gift
+1516|Gospel
+1517|Choose one to hold
+1518|You don’t have this yet. The bishop will give it to you beyond the east gate.
+1519|Put away
+1520|Hold in hand
+1521|You’re holding this. Look at turned soil to plant it.
+1522|Really start over? Press again
+1523|Start over
+1524|Ranks
+1525|Progress
+1526|Your life as a fellow worker
+1527|Clears only your home, garden, friendships and rank. Your prayers and journey stay.

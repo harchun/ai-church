@@ -7,7 +7,7 @@
 | 資料夾 | 做出什麼 | 需要的原始素材 |
 |---|---|---|
 | `animals/` | 動物的模型、骨架、毛皮貼圖（`a/z_*`） | 無，全部用程式雕塑 |
-| `people/` | 島上的人和衣服（`a/people.json`、`a/pilgrim*`） | MakeHuman 的身體與膚色 |
+| `people/` | 島上的人和衣服（`a/people.json`、`a/pilgrim*`）、主教（`a/bishop*`）、六位有自己長相的村民（`a/village.json`、`a/vil_*`）、「晉升」頁上的人像（`a/face.webp`）。`asm2.py` 組裝、`pack1.py` 和 `packv.py` 打包、`portraits.py` 拍人像 | MakeHuman 的身體與膚色 |
 | `statues/` | 大理石雕像（`a/stat.json`、`a/statn.json`） | MakeHuman 的身體 |
 | `stained-glass/` | 十二扇窗（`a/g*.webp`、`a/n*.webp`）；`lunette/` 是玫瑰窗與半圓窗（`a/rose.webp`、`a/lun.webp`） | `statues/`、`people/` 的人物 |
 | `reliefs-mosaics/` | 青銅門浮雕、聖壇上方的馬賽克、石材（`a/rel*`、`a/apse.webp`） | 無 |

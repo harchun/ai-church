@@ -1,6 +1,7 @@
 // 不開瀏覽器的檢查：npm test
 //   1. site/ 是不是最新的（改了 src/ 卻忘記 npm run build）
-//   2. 程式與網頁裡的每一個中文字串，十二種語言是不是都有譯文、佔位符有沒有漏
+//   2. 程式與網頁裡的每一個中文字串有沒有列進 tr/zh-Hant.txt；有譯文的，佔位符有沒有漏。還沒翻的只列出數量，畫面上先顯示英文
+//      npm test -- --add　把還沒列進去的中文自動加到 tr/zh-Hant.txt 後面（簡體中文由它轉換）
 //   3. 放上 claude.ai 的上限（512 個檔案、每個 32 MB）
 const fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
 const acorn = require('acorn'), walk = require('acorn-walk'), packs = require('./packs.js');
@@ -54,18 +55,22 @@ html(read('index.html'), '網站'); html(world.slice(0, world.indexOf('<script>\
 const { strings, zhOnly, lines } = packs, known = new Set([...strings.filter(Boolean), ...zhOnly]);
 const S = path.join(R, 'src/i18n/'), verse = new Set([...packs.VERSES.map(v => v[2]), ...Object.keys(JSON.parse(fs.readFileSync(S + 'verse-alias.json', 'utf8')))]);
 const lost = [...need].filter(([s]) => !known.has(s) && !verse.has(s) && !REF.test(s) && s != ' 章 ');
+if (lost.length && process.argv.includes('--add')) {
+  const f = S + 'tr/zh-Hant.txt'; let i = strings.length, t = fs.readFileSync(f, 'utf8').replace(/\n*$/, '\n');
+  for (const [s] of lost) t += i++ + '|' + s + '\n'; fs.writeFileSync(f, t); good('加了 ' + lost.length + ' 句到 tr/zh-Hant.txt，請再執行一次 npm run build 和 npm test'); process.exit(0);
+}
 lost.length ? lost.forEach(([s, w]) => fail(`${w}有一句還沒放進 src/i18n/tr/zh-Hant.txt：${s}`)) : good('程式與網頁裡的中文都列在 tr/zh-Hant.txt 裡（' + need.size + ' 句）');
 
 /* 每一種語言：缺號、佔位符、方位、殘留的中文 */
 const holes = s => [...new Set(s.match(/\{\d\}/g) || [])].sort().join();
-let n = 0;
+let n = 0; const todo = [];
 for (const l of packs.ALL) {
   if (l == 'zh-Hans') continue;   // 簡體由繁體自動轉
-  const T = lines(l), before = bad;
+  const T = lines(l), before = bad; let miss = 0;
   strings.forEach((s, i) => {
     if (s == null || s == ' 章 ') return;
     const t = T[i]; if (t == null && strings.some((q, k) => q == s && T[k])) return;   // 同一個字列了兩次，有一個翻了就好
-    if (t == null || !t.trim()) return fail(`${l} 缺第 ${i} 句：${s}`);
+    if (t == null || !t.trim()) { miss++; return; }
     if (holes(s) != holes(t)) fail(`${l} 第 ${i} 句的 {0} 對不上：${s} → ${t}`);
     if (l != 'ja' && CJK.test(t)) fail(`${l} 第 ${i} 句還有中文：${t}`);
     if (s.includes('|') && t.split('|').length != 4) fail(`${l} 第 ${i} 句的方位要有四段：${t}`);
@@ -73,9 +78,9 @@ for (const l of packs.ALL) {
   for (const i in T) if (strings[i] == null) fail(`${l} 多出第 ${i} 句：${T[i]}`);
   const V = packs.table('verses/' + l);
   for (const [i, r, t] of packs.VERSES) if (!V[i]?.trim()) fail(`${l} 缺第 ${i} 節經文：${r} ${t}`);
-  if (bad == before) n++;
+  if (miss) todo.push(l + ' ' + miss + ' 句'); else if (bad == before) n++;
 }
-good(n + ' 種語言的譯文和經文完整，簡體中文由繁體自動轉換');
+good(n + ' 種語言的譯文和經文完整，簡體中文由繁體自動轉換' + (todo.length ? '；還沒翻的先顯示英文：' + todo.join('、') : ''));
 
 /* 3. 檔案數與大小 */
 const all = []; (function dir(d) { for (const f of fs.readdirSync(d, { withFileTypes: true })) f.isDirectory() ? dir(path.join(d, f.name)) : all.push([path.relative(SITE, path.join(d, f.name)), fs.statSync(path.join(d, f.name)).size]); })(SITE);

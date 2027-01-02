@@ -17,11 +17,16 @@ vec4 shpA(vec3 p,vec3 n){vec3 q=p+n*.12;if(q.x<-155.55||q.x>-142.5||q.z>39.9||q.
 float shpS(vec3 p,vec3 n){if(n.y<.5||p.x<-155.9||p.x>-142.9||p.z>39.9||p.z<-61.9||p.y>9.65||p.y<.1)return 1.;return smoothstep(.24,.50,min(p.x+155.5,6.125-abs(mod(40.-p.z,12.75)-6.375)));}
 vec3 lmpP(vec3 p,vec3 n){if(abs(p.x)>17.||p.z<-13.||p.z>59.||p.y>9.)return vec3(0.);float a=0.;for(int i=0;i<4;i++)for(int j=0;j<2;j++){vec3 l=vec3(j==0?2.75:-2.75,2.86,44.-14.*float(i))-p;float d=dot(l,l);a+=max(dot(n,l)/sqrt(d)*.80+.20,0.)*20./(d+.9);}return vec3(1.,.64,.31)*a;}
 #ifndef OUTD
-/* 1=大教堂 2=圖書館 3=方舟 0=戶外 */
+#define BPC vec2(${BPT.x.toFixed(1)},${BPT.z.toFixed(1)})
+#define BPL vec3(.0070,1.,-.0045)
+/* 洗禮堂：x 天窗直射的光，y 大門照進來的陽光 */
+vec2 bapS(vec3 p){vec2 o=p.xz-BPC+BPL.xz*(17.4-p.y);float s=.05+.016*(17.4-p.y),a=(1.-smoothstep(1.46-s,1.46+s,length(o)))*step(p.y,17.4),t=(${(BPT.z+BPT.a).toFixed(1)}-p.z)/.3745;vec3 q=p+SL*max(t,0.);return vec2(a,step(abs(q.x-BPC.x),1.42)*step(q.y,5.1));}
+/* 1=大教堂 2=圖書館 3=方舟 4=會幕 5=洗禮堂 0=戶外 */
 float room(vec3 p){float ax=abs(p.x);
  if(p.z<-122.9&&p.z>-280.){if(ax<35.6&&p.y<35.6)return 1.;if(ax<21.5&&p.y<77.2)return 1.;vec2 d=vec2(p.x,p.z+224.);float r=length(d);if(r<21.8&&p.y<96.)return 1.;if(p.y>=96.&&length(vec3(d/22.6,(p.y-96.)/27.6))<1.)return 1.;}
  if(p.x>30.&&arkr(p)>.5)return 3.;
  if(p.x>${(TAB.x-13.75).toFixed(2)}&&p.x<${(TAB.x+.05).toFixed(2)}&&abs(p.z-(${TAB.z.toFixed(1)}))<2.27&&p.y<4.68)return 4.;
+ {vec2 d=abs(p.xz-BPC);if(max(d.x,d.y)<9.4){if(max(max(d.x,d.y),(d.x+d.y)*.70711)<8.76&&p.y<9.7)return 5.;if(p.y>=9.7&&length(vec3(d,(p.y-9.62)*1.10))<8.95)return 5.;}}
  if(abs(p.x-100.)<15.&&abs(p.z+32.)<24.&&p.y<15.05+3.95*sqrt(max(0.,1.-pow((p.x-100.)/14.75,2.))))return 2.;
  return 0.;}
 /* 太陽穿過彩繪玻璃後，落在 p 的光 */
@@ -42,7 +47,7 @@ vec3 winl(vec3 p,float rm,float lod){vec3 o=vec3(0.);if(rm>2.5)return o;
 /* 從大門直接照進來的陽光 */
 float doorl(vec3 p,float rm){if(rm>2.5)return 1.;float zd=rm<1.5?-119.:-8.,cx=rm<1.5?0.:100.,w=rm<1.5?6.:1.9,h=rm<1.5?26.:4.9;float t=(zd-p.z)/.3745;vec3 q=p+SL*max(t,0.);return step(abs(q.x-cx),w)*step(q.y,h);}
 /* 室內能看到多少天空，加上地板與牆的反彈光 */
-vec3 amb(vec3 p,vec3 n,float rm){if(rm>3.5)return vec3(1.25,.95,.62)*(.05+.02*n.y)+vec3(1.,.95,.85)*.30*exp((p.x-(${(TAB.x+.1).toFixed(1)}))/1.9)*(.5+.5*n.x);if(rm>2.5)return aamb(p,n);float big=rm<1.5?1.:0.,zd=rm<1.5?-119.:-8.;vec3 c=vec3(p.x-(rm<1.5?0.:100.),p.y,zd-p.z);
+vec3 amb(vec3 p,vec3 n,float rm){if(rm>4.5){vec3 l=vec3(BPC.x,17.2,BPC.y)-p;float d=dot(l,l),e=max(dot(n,l)/sqrt(d)*.86+.14,0.)*46./(d+26.);/* 水面與地板反射上去的光，大門進來的天光 */vec3 b=vec3(BPC.x,1.3,BPC.y)-p;float f=max(dot(n,b)/length(b)*.7+.3,0.)*15./(dot(b,b)+34.);float g=.42*exp(-max(${(BPT.z+BPT.a).toFixed(1)}-p.z,0.)/3.4)*exp(-max(p.y-3.,0.)/2.6)*exp(-pow((p.x-BPC.x)/3.2,2.))*(.3+.7*max(n.z,0.));return vec3(1.02,1.,.95)*(.085+.40*e+g)+vec3(.86,1.,.90)*f*.62+vec3(1.1,.9,.6)*.05*max(-n.y,0.);}if(rm>3.5)return vec3(1.25,.95,.62)*(.05+.02*n.y)+vec3(1.,.95,.85)*.30*exp((p.x-(${(TAB.x+.1).toFixed(1)}))/1.9)*(.5+.5*n.x);if(rm>2.5)return aamb(p,n);float big=rm<1.5?1.:0.,zd=rm<1.5?-119.:-8.;vec3 c=vec3(p.x-(rm<1.5?0.:100.),p.y,zd-p.z);
  float W=rm<1.5?34.:14.5,dw=(W-abs(c.x))/(rm<1.5?10.:4.);
  float side=.5+.5*n.x*sign(c.x);
  float a=.092+.10*exp(-max(dw,0.))*(.35+.65*side)+.045*max(n.y,0.);
@@ -55,8 +60,9 @@ vec3 flo(vec3 p,vec3 n){float ax=abs(p.x),f=0.;
 if(p.z<-112.&&p.z>-300.&&ax<56.){float fz=smoothstep(-146.,-119.,p.z);f+=fz*(.34+.86*max(n.z,0.))*mix(1.45,.70,smoothstep(3.,60.,p.y));f+=(1.-fz)*(.25+.75*max(abs(n.x),-n.z))*mix(.62,.20,smoothstep(2.,46.,p.y));
 float r=length(vec2(p.x,p.z+224.));f+=smoothstep(54.,62.,p.y)*smoothstep(34.,27.,r)*mix(1.10,.55,smoothstep(64.,150.,p.y))*(.80-.35*n.y);}
 else if(p.z>-112.&&p.z<4.&&ax<72.){float r=length(p.xz-vec2(0.,-55.));f+=smoothstep(33.,37.,r)*(.62*exp(-max(p.y,0.)*.11)+.10)*(.75-.45*n.y);}
+/* 洗禮堂 */else if(abs(p.x-BPC.x)<12.&&abs(p.z-BPC.y)<12.)f+=mix(.85,.34,smoothstep(1.,20.,p.y))*(.72-.38*n.y);
 return vec3(1.,.72,.42)*f;}
-vec3 cndl(vec3 p,vec3 n,float rm){vec3 a=vec3(0.),q=vec3(abs(p.x),p.yz),m=vec3(p.x<0.?-n.x:n.x,n.yz);
+vec3 cndl(vec3 p,vec3 n,float rm){if(rm>4.5){vec3 a=vec3(0.),q=vec3(abs(p.x-BPC.x),p.y,abs(p.z-BPC.y)),m=vec3(p.x<BPC.x?-n.x:n.x,n.y,p.z<BPC.y?-n.z:n.z);a+=cLp(q,m,vec3(0.,4.75,2.62),7.5,3.2)+cLp(q,m,vec3(2.62,4.75,0.),7.5,3.2)+cLp(q,m,vec3(1.85,4.75,1.85),11.5,3.2);/* 白大理石的牆把燈光反射回來 */return a+vec3(1.,.74,.50)*(.27-.05*n.y)*smoothstep(13.,5.,p.y)+vec3(1.,.70,.46)*.07;}vec3 a=vec3(0.),q=vec3(abs(p.x),p.yz),m=vec3(p.x<0.?-n.x:n.x,n.yz);
 if(rm<.5){if(p.z<-104.&&p.z>-121.&&q.x<33.&&p.y<38.)for(int i=0;i<4;i++)a+=cLp(q,m,vec3(i==0?3.3:i==1?10.7:i==2?18.1:25.4,1.3,-112.9),34.,3.);return a+flo(p,n);}
 if(rm<1.5){for(int i=0;i<5;i++){float z=-138.-14.*float(i);a+=cLp(q,m,vec3(8.,20.2,z),34.,14.)+cLp(q,m,vec3(-8.,20.2,z),34.,14.);}a*=mix(1.,.40,smoothstep(20.5,25.,q.x));a+=cLp(q,m,vec3(0.,31.,-224.),110.,22.)+cLp(q,m,vec3(14.5,2.1,-206.4),4.2,.8)+cLp(q,m,vec3(5.4,3.1,-256.),3.2,.6)+cLp(q,m,vec3(1.4,4.1,-262.9),3.4,.7);return a+vec3(1.,.70,.46)*(.070-.02*n.y);}
 for(int i=0;i<3;i++)a+=cLp(p,n,vec3(100.,11.5,-48.+14.*float(i)),19.,5.);return a+vec3(1.,.70,.46)*(.11-.03*n.y);}
@@ -83,7 +89,7 @@ if(k>0.)s1=getShadow(directionalShadowMap[1],directionalLightShadows[1].shadowMa
 #endif
 
 #ifndef OUTD
-if(rm>.5){directLight.direction=normalize((viewMatrix*vec4(SL,0.)).xyz);sh*=doorl(wP,rm);directLight.color=sc0*(vec3(sh)+winl(wP,rm,2.));}else
+if(rm>4.5){vec2 o=bapS(wP);directLight.direction=normalize((viewMatrix*vec4(o.x>.01?BPL:SL,0.)).xyz);sh=max(o.x*mix(.95,.30,uWs.z),o.y*.62);directLight.color=sc0*sh;}else if(rm>.5){directLight.direction=normalize((viewMatrix*vec4(SL,0.)).xyz);sh*=doorl(wP,rm);directLight.color=sc0*(vec3(sh)+winl(wP,rm,2.));}else
 #endif
 #ifdef OUTD
 if(sh>0.)sh*=shpS(wP,wN);
@@ -127,11 +133,14 @@ vec3 A=amb(wP,wN,rm);
 #endif
 irradiance*=A;
 #ifndef OUTD
-if(rm<2.5){if(uWs.z>.001)irradiance+=cndl(wP,wN,rm)*uWs.z*2.38;}else
+if(rm>4.5)irradiance+=cndl(wP,wN,rm)*(uWs.z*2.2+.16);else if(rm<2.5){if(uWs.z>.001)irradiance+=cndl(wP,wN,rm)*uWs.z*2.38;}else
 #endif
 irradiance+=vec3(1.,.70,.42)*uWs.z*(.55+.45*wN.y*-.4+.25*smoothstep(40.,0.,wP.y));
 iblIrradiance*=A;
 #if defined( RE_IndirectSpecular )
+#ifndef OUTD
+if(rm>4.5)radiance*=vec3(1.10,.88,.58);
+#endif
 radiance*=A*1.4;
 #endif
 }else{

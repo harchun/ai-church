@@ -44,7 +44,7 @@ const HMR=new T.Group(),HMI=new T.Group();HMR.position.set(HOM.x,HOM.y,HOM.z);HM
 /* 空的三角形：讓材質先編好，真的模型載進來時畫面不會頓 */
 {const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array([0,0,0,.001,0,0,0,.001,0]),3));g.setAttribute('normal',new T.BufferAttribute(new Int8Array([0,0,127,0,0,0,127,0,0,0,127,0]),4,true));g.setAttribute('uv',new T.BufferAttribute(new Float32Array(6),2));g.setAttribute('aC',new T.BufferAttribute(new Uint8Array(12),4,true));g.setAttribute('aL',new T.BufferAttribute(new Uint8Array(12),4,true));HM.tri=g;HM.warm=new T.Group();HM.warm.position.set(HOM.x,HOM.y-3,HOM.z);for(const k in HM.m)HM.warm.add(hmMesh(g,HM.m[k]));sc.add(HM.warm)}
 let hmTick=()=>{};
-const homNm=()=>{const x=pos.x-HOM.x,z=pos.z-HOM.z;if(Math.abs(x)>24||z>18||z<-26)return null;const o=FRM.st>=4;if(x>HOM.G[0]-HOM.x-.5&&x<HOM.G[1]-HOM.x+.5&&z<HOM.G[3]-HOM.z+.5&&z>HOM.G[2]-HOM.z)return o?'你的園子':'荒廢的園子';return Math.hypot(x,z)<15?(o?'你的住所':'空著的小屋'):null};
+const homNm=()=>{const x=pos.x-HOM.x,z=pos.z-HOM.z;if(Math.abs(x)>24||z>18||z<-31)return null;const o=FRM.st>=4;if(x>HOM.G[0]-HOM.x-.5&&x<HOM.G[1]-HOM.x+.5&&z<HOM.G[3]-HOM.z+.5&&z>HOM.G[2]-HOM.z)return o?'你的園子':'荒廢的園子';return Math.hypot(x,z)<15?(o?'你的住所':'空著的小屋'):null};
 /* ---- 載入：進島幾秒以後，一格做一點 ---- */
 const hmImg=(n,t)=>fetch('a/'+n+'.webp').then(r=>r.ok?r.blob():Promise.reject(n+' '+r.status)).then(b=>createImageBitmap(b,{imageOrientation:'flipY',premultiplyAlpha:'none',colorSpaceConversion:'none'})).then(i=>()=>{t.image=i;t.flipY=false;t.needsUpdate=true;rd.initTexture(t);i.close?.();t.image={width:1,height:1}}),
 hmLoad=async()=>{if(HM.ld)return HM.ld;return HM.ld=(async()=>{const J=await BIN('farm'),Q=[],wait=()=>new Promise(r=>setTimeout(r,12));HM.r=J.r;HM.rv=J.rv;HM.x=J.x;
@@ -56,7 +56,7 @@ hmBuild();gdInit();vmInit();wdMk();skMk();drtMk();if(FRM.ch[4])hmFire(1);hmLook(
 const HMO={},hmAdd=(n,src,par,mt)=>{const G=new T.Group();for(const k in src)G.add(hmMesh(src[k],mt[k]));HMO[n]=G;par.add(G);return G},
 hmBuild=()=>{const B={S:HM.m.S,F:HM.m.F,W:HM.m.W,A:HM.m.A},O={W:HM.m.Wo,A:HM.m.Ao},H=HM.g,IN=/^(j\d|f\d|hc|hl|tb|th)$/,LOC=/^(df|dg|dk|sh|sn|dp|f2l)$/;
 for(const n in H)if(!LOC.test(n))hmAdd(n,H[n],IN.test(n)?HMI:HMR,B);
-for(const n of ['fn','bn','pl','br','ld'])hmAdd(n,HM.y[n],HMR,O);
+for(const n of ['fn','bn','pl','br','ld'])hmAdd(n,HM.y[n],HMR,O);HM.mO=O;
 /* 擋光的牆和屋頂：只畫進影子裡 */const SM=new T.MeshBasicMaterial({side:T.DoubleSide});for(const n of ['sx','sy']){const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(HM.x[n],3));g.computeBoundingSphere();const e=new T.Mesh(g,SM);e.castShadow=true;e.userData.so=3;HMO[n]=e;HMR.add(e)}for(const n of ['wo','wi','wr','tl','tn','fl','ru','rv'])HMO[n]?.traverse(e=>e.castShadow=false);
 /* 井 */{const G=new T.Group();G.position.set(1.6,0,-8.2);G.add(hmMesh(HM.p.well,HM.m.Ao),hmMesh(HM.p.welli,HM.m.Ao));for(const k in HM.y.wf)G.add(hmMesh(HM.y.wf[k],O[k]));const b=hmMesh(HM.p.bucket,HM.m.Ao);b.position.set(0,.66,0);G.add(b);const r=hmMesh(HM.p.rope,HM.m.Ao);r.scale.set(1,-.10,1);r.position.set(0,1.18,0);G.add(r);HMO.we=G;HMO.bk=b;HMO.rp=r;HMR.add(G)}
 /* 寄賣箱 */{const G=new T.Group();G.position.set(-3.6,0,-10.15);for(const k in HM.y.bx)G.add(hmMesh(HM.y.bx[k],O[k]));const l=new T.Group();l.position.set(0,.665,-.33);for(const k in HM.y.bl)l.add(hmMesh(HM.y.bl[k],O[k]));G.add(l);HMO.bx=G;HMO.bl=l;HMR.add(G)}
@@ -66,17 +66,17 @@ door('Df',-2.113,2.735,['df','dg','dp']);HMO.Df.children[2].position.set(.515,0,
 /* 箱子的蓋子 */{const G=new T.Group();G.position.set(2.62,.14+.424,.52-.255);const e=hmMesh(H.f2l.A,B.A);e.position.set(0,-.424,.255);G.add(e);HMO.f2l=G;HMI.add(G)}
 /* 遠看的樣子 */HM.far=hmMesh(HM.y.far.A,HM.m.Ao);HM.far.position.copy(HMR.position);HM.far.visible=false;sc.add(HM.far);hmLook()};
 /* ---- 整理到哪裡 ---- FRM.ch：0 清雜物 1 掃地 2 補屋頂 3 修門窗 4 生爐火；FRM.jk 還剩哪幾堆 */
-const FRM={st:0,ch:[0,0,0,0,0],jk:[1,1,1,1,1,1],lock:1,fur:0,tb:1,th:1,zn:1,cells:null};
+const FRM={gl:1,rk:0,sel:-1,st:0,ch:[0,0,0,0,0],jk:[1,1,1,1,1,1],lock:1,fur:0,tb:1,th:1,cells:null};
 const hmLook=()=>{if(!HMO.wo)return;const v=(n,q)=>{if(HMO[n])HMO[n].visible=!!q},[,,rf,dr,fi]=FRM.ch;v('rb',!rf);v('rn',rf);v('tn',rf);v('rv',rf);v('sy',rf);for(let i=0;i<6;i++)v('j'+i,FRM.jk[i]);v('hc',!fi);v('hl',fi);for(let i=0;i<7;i++)v('f'+i,FRM.fur||i==5&&0);v('f2l',FRM.fur);v('tb',FRM.tb);v('th',FRM.th);
 const D=HMO.Df;D.children[0].visible=false;D.children[1].visible=true;D.children[2].visible=!!dr;
 /* 窗板 */for(const G of HMO.sh){const [sd,s,y]=G.userData.w,b=sd=='S'?0:sd=='W'?-Math.PI/2:Math.PI/2;/* 靠牆打開 */let o=dr?2.98:{S0:2.1,S1:0,W0:.06,W1:2.6,E0:.02,E1:.03}[sd+s],rz=0;G.visible=true;if(sd=='S')G.rotation.set(0,s?Math.PI-(-o):-o,0);else if(sd=='W')G.rotation.set(0,s?Math.PI/2+o:-Math.PI/2-o,0);else G.rotation.set(0,s?Math.PI/2-o:-Math.PI/2+o,0);if(sd=='S')G.rotation.y=s?Math.PI+o:-o;if(!dr&&sd+s=='S0')G.rotation.z=-.22;if(!dr&&sd+s=='S1'){/* 掉在地上的那一片 */G.position.set(2.35,.02,3.55);G.rotation.set(-1.18,2.6,0)}else if(sd=='S')G.position.set(s?2.10:1.30,y,2.925)}
 HMU.uHl.value=rf?1:dr?.35:0};
 /* ---- 走路：屋裡用自己的牆（身體半徑 28 公分），家具和院子裡的東西也在這裡 ---- */
 Object.assign(HM,{in:0,sp:1,door:[0,0],bx:0,lid:0});
-const HWL=[[-3.8,-2.125,2.4,2.9],[-1.075,3.8,2.4,2.9],[-3.8,-2.125,-2.9,-2.4],[-1.075,3.8,-2.9,-2.4],[-3.8,-3.3,-2.9,2.9],[3.3,3.8,-2.9,2.9],[.42,2.18,-2.4,-1.92]],/* 家具 */HWF=[[2.26,3.3,-2.3,-.2],[-.17,1.27,1.02,1.70],[2.12,3.15,.24,.80]],/* 院子 */HWY=[[-9.28,-2.56,-10.88,-10.72],[-1.44,5.28,-10.88,-10.72],[-9.28,5.28,-21.28,-21.12],[-9.28,-9.12,-21.2,-10.8],[5.12,5.28,-21.2,-10.8],[-1.62,-1.46,-11.95,-10.8],[-4.16,-3.04,-10.48,-9.82],[.92,2.48,3.08,3.46],[3.8,4.85,-1.65,-.15],[-3.25,-2.72,3.5,4.45]],HWR=[[1.6,-8.2,.66],[4.35,2.55,.40]];
+const HWL=[[-3.8,-2.125,2.4,2.9],[-1.075,3.8,2.4,2.9],[-3.8,-2.125,-2.9,-2.4],[-1.075,3.8,-2.9,-2.4],[-3.8,-3.3,-2.9,2.9],[3.3,3.8,-2.9,2.9],[.42,2.18,-2.4,-1.92]],/* 家具 */HWF=[[2.26,3.3,-2.3,-.2],[-.17,1.27,1.02,1.70],[2.12,3.15,.24,.80]],/* 柵欄：跟著園子的大小換（gdSize） */HWG=[],/* 院子 */HWY=[[-1.62,-1.46,-11.95,-10.8],[-4.16,-3.04,-10.48,-9.82],[.92,2.48,3.08,3.46],[3.8,4.85,-1.65,-.15],[-3.25,-2.72,3.5,4.45]],HWR=[[1.6,-8.2,.66],[4.35,2.55,.40]];
 homY=(x,z)=>{x-=HOM.x;z-=HOM.z;if(x<-3.8||x>3.8||z<-3.5||z>3.5)return null;if(Math.abs(z)<2.92)return Math.abs(x)<3.3&&Math.abs(z)<2.4||Math.abs(x+1.6)<.62?HOM.y+.14:null;return Math.abs(x+1.6)<.80&&Math.abs(z)<3.4?HOM.y+.06:null};
-const homWalk=(px0,pz0)=>{const ox=pos.x-HOM.x,oz=pos.z-HOM.z;if(ox<-11||ox>7||oz<-23||oz>7)return;const q=.27,hit=(a,b,c,d)=>{const x=pos.x-HOM.x,z=pos.z-HOM.z;if(x>a-q&&x<b+q&&z>c-q&&z<d+q){const e=[x-a+q,b+q-x,z-c+q,d+q-z],i=e.indexOf(Math.min(...e));if(i==0)pos.x=HOM.x+a-q;else if(i==1)pos.x=HOM.x+b+q;else if(i==2)pos.z=HOM.z+c-q;else pos.z=HOM.z+d+q}};
-for(let k=0;k<2;k++){for(const w of HWL)hit(...w);if(HM.door[0]<.35)hit(-2.125,-1.075,2.62,2.86);if(HM.door[1]<.35)hit(-2.125,-1.075,-2.86,-2.62);if(FRM.fur)for(const w of HWF)hit(...w);for(const w of HWY)hit(...w)}
+const homWalk=(px0,pz0)=>{const ox=pos.x-HOM.x,oz=pos.z-HOM.z;if(ox<-11||ox>7||oz<-28||oz>7)return;const q=.27,hit=(a,b,c,d)=>{const x=pos.x-HOM.x,z=pos.z-HOM.z;if(x>a-q&&x<b+q&&z>c-q&&z<d+q){const e=[x-a+q,b+q-x,z-c+q,d+q-z],i=e.indexOf(Math.min(...e));if(i==0)pos.x=HOM.x+a-q;else if(i==1)pos.x=HOM.x+b+q;else if(i==2)pos.z=HOM.z+c-q;else pos.z=HOM.z+d+q}};
+for(let k=0;k<2;k++){for(const w of HWL)hit(...w);if(HM.door[0]<.35)hit(-2.125,-1.075,2.62,2.86);if(HM.door[1]<.35)hit(-2.125,-1.075,-2.86,-2.62);if(FRM.fur)for(const w of HWF)hit(...w);for(const w of HWG)hit(...w);for(const w of HWY)hit(...w)}
 for(const [a,b,r] of HWR){const x=pos.x-HOM.x-a,z=pos.z-HOM.z-b,d=Math.hypot(x,z)||.01;if(d<r+q){pos.x=HOM.x+a+x/d*(r+q);pos.z=HOM.z+b+z/d*(r+q)}}};
 /* 屋裡的爐火：一盞會閃的燈 */
 const hmFL=new T.PointLight('#ff9440',0,7,1.3);hmFL.position.set(HOM.x+1.3,HOM.y+.62,HOM.z-1.72);hmFL.userData.fl=.9;sc.add(hmFL);

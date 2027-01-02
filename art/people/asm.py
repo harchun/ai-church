@@ -22,7 +22,7 @@ BN=['body','neck','head','tail','FLu','FLl','FRu','FRl','BLu','BLl','BRu','BRl']
 def bmap(k):
     s='L' if k.endswith('.L') else 'R';b=k.split('.')[0]
     if b.startswith('neck'): return 1
-    if b in('head','jaw') or b.startswith(('eye','special','oris','levator','risorius','temporalis','orbicularis','tongue')): return 2
+    if b in('head','jaw') or b.startswith(('eye','oculi','special','oris','levator','risorius','temporalis','orbicularis','tongue')): return 2
     if b.startswith(('upperarm','shoulder')): return 4 if s=='L' else 6
     if b.startswith(('lowerarm','wrist','metacarpal','finger')): return 5 if s=='L' else 7
     if b.startswith('upperleg'): return 8 if s=='L' else 10

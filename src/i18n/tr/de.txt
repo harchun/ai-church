@@ -869,12 +869,8 @@
 1040|Jeder kann beten, und andere beten für dich
 1041|Schreib dein Gebet und häng es an die Wand. Wer es sieht, drückt auf „Für diesen Menschen beten“ und kann ein kurzes Gebet dazuschreiben. Jedes Mal brennt in der Kathedrale der Insel eine Kerze mehr.
 1042|Das Haus vor dem Osttor
-1043|Ein kleines Haus, das dir der Pastor anvertraut. Das Dach hat ein Loch, und herrichten musst du es selbst. Dahinter liegt ein Garten, in dem das Gemüse in Echtzeit wächst.
 1044|Das Haus herrichten und eigenes Gemüse anbauen
 1045|Dein Zuhause
-1046|Der Pastor wartet am Portal und hat ein Haus für dich
-1047|Sprich mit dem Pastor am Portal der Kathedrale. Er zeigt dir alles und gibt dir dann den Schlüssel zu einem Haus vor dem Osttor. Das Dach hat ein Loch, der Boden liegt voller Laub, und aufräumen musst du selbst.
-1048|Zum Pastor gehen
 1049|Hinter dem Haus liegt ein Garten, und er wächst in Echtzeit
 1050|Lauch ist in vier Stunden reif, Wassermelonen brauchen fünf Tage, und es gibt insgesamt sechs Sorten. Vergisst du das Gießen, verwelkt nichts. Die Pflanzen halten an und warten auf dich. Leg die Ernte in die Verkaufskiste, vor Sonnenaufgang holt sie jemand ab.
 1051|Rucksack öffnen
@@ -919,7 +915,6 @@
 1090|Mit dem Schlüssel aufschließen
 1091|Das obere Scharnier ist locker, die Tür hängt schief
 1092|Die Tür ist verschlossen
-1093|Dieses Haus steht schon lange leer. Den Schlüssel hat der Pastor am Portal der Kathedrale
 1094|Dieses Gerümpel wegräumen
 1095|Besen nehmen
 1096|Hammer nehmen
@@ -935,8 +930,6 @@
 1106|Geld aus dem Verkauf nehmen: {0}
 1107|Verkaufskiste öffnen
 1108|Münzen
-1109|Mach erst das Feld daneben frei, dann dieses
-1110|Dieses Feld für {0} Münzen freimachen (24 Beete mehr)
 1111|Dir fehlen {0} Münzen. Leg Ernte in die Verkaufskiste, dann liegt morgen früh Geld darin
 1112|Unkraut schneiden
 1113|Stein aushebeln
@@ -950,24 +943,9 @@
 1121|{0} gießen
 1122|{0}: noch {1}
 1123|Das Portal der Kathedrale
-1124|Hier ist Tag und Nacht offen. Jeder kann hereinkommen und sich setzen.
-1125|Die Fenster erzählen die Geschichte vom Anfang bis zum Ende. Wenn du Zeit hast, schau sie dir eins nach dem anderen an.
 1126|Halte E oder die linke Maustaste gedrückt, um weiterzuarbeiten
-1127|Mit dem Mausrad oder den Zifferntasten wechselst du die Samen
 1128|Pastor
-1129|Samenhändlerin
 1130|Ja, gern.
-1131|Wie schön. Komm, geh zuerst mit mir hinein.
-1132|Ich möchte mich erst umsehen.
-1133|Keine Eile, lass dir Zeit. Wenn du dich entschieden hast, komm zu mir. Ich bin hier.
-1134|Schön, dich wiederzusehen. Hast du es dir überlegt? Möchtest du bleiben und mit uns dienen?
-1135|Friede sei mit dir! Bist du zum ersten Mal hier? Ich bin der Pastor.
-1136|Die Stadt ist groß, und es fehlt immer an Händen. Gärten wollen bepflanzt, alte Häuser repariert werden, und auch bei den Nachbarn gibt es immer etwas zu tun.
-1137|Möchtest du bleiben und hier mit uns zusammenarbeiten?
-1138|Schau nach oben. Keiner von denen, die diese Kuppel gebaut haben, hat seinen Namen hineingemeißelt.
-1139|So ist es auch mit dem Dienst hier. Ist die Arbeit getan, haben alle einen Ort, an den sie kommen können.
-1140|Komm, ich bringe dich zum Markt. Wer etwas anbauen will, braucht zuerst Samen.
-1141|Sie verkauft Samen. Alles Gemüse der Stadt hat an ihrem Stand angefangen. Geh und sag ihr Guten Tag.
 1142|Dein Zuhause liegt gleich vor dem Osttor. Folge dieser Straße am Weizenfeld vorbei und nimm dann links den Weg hinauf.
 1143|Ich sage es dir ehrlich: Das Haus steht schon lange leer, und das Dach hat ein Loch. Herrichten musst du es selbst.
 1144|Hier ist der Schlüssel, und dazu vier Werkzeuge.
@@ -982,42 +960,21 @@
 1153|Der Brunnen ist gleich daneben. Komm, ich warte drüben am Garten auf dich.
 1154|Schneide zuerst das Unkraut mit der Sichel und hebele Steine und Stümpfe mit der Hacke heraus. Vier freie Beete reichen für den Anfang.
 1155|Grab das freie Land jetzt mit der Hacke um. In lockerer Erde pflanzt es sich leichter.
-1156|Umgegrabene Erde ist bereit für Samen. Fang mit den zwei Päckchen vom Markt an.
 1157|Samen brauchen Wasser. Füll deinen Krug am Brunnen und gieß Beet für Beet.
 1158|Siehst du den Lauch unter dem Unkraut? Den hat vor langer Zeit jemand gepflanzt, und er ist reif. Schneide ihn und leg ihn in die Verkaufskiste am Tor.
 1159|Du lernst schnell.
-1160|Lauch kannst du nach vier Stunden wieder schneiden. Gurken brauchen einen Tag. Ein Tag hier ist ein echter Tag.
-1161|Ruh dich aus, wenn du müde bist, und geh, wohin du magst. Die Pflanzen verwelken nicht. Sie warten auf dich.
 1162|Die Verkaufskiste wird vor Sonnenaufgang geleert. Denk daran, morgen früh hineinzuschauen.
-1163|Dieses Land und dieses Haus gehören jetzt dir. Willkommen im Dienst.
 1164|In deinem Garten ist etwas reif, oder? Ich habe es im Vorbeigehen gerochen.
 1165|Deine Pflanzen haben Durst. Aber keine Eile, sie warten auf dich.
 1166|Schönes Wetter heute. Ein guter Tag für den Garten.
-1167|Die Samenhändlerin hat nach dir gefragt. Sie findet dein Gemüse wunderschön.
-1168|Das Land ist groß, also langsam. Mach erst ein Feld voll, bevor du das nächste öffnest.
 1169|Geh doch mal am Meer spazieren. Du siehst es von deinem Ostfenster aus.
-1170|Du bist also die neue Hilfe? Wunderbar! Nimm diese zwei Päckchen mit, Lauch und Gurken. Die sind am einfachsten.
-1171|Was du erntest, legst du in die Verkaufskiste am Gartentor. Vor Sonnenaufgang holt es jemand ab und lässt das Geld in der Kiste.
-1172|Essen gibt es auf diesem Markt umsonst, Samen nicht. Was man sich verdient hat, pflegt man besser. Komm wieder, wenn du geerntet hast.
-1173|Komm, ich zeige dir, wo du wohnst.
-1174|Was willst du anpflanzen? Such dir etwas aus.
-1175|Wieder da? Die Samen von heute sind frisch geerntet.
-1176|Die halten sich. Samen werden nicht schlecht.
-1177|Mit dem Pastor sprechen
-1178|Die Samenhändlerin begrüßen
-1179|Samen kaufen
-1180|Der Pastor wartet am Portal der Kathedrale auf dich
-1181|Folge dem Pastor in die Kathedrale
-1182|Der Pastor wartet vor dem Osttor
 1183|Folge der großen Straße nach Osten zu deinem Zuhause
 1184|Bring das Haus in Ordnung
 1185|Es klopft. Geh zur Tür
 1186|Mach im Garten hinter dem Haus 4 Beete frei
 1187|Grab 4 Beete mit der Hacke um
-1188|Bepflanze 4 Beete
 1189|Füll den Krug am Brunnen und gieß die Samen
 1190|Ernte den Lauch unter dem Unkraut und leg ihn in die Verkaufskiste
-1191|Der Pastor steht am Gartentor. Sprich mit ihm
 1192|In der Verkaufskiste liegt Geld für dich
 1193|{0} Beet ist reif zur Ernte|{0} Beete sind reif zur Ernte
 1194|{0} Beet braucht Wasser|{0} Beete brauchen Wasser
@@ -1027,7 +984,6 @@
 1198|Verkaufskiste
 1199|Truhe
 1200|Verkauf: {0}
-1201|Reif in {0}
 1202|Zum Ausbessern von Dach und Tür und zum Feuermachen
 1203|Heb sie auf. Später kannst du damit bauen
 1204|Dein Rucksack ist leer.
@@ -1057,7 +1013,6 @@
 1228|Ein leeres Häuschen
 1229|Ein verwilderter Garten
 1230|Hier liegen Samen, Ernte und Werkzeuge. Das richtige Werkzeug hast du von selbst in der Hand, sobald du es brauchst.
-1231|Zum Pastor gehen
 1232|Zum Umgraben. Damit hebelst du auch Steine und Stümpfe heraus.
 1233|Zum Schneiden von Unkraut.
 1234|Für alles, was du erntest.
@@ -1066,7 +1021,288 @@
 1237|Der Schlüssel zu deiner Haustür.
 1238|Füll ihn am Brunnen. Ein voller Krug reicht für {0} Beete.
 1239|Den hast du noch nicht. Er ist in deinem Haus.
-1240|Das hast du noch nicht. Der Pastor gibt dir die Werkzeuge vor dem Osttor.
-1241|Beim Säen kommen diese zuerst dran.
-1242|Diese zuerst säen
 1243|Leg es in die Verkaufskiste am Gartentor, dann liegt morgen früh Geld darin.
+1244|Taufkapelle
+1245|Ein achteckiger Bau neben dem Eingang der Kathedrale; das Licht der Kuppel fällt auf das Wasser. Hier beginnt deine Geschichte auf der Insel.
+1246|Sich taufen lassen und Mitarbeiter werden
+1247|Das kleine Haus, das dir der Bischof anvertraut. Im Dach ist ein Loch, du richtest es selbst her. Im Garten dahinter wächst das Gemüse in Echtzeit.
+1248|Der Bischof fragt an der Tür: Möchtest du dich taufen lassen?
+1249|Neben dem Eingang der Kathedrale steht jetzt eine Taufkapelle. Nach der Taufe bist du Mitarbeiter, und der Bischof bringt dich zu deinem Zuhause vor dem Osttor. Schon getauft? Dann sag es ihm einfach.
+1250|Zum Bischof gehen
+1251|Neun Menschen in der Stadt warten darauf, dich kennenzulernen
+1252|Bäcker, Zimmermann, Harfenspieler, Hirte: Alle haben ihre Geschichte. Unterhalte dich mit ihnen, bring ihnen, was du anbaust, und erzähl ihnen das Evangelium. So wirst du vom Mitarbeiter bis zum Hauptpastor, und dein Garten wächst mit.
+1253|Ein Haus vor dem Osttor, das du in Ordnung bringst
+1254|Das Dach hat ein Loch, der Boden liegt voller Laub, und der Kamin ist längst kalt. Holz findest du in der Nähe, Werkzeug im Haus. Der Rest liegt bei dir.
+1255|Ämter: dein Dienst und wie gut dich jeder kennt
+1256|Ein achteckiger Steinbau; das Licht der Kuppel fällt auf das Wasser
+1257|Das Wasser im Taufbecken berühren
+1258|Böhnchen
+1259|Dieses Haus steht seit Jahren leer. Der Bischof am Portal der Kathedrale hat den Schlüssel
+1260|Such dir erst eine Saat aus und nimm sie in die Hand
+1261|{0}: alles ausgesät
+1262|Das achteckige Gebäude da vorn ist die Taufkapelle.
+1263|Alle, die zu dieser Familie gehören, haben hier angefangen.
+1264|Drück eine Zahl oder öffne den Rucksack und nimm eine Saat in die Hand
+1265|Hörst du? Draußen läuten die Glocken für dich.
+1266|Geh in Frieden nach Hause. Heute Abend freut sich die ganze Stadt für dich.
+1267|Ich taufe dich im Namen des Vaters und des Sohnes und des Heiligen Geistes.
+1268|Bischof
+1269|Die Stadt ist groß, und es fehlt immer an Händen. Arbeite ab heute mit uns als Mitarbeiter.
+1270|Ein Platz zum Wohnen ist schon für dich da, vor dem Osttor. Komm, ich bringe dich hin.
+1271|Ja, ich möchte mich taufen lassen.
+1272|Gott sei Dank! Komm mit mir zur Taufkapelle.
+1273|Ich bin schon getauft.
+1274|Dann sind wir längst eine Familie. Willkommen.
+1275|Das ist das Taufbecken. Wer ins Wasser steigt, begräbt den alten Menschen. Wer herauskommt, ist ein neuer.
+1276|Willst du Jesus dein Leben lang nachfolgen?
+1277|Bevor du hineingehst, möchte ich dich etwas fragen: Möchtest du dich taufen lassen?
+1278|Da bist du ja wieder. Möchtest du dich taufen lassen?
+1279|Friede sei mit dir! Willkommen in der Kathedrale. Ich bin hier der Bischof.
+1280|Die Tür steht immer offen. Jeder darf herein.
+1281|Naemi vom Saatgutstand hat gehört, dass du da bist, und mir zwei Tütchen für dich mitgegeben: Lauch und Gurke. Die wachsen am leichtesten.
+1282|Nimm erst eine Saat in die Hand, dann schau auf die umgegrabene Erde und säe sie aus.
+1283|Lauch kannst du nach vier Stunden wieder schneiden, Gurken brauchen einen Tag. Ein Tag ist hier ein echter Tag. Die Pflanzen welken nicht. Sie warten einfach auf dich.
+1284|Lern jetzt die Leute in der Stadt kennen. Unterhalte dich mit ihnen und bring ihnen etwas von dem, was du anbaust. Und wenn jemandem das Herz schwer ist, erzähl ihm das Evangelium.
+1285|Wenn dir alle vertrauen, komm wieder zu mir. Mitarbeiter, Diakon, Missionar, Pastor, Hauptpastor: Schritt für Schritt. Dein Garten wächst mit.
+1286|Unter „Ämter“ im Menü siehst du, wo du alle findest
+1287|Das habe ich dich letztes Mal nicht gefragt: Möchtest du dich taufen lassen?
+1288|Naemi hat nach dir gefragt. Sie sagt, dein Gemüse sieht prächtig aus.
+1289|Merk dir erst einen Namen, dann den nächsten.
+1290|Bis zum nächsten Schritt fehlt nicht mehr viel. Sei noch etwas mehr für die Leute da.
+1291|Mit dem Bischof sprechen
+1292|Folge dem Bischof zur Taufkapelle
+1293|Der Bischof wartet am Portal der Kathedrale
+1294|Der Bischof wartet vor dem Osttor
+1295|Wähle eine Saat und bepflanze 4 Beete
+1296|Der Bischof steht am Gartentor. Sprich mit ihm
+1297|Der Bischof wartet am Portal der Kathedrale. Er möchte dir etwas sagen
+1298|Lern die Leute kennen: noch {0} Herz bis {1}|Lern die Leute kennen: noch {0} Herzen bis {1}
+1299|Mitarbeiter
+1300|Diakon
+1301|Die einen sagen, du weißt noch, was sie gern essen. Die anderen, dass du dich hinsetzt und zuhörst. Genau das heißt dienen.
+1302|Missionar
+1303|Du hast das Evangelium auf den Markt gebracht und hinaus auf die Weiden. Die Leute nennen dich Missionar, und ich finde, sie haben recht.
+1304|Wenn etwas ist, denken alle zuerst an dich. So ist das mit einem Hirten: Er kennt seine Schafe, und sie kennen ihn.
+1305|Hauptpastor
+1306|Ich bin alt und gehe langsamer als früher. Von jetzt an bitte ich dich, für diese Stadt zu sorgen.
+1307|Die Vögel unter dem Himmel
+1308|Die Vögel … Stimmt, die liegen nie die ganze Nacht wach. Heute gehe ich früh schlafen.
+1309|Kommt zu mir und ruht aus
+1310|Man darf also sagen, dass man müde ist. Allein das zu hören macht mir die Schultern leichter.
+1311|Bekennen und Vergebung finden
+1312|Ich dachte immer, wenn ich es lange genug verstecke, geht es vorbei. Vielleicht wird es Zeit, es auszusprechen.
+1313|Ich bin bei euch alle Tage
+1314|Alle Tage? Auch nachts? Dann ist es gar nicht mehr so einsam.
+1315|Das verlorene Schaf
+1316|Bis er’s findet … Also hat auch mich jemand so gesucht. Ich gehe noch einmal los.
+1317|Den Frieden lasse ich euch
+1318|Nicht erschrecken, sich nicht fürchten. Das schreibe ich auf und hänge es übers Bett.
+1319|Abwischen alle Tränen
+1320|Alle Tränen … Dann darf ich jetzt wohl ein bisschen weinen.
+1321|Vergebt einer dem andern
+1322|Leicht ist das nicht. Aber ich bin schon so lange zornig, dass es mich müde macht. Irgendwann gehe ich hin und rede mit ihm.
+1323|Da wir noch Sünder waren
+1324|Er hat nicht gewartet, bis ich besser werde … Das hat mir noch nie jemand gesagt.
+1325|Die auf ihn harren, kriegen neue Kraft
+1326|Auffahren wie ein Adler … Gut, ich warte noch ein wenig. Es ist anders, wenn jemand mitwartet.
+1327|Es ist alles neu geworden
+1328|Das Alte ist vergangen … Sagst du das noch einmal? Ich möchte es noch mal hören.
+1329|Eure Arbeit ist nicht vergeblich
+1330|Es war also nicht umsonst. Gut, dann mache ich morgen auf wie immer.
+1331|Nicht mehr Gäste und Fremdlinge
+1332|Gottes Hausgenossen … Dann habe ich ja längst ein Zuhause. Das webe ich mit hinein.
+1333|Ich will dein nicht vergessen
+1334|Jemand hat die ganze Zeit an mich gedacht … Das zu wissen macht mein Herz ruhig.
+1335|Nicht, weil ich etwas gegeben habe. Er hat mich zuerst geliebt. Diesen Duft kann ich mir merken.
+1336|Naemi
+1337|Saatguthändlerin
+1338|Saatgutstand auf dem Markt
+1339|Ach, du bist also neu hier und hilfst mit? Ich bin Naemi. Alles Gemüse hier hat an meinem Stand angefangen.
+1340|Du kommst gerade recht. Die Saat von heute ist eben in der Sonne fertig getrocknet.
+1341|Wer morgens kommt, kauft Saat. Wer abends kommt, will reden. Und du?
+1342|Saat kann man nicht drängeln. Wer es versucht, trampelt am Ende nur die Erde fest.
+1343|Meine drei Söhne wohnen alle weit weg. Einmal im Jahr kommen sie, jedes Mal mit lauter Sachen, die ich nicht brauchen kann.
+1344|Als ich in diese Stadt kam, hatte ich nur ein Bündel. Jemand, den ich nicht kannte, drückte mir ein Tütchen Saat in die Hand und ging, ohne einen Namen zu nennen.
+1345|Erst beim dritten Mal ist diese Saat aufgegangen. Beim ersten Mal habe ich sie ertränkt, beim zweiten ist sie vertrocknet. Du machst das schon viel besser als ich damals.
+1346|Mein Mann ist früh gestorben. Er stand am Stand, und ich schimpfte, wenn er falsch herausgab. Jetzt habe ich niemanden mehr zum Schimpfen.
+1347|Darum schenke ich allen, die neu sind, zwei Tütchen. Das ist keine Großzügigkeit, das ist eine Schuld. Das Gesicht von damals habe ich längst vergessen, also zahle ich es allen zurück.
+1348|Mein Sohn hat geschrieben: Nächstes Jahr zieht er wieder hierher. Der Brief klebt an meiner Waage, ich sehe ihn jedes Mal, wenn ich etwas abwiege. Du bist der erste Mensch, dem ich es erzähle.
+1349|Mein Sohn hat seit über einem Monat nicht geschrieben. Nachts wälze ich mich herum und male mir alles Schlimme aus.
+1350|Gestern beim Zusammenräumen drehte ich mich um und bat meinen Mann, die Körbe zu tragen. Erst nachdem ich gerufen hatte, fiel mir ein, dass er nicht mehr da ist.
+1351|Der Stand nebenan hat sich vor zehn Jahren meine Waage geliehen und nie zurückgegeben. Ich bin heute noch wütend. Dass das zu lange ist, weiß ich selbst.
+1352|Rote Linsen! Mein Mann hat Linsensuppe so gern gegessen. Heute Abend koche ich einen Topf.
+1353|Joel
+1354|Bäcker
+1355|Vorsicht, heiß! Ich bin Joel, der früheste Vogel in der ganzen Ladenzeile.
+1356|Riechst du das? Gleich kommt es aus dem Ofen.
+1357|Um drei Uhr morgens ist es ganz still auf der Straße. Nur der Ofen und ich sind wach.
+1358|Die verbrannten esse ich selbst. Mit der Zeit schmecken sie mir sogar besser.
+1359|Ob der Weizen gut ist, merkt man nach zweimal Kneten. Deiner federt richtig.
+1360|Diesen Ofen hat mein Vater gemauert. Links ist er heißer als rechts, und bis zuletzt hat er nicht zugegeben, dass er schief geraten ist.
+1361|An meinem ersten Tag allein im Laden habe ich vierzig Brote verbrannt. Mein Vater hat nicht geschimpft. Er brach eins auf und sagte, innen sei es noch gut.
+1362|Eigentlich wollte ich Seemann werden. Das Bündel war gepackt. Dann roch ich an jenem Morgen das Brot und packte wieder aus.
+1363|Später zitterten meinem Vater die Hände zu sehr zum Kneten. Er saß auf dem Hocker dort und hörte zu. Wenn der Teig auf dem Tisch richtig klingt, sagte er, wird das Brot richtig.
+1364|Heute habe ich den Ofen repariert, links und rechts gleich heiß. Und dann konnte ich auf einmal nicht mehr backen. Ich habe ihn wieder so gemacht wie vorher.
+1365|Ich habe schon ewig nicht mehr durchgeschlafen. Manchmal fallen mir beim Kneten die Augen zu.
+1366|Alle sagen, das Brot meines Vaters war besser. Ich glaube, an ihn komme ich nie heran.
+1367|In seinem letzten Winter habe ich mich mit meinem Vater gestritten. Ich kam nicht mehr dazu, mich zu entschuldigen.
+1368|Was für pralle Körner! Das größte Brot aus dem ersten Ofen morgen hebe ich dir auf.
+1369|Kaleb
+1370|Zimmermann
+1371|Kaleb. Zimmermann. Bleib da stehen, und tritt nicht auf die Hobelspäne.
+1372|Hm. Da bist du.
+1373|Zweimal messen, einmal sägen. Andersherum kannst du Brennholz sammeln gehen.
+1374|Holz hat seinen eigenen Kopf. Geh mit der Maserung, dann hört es auf dich.
+1375|Die Tür an deinem Haus hat mein Großvater gemacht. Die Nägel wurden dreimal gewechselt, das Holz ist noch dasselbe.
+1376|Ich rede wenig. Nicht, weil ich schlechte Laune habe. Wenn ich beim Hobeln rede, rutscht mir die Hand aus.
+1377|Dieser Hobel ist seit dreißig Jahren bei mir. Das Eisen ist neu, der Kasten auch. Für mich ist es immer noch derselbe.
+1378|Das unter dem Tuch ist eine Wiege. Meine Tochter bekommt ein Kind. Vier Monate habe ich daran gebaut und traue mich noch nicht, ihr zu sagen, dass sie fertig ist.
+1379|Ich habe die Wiege hingebracht. Sie sagte nichts, legte das Ohr daran und schaukelte einmal. Kein Laut. Da hat sie gelächelt.
+1380|Das Kind ist da und trägt meinen Namen. Ich glaube, ich habe heute mehr geredet als im ganzen letzten Jahr.
+1381|Bei meiner Tochter ist es bald so weit. Nachts höre ich dauernd jemanden klopfen. Ich stehe auf, und da ist niemand.
+1382|Ich habe nachgedacht. Mein Leben lang habe ich Tische und Stühle gebaut. Etwas Großes habe ich nie getan.
+1383|Mein Bruder hat damals das Werkzeug verkauft, das uns Vater hinterlassen hat. Seit zwanzig Jahren habe ich kein Wort mit ihm gesprochen.
+1384|Gutes Holz. Gerade Maserung, keine Äste.
+1385|Isai
+1386|Töpfer
+1387|Ich bin Isai. Was du hier siehst, ist alles, was nicht zerbrochen ist.
+1388|Setz dich. Fass die linke Reihe nicht an, die ist noch feucht.
+1389|Wenn sich die Scheibe dreht, wird das Herz still. Manchmal vergesse ich, was ich tue, und gerade das wird am besten.
+1390|Schiefen Ton wirft man nicht weg. Etwas Wasser dazu, durchkneten, noch einmal von vorn.
+1391|Den Krug, mit dem du gießt, habe ich gemacht. Nicht der schönste, aber der, der nie tropft.
+1392|Davor habe ich am Hafen gewürfelt. Mit dem, was ich verloren habe, hätte ich die halbe Straße kaufen können.
+1393|Am Tag, als ich alles verspielt hatte, saß ich vor diesem Laden. Der alte Töpfer jagte mich nicht weg. Er warf mir einen Klumpen Ton zu und sagte: Deine Hände haben ja doch nichts zu tun.
+1394|Meine erste Schale war so schief, dass kein Wasser drinblieb. Der Meister hat Nägel hineingetan, und da sind sie heute noch, dort auf dem Regal.
+1395|Als er mir den Laden übergab, sagte der Meister: Der Mensch ist wie Ton. Solange er nicht im Ofen war, ist es nie zu spät, neu anzufangen.
+1396|Gestern saß ein junger Mann mit roten Augen vor der Tür. Ich habe nichts gefragt. Ich habe ihm einen Klumpen Ton zugeworfen.
+1397|Heute ging jemand am Laden vorbei, den ich früher betrogen habe. Ich habe mich hinter dem Ofen versteckt, bis er weit weg war.
+1398|Jemand hat gesagt: einmal Spieler, immer Spieler. Glaubst du, ein Mensch kann wirklich neu werden?
+1399|Darf einer wie ich in die Kathedrale? Ich stand schon so oft vor der Tür und bin nie hineingegangen.
+1400|Gemahlen gibt dieser Stein ein wunderschönes Grau. Woher wusstest du, dass ich den suche?
+1401|Susanna
+1402|Weberin
+1403|Hallo, hallo! Ich bin Susanna. Ich warne dich: Wenn ich einmal rede, höre ich nicht mehr auf.
+1404|Komm, setz dich her. Wir plaudern, während ich webe!
+1405|Ich webe ein riesiges Tuch mit allen Leuten aus der Stadt darauf. Neben wem möchtest du stehen?
+1406|Für Rot muss man Krapp dreimal kochen. Einmal wird es rosa, zweimal sieht es krank aus, und erst beim dritten Mal ist es rot.
+1407|Ich habe gezählt: Viertausendmal am Tag werfe ich das Schiffchen. Kein Wunder, dass mein rechter Arm dicker ist als der linke.
+1408|Ich komme von weit her, zwölf Tage mit dem Schiff. Als ich ankam, konnte ich nicht einmal „danke“ sagen.
+1409|Am Anfang kannte ich niemanden, also habe ich mit dem Webstuhl geredet. Darum rede ich heute so viel. Ich hatte Übung.
+1410|Die Tücher meiner Heimat haben ein Blau, das ich hier einfach nicht hinbekam. Drei Jahre habe ich es versucht. Mit dem verdorbenen Stoff könnte man die ganze Straße bedecken.
+1411|Rate mal! Die kleinen Muscheln am Strand! Mahlen, hineingeben, und da war es, genau dieses Blau! Ich habe das Tuch umarmt und so lange geweint, dass die Nachbarn dachten, ich hätte mir wehgetan.
+1412|Das große Tuch ist fast fertig. Ganz unten das Meer meiner Heimat, darüber diese Stadt. Du stehst in der Mitte. Ich habe dir den besten Platz freigehalten.
+1413|An Festtagen gehen alle zum Essen nach Hause, und die Straße ist so still. Ich sitze hier und tue so, als hätte ich viel zu tun.
+1414|Was, wenn meine Tücher eines Tages keinem mehr gefallen? Wovon soll ich dann leben? Wenn ich daran denke, kann ich nicht schlafen.
+1415|In meiner Heimat galt meine Mutter als Fremde. Hier bin ich die Fremde. Wo gehöre ich denn nun hin?
+1416|Gurken! Bei uns zu Hause knabbern wir die den ganzen Sommer lang.
+1417|Abigail
+1418|Parfümeurin
+1419|Willkommen. Ich bin Abigail. Du darfst jedes Gefäß öffnen und daran riechen. Kaufen musst du nichts.
+1420|Woran möchtest du heute riechen?
+1421|Düfte erinnern sich länger als Menschen. Ein Hauch Zimt, und jemand sitzt wieder bei einem Essen von vor dreißig Jahren.
+1422|Das Schwerste beim Mischen ist nicht, was man dazugibt. Es ist, zu wissen, wann man aufhört.
+1423|Myrrhe riecht bitter. Aber ohne sie bleibt kein anderer Duft.
+1424|Ich verrate dir ein Geheimnis: Ich rieche zurzeit nichts. Vorletztes Jahr war ich krank, und als ich gesund wurde, waren alle Düfte weg.
+1425|Also mische ich aus dem Gedächtnis. Meine Hände wissen noch, wie viele Löffel aus welchem Gefäß. Nur die Nase hat es vergessen.
+1426|Am meisten fürchte ich die Frage, ob es gut riecht. Ich sage immer: Was meinst du? Alle halten das für Bescheidenheit.
+1427|Gestern früh meinte ich, Regen zu riechen. Nur einen Augenblick. Ich stand in der Tür, bis meine Kleider nass waren.
+1428|Heute habe ich frisches Brot gerochen! Wirklich! Ich bin losgelaufen und habe Joel umarmt, und vor Schreck fiel ihm der Teig hinunter.
+1429|Der Arzt sagt, vielleicht kommt es wieder, vielleicht nicht. Zwei Jahre warte ich schon. Ich weiß nicht, ob ich weiter warten soll.
+1430|Alle sagen, ich wirke so gelassen. In Wahrheit bin ich abends, wenn die Tür zu ist, zu müde, um auch nur die Lampe anzuzünden.
+1431|Ich habe so vielen etwas Duftendes gegeben. Aber wenn ich nichts mehr zu geben hätte, würde mich dann noch jemand wollen?
+1432|Lauch! Bei so einem kräftigen Geruch merke ich vielleicht sogar etwas.
+1433|Asaph
+1434|Harfenspieler
+1435|Diese Schritte kenne ich nicht, du bist neu. Ich bin Asaph. Ich sehe nichts, aber du lächelst. Das höre ich.
+1436|Du bist es. Heute gehst du langsamer. Müde?
+1437|Jeder geht in seinem eigenen Takt. Kaleb geht im Viervierteltakt. Susanna klingt sogar beim Gehen, als würde sie reden.
+1438|Zu straff, und die Saite reißt. Zu locker, und sie klingt nicht. Jeden Morgen suche ich den Punkt dazwischen.
+1439|Lauf nicht gleich weg, wenn es regnet. Stell dich unter das Vordach und hör hin. Jedes Dach klingt anders.
+1440|Mit sieben habe ich mein Augenlicht verloren. Die letzte Farbe, an die ich mich erinnere, ist die gelbe Schürze meiner Mutter.
+1441|Meine Mutter hatte Angst, dass ich mich stoße, und hängte an jede Ecke ein Glöckchen. Ich brauche sie längst nicht mehr, aber sie hängen noch. Sie klingen so schön.
+1442|Als junger Mann war ich wütend, zehn Jahre lang. Da habe ich Harfe gelernt. Ich wollte etwas haben, auf das ich mit aller Kraft schlagen konnte.
+1443|Eines Tages hatte ich fertig gespielt und hörte ein Kind weinen. Es sagte, es könne auch nicht sehen. Seitdem bin ich nicht mehr wütend. Ich habe keine Zeit. Ich habe einen Schüler.
+1444|Morgen steht der Junge zum ersten Mal auf der Bühne. Meine Ohren machen mit, aber meine Hände zittern mehr als seine. Setzt du dich neben mich?
+1445|Ich habe geträumt, dass ich eines Tages auch nichts mehr höre. Nach dem Aufwachen hatte ich Angst, wieder einzuschlafen.
+1446|Sag mal, gibt es im Himmel Farben? Ich möchte die gelbe Schürze so gern noch einmal sehen.
+1447|Es kommen immer weniger zum Zuhören. Ich kann noch so gut spielen, wenn es keiner hört, ist es dann noch etwas wert?
+1448|Gerste? Als ich klein war, hat meine Mutter Tee daraus gekocht. Riech mal. Genau so war es.
+1449|alter Gärtner
+1450|Pass auf, tritt mir nicht auf die Reben. Ich bin Simeon, etwas älter als dieser Weinberg.
+1451|Du bist … ja, ja, ja, das mit dem Gemüse, das bist du.
+1452|Reben muss man kräftig schneiden. Wer das nicht übers Herz bringt, erntet am Ende nur Blätter.
+1453|Was ich heute gegessen habe, weiß ich nicht mehr. Aber von jedem Weinstock hier weiß ich, in welchem Jahr er gepflanzt wurde.
+1454|Der frühere Besitzer deines Gartens hatte prächtigen Lauch. Jetzt wohnt er bei seiner Tochter. Er wird sich freuen, dass du dich darum kümmerst.
+1455|Den ganz hinten habe ich mit meiner Frau im Jahr unserer Hochzeit gepflanzt. Einundsechzig Jahre ist das her.
+1456|Ihr war mein Loch nicht tief genug, da sprang sie selbst hinein und grub. An dem Tag trug sie ihr neues Kleid.
+1457|Sieben Jahre trug dieser Weinstock nichts. Ich sagte: Hauen wir ihn um. Sie sagte: Warten wir noch ein Jahr. Das sagte sie jedes Jahr.
+1458|Im achten Jahr hing eine Traube dran, sauer wie sonst was. Wir saßen auf dem Boden und aßen sie auf, Beere für Beere, immer abwechselnd.
+1459|Seit sie nicht mehr da ist, ist dieser Weinstock jedes Jahr der süßeste. Die erste Traube möchte ich mit dir teilen. Setz dich hierher. Hier saß sie immer.
+1460|Ich habe wieder zwei Schüsseln auf den Tisch gestellt. Erst danach fiel mir ein, dass jetzt eine reicht.
+1461|Ich vergesse immer mehr. Was, wenn ich eines Tages sogar ihren Namen vergesse?
+1462|Als junger Mann habe ich Dinge getan, von denen ich keinem je erzählt habe. Wenn ich es dir sage, verachtest du mich dann?
+1463|Wassermelone! Viele Zähne habe ich nicht mehr, aber das schaffe ich noch.
+1464|Amos
+1465|Hirte
+1466|Die Weide vor deinem Haus
+1467|Oh … hallo. Ich bin Amos. Die beißen nicht.
+1468|Pst, leise. Sie sind gerade erst eingeschlafen.
+1469|Schafe kennen die Stimme. Wenn du so rufst wie ich, heben sie nicht einmal den Kopf.
+1470|Neunundneunzig, hundert … alle da. Vor dem Schlafen zähle ich dreimal.
+1471|Mit Schafen redet es sich leichter. Die fragen nicht, warum ich rot werde.
+1472|Ich habe Angst vor vielen Leuten. Wenn ich Salz kaufe, warte ich am Stadttor, bis niemand mehr ansteht.
+1473|Das mit dem weißen Fell am Fuß heißt Böhnchen. Nach der Geburt hat es sich nicht bewegt. Ich habe es unter meine Jacke gesteckt und die ganze Nacht festgehalten.
+1474|Letzten Monat war Böhnchen weg. Zwei Tage habe ich gesucht und mich heiser gerufen. Es steckte zwischen Felsen fest, und kaum sah es mich, hat es mit mir geschimpft.
+1475|Gestern bin ich ganz allein auf den Markt gegangen, bis zu Naemis Stand. Ich sagte „hallo“. Sie sagte „lauter“. Da habe ich es lauter gesagt.
+1476|Nächste Woche kommen alle zum Scheren. Ich habe sie eingeladen. Ich! „Herzlich willkommen“ habe ich schon hundertmal geübt.
+1477|Heute fehlt eins. Alle sagen, es ist nur eins von hundert, lass gut sein. Aber ich kann es nicht gut sein lassen.
+1478|Ich stottere, und auffallen tue ich auch nicht. Ob Gott an jemanden wie mich denkt?
+1479|Nachts bin nur ich wach. Auf der anderen Seite vom Feuer ist alles dunkel. Ich wünschte, da säße jemand.
+1480|Brennholz! Jetzt reicht das Feuer bis zum Morgen.
+1481|{0} von {1} Herzen
+1482|Die Leute vertrauen dir. Geh zurück zum Portal der Kathedrale, der Bischof möchte dir etwas sagen
+1483|Saatgut kaufen
+1484|Plaudern
+1485|Etwas schenken
+1486|Das Evangelium erzählen
+1487|Auf Wiedersehen
+1488|Du hast nichts zum Verschenken dabei. Alles geht, was du anbaust oder unterwegs aufsammelst.
+1489|Was möchtest du {0} schenken?
+1490|Für mich? Danke, und dafür kommst du extra her.
+1491|Selbst angebaut, oder? Das lasse ich mir schmecken.
+1492|Jetzt nicht
+1493|Welche Stelle passt am besten zu dieser Sorge?
+1494|Danke, dass du mir das sagst. Ich denke darüber nach.
+1495|Du
+1496|Mit {0} sprechen
+1497|Begrüßen: {0}
+1498|Ab heute bist du
+1499|Dein Garten ist gewachsen. Du kannst jetzt {0} Beete bepflanzen
+1500|Ein Haus und ein Garten vor dem Osttor sind dir anvertraut
+1501|So viele haben mir von dir erzählt.
+1502|Ich habe den Zaun um deinen Garten nach außen setzen lassen. Geh heim und sieh es dir an.
+1503|Ab heute bist du hier {0}.
+1504|{0} Herz|{0} Herzen
+1505|Nach der Taufe
+1506|Garten: {0} Beet|Garten: {0} Beete
+1507|Geh zuerst zum Bischof am Portal der Kathedrale und werde Mitarbeiter.
+1508|Die Leute vertrauen dir. Geh zurück zum Portal der Kathedrale, der Bischof möchte dir etwas sagen.
+1509|Du hast {0} Herz. Noch {1} bis {2}.|Du hast {0} Herzen. Noch {1} bis {2}.
+1510|Jeder in der Stadt kennt dich. Du hast {0} Herz.|Jeder in der Stadt kennt dich. Du hast {0} Herzen.
+1511|Mit jedem kannst du einmal am Tag plaudern, ihm etwas schenken und ihm das Evangelium erzählen. Trifft es genau sein Herz, zählt es doppelt.
+1512|Besuchen
+1513|{0}. Mag: {1}
+1514|Gespräch
+1515|Geschenk
+1516|Evangelium
+1517|Wähle eine für deine Hand
+1518|Hast du noch nicht. Der Bischof gibt es dir vor dem Osttor.
+1519|Weglegen
+1520|In die Hand nehmen
+1521|In deiner Hand. Schau auf umgegrabene Erde, um sie auszusäen.
+1522|Wirklich von vorn anfangen? Noch einmal drücken
+1523|Von vorn anfangen
+1524|Ämter
+1525|Fortschritt
+1526|Deine Tage als Mitarbeiter
+1527|Löscht nur Haus, Garten, Freundschaften und Amt. Deine Gebete und deine Reise bleiben.

@@ -869,12 +869,8 @@
 1040|Puwedeng manalangin ang lahat, at ipinapanalangin ka ng iba
 1041|Isulat ang panalangin mo at isabit sa pader. Pipindutin ng makakakita nito ang “Ipanalangin siya” at puwede siyang mag-iwan ng maikling panalangin. Sa bawat panalangin, may dagdag na kandila sa katedral ng isla.
 1042|Ang bahay sa labas ng silangang pintuan
-1043|Isang munting bahay na ipagkakatiwala sa iyo ng pastor. May butas ang bubong, at ikaw ang mag-aayos nito. Sa likod ay may taniman kung saan lumalaki ang mga gulay sa totoong oras.
 1044|Ayusin ang bahay at magtanim ng sariling gulay
 1045|Ang bahay mo
-1046|Naghihintay ang pastor sa pintuan, may bahay na ipagkakatiwala sa iyo
-1047|Kausapin ang pastor sa pintuan ng katedral. Ililibot ka niya, saka ibibigay ang susi ng bahay sa labas ng silangang pintuan. Butas ang bubong, puno ng dahon ang sahig, at ikaw ang mag-aayos.
-1048|Puntahan ang pastor
 1049|May taniman sa likod ng bahay, at lumalaki ito sa totoong oras
 1050|Apat na oras ang kutsay, limang araw ang pakwan, at anim na tanim ang lahat. Kung makalimutan mong diligan, hindi ito malalanta. Hihinto lang ito at maghihintay sa iyo. Ilagay ang ani sa kahon ng paninda, at may kukuha nito bago magbukang-liwayway.
 1051|Buksan ang backpack
@@ -919,7 +915,6 @@
 1090|Buksan gamit ang susi
 1091|Maluwag ang bisagra sa itaas at nakatabingi ang pinto
 1092|Nakakandado ang pinto
-1093|Matagal nang walang nakatira sa bahay na ito. Nasa pastor sa pintuan ng katedral ang susi
 1094|Alisin ang tambak na ito
 1095|Kunin ang walis
 1096|Kunin ang martilyo
@@ -935,8 +930,6 @@
 1106|Kunin ang perang pinagbentahan: {0}
 1107|Buksan ang kahon ng paninda
 1108|barya
-1109|Buksan muna ang katabing lupa, saka ito
-1110|Buksan ang lupang ito sa halagang {0} (dagdag na 24 na kama)
 1111|Kulang ka pa ng {0}. Maglagay ng ani sa kahon ng paninda, at may pera na kinabukasan ng umaga
 1112|Gapasin ang damo
 1113|Ungkatin ang bato
@@ -950,24 +943,9 @@
 1121|Diligan ang {0}
 1122|{0}: {1} pa
 1123|Ang pintuan ng katedral
-1124|Bukas dito araw at gabi. Puwedeng pumasok at umupo ang kahit sino.
-1125|Ikinukuwento ng mga bintana ang lahat mula sa simula hanggang sa wakas. Kapag may oras ka, tingnan mo ang bawat isa.
 1126|Pindutin nang matagal ang E o ang kaliwang pindutan ng mouse para tuloy-tuloy ang gawa
-1127|Gamitin ang gulong ng mouse o ang mga numero para magpalit ng binhi
 1128|Pastor
-1129|Aleng nagtitinda ng binhi
 1130|Opo, gusto ko.
-1131|Mabuti naman. Halika, sumama ka muna sa akin sa loob.
-1132|Gusto ko munang maglibot.
-1133|Huwag magmadali, maglibot ka lang. Kapag nakapagpasya ka na, puntahan mo ako. Nandito lang ako.
-1134|Nagkita tayong muli. Napag-isipan mo na ba? Gusto mo bang manatili at maglingkod kasama namin?
-1135|Sumaiyo ang kapayapaan! Unang beses mo ba rito? Ako ang pastor dito.
-1136|Malaki ang lungsod na ito, pero laging kulang sa tao. May mga tanimang dapat tamnan, mga lumang bahay na dapat ayusin, at mga kapitbahay na nangangailangan ng tulong.
-1137|Gusto mo bang manatili at maging kamanggagawa namin?
-1138|Tumingala ka. Wala ni isa sa mga nagtayo ng simboryong ito ang umukit ng pangalan niya rito.
-1139|Ganoon din ang paglilingkod dito. Kapag tapos na ang gawain, may mapupuntahan ang lahat.
-1140|Tara, dadalhin kita sa pamilihan. Para makapagtanim, kailangan muna ng binhi.
-1141|Siya ang nagtitinda ng binhi. Sa kanya nagsimula ang lahat ng gulay sa lungsod. Puntahan mo siya at batiin.
 1142|Nasa labas lang ng silangang pintuan ang bahay mo. Sundan mo ang daang ito, lampasan ang bukid ng trigo, saka umakyat sa maliit na daan sa kaliwa.
 1143|Magtatapat ako sa iyo: matagal nang walang nakatira sa bahay na iyon, at may butas ang bubong. Ikaw mismo ang mag-aayos.
 1144|Heto ang susi, at apat na kasangkapan.
@@ -982,42 +960,21 @@
 1153|Katabi lang ang balon. Tara, hihintayin kita sa tabi ng taniman.
 1154|Gapasin muna ang damo gamit ang karit, at ungkatin ang mga bato at tuod gamit ang asarol. Sapat na ang apat na malinis na kama para magsimula.
 1155|Bungkalin mo ngayon ang nalinis na lupa. Mas madaling magtanim sa malambot na lupa.
-1156|Puwede nang tamnan ang nabungkal na lupa. Unahin mo ang dalawang pakete mula sa pamilihan.
 1157|Kailangan ng binhi ang tubig. Punuin ang banga sa balon at diligan ang bawat kama.
 1158|Nakikita mo ba ang kutsay sa ilalim ng damo? Matagal nang may nagtanim niyan, at hinog na. Gapasin mo at ilagay sa kahon ng paninda sa tabi ng tarangkahan.
 1159|Ang bilis mong matuto.
-1160|Puwede ulit gapasin ang kutsay pagkaraan ng apat na oras. Isang araw naman ang pipino. Ang isang araw dito ay totoong isang araw.
-1161|Magpahinga kapag pagod, at pumunta kahit saan. Hindi malalanta ang mga gulay. Hihintayin ka nila.
 1162|May kumukuha ng laman ng kahon bago magbukang-liwayway. Huwag kalimutang tingnan bukas ng umaga.
-1163|Sa iyo na ang lupang ito at ang bahay na ito. Maligayang pagdating, kamanggagawa.
 1164|May hinog na sa taniman mo, ano? Naamoy ko nang mapadaan ako.
 1165|Nauuhaw na ang mga gulay mo. Pero huwag magmadali, hihintayin ka nila.
 1166|Ang ganda ng panahon ngayon. Bagay sa pagtatanim.
-1167|Kinumusta ka ng ale sa pamilihan. Ang gaganda raw ng mga gulay mo.
-1168|Malawak ang lupa, kaya dahan-dahan lang. Punuin muna ang isa bago buksan ang susunod.
 1169|Maglakad-lakad ka rin sa tabing-dagat. Kita ito mula sa bintana mo sa silangan.
-1170|Ikaw ba ang bagong katulong? Mabuti! Dalhin mo muna ang dalawang paketeng ito, kutsay at pipino. Iyan ang pinakamadaling itanim.
-1171|Ang maaani mo, ilagay mo sa kahon ng paninda sa tabi ng tarangkahan ng taniman. May kukuha bago magbukang-liwayway, at iiwan ang pera sa kahon.
-1172|Libre ang pagkain sa pamilihang ito, pero iba ang binhi. Mas inaalagaan ng tao ang pinaghirapan niya. Bumalik ka kapag may ani ka na.
-1173|Halika, ituturo ko kung saan ka titira.
-1174|Ano ang gusto mong itanim? Pumili ka.
-1175|Bumalik ka? Bagong ani ang mga binhi ngayon.
-1176|Ayos lang itago nang matagal. Hindi nasisira ang binhi.
-1177|Kausapin ang pastor
-1178|Batiin ang aleng nagtitinda ng binhi
-1179|Bumili ng binhi
-1180|Hinihintay ka ng pastor sa pintuan ng katedral
-1181|Sundan ang pastor papasok sa katedral
-1182|Hinihintay ka ng pastor sa labas ng silangang pintuan
 1183|Sundan ang malaking daan pasilangan hanggang sa bahay mo
 1184|Ayusin ang bahay
 1185|May kumakatok. Puntahan ang pinto
 1186|Maglinis ng 4 na kama sa taniman sa likod ng bahay
 1187|Bungkalin ang 4 na kama gamit ang asarol
-1188|Tamnan ang 4 na kama
 1189|Punuin ang banga sa balon at diligan ang mga binhi
 1190|Anihin ang kutsay sa ilalim ng damo at ilagay sa kahon ng paninda
-1191|Nasa tarangkahan ng taniman ang pastor. Kausapin mo siya
 1192|May pera ka sa kahon ng paninda
 1193|{0} kama ang puwede nang anihin
 1194|{0} kama ang kailangang diligan
@@ -1027,7 +984,6 @@
 1198|Kahon ng paninda
 1199|Baul
 1200|Naibebenta sa {0}
-1201|Hinog sa loob ng {0}
 1202|Para sa pag-aayos ng bubong at pinto at pagsisindi ng apoy
 1203|Itago muna. Magagamit sa pagtatayo balang araw
 1204|Walang laman ang backpack.
@@ -1057,7 +1013,6 @@
 1228|Munting bahay na walang nakatira
 1229|Napabayaang taniman
 1230|Nandito ang mga binhi, ani at kasangkapan. Kusang mapupunta sa kamay mo ang kasangkapan kapag kailangan na.
-1231|Puntahan ang pastor
 1232|Pambungkal ng lupa. Pang-ungkat din ng mga bato at tuod.
 1233|Panggapas ng damo.
 1234|Lalagyan ng mga inaani mo.
@@ -1066,7 +1021,4 @@
 1237|Ang susi ng pinto ng bahay mo.
 1238|Punuin sa balon. Sapat ang isang banga para sa {0} kama.
 1239|Wala ka pa nito. Nasa loob ng bahay mo.
-1240|Wala ka pa nito. Ibibigay ng pastor ang mga kasangkapan sa labas ng silangang pintuan.
-1241|Ito ang una mong itatanim.
-1242|Ito muna ang itanim
 1243|Ilagay sa kahon ng paninda sa tabi ng tarangkahan ng taniman, at may pera na kinabukasan ng umaga.

@@ -24,7 +24,7 @@ const walk = async S => {
   await p.click('#medal'); await W(700); ok('按徽章進到島上', await hash() == '#world' && await E(() => !document.getElementById('play').hidden));
   await p.frameLocator('#play iframe').locator('#x').click(); await W(600); ok('離開島回到首頁', await E(() => document.getElementById('play').hidden) && /^(#top)?$/.test(await hash()));
   await E(() => scrollTo(0, document.getElementById('places').offsetTop)); await W(300); const y0 = await E(() => scrollY);
-  ok('地方表先列聖城裡的', await E(() => [...document.querySelectorAll('#tb tbody tr')].filter(r => !r.hidden).length) == 13 && await E(() => document.querySelector('#tb tr[data-k=ark]').hidden));
+  ok('地方表先列聖城裡的', await E(() => [...document.querySelectorAll('#tb tbody tr')].filter(r => !r.hidden).length) == 14 && await E(() => document.querySelector('#tb tr[data-k=ark]').hidden));
   await p.click('#plt [data-o="1"]'); await W(200); ok('換成城外的', await E(() => [...document.querySelectorAll('#tb tbody tr')].filter(r => !r.hidden).length) == 9);
   await p.click('#tb tr[data-k=ark]'); await W(400); await p.click('#pd .go'); await W(700); ok('從方舟進去', await hash() == '#world-ark' && await E(() => document.querySelector('#play iframe').contentDocument.title) == 'ark');
   await p.goBack(); await W(600); ok('瀏覽器的上一頁也能離開，捲動位置不變', await E(() => document.getElementById('play').hidden) && Math.abs(await E(() => scrollY) - y0) < 4);
