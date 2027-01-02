@@ -1,10 +1,9 @@
 # 素材來源與授權
 
-## 用之前先看這兩項
+## 用之前先看這一項
 
-大部分素材可以自由使用，只有兩本聖經有條件：
+所有素材都可以自由使用，包括放進要上架或收費的版本。只有一本聖經要標示作者：
 
-- **泰文聖經（Thai King James Version）是 CC BY-NC-ND 4.0**：要標示作者、**不能用在營利的地方**、不能改動經文。如果這個網站以後要收費、賣東西或放廣告，請先拿掉泰文聖經，或換一個譯本。
 - **葡萄牙文聖經（Bíblia Livre）是 CC BY 3.0 BR**：要標示作者。網站的「關於」已經有寫，搬動時不要刪掉。
 
 ## 聖經
@@ -22,7 +21,6 @@
 | Italiano | La Sacra Bibbia Riveduta，1927 | 公有領域 |
 | Русский | Синодальный перевод | 公有領域 |
 | Tiếng Việt | Kinh Thánh，1934 | 公有領域 |
-| ไทย | Thai King James Version，© 2003 Philip Pope | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 | Filipino | Ang Dating Biblia，1905 | 公有領域 |
 
 ## 模型與貼圖

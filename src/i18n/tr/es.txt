@@ -707,7 +707,7 @@
 847|No. Los conocemos por escritores griegos y romanos antiguos, y todavía no se han encontrado restos seguros. Lo que sí cuenta la Biblia es a Nabucodonosor en lo alto de su palacio, jactándose de la gran Babilonia que había construido.
 848|Cruza la puerta azul, sube por la escalera central hasta la terraza más alta y gira la compuerta junto al estanque. El agua baja de nivel en nivel y las flores se abren con ella.
 849|El aspecto de los jardines es imaginado. Texto bíblico: Reina-Valera 1909. La reflexión la redactó la IA.
-851|El sitio web y la isla ya hablan 14 idiomas
+851|El sitio web y la isla ya hablan 13 idiomas
 852|El idioma sigue el de tu navegador y también puedes elegirlo con el globo de arriba a la derecha. Las palabras grabadas en la isla, los rótulos de las vidrieras y la Biblia completa cambian a una versión publicada en ese idioma.
 853|Ver las versiones de la Biblia
 854|El cielo de la isla sigue tu sol

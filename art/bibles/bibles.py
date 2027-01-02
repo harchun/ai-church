@@ -23,7 +23,7 @@ B['zh-Hant']=zh()
 cc=opencc.OpenCC('t2s');fixs=lambda s:cc.convert(s).replace('着','着')
 B['zh-Hans']=[[[fixs(v) for v in c] for c in b] for b in B['zh-Hant']]
 raw=lambda n:[b[1] for b in sm(n)]
-B['en']=raw('BSB');B['ja']=raw('JapBungo');B['ko']=raw('KorRV');B['es']=raw('SpaRV');B['pt']=raw('PorBLivre');B['th']=raw('ThaiKJV');B['fil']=raw('TagAngBiblia')
+B['en']=raw('BSB');B['ja']=raw('JapBungo');B['ko']=raw('KorRV');B['es']=raw('SpaRV');B['pt']=raw('PorBLivre');B['fil']=raw('TagAngBiblia')
 # 日文：文語譯，漢字後面用《》記讀音
 def ja():
     t=open(D+'jpn-bungo.osis.xml',encoding='utf8').read();R=[[] for _ in OS]

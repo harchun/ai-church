@@ -54,9 +54,9 @@ const pack = l => {
     const [b, c, v, w] = parse(r), x = locate(l, b, c, v), y = locate(l, b, c, w);
     if (x[0] != b || x[1] != c || x[2] != v) n[r] = [...x, w != v ? y[2] : 0];
   }
-  T['、'] = ja ? '、' : l == 'th' ? ' ' : ', ';
+  T['、'] = ja ? '、' : ', ';
   T['{0}（{1}）'] = ja ? '{0}（{1}）' : l == 'ko' ? '{0}({1})' : '{0} ({1})';
-  T['{0}，{1}'] = ja ? '{0}、{1}' : l == 'th' ? '{0} {1}' : '{0}, {1}';
+  T['{0}，{1}'] = ja ? '{0}、{1}' : '{0}, {1}';
   const P = { bn: N, t: T, q };
   if (Object.keys(n).length) P.n = Object.fromEntries(Object.entries(n).sort(([a], [b]) => a < b ? -1 : 1));
   if (psalm[l]) P.ps = psalm[l];
@@ -64,6 +64,6 @@ const pack = l => {
   return P;
 };
 
-const ALL = ['zh-Hans', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it', 'ru', 'vi', 'th', 'fil'];
+const ALL = ['zh-Hans', 'en', 'ja', 'ko', 'es', 'pt', 'fr', 'de', 'it', 'ru', 'vi', 'fil'];
 module.exports = out => { fs.mkdirSync(out, { recursive: true }); for (const l of ALL) fs.writeFileSync(path.join(out, l + '.js'), 'window.I18N_PACK=' + JSON.stringify(pack(l)) + ';\n'); return ALL.length; };
 Object.assign(module.exports, { strings, zhOnly, table, lines, ALL, VERSES });

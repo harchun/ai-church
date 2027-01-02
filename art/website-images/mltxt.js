@@ -12,9 +12,8 @@ de:['900','Cinzel',[['TRITT',1],['EIN',1.24]],.10],
 it:['900','Cinzel',[['ENTRA',1],['NELLA',.52],['CHIESA',1]],.10],
 fil:['900','Cinzel',[['PUMASOK',1],['SA',.56],['SIMBAHAN',.96]],.10],
 ru:['900','"Playfair Display SC"',[['ВОЙТИ',1],['В',.58],['ЦЕРКОВЬ',.90]],.10],
-vi:['900','"Playfair Display SC"',[['VÀO',1.18],['NHÀ THỜ',.90]],.14],
-th:['900','"Noto Serif Thai"',[['เข้าสู่',1.1],['โบสถ์',1.2]],.03]};
-const FAM={'Noto Serif SC':900,'Shippori Mincho':800,'Noto Serif KR':900,Cinzel:900,'Playfair Display SC':900,'Noto Serif Thai':900};
+vi:['900','"Playfair Display SC"',[['VÀO',1.18],['NHÀ THỜ',.90]],.14]};
+const FAM={'Noto Serif SC':900,'Shippori Mincho':800,'Noto Serif KR':900,Cinzel:900,'Playfair Display SC':900};
 (async()=>{const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium-1243/chrome-linux64/chrome'}),p=await (await b.newContext()).newPage();
 await require('/home/claude/t/fr.js')(p,8097);await p.goto('http://localhost:8097/i18n.js');
 await p.setContent('<link rel=stylesheet href="https://fonts.googleapis.com/css2?'+Object.entries(FAM).map(([n,w])=>'family='+n.replace(/ /g,'+')+':wght@'+w).join('&')+'">',{waitUntil:'load'});

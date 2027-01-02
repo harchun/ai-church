@@ -2,7 +2,7 @@
    語言跟著瀏覽器，時辰跟著這台裝置的時區；兩個都可以自己改。 */
 (()=>{
 'use strict';
-const LANGS=[['zh-Hant','繁體中文'],['zh-Hans','简体中文'],['en','English'],['ja','日本語'],['ko','한국어'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['ru','Русский'],['vi','Tiếng Việt'],['th','ไทย'],['fil','Filipino']];
+const LANGS=[['zh-Hant','繁體中文'],['zh-Hans','简体中文'],['en','English'],['ja','日本語'],['ko','한국어'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['ru','Русский'],['vi','Tiếng Việt'],['fil','Filipino']];
 const LS={get(k){try{return localStorage.getItem('church-'+k)||''}catch{return ''}},set(k,v){try{v?localStorage.setItem('church-'+k,v):localStorage.removeItem('church-'+k)}catch{}}};
 /* 世界裝在網站的框裡時，跟網站用同一種語言 */
 const host=(()=>{try{return parent!==window&&parent.AISITE&&parent.I18N||null}catch{return null}})();
@@ -24,8 +24,7 @@ FT={
 ja:['"Noto Sans JP","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif','"Klee One","Hiragino Mincho ProN","Yu Mincho",serif','"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif','Klee+One:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@700;800'],
 ko:['"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif','"Gowun Batang","AppleMyungjo","Batang",serif','"Noto Serif KR","AppleMyungjo","Batang",serif','Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700;900'],
 la:[LA,EB,'"Cinzel","EB Garamond",Georgia,serif','Cinzel:wght@700;900&family=EB+Garamond:wght@400;600;700&family=Source+Sans+3:wght@400;500;700'],
-cy:[LA,EB,'"Playfair Display SC","Playfair Display","EB Garamond",Georgia,serif','EB+Garamond:wght@400;600;700&family=Playfair+Display+SC:wght@700;900&family=Source+Sans+3:wght@400;500;700'],
-th:['"Noto Sans Thai","Leelawadee UI","Thonburi",'+SF,'"Noto Serif Thai","Leelawadee UI",serif','"Noto Serif Thai","Leelawadee UI",serif','Noto+Sans+Thai:wght@400;500;700&family=Noto+Serif+Thai:wght@500;700;900']},
+cy:[LA,EB,'"Playfair Display SC","Playfair Display","EB Garamond",Georgia,serif','EB+Garamond:wght@400;600;700&family=Playfair+Display+SC:wght@700;900&family=Source+Sans+3:wght@400;500;700']},
 FQ=FT[lang]||(/^(ru|vi)$/.test(lang)?FT.cy:FT.la),f={sans:FQ[0],kai:FQ[1],serif:FQ[2]};
 for(const k in f)root.style.setProperty('--'+k,f[k]);
 {const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+FQ[3]+'&display=swap';document.head.append(l)}
@@ -83,16 +82,16 @@ link=(e,t)=>{e.textContent='';t.split(FH).forEach((q,i)=>{if(i){const a=document
 sos=()=>{const q=SOS[cc],s=tr('、');for(const e of document.querySelectorAll('[data-sos]'))link(e,q?tf('如果你正處在危險中，或有傷害自己的念頭，請不要只留言。可以撥 {0}；緊急狀況請撥 {1}。',q[0].map(([n,t])=>tf('{0}（{1}）',n,t)).join(s),q[1].split('|').join(s)):tr('如果你正處在危險中，或有傷害自己的念頭，請不要只留言。請打當地的緊急電話，或到 findahelpline.com 找你所在地的專線。'));
   const L=document.getElementById('sosl'),N=document.getElementById('sosn');if(L){const add=(a,b)=>{const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=a;d.textContent=b;L.append(t,d)};if(q){for(const [n,t] of q[0])add(n,t);add(q[1].split('|').join(s),tr('緊急狀況'))}link(N,q?tf('以上是{0}的電話。如果你在別的地方，到 findahelpline.com 可以找到當地的專線。',land()):tr('請打當地的緊急電話，或到 findahelpline.com 找你所在地的專線。'))}},
 /* 每一種語言用的聖經譯本與授權 */
-PD='公有領域',VER=[['zh-Hant','《和合本》，1919',PD],['zh-Hans','《和合本》，1919',PD],['en','Berean Standard Bible',PD],['ja','文語訳聖書（明治元訳 1887、大正改訳 1917）',PD],['ko','성경전서 개역한글판, 1961, 대한성서공회','著作財產權已屆滿'],['es','Reina-Valera 1909',PD],['pt','Bíblia Livre, Diego Santos, Mario Sérgio, Marco Teles','CC BY 3.0 BR'],['fr','Louis Segond 1910',PD],['de','Lutherbibel 1912',PD],['it','La Sacra Bibbia Riveduta, 1927',PD],['ru','Синодальный перевод',PD],['vi','Kinh Thánh, bản 1934',PD],['th','Thai King James Version, © 2003 Philip Pope','CC BY-NC-ND 4.0'],['fil','Ang Dating Biblia, 1905',PD]],
+PD='公有領域',VER=[['zh-Hant','《和合本》，1919',PD],['zh-Hans','《和合本》，1919',PD],['en','Berean Standard Bible',PD],['ja','文語訳聖書（明治元訳 1887、大正改訳 1917）',PD],['ko','성경전서 개역한글판, 1961, 대한성서공회','著作財產權已屆滿'],['es','Reina-Valera 1909',PD],['pt','Bíblia Livre, Diego Santos, Mario Sérgio, Marco Teles','CC BY 3.0 BR'],['fr','Louis Segond 1910',PD],['de','Lutherbibel 1912',PD],['it','La Sacra Bibbia Riveduta, 1927',PD],['ru','Синодальный перевод',PD],['vi','Kinh Thánh, bản 1934',PD],['fil','Ang Dating Biblia, 1905',PD]],
 credit=u=>{if(!u)return;for(const [l,t,c] of VER){const e=document.createElement('li'),b=document.createElement('b');b.textContent=LANGS.find(q=>q[0]==l)[1];b.lang=l;const v=document.createElement('span');v.lang=l;v.textContent=t;e.append(b,'　',v,'　'+tr(c));u.append(e)}},
 /* 紙條上不該出現的電話：有國碼的、零開頭的，或是一長串號碼 */
 phone=n=>(n.match(/\+?\d[\d\s().-]{6,}\d/g)||[]).some(m=>{const d=m.replace(/\D/g,'').length;return m[0]=='+'?d>=8&&d<=15:/^(19|20)\d\d[.\-\s]\d/.test(m)?false:m[0]=='0'?d>=9&&d<=12:d>=10&&d<=12});
 
 /* ===== 刻字：同樣大小的框，放不下就換行，再放不下就縮小 ===== */
 const fontOK=(s,px='900 60px')=>Promise.race([document.fonts?.load?.(px+' '+f.serif.split(',')[0],s)||Promise.resolve(),new Promise(k=>setTimeout(k,5000))]).catch(()=>{}),
-seg=(()=>{let S=null;try{S=/^(th|ja|zh)/.test(lang)?new Intl.Segmenter(lang,{granularity:'word'}):null}catch{}return s=>S?[...S.segment(s)].reduce((a,q)=>{a.length&&/^[\s\p{P}]+$/u.test(q.segment)?a[a.length-1]+=q.segment:a.push(q.segment);return a},[]):s.match(/\S+\s*/g)||[s]})(),
+seg=(()=>{let S=null;try{S=/^(ja|zh)/.test(lang)?new Intl.Segmenter(lang,{granularity:'word'}):null}catch{}return s=>S?[...S.segment(s)].reduce((a,q)=>{a.length&&/^[\s\p{P}]+$/u.test(q.segment)?a[a.length-1]+=q.segment:a.push(q.segment);return a},[]):s.match(/\S+\s*/g)||[s]})(),
 wrapT=(c,A,W)=>{const L=[];let l='';for(const w of A){if(l&&c.measureText((l+w).trimEnd()).width>W){L.push(l.trimEnd());l=w}else l+=w}L.push(l.trimEnd());return L},
-/* 泰文、越南文的聲調疊在字上面：多留一點高度，照字真正的上下緣置中 */TALL_={th:['ป๊ฎู',.42],vi:['Ấộ',.2]}[lang],
+/* 越南文的聲調疊在字上面：多留一點高度，照字真正的上下緣置中 */TALL_={vi:['Ấộ',.2]}[lang],
 fitT=(c,s,x,y,W,H,px,o={})=>{const A=seg(s),lh=o.lh||1.2,F=o.f||f.serif,wt=o.w||900,mx=o.n||9,X=TALL_?TALL_[1]:0;c.textBaseline='middle';c.textAlign=o.a||'center';for(let p=px;;p*=.96){c.font=wt+' '+p+'px '+F;let L=null;for(let n=1;n<=mx&&n*p*lh+X*p<=H+p*(lh-1);n++){const q=wrapT(c,A,W);if(q.length>n)continue;if(n>1){let a=W*.4,b=W;for(let i=0;i<9;i++){const m=(a+b)/2;wrapT(c,A,m).length<=n&&A.every(w=>c.measureText(w.trimEnd()).width<=m)?b=m:a=m}L=wrapT(c,A,b)}else L=q;if(L.some(q=>c.measureText(q).width>W))L=null;break}if(L||p<9){L=L||[s];let dy=0;if(X){const m=c.measureText(TALL_[0]);dy=(m.actualBoundingBoxAscent-m.actualBoundingBoxDescent)/2}L.forEach((q,i)=>{const Y=y+dy+(i-(L.length-1)/2)*p*lh;if(o.hi){c.fillStyle=o.hi;c.fillText(q,x+p*.028,Y+p*.04)}if(o.ink)c.fillStyle=o.ink;c.fillText(q,x,Y)});return p}}},
 /* 十二扇窗與玫瑰窗下面牌子上的字；中文畫在圖裡，其他語言寫在空白的牌子上 */
 WC=['起初神創造天地','園子當中又有生命樹','我把虹放在雲彩中','向天觀看數算眾星','我是耶和華你的神','耶和華是我的牧者','為你們生了救主','你們給他們吃吧','我是好牧人','神愛世人','他已經復活了','都被聖靈充滿','凡勞苦擔重擔的人可以到我這裏來'],

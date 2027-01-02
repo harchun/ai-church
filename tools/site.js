@@ -5,7 +5,7 @@
 //   SHOTS=資料夾                  順便把每一頁拍下來
 const fs = require('fs'), path = require('path'), { start, page, untranslated } = require('./lib.js');
 const PAGES = ['top', 'island', 'windows', 'wall', 'bible', 'news', 'about'];
-const LANGS = { 'zh-Hant': 'zh-TW', 'zh-Hans': 'zh-CN', en: 'en-US', ja: 'ja-JP', ko: 'ko-KR', es: 'es-ES', pt: 'pt-BR', fr: 'fr-FR', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', vi: 'vi-VN', th: 'th-TH', fil: 'fil-PH' };
+const LANGS = { 'zh-Hant': 'zh-TW', 'zh-Hans': 'zh-CN', en: 'en-US', ja: 'ja-JP', ko: 'ko-KR', es: 'es-ES', pt: 'pt-BR', fr: 'fr-FR', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', vi: 'vi-VN', fil: 'fil-PH' };
 let bad = 0; const ok = (n, c, x) => { if (!c) bad++; console.log((c ? '✓ ' : '✗ ') + n + (x == null ? '' : '　' + JSON.stringify(x))); };
 
 /* 走一遍：橫幅、進出世界、禱告牆、人物、地圖、讀經、手機選單 */
