@@ -61,6 +61,8 @@ const island = async (S, o = {}) => {
     for (const k of ['drawElements', 'drawArrays', 'drawElementsInstanced', 'drawArraysInstanced', 'drawRangeElements']) { const f = G[k]; G[k] = function (...a) { if (!window.NODRAW) return f.apply(this, a); }; }
     window.adv = sec => { for (let i = Math.max(1, Math.round(sec * 60)); i--;) { T += 1000 / 60; cb(T); } };
   }, o.ratio || 1);
+  /* LOWTEX=1：貼圖縮成一半再送進去，記憶體小的機器才跑得動 */
+  if (process.env.LOWTEX) await p.addInitScript(() => { const f = window.createImageBitmap.bind(window); window.createImageBitmap = (i, o) => { const w = i.naturalWidth || 0, h = i.naturalHeight || 0; return w * h > 4e5 ? f(i, { ...o, resizeWidth: w >> 1, resizeHeight: h >> 1, resizeQuality: 'medium' }) : f(i, o); }; });
   await p.goto(S.url + 'test.html'); await into(q);
   return q;
 };
