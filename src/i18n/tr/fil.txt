@@ -877,7 +877,7 @@
 1048|Puntahan ang pastor
 1049|May taniman sa likod ng bahay, at lumalaki ito sa totoong oras
 1050|Apat na oras ang kutsay, limang araw ang pakwan, at anim na tanim ang lahat. Kung makalimutan mong diligan, hindi ito malalanta. Hihinto lang ito at maghihintay sa iyo. Ilagay ang ani sa kahon ng paninda, at may kukuha nito bago magbukang-liwayway.
-1051|Buksan ang bag
+1051|Buksan ang backpack
 1052|kutsay
 1053|pipino
 1054|pulang lentehas
@@ -1022,7 +1022,7 @@
 1193|{0} kama ang puwede nang anihin
 1194|{0} kama ang kailangang diligan
 1195|Susunod na ani sa loob ng {0}
-1196|Bag
+1196|Backpack
 1197|Puwesto ng binhi
 1198|Kahon ng paninda
 1199|Baul
@@ -1030,7 +1030,7 @@
 1201|Hinog sa loob ng {0}
 1202|Para sa pag-aayos ng bubong at pinto at pagsisindi ng apoy
 1203|Itago muna. Magagamit sa pagtatayo balang araw
-1204|Walang laman ang bag.
+1204|Walang laman ang backpack.
 1205|Isang pakete, isang kama. Tumutubo ulit ang kutsay pagkagapas, kaya hindi na kailangang itanim muli.
 1206|Hinog sa loob ng {0}. {1} ang ani, {2} bawat isa
 1207|Bumili ng 1
@@ -1046,7 +1046,7 @@
 1217|Ilabas
 1218|Nasa baul
 1219|Walang laman ang baul. Itago rito ang hindi mo pa kailangan.
-1220|Nasa bag
+1220|Nasa backpack
 1221|Ang taniman mo
 1222|Munting bahay na bato sa madamong dalisdis, may bakod na taniman sa likod
 1223|May bahay na naghihintay sa iyo sa labas ng silangang pintuan
@@ -1056,3 +1056,17 @@
 1227|Mga na-scan na muwebles, kasangkapan at basket: Poly Haven, CC0
 1228|Munting bahay na walang nakatira
 1229|Napabayaang taniman
+1230|Nandito ang mga binhi, ani at kasangkapan. Kusang mapupunta sa kamay mo ang kasangkapan kapag kailangan na.
+1231|Puntahan ang pastor
+1232|Pambungkal ng lupa. Pang-ungkat din ng mga bato at tuod.
+1233|Panggapas ng damo.
+1234|Lalagyan ng mga inaani mo.
+1235|Pangwalis ng sahig at pang-alis ng sapot.
+1236|Pang-ayos ng bubong, pinto at mga bintana.
+1237|Ang susi ng pinto ng bahay mo.
+1238|Punuin sa balon. Sapat ang isang banga para sa {0} kama.
+1239|Wala ka pa nito. Nasa loob ng bahay mo.
+1240|Wala ka pa nito. Ibibigay ng pastor ang mga kasangkapan sa labas ng silangang pintuan.
+1241|Ito ang una mong itatanim.
+1242|Ito muna ang itanim
+1243|Ilagay sa kahon ng paninda sa tabi ng tarangkahan ng taniman, at may pera na kinabukasan ng umaga.

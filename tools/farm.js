@@ -19,11 +19,18 @@ const { start, island, into, paint, untranslated } = require('./lib.js');
         cell(i) { const [x, z] = __ev(`gdP(${i})`), [X, Z] = __ev('[HOM.x,HOM.z]'); G.home(x - X + .15, z - Z + 1.25, x - X, z - Z, .05); return __ev('FAM.cel') == i; },
         press(s = 1.4) { key('KeyE'); key('KeyE', 'keyup'); adv(s); __ev('near()'); },
         walk(P, max = 150) { let T = 0, i = 0, st = 0; while (i < P.length && T < max) { const [x, z] = __ev('[pos.x,pos.z]'), [a, b] = P[i]; if (Math.hypot(a - x, b - z) < 1.2) { i++; continue; } __ev(`yaw=Math.atan2(${x}-(${a}),${z}-(${b}));keys.KeyW=1;keys.run=1`); adv(.1); T += .1; const [u, v] = __ev('[pos.x,pos.z]'); st = Math.hypot(u - x, v - z) < .12 ? st + 1 : 0; if (st > 12) break; } __ev('delete keys.KeyW;delete keys.run'); adv(.3); return i == P.length ? T : -1; },
+        /* 按 B 打開背包，看看有哪些東西，再按 B 收起來 */
+        bag(pick) { key('KeyB'); adv(.3); const q = [...document.querySelectorAll('#bagP .slot')], P = document.getElementById('bagP').getBoundingClientRect(), I = document.getElementById('bagI'); if (pick) q.find(b => b.dataset.k == pick)?.click(); const R = I.getBoundingClientRect(), o = { on: __ev("UI.hub&&tab=='bag'"), have: q.filter(b => !b.classList.contains('off')).map(b => b.dataset.k + (b.querySelector('b')?.textContent || '')).join(), none: q.filter(b => b.classList.contains('off')).map(b => b.dataset.k).join(), text: I.innerText.replace(/\n+/g, ' / '), fit: P.width > 400 && P.left >= 0 && P.right <= innerWidth && P.bottom <= innerHeight && R.left >= P.right && R.right <= innerWidth && I.scrollWidth <= I.clientWidth + 1 }; return o; },
+        unbag() { key('KeyB'); adv(.2); return !__ev('UI.hub'); },
         st: () => __ev('FRM.st'), task: () => document.getElementById('task').textContent,
       };
     });
     await tools(); const st = () => ev(() => G.st()), fade = async () => { for (let i = 0; i < 12; i++) { await W(160); await ev(() => adv(.15)); } };
     await p.evaluate(async () => { __ev('hmLoad')(); for (let i = 0; i < 1200 && !__ev('HM.on'); i++) await new Promise(r => setTimeout(r, 50)); }); ok('小屋和園子載進來', await F('!!HM.on'));
+
+    /* 背包一進島就有 */
+    const b0 = await ev(() => { adv(.3); const e = document.getElementById('bagB'), r = e.getBoundingClientRect(), seen = e.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)) && r.right <= innerWidth && r.bottom <= innerHeight, o = G.bag(); return { ...o, seen }; }); await shot('0-bag'); ok('一進島，右下角就有背包，按 B 打得開', b0.seen && b0.on && b0.fit && !b0.have && b0.none == 'hoe,jar,sic,bas,bro,ham', b0.text); ok('再按一次 B 收起來', await ev(() => G.unbag()));
+    await ev(() => { document.getElementById('bagB').click(); adv(.3); }); ok('點背包也打得開', await F("UI.hub&&tab=='bag'")); await ev(() => document.querySelector('#bagI button').click()); await W(1500); await ev(() => adv(.5)); ok('「去找牧師」把人帶到門口', await F('!UI.hub&&Math.hypot(pos.x-PT.x,pos.z-PT.z)<14'));
 
     /* 牧師 */
     const P0 = await ev(() => { __ev('at_(PT.x-.6,PT.z+2.8,0)'); adv(.4); __ev('near()'); const l = G.lab(), t = G.task(); G.press(.2); const a = G.talk(1), s1 = G.st(); adv(.3); return [l, t, a, s1]; }); await W(600);
@@ -32,7 +39,7 @@ const { start, island, into, paint, untranslated } = require('./lib.js');
     const P2 = await ev(() => { let t = 0; while (t < 70 && (__ev('!!PT.path') || Math.hypot(...__ev('[PT.x-pos.x,PT.z-pos.z]')) > 3.4)) { const [a, b, x, z] = __ev('[PT.x,PT.z,pos.x,pos.z]'); __ev(`yaw=Math.atan2(${x}-(${a}),${z}-(${b}));if(${Math.hypot(a - x, b - z) > 3.2})keys.KeyW=1;else delete keys.KeyW`); adv(.1); t += .1; } __ev('delete keys.KeyW'); adv(.5); __ev('near()'); return [t, G.lab(), __ev('pos.z')]; });
     ok('跟著他走進大教堂', P2[0] < 60 && P2[2] < -190 && P2[1], P2[0].toFixed(0) + ' 秒'); await ev(() => { G.press(.2); G.talk(); }); await fade();
     ok('到了市集的種子攤', await st() == 2, await ev(() => G.task())); await ev(() => { __ev('near()'); G.press(.2); G.talk(); }); await fade();
-    ok('拿到兩包種子，回到東門', await st() == 3 && await F('FRM.inv.s0==8&&FRM.inv.s1==6')); await ev(() => { __ev('near()'); G.press(.2); G.talk(); }); ok('拿到鑰匙', await st() == 4, await ev(() => G.task()));
+    ok('拿到兩包種子，回到東門', await st() == 3 && await F('FRM.inv.s0==8&&FRM.inv.s1==6')); { const b = await ev(() => { const o = G.bag('s1'); document.querySelector('#bagI button').click(); o.sel = __ev('FRM.sel'); G.unbag(); __ev('FRM.sel=0'); return o; }); ok('兩包種子在背包裡，點一下能改先種哪一種', b.on && b.fit && b.have == 's08,s16' && b.sel == 1, b.text); } await ev(() => { __ev('near()'); G.press(.2); G.talk(); }); ok('拿到鑰匙', await st() == 4, await ev(() => G.task())); { const b = await ev(() => { const o = G.bag('bro'); G.unbag(); return o; }); ok('四樣工具和鑰匙進了背包，掃把和鎚子還沒有', b.fit && b.have == 'hoe,jar,sic,bas,s08,s16,key' && b.none == 'bro,ham', b.text); }
     const T = await ev(() => G.walk([[360, -112], [420, -113], [480, -118], [540, -124], [588, -129], [596, -150], [602, -170], [604.4, -182.2]])); ok('沿著大路走得到家', T > 0, T.toFixed(0) + ' 秒');
 
     /* 整理屋子 */
@@ -68,7 +75,7 @@ const { start, island, into, paint, untranslated } = require('./lib.js');
     const dry = await ev(() => { const c = 23; __ev(`FRM.cells[${c}]={k:7,c:4,g:0,u:hmT0(),w:hmT0()+WETT}`); __ev('FRM.sk+=40*HRS;HM.skip=FRM.sk'); const a = __ev(`gdF(FRM.cells[${c}],hmT0())`); __ev('FRM.sk+=40*HRS;HM.skip=FRM.sk'); const b = __ev(`gdF(FRM.cells[${c}],hmT0())`); __ev('settle();gdDraw();fmHud()'); return [a, b, __ev('FRM.pay'), G.task()]; }); ok('忘了澆水只會停著，不會枯', dry[0] == dry[1] && dry[0] > .2 && dry[0] < .4, '小麥長到 ' + (dry[0] * 100).toFixed(0) + '%'); ok('天亮以後寄賣箱裡有錢', dry[2] >= 12, dry[3]);
     await ev(() => { G.home(-3, -8.5, -3.6, -10.1, .5); G.press(.4); }); ok('拿到錢', await F('FRM.m') == 20 + dry[2] && !await F('FRM.pay'), await F('FRM.m') + '');
     await ev(() => { __ev('at_(-90.6,12.4,-Math.PI/2+.1,.05)'); adv(.6); __ev('near()'); G.press(.2); G.talk(); adv(.3); }); ok('種子攤', await F('open') == 'shop'); await shot('10-shop'); const m0 = await F('FRM.m'); await ev(() => document.querySelectorAll('#p-shop .it button')[2].click()); ok('買一包種子', await F('FRM.m') == m0 - 10 && await F('FRM.inv.s1') >= 1); await ev(() => { __ev('hide()'); adv(.3); });
-    await ev(() => { G.key('KeyB'); adv(.3); }); ok('按 B 打開背包', await F('open') == 'bag'); await shot('11-bag'); await ev(() => { __ev('hide()'); adv(.3); });
+    { const b = await ev(() => { __ev('give("lek",3,1);give("stone",1,1)'); return G.bag('lek'); }); await shot('11-bag'); ok('收成也在背包裡，六樣工具都齊了', b.on && b.fit && !b.none && /lek\d/.test(b.have) && /key/.test(b.have), b.have + '　' + b.text); await ev(() => G.unbag()); }
     ok('對話都在畫面裡', !await ev(() => G.over), await ev(() => G.over || ''));
 
     const miss = (await untranslated(p)).filter(s => !/^[\d{]/.test(s)); ok('這個語言的字都翻好了', !miss.length, miss.slice(0, 8).join('｜')); ok('沒有程式錯誤或壞掉的檔案', !errors.length, errors.slice(0, 5).join('\n'));

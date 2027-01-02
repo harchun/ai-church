@@ -93,13 +93,83 @@ def stone():
     a=P('rocka');b=P('rockb');a.P=(a.P-a.P.mean(0))*1.;b.P=(b.P-b.P.mean(0))*.72;a.tf(RY(1.2));b.P+=[.085,-.036,.095];o=put(a,b);o.col([1.55,1.60,1.72]);return [('f',o)],RX(.35),.95
 def bag():
     n=72;pr=np.array([[.0001,0],[.055,.000],[.078,.016],[.088,.050],[.083,.088],[.062,.118],[.034,.136],[.026,.142],[.030,.150],[.046,.168],[.056,.182]]);t=np.linspace(0,1,len(pr));tt=np.linspace(0,1,44);pr=np.stack([np.interp(tt,t,pr[:,0]),np.interp(tt,t,pr[:,1])],1);g=lathe(pr,n,(3,3));a=np.arctan2(g.P[:,0],g.P[:,2]);y=g.P[:,1];k=np.clip((y-.075)/.06,0,1);g.P[:,[0,2]]*=(1+(.085*k*np.cos(a*11)+.03*np.sin(a*3+1)*np.clip(1-abs(y-.06)/.06,0,1)))[:,None];g.P[:,1]+=.008*np.cos(a*5)*np.clip((y-.15)/.03,0,1);g.U%=1;g.C*=np.array([1.22,1.06,.80])*(1-.45*np.clip(1-abs(y-.141)/.010,0,1))[:,None];return [('f',tl(g,'lin',70)),('f',twine(.1385,.0285,2,(.85,.55,.30)))],RX(.25)@RY(.3),.92
-ICO=dict(enumerate([hoe,jar,sic,bas,bro,ham,key,coin,lek,cuk,len_,lambda:ears('bar'),lambda:ears('whe'),mel,wood,stone]));ICO[22]=bag
+# ---- 背包：皮面、翻蓋、兩條扣帶，上面綁著一捲毯子
+LEA,LED,LEP=(.315,.118,.034),(.115,.040,.014),(.60,.34,.13)
+def rucksack():
+    W,H,D,e=.300,.315,.158,.60;L=[]
+    kw=lambda y:np.interp(y/H,[0,.05,.16,.42,.72,.92,1.],[.72,.90,.985,1.,.965,.90,.80]);kd=lambda y:np.interp(y/H,[0,.05,.16,.40,.72,.92,1.],[.66,.90,1.02,1.06,.96,.82,.62])
+    zf=lambda x,y:D/2*kd(y)*np.maximum(0,1-np.minimum(1,np.abs(x/(W/2*kw(y))))**(2/e))**(e/2)
+    zc=lambda x,y:D/2*kd(y)*(1-np.minimum(.955,np.abs(x/(W/2*kw(y))))**(2/e))**(e/2)
+    def body(u,v):
+        a=u*2*np.pi;c,q=np.cos(a),np.sin(a);y=H*v;sg=lambda t:np.sign(t)*np.abs(t)**e;wr=1+.018*np.sin(a*9+v*3)*np.clip((v-.72)/.28,0,1)+.010*np.sin(a*4+v*11)+.008*np.sin(v*23+a*3)
+        return np.stack([sg(c)*W/2*kw(y)*wr,y-.006*np.abs(sg(c))**6*np.sin(v*9),-sg(q)*D/2*kd(y)*wr],1),np.stack([u*3,v*3],1)
+    g=grid(96,48,body);g.C[:]=LEA;y=g.P[:,1]/H;g.C*=(1-.50*np.clip(1-y/.10,0,1)-.18*np.clip((y-.80)/.2,0,1))[:,None];L.append(('l',g))
+    # 縫線：下緣一圈深色的包邊
+    a=np.linspace(0,2*np.pi,97);sg=lambda t:np.sign(t)*np.abs(t)**e
+    for yy,c in ((.045*H,LED),):
+        L.append(('l',tube(np.stack([sg(np.cos(a))*W/2*kw(yy)*1.01,0*a+yy,sg(np.sin(a))*D/2*kd(yy)*1.01],1),.0055,8,(1,30),cap=False).col(c)))
+    # 翻蓋：從背後翻過來，蓋住上半面
+    bot=lambda u:H*(.385+.16*np.abs(u)**7)
+    def flap(off):
+        def f(u,v):
+            s=u*2-1;t=v;P=np.zeros((len(u),3));k=t<.30;th=np.pi*(1-t/.30);yt=H*.93;x=s*W*.505*np.where(k,.955,.955+.055*(t-.30)/.70)
+            z1=np.cos(th)*zc(x*.965,np.full_like(t,yt));y1=yt+np.sin(th)*.040*(1-.35*np.abs(s)**4);tt=np.clip((t-.30)/.70,0,1);y2=yt+(bot(s)-yt)*tt;z2=zc(x*.965,y2)
+            P[:,0]=x;P[:,1]=np.where(k,y1+off*np.sin(th),y2);P[:,2]=np.where(k,z1+off*np.cos(th),z2+off+.0035*np.sin(tt*np.pi));return P,np.stack([u*2,v*2],1)
+        return f
+    g=grid(60,90,flap(.0100));g.C[:]=np.array(LEA)*1.10;L.append(('l',g));L.append(('l',(lambda q:(q.C.__setitem__(slice(None),LED),q)[1])(grid(60,90,flap(.0045),flip=True))))
+    s=np.r_[np.zeros(40),np.linspace(0,1,60),np.ones(40)];t=np.r_[np.linspace(.16,1,40),np.ones(60),np.linspace(1,.16,40)];P,_=flap(.0100)(s,t);L.append(('l',tube(P,.0042,8,(1,40),cap=True).col(LEP)))
+    # 毯子捲
+    ry,R0=H*.93+.040+.050,.054;x=np.linspace(-.195,.195,420);C=np.stack([x,ry-.010*(x/.195)**2,0*x-.004],1);g=tube(C,R0*(1+.02*np.sin(x*70)),40,(1,1),cap=False);ax=np.abs(g.P[:,0]);c=np.array([[.80,.68,.47]])*np.ones((len(ax),1));c[(ax>.128)&(ax<.147)]=(.43,.075,.045);c[(ax>.154)&(ax<.160)]=(.10,.13,.30);g.C[:]=c;L.append(('w',g))
+    for sd in (-1,1):
+        n=40;rr=np.linspace(1e-4,R0,26);q=lathe(np.stack([rr,0*rr],1),n);rad=np.hypot(q.P[:,0],q.P[:,2]);an=np.arctan2(q.P[:,0],q.P[:,2]);sp=(rad/.0125-an/6.283)%1;q.P[:,1]=.006*np.cos(sp*6.283)+.004;q.C[:]=np.where((sp<.30)[:,None],(.22,.15,.09),(.80,.68,.47));q.tf(RZ(-np.pi/2*sd));q.P+=[sd*.195,ry-.010,-.004];L.append(('w',q))
+    # 兩條扣帶：繞過毯子，再順著翻蓋扣到下面
+    for sx in (-.078,.078):
+        w=.0135
+        def ring(u,v): th=v*2*np.pi;r=R0+.0045;return np.stack([sx+(u*2-1)*w,ry-.0016+np.cos(th)*r,-.004+np.sin(th)*r],1),np.stack([u*.2,v*3],1)
+        g=grid(3,60,ring,flip=True);g.C[:]=LED;L.append(('l',g))
+        y0,y1=H*.975,H*.245
+        def band(off,ww):
+            def f(u,v):
+                q=u*2-1;tip=np.clip((v-.93)/.07,0,1);xx=sx+q*ww*np.sqrt(np.maximum(0,1-tip**2));yy=y0+(y1-y0)*v;fl=np.clip((yy-H*.385)/.018,0,1);return np.stack([xx,yy,zf(xx*.965,np.minimum(yy,H*.93))+.0055+.0095*fl+off*(1-.35*q**4)],1),np.stack([u*.2,v*3],1)
+            return f
+        g=grid(6,90,band(.0045,w));g.C[:]=LED;L.append(('l',g))
+        for yy in (H*.62,): # 銅扣
+            z=float(zf(np.array([sx]),np.array([yy]))[0])+.0235;a=np.linspace(0,2*np.pi,49);k=lambda t:np.sign(t)*np.abs(t)**.42;L.append(('b',tube(np.stack([sx+k(np.cos(a))*.0225,yy+k(np.sin(a))*.0185,0*a+z],1),.0036,10,(1,6),cap=False).col((.86,.56,.20))));L.append(('b',tube([[sx-.002,yy+.018,z+.001],[sx,yy,z+.0035],[sx,yy-.0195,z+.0035]],.0027,8).col((.90,.62,.26))))
+        for yy in (H*.335,): # 鉚釘
+            z=float(zf(np.array([sx]),np.array([yy]))[0])+.0125;q=lathe([[1e-4,.0042],[.0034,.0034],[.0052,.0008],[.0054,-.001]][::-1],16);q.tf(RX(np.pi/2));q.P+=[sx,yy,z];L.append(('b',q.col((.86,.56,.20))))
+    # 側袋
+    for sd in (-1,1):
+        def pk(u,v):
+            a=u*2*np.pi;h=.120;q=np.interp(v,[0,.1,.5,.9,1],[.70,.95,1.,.93,.80]);return np.stack([sd*(W/2*.985+.004)+sg(np.cos(a))*.030*q,.028+h*v,-sg(np.sin(a))*.048*q],1),np.stack([u*2,v*1.5],1)
+        g=grid(48,20,pk);g.C[:]=np.array(LEA)*.92;L.append(('l',g))
+        def pl(u,v):
+            a=u*2*np.pi;r=1.10-.0*v;q=np.interp(v,[0,.45,.55,1],[0,.94,1.,1.]);return np.stack([sd*(W/2*.985+.004)+sg(np.cos(a))*.030*r*q*.97,.028+.120+.008*(1-v)-.034*np.clip((v-.5)/.5,0,1),-sg(np.sin(a))*.048*r*q*.97],1),np.stack([u*2,v],1)
+        g=grid(48,16,pl,flip=True);g.C[:]=np.array(LEA)*1.12;L.append(('l',g))
+    # 背帶
+    for sd in (-1,1):
+        c=np.array([[sd*W*.24,H*.95,-D*.44],[sd*W*.44,H*.95,-D*.60],[sd*W*.64,H*.74,-D*.72],[sd*W*.70,H*.45,-D*.66],[sd*W*.60,H*.18,-D*.52],[sd*W*.44,H*.06,-D*.40]]);t=np.linspace(0,1,len(c));tt=np.linspace(0,1,50)
+        from numpy import polyfit,polyval
+        C=np.stack([polyval(polyfit(t,c[:,i],4),tt) for i in range(3)],1);L.append(('l',tube(C,.0125,10,(1,4),sq=(.32,1.)).col(LED)))
+    for _,g in L: g.norms(48)
+    return L,RX(.20)@RY(-.46),1.0
+def leather():
+    M=mat('l',rough=.50);N=M.node_tree.nodes;K=M.node_tree.links;b=N['Principled BSDF'];tc=N.new('ShaderNodeTexCoord');v=N.new('ShaderNodeTexVoronoi');v.inputs['Scale'].default_value=170;n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=16;n.inputs['Detail'].default_value=7;K.new(tc.outputs['Object'],v.inputs['Vector']);K.new(tc.outputs['Object'],n.inputs['Vector'])
+    bp=N.new('ShaderNodeBump');bp.inputs['Strength'].default_value=.34;bp.inputs['Distance'].default_value=.0016;ad=N.new('ShaderNodeMath');ad.operation='ADD';K.new(v.outputs['Distance'],ad.inputs[0]);m=N.new('ShaderNodeMath');m.operation='MULTIPLY';m.inputs[1].default_value=2.4;K.new(n.outputs[0],m.inputs[0]);K.new(m.outputs[0],ad.inputs[1]);K.new(ad.outputs[0],bp.inputs['Height']);K.new(bp.outputs[0],b.inputs['Normal'])
+    r=N.new('ShaderNodeMapRange');r.inputs[1].default_value=.30;r.inputs[2].default_value=.70;r.inputs[3].default_value=.66;r.inputs[4].default_value=1.24;K.new(n.outputs[0],r.inputs[0]);x=N.new('ShaderNodeVectorMath');x.operation='SCALE';src=[l for l in K if l.to_socket==b.inputs['Base Color']][0].from_socket;K.new(src,x.inputs[0]);K.new(r.outputs[0],x.inputs['Scale']);K.new(x.outputs[0],b.inputs['Base Color']);return M
+def brassm():
+    M=mat('b',rough=.28);M.node_tree.nodes['Principled BSDF'].inputs['Metallic'].default_value=1
+    for l in list(M.node_tree.links):
+        if l.to_socket==M.node_tree.nodes['Principled BSDF'].inputs['Metallic']: M.node_tree.links.remove(l)
+    return M
+def wool():
+    M=mat('w',rough=.95);N=M.node_tree.nodes;K=M.node_tree.links;b=N['Principled BSDF'];tc=N.new('ShaderNodeTexCoord');n=N.new('ShaderNodeTexNoise');n.inputs['Scale'].default_value=120;n.inputs['Detail'].default_value=5;K.new(tc.outputs['Object'],n.inputs['Vector']);bp=N.new('ShaderNodeBump');bp.inputs['Strength'].default_value=.5;bp.inputs['Distance'].default_value=.003;K.new(n.outputs[0],bp.inputs['Height']);K.new(bp.outputs[0],b.inputs['Normal']);return M
+ICO=dict(enumerate([hoe,jar,sic,bas,bro,ham,key,coin,lek,cuk,len_,lambda:ears('bar'),lambda:ears('whe'),mel,wood,stone]));ICO[22]=bag;ICO[23]=rucksack
 if __name__=='__main__':
     only=[int(x) for x in sys.argv[1:]] or sorted(ICO);S=128;import os
     os.makedirs('out/ico',exist_ok=True)
     for i in only:
         bpy.ops.wm.read_factory_settings(use_empty=True);s=setup(256,256,72,sun=(-.55,.75,.65),sky=.85,se=3.6);s.render.film_transparent=True;s.view_settings.view_transform='Standard';s.render.image_settings.color_mode='RGBA'
-        M={'f':mat('f','/home/claude/farm/out/farm.png','/home/claude/farm/out/farm_n.png'),'p':mat('p','/home/claude/farm/out/plant.png','/home/claude/farm/out/plant_n.png',alpha=True),'v':mat('v',rough=.55)}
+        M={'f':mat('f','/home/claude/farm/out/farm.png','/home/claude/farm/out/farm_n.png'),'p':mat('p','/home/claude/farm/out/plant.png','/home/claude/farm/out/plant_n.png',alpha=True),'v':mat('v',rough=.55),'l':leather(),'b':brassm(),'w':wool()}
         # 後面補一道暖光，邊緣亮起來
         l=bpy.data.lights.new('rim','SUN');l.energy=2.2;l.color=(1,.82,.55);o=bpy.data.objects.new('rim',l);s.collection.objects.link(o);o.rotation_euler=Vector((.7,.55,.45)).to_track_quat('Z','Y').to_euler()
         L,Rm,k=ICO[i]();A=np.concatenate([g.P@Rm.T for _,g in L]);a,b=A.min(0),A.max(0);c=(a+b)/2;z=max((b-a)[:2])

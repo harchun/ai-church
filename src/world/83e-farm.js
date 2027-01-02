@@ -12,7 +12,7 @@ coin=n=>{FRM.m+=n;FAM.dirty=1;fmHud()},
 /* 剛拿到的東西：畫面右下角一行一行往上推 */
 icon=(i,c='')=>{const e=el('i','ic '+c);e.style.backgroundPosition=`${i%8/7*100}% ${Math.floor(i/8)/2*100}%`;return e},
 icoOf=k=>ITM[k]?/^s\d$/.test(k)?(()=>{const e=icon(22,'sd');e.append(icon(8+ +k[1]));return e})():icon(ITM[k][1]):icon(TOOL[k][1]),
-gotIt=L=>{const b=$('got');for(const [k,n] of L){const r=el('div','gi');r.append(icoOf(k),el('span','',(ITM[k]||TOOL[k])[0]+(n>1||ITM[k]?'　＋'+n:'')));b.append(r);while(b.children.length>5)b.firstChild.remove();setTimeout(()=>r.classList.add('off'),3200);setTimeout(()=>r.remove(),3900)}ting(880,.045,.5);setTimeout(()=>ting(1174,.04,.6),90)};
+gotIt=L=>{const b=$('got'),B=$('bagB');B.classList.remove('up');void B.offsetWidth;B.classList.add('up');for(const [k,n] of L){const r=el('div','gi');r.append(icoOf(k),el('span','',(ITM[k]||TOOL[k])[0]+(n>1||ITM[k]?'　＋'+n:'')));b.append(r);while(b.children.length>5)b.firstChild.remove();setTimeout(()=>r.classList.add('off'),3200);setTimeout(()=>r.remove(),3900)}ting(880,.045,.5);setTimeout(()=>ting(1174,.04,.6),90)};
 /* ---- 時間 ---- */
 const nextDawn=t=>{const d=new Date(t);d.setHours(5,0,0,0);if(d.getTime()<=t)d.setDate(d.getDate()+1);return d.getTime()},
 left=ms=>{const m=Math.max(1,Math.ceil(ms/6e4)),h=Math.floor(m/60),d=Math.floor(h/24);return d?(h%24?_F('{0} 天 {1} 小時',d,h%24):_F('{0} 天',d)):h?(m%60?_F('{0} 小時 {1} 分',h,m%60):_F('{0} 小時',h)):_F('{0} 分鐘',m)},

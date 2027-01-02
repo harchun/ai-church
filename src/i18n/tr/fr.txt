@@ -877,7 +877,7 @@
 1048|Aller voir le pasteur
 1049|Derrière la maison, un potager qui pousse en temps réel
 1050|Les poireaux sont prêts en quatre heures, les pastèques en cinq jours, et il y a six cultures en tout. Si vous oubliez de les arroser, elles ne fanent pas : elles s’arrêtent et vous attendent. Déposez la récolte dans la caisse de vente, quelqu’un passe la prendre avant l’aube.
-1051|Ouvrir le sac
+1051|Ouvrir le sac à dos
 1052|poireaux
 1053|concombres
 1054|lentilles rouges
@@ -1022,7 +1022,7 @@
 1193|{0} parcelle à récolter|{0} parcelles à récolter
 1194|{0} parcelle à arroser|{0} parcelles à arroser
 1195|Prochaine récolte dans {0}
-1196|Sac
+1196|Sac à dos
 1197|Étal de graines
 1198|Caisse de vente
 1199|Coffre
@@ -1030,7 +1030,7 @@
 1201|Mûr en {0}
 1202|Pour réparer le toit et la porte, et allumer le feu
 1203|Gardez-les. Ils serviront plus tard à construire
-1204|Le sac est vide.
+1204|Le sac à dos est vide.
 1205|Un sachet plante une parcelle. Les poireaux repoussent après la coupe, inutile de replanter.
 1206|Mûr en {0}. Donne {1}, vendu {2} pièce
 1207|Acheter 1
@@ -1046,7 +1046,7 @@
 1217|Sortir
 1218|Dans le coffre
 1219|Le coffre est vide. Rangez-y ce dont vous n’avez pas besoin.
-1220|Dans le sac
+1220|Dans le sac à dos
 1221|Votre potager
 1222|Une petite maison de pierre sur une pente herbeuse, avec un potager clôturé derrière
 1223|Hors de la porte est, une maison vous attend
@@ -1056,3 +1056,17 @@
 1227|Meubles, outils et paniers numérisés : Poly Haven, CC0
 1228|Une petite maison vide
 1229|Un potager en friche
+1230|Graines, récoltes et outils se rangent ici. Le bon outil se sort tout seul là où il le faut.
+1231|Aller voir le pasteur
+1232|Pour retourner la terre. Elle déloge aussi les pierres et les souches.
+1233|Pour couper les herbes.
+1234|Pour y mettre vos récoltes.
+1235|Pour balayer le sol et enlever les toiles d’araignée.
+1236|Pour réparer le toit, la porte et les fenêtres.
+1237|La clé de la porte de votre maison.
+1238|Remplissez-la au puits. Une cruche arrose {0} parcelles.
+1239|Vous ne l’avez pas encore. Il est dans votre maison.
+1240|Vous ne l’avez pas encore. Le pasteur vous remettra vos outils hors de la porte est.
+1241|Ce sont les graines que vous sèmerez en premier.
+1242|Semer celles-ci d’abord
+1243|Mettez-le dans la caisse de vente, près du portail du potager, et l’argent y sera demain matin.

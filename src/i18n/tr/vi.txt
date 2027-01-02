@@ -877,7 +877,7 @@
 1048|Đến gặp mục sư
 1049|Sau nhà có mảnh vườn, rau lớn theo thời gian thật
 1050|Hẹ bốn tiếng là cắt được, dưa hấu mất năm ngày, tất cả có sáu loại. Quên tưới cây cũng không héo, chỉ dừng lại chờ bạn. Bỏ rau trái vào thùng bán hàng, trước khi trời sáng sẽ có người đến lấy.
-1051|Mở túi đồ
+1051|Mở ba lô
 1052|hẹ
 1053|dưa chuột
 1054|đậu lăng đỏ
@@ -1022,7 +1022,7 @@
 1193|Trong vườn có {0} ô thu hoạch được
 1194|Trong vườn có {0} ô đang chờ tưới
 1195|Lứa tiếp theo còn {0}
-1196|Túi đồ
+1196|Ba lô
 1197|Sạp hạt giống
 1198|Thùng bán hàng
 1199|Rương
@@ -1030,7 +1030,7 @@
 1201|Trồng {0} là thu hoạch được
 1202|Dùng để vá mái, sửa cửa, nhóm lửa
 1203|Cứ giữ lại, sau này xây nhà cửa sẽ cần
-1204|Túi đồ đang trống.
+1204|Ba lô đang trống.
 1205|Một gói trồng một ô. Hẹ cắt rồi lại mọc, không cần trồng lại.
 1206|{0} thu hoạch, được {1} phần, mỗi phần {2}
 1207|Mua 1 gói
@@ -1046,7 +1046,7 @@
 1217|Lấy ra
 1218|Trong rương
 1219|Rương đang trống. Thứ gì chưa dùng thì cất ở đây.
-1220|Trong túi đồ
+1220|Trong ba lô
 1221|Vườn của bạn
 1222|Ngôi nhà đá nhỏ trên sườn cỏ, sau nhà là mảnh vườn có hàng rào
 1223|Ngoài cổng đông có một ngôi nhà đang chờ bạn
@@ -1056,3 +1056,17 @@
 1227|Đồ đạc, dụng cụ và giỏ quét từ vật thật: Poly Haven, CC0
 1228|Ngôi nhà nhỏ bỏ trống
 1229|Mảnh vườn bỏ hoang
+1230|Hạt giống, rau trái và dụng cụ đều để ở đây. Đến chỗ cần dùng, dụng cụ sẽ tự có trong tay bạn.
+1231|Đi gặp mục sư
+1232|Dùng để xới đất, cũng bẩy được đá và gốc cây.
+1233|Dùng để cắt cỏ.
+1234|Dùng để đựng rau trái khi thu hoạch.
+1235|Dùng để quét nhà và gạt mạng nhện.
+1236|Dùng để vá mái nhà, sửa cửa chính và cửa sổ.
+1237|Chìa khóa cửa nhà bạn.
+1238|Đổ đầy ở giếng, mỗi lần tưới được {0} ô.
+1239|Chưa có. Đang để trong nhà bạn.
+1240|Chưa có. Mục sư sẽ trao cho bạn ngoài cổng đông.
+1241|Khi gieo, bạn sẽ trồng loại này trước.
+1242|Trồng loại này trước
+1243|Bỏ vào thùng bán hàng cạnh cổng vườn, sáng hôm sau sẽ có tiền.

@@ -877,7 +877,7 @@
 1048|Ir falar com o pastor
 1049|Atrás da casa há uma horta, e ela cresce em tempo real
 1050|O alho-poró fica pronto em quatro horas, a melancia leva cinco dias, e são seis culturas ao todo. Se você esquecer de regar, elas não murcham: param e esperam. Ponha a colheita na caixa de vendas, e alguém vem buscar antes do amanhecer.
-1051|Abrir a bolsa
+1051|Abrir a mochila
 1052|alho-poró
 1053|pepinos
 1054|lentilhas vermelhas
@@ -1022,7 +1022,7 @@
 1193|{0} canteiro pronto para colher|{0} canteiros prontos para colher
 1194|{0} canteiro precisa de água|{0} canteiros precisam de água
 1195|A próxima colheita amadurece em {0}
-1196|Bolsa
+1196|Mochila
 1197|Banca de sementes
 1198|Caixa de vendas
 1199|Baú
@@ -1030,7 +1030,7 @@
 1201|Amadurece em {0}
 1202|Para consertar o telhado e a porta e acender o fogo
 1203|Guarde. Mais tarde vai servir para construir
-1204|A bolsa está vazia.
+1204|A mochila está vazia.
 1205|Um pacote planta um canteiro. O alho-poró cresce de novo depois de cortado, então não precisa replantar.
 1206|Amadurece em {0}. Rende {1}, cada um por {2}
 1207|Comprar 1
@@ -1046,7 +1046,7 @@
 1217|Tirar
 1218|No baú
 1219|O baú está vazio. Guarde aqui o que não precisar agora.
-1220|Na bolsa
+1220|Na mochila
 1221|Sua horta
 1222|Uma casinha de pedra numa encosta gramada, com uma horta cercada atrás
 1223|Fora da porta leste há uma casa esperando por você
@@ -1056,3 +1056,17 @@
 1227|Móveis, ferramentas e cestos escaneados: Poly Haven, CC0
 1228|Uma casinha vazia
 1229|Uma horta abandonada
+1230|Aqui ficam as sementes, a colheita e as ferramentas. Cada ferramenta aparece sozinha onde é necessária.
+1231|Ir até o pastor
+1232|Serve para revolver a terra. Também arranca pedras e tocos.
+1233|Serve para cortar o mato.
+1234|Para levar o que você colhe.
+1235|Para varrer o chão e tirar teias de aranha.
+1236|Para consertar o telhado, a porta e as janelas.
+1237|A chave da porta da sua casa.
+1238|Encha no poço. Dá para regar {0} canteiros.
+1239|Ainda falta. Está dentro da sua casa.
+1240|Ainda falta. O pastor vai entregar as ferramentas fora da porta leste.
+1241|Na hora de plantar, você começa por esta.
+1242|Plantar esta primeiro
+1243|Ponha na caixa de vendas, perto do portão da horta, e de manhã o dinheiro estará lá.

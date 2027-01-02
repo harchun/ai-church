@@ -877,7 +877,7 @@
 1048|Vai dal pastore
 1049|Dietro la casa c’è un orto che cresce in tempo reale
 1050|I porri sono pronti in quattro ore, le angurie in cinque giorni, e in tutto ci sono sei colture. Se dimentichi di annaffiarle non appassiscono: si fermano e ti aspettano. Metti il raccolto nella cassa di vendita e qualcuno passerà a prenderlo prima dell’alba.
-1051|Apri la borsa
+1051|Apri lo zaino
 1052|porri
 1053|cetrioli
 1054|lenticchie rosse
@@ -1022,7 +1022,7 @@
 1193|{0} aiuola pronta per il raccolto|{0} aiuole pronte per il raccolto
 1194|{0} aiuola ha bisogno d’acqua|{0} aiuole hanno bisogno d’acqua
 1195|Il prossimo raccolto matura tra {0}
-1196|Borsa
+1196|Zaino
 1197|Banco dei semi
 1198|Cassa di vendita
 1199|Cassapanca
@@ -1030,7 +1030,7 @@
 1201|Matura in {0}
 1202|Per riparare il tetto e la porta e accendere il fuoco
 1203|Tienile. Più avanti serviranno per costruire
-1204|La borsa è vuota.
+1204|Lo zaino è vuoto.
 1205|Con una bustina pianti un’aiuola. I porri ricrescono dopo il taglio, quindi non serve ripiantarli.
 1206|Matura in {0}. Rende {1}, ognuno a {2}
 1207|Compra 1
@@ -1046,7 +1046,7 @@
 1217|Prendi
 1218|Nella cassapanca
 1219|La cassapanca è vuota. Metti qui quello che adesso non ti serve.
-1220|Nella borsa
+1220|Nello zaino
 1221|Il tuo orto
 1222|Una casetta di pietra su un pendio erboso, con un orto recintato dietro
 1223|Fuori dalla porta est c’è una casa che ti aspetta
@@ -1056,3 +1056,17 @@
 1227|Mobili, attrezzi e cesti scansionati: Poly Haven, CC0
 1228|Una casetta vuota
 1229|Un orto incolto
+1230|Qui stanno semi, raccolto e attrezzi. L’attrezzo giusto esce da solo dove serve.
+1231|Vai dal pastore
+1232|Serve a zappare la terra. Smuove anche pietre e ceppi.
+1233|Serve a tagliare le erbacce.
+1234|Per metterci il raccolto.
+1235|Per spazzare il pavimento e togliere le ragnatele.
+1236|Per riparare il tetto, la porta e le finestre.
+1237|La chiave della porta di casa tua.
+1238|Riempila al pozzo. Basta per {0} aiuole.
+1239|Ti manca ancora. È dentro casa tua.
+1240|Ti manca ancora. Il pastore ti darà gli attrezzi fuori dalla porta est.
+1241|Quando semini, comincerai da questi.
+1242|Semina prima questi
+1243|Mettilo nella cassa di vendita, vicino al cancello dell’orto, e domattina troverai il denaro.

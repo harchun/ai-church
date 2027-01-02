@@ -877,7 +877,7 @@
 1048|Ir a ver al pastor
 1049|Detrás de la casa hay un huerto, y crece en tiempo real
 1050|Los puerros están listos en cuatro horas, las sandías tardan cinco días y hay seis cultivos en total. Si olvidas regarlos no se marchitan: se detienen y te esperan. Deja la cosecha en la caja de ventas y alguien la recogerá antes del amanecer.
-1051|Abrir la bolsa
+1051|Abrir la mochila
 1052|puerros
 1053|pepinos
 1054|lentejas rojas
@@ -1022,7 +1022,7 @@
 1193|{0} parcela lista para cosechar|{0} parcelas listas para cosechar
 1194|{0} parcela necesita agua|{0} parcelas necesitan agua
 1195|La próxima cosecha madura en {0}
-1196|Bolsa
+1196|Mochila
 1197|Puesto de semillas
 1198|Caja de ventas
 1199|Arcón
@@ -1030,7 +1030,7 @@
 1201|Madura en {0}
 1202|Para reparar el tejado y la puerta y encender el fuego
 1203|Guárdalo. Más adelante servirá para construir
-1204|La bolsa está vacía.
+1204|La mochila está vacía.
 1205|Con un paquete se planta una parcela. Los puerros vuelven a crecer tras cortarlos, así que no hace falta replantarlos.
 1206|Madura en {0}. Da {1}, cada uno a {2}
 1207|Comprar 1
@@ -1046,7 +1046,7 @@
 1217|Sacar
 1218|En el arcón
 1219|El arcón está vacío. Guarda aquí lo que no necesites ahora.
-1220|En la bolsa
+1220|En la mochila
 1221|Tu huerto
 1222|Una casita de piedra en una ladera de hierba, con un huerto cercado detrás
 1223|Fuera de la puerta este hay una casa que te espera
@@ -1056,3 +1056,17 @@
 1227|Muebles, herramientas y cestas escaneados: Poly Haven, CC0
 1228|Una casita vacía
 1229|Un huerto abandonado
+1230|Aquí se guardan las semillas, las cosechas y las herramientas. Cada herramienta sale sola donde hace falta.
+1231|Ir a ver al pastor
+1232|Sirve para labrar la tierra. También saca piedras y tocones.
+1233|Sirve para cortar la hierba.
+1234|Para llevar lo que cosechas.
+1235|Para barrer el suelo y quitar telarañas.
+1236|Para arreglar el tejado, la puerta y las ventanas.
+1237|La llave de la puerta de tu casa.
+1238|Llénalo en el pozo. Da para regar {0} parcelas.
+1239|Todavía te falta. Está dentro de tu casa.
+1240|Todavía te falta. El pastor te dará las herramientas fuera de la puerta este.
+1241|Al sembrar, empezarás por esta.
+1242|Plantar esta primero
+1243|Ponlo en la caja de ventas, junto a la entrada del huerto, y por la mañana tendrás el dinero.

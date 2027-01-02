@@ -13,7 +13,8 @@
 | `bake.py 220` | 每個頂點的天光（屋頂破著、修好）和爐火，約四分鐘。屋子的形狀有改才要重跑 |
 | `yard.py` | 柵欄、井、寄賣箱、梯子 |
 | `pack.py -t` | 收成 `farm.json` 和各張貼圖 |
-| `icons.py`、`cutout.py` | 背包裡的小圖示、網站上的收成籃子，用同一批模型打光拍的 |
+| `bagpanel.py 1280 110` | 背包打開的那塊皮，二十四格（`a/bag.webp`）。格子的位置和 `src/world/page.html` 的 `.slot`、`92b-farm-hud.js` 的 `bagDraw` 對齊，改了要一起改 |
+| `icons.py`、`cutout.py` | 背包裡的小圖示（背包本身也在裡面）、網站上的收成籃子，用同一批模型打光拍的 |
 
 `sheet.py`、`psheet.py`、`hshow.py`、`pv.py` 是用來看成果的。
 

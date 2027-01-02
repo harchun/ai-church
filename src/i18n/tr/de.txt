@@ -877,7 +877,7 @@
 1048|Zum Pastor gehen
 1049|Hinter dem Haus liegt ein Garten, und er wächst in Echtzeit
 1050|Lauch ist in vier Stunden reif, Wassermelonen brauchen fünf Tage, und es gibt insgesamt sechs Sorten. Vergisst du das Gießen, verwelkt nichts. Die Pflanzen halten an und warten auf dich. Leg die Ernte in die Verkaufskiste, vor Sonnenaufgang holt sie jemand ab.
-1051|Tasche öffnen
+1051|Rucksack öffnen
 1052|Lauch
 1053|Gurken
 1054|rote Linsen
@@ -1022,7 +1022,7 @@
 1193|{0} Beet ist reif zur Ernte|{0} Beete sind reif zur Ernte
 1194|{0} Beet braucht Wasser|{0} Beete brauchen Wasser
 1195|Nächste Ernte in {0}
-1196|Tasche
+1196|Rucksack
 1197|Samenstand
 1198|Verkaufskiste
 1199|Truhe
@@ -1030,7 +1030,7 @@
 1201|Reif in {0}
 1202|Zum Ausbessern von Dach und Tür und zum Feuermachen
 1203|Heb sie auf. Später kannst du damit bauen
-1204|Deine Tasche ist leer.
+1204|Dein Rucksack ist leer.
 1205|Ein Päckchen reicht für ein Beet. Lauch wächst nach dem Schneiden nach und muss nicht neu gepflanzt werden.
 1206|Reif in {0}, bringt {1}, je {2}
 1207|1 kaufen
@@ -1046,7 +1046,7 @@
 1217|Herausnehmen
 1218|In der Truhe
 1219|Die Truhe ist leer. Hier kannst du aufheben, was du gerade nicht brauchst.
-1220|In der Tasche
+1220|Im Rucksack
 1221|Dein Garten
 1222|Ein kleines Steinhaus auf einem Grashang, dahinter ein eingezäunter Garten
 1223|Vor dem Osttor wartet ein Haus auf dich
@@ -1056,3 +1056,17 @@
 1227|Gescannte Möbel, Werkzeuge und Körbe: Poly Haven, CC0
 1228|Ein leeres Häuschen
 1229|Ein verwilderter Garten
+1230|Hier liegen Samen, Ernte und Werkzeuge. Das richtige Werkzeug hast du von selbst in der Hand, sobald du es brauchst.
+1231|Zum Pastor gehen
+1232|Zum Umgraben. Damit hebelst du auch Steine und Stümpfe heraus.
+1233|Zum Schneiden von Unkraut.
+1234|Für alles, was du erntest.
+1235|Zum Fegen und gegen Spinnweben.
+1236|Zum Ausbessern von Dach, Tür und Fenstern.
+1237|Der Schlüssel zu deiner Haustür.
+1238|Füll ihn am Brunnen. Ein voller Krug reicht für {0} Beete.
+1239|Den hast du noch nicht. Er ist in deinem Haus.
+1240|Das hast du noch nicht. Der Pastor gibt dir die Werkzeuge vor dem Osttor.
+1241|Beim Säen kommen diese zuerst dran.
+1242|Diese zuerst säen
+1243|Leg es in die Verkaufskiste am Gartentor, dann liegt morgen früh Geld darin.

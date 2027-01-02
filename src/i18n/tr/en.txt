@@ -877,7 +877,7 @@
 1048|Meet the pastor
 1049|There’s a garden behind the cottage, and it grows in real time
 1050|Leeks are ready in four hours, watermelons take five days, and there are six crops in all. If you forget to water them they won’t wither. They just stop and wait for you. Put your harvest in the market box, and someone will collect it before dawn.
-1051|Open your bag
+1051|Open your backpack
 1052|leeks
 1053|cucumbers
 1054|red lentils
@@ -1022,7 +1022,7 @@
 1193|{0} plot is ready to harvest|{0} plots are ready to harvest
 1194|{0} plot needs water|{0} plots need water
 1195|Next crop ripens in {0}
-1196|Bag
+1196|Backpack
 1197|Seed stall
 1198|Market box
 1199|Chest
@@ -1030,7 +1030,7 @@
 1201|Ripens in {0}
 1202|For mending the roof, fixing the door and lighting the fire
 1203|Keep these. You can build with them later
-1204|Your bag is empty.
+1204|Your backpack is empty.
 1205|One packet plants one plot. Leeks grow back after cutting, so there’s no need to replant.
 1206|Ripens in {0}. Yields {1}, sells for {2} each
 1207|Buy 1
@@ -1046,7 +1046,7 @@
 1217|Take out
 1218|In the chest
 1219|The chest is empty. Keep things here that you don’t need right now.
-1220|In your bag
+1220|In your backpack
 1221|Your garden
 1222|A stone cottage on a grassy slope, with a fenced garden behind it
 1223|A cottage beyond the east gate is waiting for you to put it in order
@@ -1056,3 +1056,17 @@
 1227|Scanned furniture, tools and baskets: Poly Haven, CC0
 1228|An empty cottage
 1229|An overgrown garden
+1230|Seeds, crops and tools are all kept here. The right tool comes to hand by itself wherever you need it.
+1231|Go to the pastor
+1232|For turning the soil. It also pries out stones and stumps.
+1233|For cutting weeds.
+1234|Holds what you harvest.
+1235|For sweeping the floor and clearing cobwebs.
+1236|For mending the roof, the door and the windows.
+1237|The key to your cottage door.
+1238|Fill it at the well. One jar waters {0} plots.
+1239|You don’t have it yet. It’s in your cottage.
+1240|You don’t have it yet. The pastor will give you your tools outside the east gate.
+1241|You’ll plant this one first.
+1242|Plant this first
+1243|Put it in the market box by your garden gate, and the money will be there in the morning.
